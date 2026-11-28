@@ -104,12 +104,21 @@ export function books(rows: Expense[], orders: PlacedOrder[], usdRate: number, n
 }
 
 /** Where the money went (or came from), all time, biggest first. */
+/**
+ * Rows that are the same thing bought more than once share a bar in the
+ * breakdown: every PLA spool ("גליל PLA עשרה", "גליל PLA זוג", "גליל 2 PLA")
+ * is one "גלילי PLA" (owner, 28.11). Only the chart groups; the rows
+ * themselves keep the names they were typed with.
+ */
+const groupOf = (name: string): string => (/pla/i.test(name) ? "גלילי PLA" : name);
+
 export function byName(rows: Expense[], months: Month[], usdRate: number, kind: Expense["kind"]) {
   const sums = new Map<string, number>();
   for (const r of rows) {
     if (r.kind !== kind) continue;
     const v = months.reduce((s, m) => s + amountInMonth(r, m, usdRate), 0);
-    if (v > 0) sums.set(r.name, (sums.get(r.name) ?? 0) + v);
+    const key = groupOf(r.name);
+    if (v > 0) sums.set(key, (sums.get(key) ?? 0) + v);
   }
   return [...sums.entries()].map(([name, v]) => ({ name, value: Math.round(v) })).sort((a, b) => b.value - a.value);
 }
