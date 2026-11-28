@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 96
-// Collected: 2026-11-28T14:09:43.581Z
+// Collected: 2026-11-28T15:19:45.247Z
 
 import type { Candidate } from "./candidates";
 
@@ -16,7 +16,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "Legends Only Win",
     "image": "https://makerworld.bblmw.com/makerworld/model/USdc28b09b2d38b8/design/c2b8c1372922bcc1.png?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 25,
-    "likes": 43,
+    "likes": 44,
     "grams": 49,
     "hours": 2.53,
     "colors": 1,
@@ -51,8 +51,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Toji",
     "image": "https://makerworld.bblmw.com/makerworld/model/US8ce879eeaa8abb/design/459663c70d0c0119.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 789,
-    "likes": 572,
+    "downloads": 793,
+    "likes": 576,
     "grams": 5,
     "hours": 0.26,
     "colors": 3,
@@ -119,8 +119,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "BTR",
     "image": "https://makerworld.bblmw.com/makerworld/model/US57133f4695901/design/56c00e3663987f13.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 8429,
-    "likes": 4379,
+    "downloads": 8431,
+    "likes": 4378,
     "grams": 131,
     "hours": 7.74,
     "colors": 3,
@@ -136,8 +136,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "MakerWorld Exclusive License",
     "creator": "NateTheGreat",
     "image": "https://makerworld.bblmw.com/makerworld/model/USd8928131b9653e/design/b11e43ba26c84530.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1761,
-    "likes": 863,
+    "downloads": 1762,
+    "likes": 861,
     "grams": 22,
     "hours": 1.86,
     "colors": 1,
@@ -153,7 +153,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "CherrysCollection",
     "image": "https://makerworld.bblmw.com/makerworld/model/US7fb1059e36727b/design/786a16252bf3a40d.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1604,
+    "downloads": 1606,
     "likes": 518,
     "grams": 110,
     "hours": 6.87,
@@ -171,7 +171,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "Malli",
     "image": "https://makerworld.bblmw.com/makerworld/model/US4069eb18c81ef0/design/c146feebb0023ebb.png?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 165,
-    "likes": 141,
+    "likes": 142,
     "grams": 20,
     "hours": 1.93,
     "colors": 1,
