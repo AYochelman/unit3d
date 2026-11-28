@@ -34,6 +34,12 @@ export const KIND_HE: Record<ChangeKind, string> = {
 
 export const CHANGELOG: ChangeDay[] = [
   {
+    date: "2026-11-28",
+    items: [
+      { kind: "admin", text: "רווח והפסד: בתחתית יש עכשיו שורה גדולה אחת — כמה הרווחת או הפסדת מאז פתיחת האתר, הכנסות פחות הוצאות" },
+    ],
+  },
+  {
     date: "2026-11-27",
     items: [
       { kind: "feature", text: "חלון הבלאק פריידי קופץ עכשיו פעם אחת בכניסה לאתר, ולא בכל עמוד או רענון. הפס למעלה עדיין פותח אותו בכל רגע" },
