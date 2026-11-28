@@ -78,11 +78,30 @@ export default function FinanceBoard({
           <Stat label={month.profit >= 0 ? "רווח החודש" : "הפסד החודש"} value={signed(month.profit)} tone={month.profit >= 0 ? "good" : "bad"} big />
           <Stat label="מצטבר עד סוף החודש" value={signed(month.running)} tone={month.running >= 0 ? "good" : "bad"} />
         </div>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="grid grid-cols-3 gap-2 sm:gap-3">
           <Stat label="כל ההכנסות אי פעם" value={fmtILS(all.income)} sub={`${all.orders} הזמנות מאושרות`} />
           <Stat label="כל ההוצאות אי פעם" value={fmtILS(all.out)} />
-          <Stat label={all.net >= 0 ? "רווח כולל" : "הפסד כולל"} value={signed(all.net)} tone={all.net >= 0 ? "good" : "bad"} big />
-          <Stat label="החודש הכי טוב" value={all.best ? signed(all.best.profit) : "-"} sub={all.best ? monthLabel(all.best.month) : undefined} />
+          <Stat label="החודש הכי טוב" value={all.best ? signed(all.best.profit) : "-"} sub={all.best ? monthLabel(all.best.month) : undefined}/>
+        </div>
+        {/* The bottom line, literally: everything in minus everything out since
+            the first month in the books. Last and largest on purpose (owner, 28.11). */}
+        <div
+          className={cn(
+            "p-5 rounded-2xl border text-center",
+            all.net >= 0 ? "border-good/40 bg-good/10" : "border-bad/40 bg-bad/10",
+          )}
+        >
+          <div className="text-sm text-ink-300">עד עכשיו, מאז פתיחת האתר ב{monthLabel(months[0].month)}</div>
+          <div
+            className={cn("font-mono font-black tabular-nums text-5xl sm:text-6xl mt-2 leading-none", all.net >= 0 ? "text-good" : "text-bad")}
+            dir="ltr"
+          >
+            {signed(all.net)}
+          </div>
+          <div className="text-base font-bold text-ink-100 mt-2">{all.net >= 0 ? "רווח נקי" : "הפסד"}</div>
+          <div className="text-[11px] text-ink-500 mt-1">
+            <bdi dir="ltr">{fmtILS(all.income)}</bdi> הכנסות פחות <bdi dir="ltr">{fmtILS(all.out)}</bdi> הוצאות
+          </div>
         </div>
         {ordersNote && <p className="text-[11px] text-ink-500">{ordersNote}</p>}
       </div>
@@ -153,9 +172,9 @@ export default function FinanceBoard({
   );
 }
 
-function Stat({ label, value, sub, tone, big }: { label: string; value: string; sub?: string; tone?: "good" | "bad"; big?: boolean }) {
+function Stat({ label, value, sub, tone, big, className }: { label: string; value: string; sub?: string; tone?: "good" | "bad"; big?: boolean; className?: string }) {
   return (
-    <div className="p-3 rounded-2xl bg-ink-900 border border-ink-800">
+    <div className={cn("p-3 rounded-2xl bg-ink-900 border border-ink-800", className)}>
       <div
         className={cn(
           "font-mono font-black tabular-nums",
