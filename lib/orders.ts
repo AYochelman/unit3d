@@ -32,8 +32,12 @@ export const DELIVERY: { id: DeliveryId; label: string; price: number; note: str
   { id: "pickup", label: "איסוף עצמי", price: 0, note: "גבעתיים · בתיאום מראש" },
   { id: "post", label: "דואר רשום", price: 25, note: "3-5 ימי עסקים" },
   // The label stays as it was: parseOrderMessage matches old orders by it.
-  { id: "courier", label: "שליח עד הבית", price: 0, note: "נבדוק מחיר וזמן ונחזור אליך", quote: true },
+  // Home delivery only to the cities in COURIER_CITIES (owner, 29.11).
+  { id: "courier", label: "שליח עד הבית", price: 35, note: "הוד השרון · הרצליה · גבעתיים · תל אביב · רמת גן" },
 ];
+
+/** Where the home courier goes. The form offers only these. */
+export const COURIER_CITIES = ["הוד השרון", "הרצליה", "גבעתיים", "תל אביב", "רמת גן"] as const;
 
 /** "₪25", "חינם", or "בבירור" for a delivery priced afterwards. */
 export const deliveryPrice = (d: { price: number; quote?: boolean }): string =>

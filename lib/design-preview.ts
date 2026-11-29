@@ -238,6 +238,9 @@ type PreviewState = {
   setProductLook: (l: ProductLook | null) => void;
   signature: SignatureId | null;
   setSignature: (s: SignatureId | null) => void;
+  /** Which of the five "unslop" ideas (UNSLOP below) are switched on, in this browser only. */
+  unslop: number[];
+  setUnslop: (ids: number[]) => void;
 };
 export const useDesignPreview = create<PreviewState>((set) => ({
   design: null,
@@ -246,7 +249,23 @@ export const useDesignPreview = create<PreviewState>((set) => ({
   setProductLook: (productLook) => set({ productLook }),
   signature: null,
   setSignature: (signature) => set({ signature }),
+  unslop: [],
+  setUnslop: (unslop) => set({ unslop: [...new Set(unslop)].sort() }),
 }));
+
+/**
+ * Five ideas from a design video (28.11), each one a switch the owner can try
+ * on the real home page before anything is decided. Off for every visitor;
+ * on only in the browser that switched it on, until a reload. `?unslop=125`
+ * in the address turns those on too, for sharing a preview link.
+ */
+export const UNSLOP: { id: number; title: string; what: string; take: string }[] = [
+  { id: 1, title: "פחות טקסט, כותרת ענקית", what: "בלי התג \"המדפסת רצה עכשיו\", בלי הפסקה ובלי ארבע הנקודות. נשארים הלוגו, כותרת גדולה פי 1.4 ושני כפתורים.", take: "מומלץ. לא עולה כלום, והעין יודעת לאן להסתכל." },
+  { id: 2, title: "האצבע חושפת את ההדפסה", what: "תמונות המוצרים בקרוסלה נראות כמו תצוגה בתוכנת ההדפסה (ירוק, שכבות). איפה שמעבירים עכבר או אצבע — מתגלה התמונה האמיתית, וחוזר לאט.", take: "כיף במחשב. בטלפון רק מי שגורר אצבע על התמונה יראה." },
+  { id: 3, title: "מסך טעינה של מדפסת", what: "בכניסה לדף הבית: הלוגו \"מודפס\" שכבה אחר שכבה עם אחוזים, שנייה וחצי, ואז האתר.", take: "לא מומלץ לחנות: כל שנייה לפני שרואים מוצרים עולה בקניות." },
+  { id: 4, title: "כניסה דרמטית", what: "הלוגו עולה ראשון מלמטה, ורק אחריו נכנסים הכותרת, הכפתורים והשאר, אחד אחרי השני.", take: "מומלץ בקטן — חצי שנייה, לא יותר." },
+  { id: 5, title: "גוללים — והמחזיק מודפס", what: "סקשן חדש מתחת לראש הדף: מחזיק עם שם בתלת-מימד, ובכל גלילה המדפסת מוסיפה שכבה, עד שהוא שלם.", take: "הרעיון הכי חזק לנו — זה בדיוק מה שאנחנו מוכרים." },
+];
 
 const toRgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)).join(" ");
 

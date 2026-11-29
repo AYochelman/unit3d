@@ -1,6 +1,7 @@
 import NameKeychainTeaser from "@/components/home/NameKeychainTeaser";
 import ProductOfDay from "@/components/home/ProductOfDay";
 import Hero from "@/components/home/Hero";
+import ScrollPrint from "@/components/home/ScrollPrint";
 import AudienceSwitcher from "@/components/home/AudienceSwitcher";
 import Categories from "@/components/home/Categories";
 import ProductShowcase from "@/components/home/ProductShowcase";
@@ -26,6 +27,8 @@ export default function HomePage() {
       <JsonLd data={businessJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
       <Hero />
+      {/* Design Lab preview (idea 5): renders nothing unless the owner switched it on. */}
+      <ScrollPrint />
       {/* "התהליך" right after the hero, before the printer at work (the owner's
           call). Not in a Reveal: its pin is position: sticky, and a
           transformed ancestor while revealing would hold it. */}

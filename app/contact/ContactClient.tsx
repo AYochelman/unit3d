@@ -14,10 +14,10 @@ import { isGift } from "@/lib/gift";
 import { GiftPicker, GiftProgress } from "@/components/gift/Gift";
 import { modelSourceFromMeta } from "@/lib/model-source";
 import { CONTACT, cleanPhone, phoneLooksReal } from "@/lib/contact";
-import { Field, Input, Textarea } from "@/components/ui/Field";
+import { Field, Input, Select, Textarea } from "@/components/ui/Field";
 import { useOrderStore, type CartItem } from "@/lib/order-store";
 import { readOrder } from "@/lib/order-link";
-import { DELIVERY, DELIVERY_OPEN, deliveryPrice, makeRef, needsAddress, orderWhatsapp, type DeliveryId, type PlacedOrder } from "@/lib/orders";
+import { COURIER_CITIES, DELIVERY, DELIVERY_OPEN, deliveryPrice, makeRef, needsAddress, orderWhatsapp, type DeliveryId, type PlacedOrder } from "@/lib/orders";
 import { placeOrder, sendOrderEmail } from "@/lib/orders-remote";
 import { track } from "@/lib/analytics";
 import { PRODUCTS } from "@/lib/products";
@@ -119,10 +119,14 @@ export default function ContactClient() {
   const [bulkQty, setBulkQty] = useState("");
   const [delivery, setDelivery] = useState<DeliveryId>("pickup");
   const [address, setAddress] = useState("");
+  // The courier goes to a short list of cities, so the city is picked, not typed.
+  const [courierCity, setCourierCity] = useState("");
   // A pickup has no address. Asking for one there, or worse carrying a stale
   // one from a delivery the customer changed their mind about, puts a street
   // on an order nobody is posting anything to.
   const wantsAddress = needsAddress(delivery);
+  const isCourier = delivery === "courier";
+  const fullAddress = isCourier && courierCity ? `${address.trim()}, ${courierCity}` : address.trim();
 
   // A discount code is checked against the list Erez wrote in /admin, which
   // every browser loads at boot (CouponsBoot) — so the customer sees the money
@@ -228,7 +232,7 @@ export default function ContactClient() {
                 kind: CUST_OPTIONS.find((o) => o.id === cust)?.label ?? "",
                 ...(unitName.trim() ? { unit: unitName.trim() } : {}),
                 ...(company.trim() ? { company: `${company.trim()}${vat.trim() ? ` · ח.פ. ${vat.trim()}` : ""}${bulkQty.trim() ? ` · ${bulkQty.trim()} יח׳` : ""}` } : {}),
-                ...(wantsAddress && address.trim() ? { address: address.trim() } : {}),
+                ...(wantsAddress && address.trim() ? { address: fullAddress } : {}),
               },
               inquiry: inquiries.find((q) => q.id === inquiry)?.label ?? "",
               delivery,
@@ -508,7 +512,7 @@ export default function ContactClient() {
               <dt className="text-ink-500">טלפון</dt><dd><bdi dir="ltr">{phone.trim()}</bdi></dd>
               {email.trim() && (<><dt className="text-ink-500">מייל</dt><dd><bdi dir="ltr">{email.trim()}</bdi></dd></>)}
               <dt className="text-ink-500">מסירה</dt><dd>{DELIVERY.find((d) => d.id === delivery)?.label ?? ""}</dd>
-              {wantsAddress && (<><dt className="text-ink-500">כתובת</dt><dd>{address.trim()}</dd></>)}
+              {wantsAddress && (<><dt className="text-ink-500">כתובת</dt><dd>{fullAddress}</dd></>)}
               {message.trim() && (<><dt className="text-ink-500">הערות</dt><dd className="whitespace-pre-line">{message.trim()}</dd></>)}
               {applied && (<><dt className="text-ink-500">הנחה</dt><dd>{applied.code} · <bdi dir="ltr">-{fmtILS(applied.off)}</bdi></dd></>)}
               {itemsTotal != null && (
@@ -558,6 +562,7 @@ export default function ContactClient() {
             // a parcel with no address is the one mistake on this form that
             // costs a delivery rather than a follow-up message.
             if (wantsAddress && !address.trim()) return;
+            if (isCourier && !courierCity) return;
             // Something the customer designed is printed exactly as written:
             // a typo in a name is a wasted print. So it stops at a summary
             // they confirm before it goes anywhere.
@@ -883,17 +888,25 @@ export default function ContactClient() {
                 because that is where the customer has just decided they need
                 it — and it disappears again the moment they pick pickup. */}
             {wantsAddress && (
-              <div className="mt-3">
+              <div className="mt-3 space-y-3">
+                {isCourier && (
+                  <Field label="עיר" hint="השליח מגיע רק לערים האלה" required>
+                    <Select required value={courierCity} onChange={(e) => setCourierCity(e.target.value)}>
+                      <option value="" disabled>בחירת עיר</option>
+                      {COURIER_CITIES.map((c) => <option key={c} value={c}>{c}</option>)}
+                    </Select>
+                  </Field>
+                )}
                 <Field
                   label="כתובת למשלוח"
-                  hint="רחוב, מספר, דירה, עיר ומיקוד"
+                  hint={isCourier ? "רחוב, מספר ודירה" : "רחוב, מספר, דירה, עיר ומיקוד"}
                   required
                 >
                   <Textarea
                     required
                     rows={2}
                     dir="rtl"
-                    placeholder="הרצל 12, דירה 4, תל אביב, 6120101"
+                    placeholder={isCourier ? "הרצל 12, דירה 4" : "הרצל 12, דירה 4, תל אביב, 6120101"}
                     value={address}
                     onChange={(e) => setAddress(e.target.value)}
                   />
