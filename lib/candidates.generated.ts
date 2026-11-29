@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 113
-// Collected: 2026-11-29T14:09:25.253Z
+// Collected: 2026-11-29T15:20:35.261Z
 
 import type { Candidate } from "./candidates";
 
@@ -52,7 +52,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "Toji",
     "image": "https://makerworld.bblmw.com/makerworld/model/US8ce879eeaa8abb/design/459663c70d0c0119.png?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 819,
-    "likes": 593,
+    "likes": 594,
     "grams": 5,
     "hours": 0.26,
     "colors": 3,
@@ -119,7 +119,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "BTR",
     "image": "https://makerworld.bblmw.com/makerworld/model/US57133f4695901/design/56c00e3663987f13.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 8462,
+    "downloads": 8463,
     "likes": 4397,
     "grams": 131,
     "hours": 7.74,
@@ -136,8 +136,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "MakerWorld Exclusive License",
     "creator": "NateTheGreat",
     "image": "https://makerworld.bblmw.com/makerworld/model/USd8928131b9653e/design/b11e43ba26c84530.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1833,
-    "likes": 898,
+    "downloads": 1835,
+    "likes": 901,
     "grams": 22,
     "hours": 1.86,
     "colors": 1,
@@ -153,8 +153,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "CherrysCollection",
     "image": "https://makerworld.bblmw.com/makerworld/model/US7fb1059e36727b/design/786a16252bf3a40d.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1640,
-    "likes": 523,
+    "downloads": 1643,
+    "likes": 524,
     "grams": 110,
     "hours": 6.87,
     "colors": 1,
@@ -171,7 +171,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "Malli",
     "image": "https://makerworld.bblmw.com/makerworld/model/US4069eb18c81ef0/design/c146feebb0023ebb.png?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 168,
-    "likes": 146,
+    "likes": 145,
     "grams": 20,
     "hours": 1.93,
     "colors": 1,
@@ -188,7 +188,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "xlebniy",
     "image": "https://makerworld.bblmw.com/makerworld/model/US4fb9a93422876f/design/613253a1d1bb4132.png?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 92,
-    "likes": 321,
+    "likes": 322,
     "grams": 3,
     "hours": 0.34,
     "colors": 1,
