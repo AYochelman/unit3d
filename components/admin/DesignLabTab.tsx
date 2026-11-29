@@ -1,6 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { DESIGNS, PRODUCT_LOOKS, SIGNATURES, inkOn, useDesignPreview, type DesignId, type ProductLook } from "@/lib/design-preview";
+import { DESIGNS, PRODUCT_LOOKS, SIGNATURES, UNSLOP, inkOn, useDesignPreview, type DesignId, type ProductLook } from "@/lib/design-preview";
 import { cn } from "@/lib/cn";
 import OrbDemo from "./OrbDemo";
 import HeroVideoOptions from "./HeroVideoOptions";
@@ -33,6 +33,9 @@ export default function DesignLabTab() {
 
   const signature = useDesignPreview((s) => s.signature);
   const setSignature = useDesignPreview((s) => s.setSignature);
+  const unslop = useDesignPreview((s) => s.unslop);
+  const setUnslop = useDesignPreview((s) => s.setUnslop);
+  const toggleUnslop = (id: number) => setUnslop(unslop.includes(id) ? unslop.filter((x) => x !== id) : [...unslop, id]);
   const productLook = useDesignPreview((s) => s.productLook);
   const setProductLook = useDesignPreview((s) => s.setProductLook);
   const showProduct = (id: ProductLook, href: string) => {
@@ -55,6 +58,33 @@ export default function DesignLabTab() {
           התצוגה משנה צבעים, גופן, עובי כותרות ועיגול פינות. פריסה, טקסטים ומילה בגופן אחר דורשים עבודה בקוד אם תבחר כיוון.
         </span>
       </div>
+
+      <section className="grid gap-3">
+        <h2 className="font-black text-lg">5 רעיונות מהסרטון · לנסות על דף הבית</h2>
+        <p className="text-sm text-ink-400 leading-relaxed">
+          מסמנים את מה שרוצים לראות ולוחצים &quot;לראות בדף הבית&quot;. הכל רק בדפדפן הזה, עד רענון — מבקרים לא רואים כלום.
+          אחרי שתחליט, אני מפעיל את מה שבחרת לכולם ומוחק את השאר.
+        </p>
+        <div className="grid gap-2">
+          {UNSLOP.map((u) => (
+            <label key={u.id} className={cn("flex gap-3 items-start p-3 rounded-2xl border cursor-pointer", unslop.includes(u.id) ? "border-flame bg-flame/5" : "border-ink-800 bg-ink-900")}>
+              <input type="checkbox" className="mt-1 h-5 w-5 accent-[#089a47]" checked={unslop.includes(u.id)} onChange={() => toggleUnslop(u.id)} />
+              <span className="grid gap-0.5">
+                <b>{u.id}. {u.title}</b>
+                <span className="text-xs text-ink-300 leading-relaxed">{u.what}</span>
+                <span className="text-[11px] text-ink-500">{u.take}</span>
+              </span>
+            </label>
+          ))}
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <button type="button" onClick={() => router.push("/")} disabled={!unslop.length} className="h-10 px-5 rounded-xl bg-flame text-white font-bold text-sm hover:bg-flame-600 disabled:opacity-40">
+            לראות בדף הבית
+          </button>
+          <button type="button" onClick={() => setUnslop([1, 2, 3, 4, 5])} className="h-10 px-4 rounded-xl border border-ink-700 text-sm text-ink-200 hover:border-ink-500">הכל</button>
+          {unslop.length > 0 && <button type="button" onClick={() => setUnslop([])} className="h-10 px-4 rounded-xl border border-ink-700 text-sm text-ink-200 hover:border-ink-500">לכבות הכל</button>}
+        </div>
+      </section>
 
       <section className="grid gap-3">
         <h2 className="font-black text-lg">רכיב: תצוגת תלת-מימד</h2>

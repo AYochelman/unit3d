@@ -5,12 +5,15 @@ import HeroCarousel from "./HeroCarousel";
 import ShelfMarquee from "./ShelfMarquee";
 import HeroVideo from "./HeroVideo";
 import HeroTitle from "./HeroTitle";
+import UnslopBoot, { UnslopLoader } from "./Unslop";
 
 export default function Hero() {
   return (
     // overflow-clip, not -hidden: "hidden" makes a box a scroll container, and
     // the hero's scroll timeline would then watch a box that never scrolls.
     <section className="relative isolate overflow-clip" aria-label="Hero">
+      <UnslopBoot />
+      <UnslopLoader />
       {/* Banner — the printer at work behind the text and CTAs */}
       <div className="hero-banner relative isolate overflow-clip bg-ink-950">
         <div className="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
@@ -36,19 +39,19 @@ export default function Hero() {
         <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-6 md:px-10 pt-8 sm:pt-16 md:pt-20 pb-10 sm:pb-12 md:pb-16 text-center">
           <div className="hero-copy">
           <HeroLogo className="u3d-hero mx-auto w-[168px] sm:w-[240px] md:w-[340px] h-auto mb-4 sm:mb-6 md:mb-8" />
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-flame/30 bg-flame/10 text-flame text-[10px] sm:text-xs font-mono uppercase tracking-widest mb-5 sm:mb-8">
+          <div className="unslop-cut inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-flame/30 bg-flame/10 text-flame text-[10px] sm:text-xs font-mono uppercase tracking-widest mb-5 sm:mb-8">
             <span className="w-1.5 h-1.5 rounded-full bg-flame live-dot" />
             <span>המדפסת רצה עכשיו</span>
             <span className="text-ink-400">·</span>
             <span>שידור חי מהסטודיו</span>
           </div>
           <HeroTitle />
-          <p className="mt-5 sm:mt-8 text-ink-200 text-body md:text-lg md:leading-[1.6] max-w-2xl mx-auto">
+          <p className="unslop-cut mt-5 sm:mt-8 text-ink-200 text-body md:text-lg md:leading-[1.6] max-w-2xl mx-auto">
             מדפסת תלת מימד מקצועית שעובדת עבורך — סמלי יחידות, מתנות לעובדים,
             פידג&apos;טים, או כל קובץ שתעלה. ישירות מהסטודיו אליך.
           </p>
           </div>
-          <div className="mt-6 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+          <div className="hero-ctas mt-6 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
             <Btn as="a" href="/trendy" size="lg" icon="sparkles">
               התחל להזמין
             </Btn>
@@ -56,7 +59,7 @@ export default function Hero() {
               צפה במדפסת בלייב
             </Btn>
           </div>
-          <ul className="mt-6 sm:mt-10 grid grid-cols-2 gap-x-3 gap-y-2 text-[13px] sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-x-6 sm:text-sm text-ink-300">
+          <ul className="unslop-cut hero-facts mt-6 sm:mt-10 grid grid-cols-2 gap-x-3 gap-y-2 text-[13px] sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-x-6 sm:text-sm text-ink-300">
             <li className="inline-flex items-center gap-2 justify-start sm:justify-center">
               <span className="w-1 h-1 rounded-full bg-flame" />
               הדפסה לפי הזמנה
