@@ -5,6 +5,7 @@ import { PRODUCTS, CONFIG_PRODUCTS, fidgetGrams } from "./products";
 import { FIDGETS } from "./data";
 import { parseHours } from "./costing";
 import { sitePrice } from "./site-price";
+import { EVENT_ONLY_STATIC } from "./events";
 
 /**
  * The help bot's knowledge of what is actually in the shop.
@@ -86,7 +87,8 @@ function items(): Item[] {
   const out: Item[] = [];
   const seen = new Set<string>();
   for (const p of PRODUCTS) {
-    if (seen.has(p.id)) continue;
+    // Holiday-only products are not offered off-season.
+    if (seen.has(p.id) || EVENT_ONLY_STATIC.has(p.id)) continue;
     seen.add(p.id);
     const shelf = SHELF_OF[p.category] ?? "trendy";
     out.push({

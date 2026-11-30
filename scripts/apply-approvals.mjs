@@ -16,6 +16,7 @@
 import fs from "node:fs";
 import { patchStatus } from "./lib/sync-status.mjs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import {
   ROOT, c, sleep, fetchDetails, holdsFor, platesFrom, readableTitle,
   fmtSize, ESTIMATE, HUE, ART, HE_DESC,
@@ -35,7 +36,7 @@ function loadRejected() {
   try { return JSON.parse(fs.readFileSync(SEEN, "utf8")); } catch { return { version: 1, rejected: [] }; }
 }
 
-function buildRow(id, d, shelf, also = []) {
+export function buildRow(id, d, shelf, also = []) {
   const name = readableTitle((d.title || "").trim(), d.slug);
   if (!name) return null;
   const est = ESTIMATE[shelf] ?? ESTIMATE.trendy;
@@ -70,7 +71,7 @@ function buildRow(id, d, shelf, also = []) {
   return row;
 }
 
-function append(rows) {
+export function append(rows) {
   let s = fs.readFileSync(OUT, "utf8");
   const before = [...s.matchAll(/"id": "mw-(\d+)"/g)].length;
   const block = rows.map((r) => "  " + JSON.stringify(r, null, 2).split("\n").join("\n  ")).join(",\n");
@@ -103,7 +104,7 @@ function summary(added, rejected) {
  * The Hebrew name typed next to "אשר" goes where /admin → "שמות" writes its
  * edits, so the model reaches the shelf already named in Hebrew.
  */
-function saveHebrewNames(approved) {
+export function saveHebrewNames(approved) {
   const named = approved.filter((d) => typeof d.he === "string" && /[\u0590-\u05FF]/.test(d.he));
   if (!named.length) return;
   const text = fs.readFileSync(HE_OVERRIDES, "utf8");
@@ -152,7 +153,11 @@ async function main() {
   log(c.g(`\n  נוספו ${rows.length} מודלים, נרשמו ${rejected.length} דחיות\n`));
 }
 
-main().catch((e) => {
-  console.error(c.r(`\n  שגיאה: ${e.message}\n`));
-  process.exitCode = 1;
-});
+// Run only when called directly: the holiday queue imports buildRow and append
+// from here (scripts/apply-event-approvals.mjs) without running this.
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  main().catch((e) => {
+    console.error(c.r(`\n  שגיאה: ${e.message}\n`));
+    process.exitCode = 1;
+  });
+}

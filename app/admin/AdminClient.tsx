@@ -20,6 +20,7 @@ import { estimateCost, parseHours, fmtHours, type CostSettings } from "@/lib/cos
 import { useAdminStore } from "@/lib/admin-store";
 import AdminSaveToSite from "@/components/AdminSaveToSite";
 import ApprovalsTab from "@/components/admin/ApprovalsTab";
+import EventApprovalsTab from "@/components/admin/EventApprovalsTab";
 import NamesTab from "@/components/admin/NamesTab";
 import OrdersTab from "@/components/admin/OrdersTab";
 import CouponsTab from "@/components/admin/CouponsTab";
@@ -37,7 +38,7 @@ import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import type { MaterialId } from "@/lib/types";
 
-type Tab = "printer" | "todo" | "design" | "calc" | "orders" | "traffic" | "reviews" | "coupons" | "expenses" | "products" | "names" | "approvals" | "stock" | "materials" | "params" | "emblems" | "backup" | "changelog";
+type Tab = "printer" | "todo" | "design" | "calc" | "orders" | "traffic" | "reviews" | "coupons" | "expenses" | "products" | "names" | "approvals" | "eventApprovals" | "stock" | "materials" | "params" | "emblems" | "backup" | "changelog";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "orders", label: "הזמנות" },
@@ -52,6 +53,7 @@ const TABS: { id: Tab; label: string }[] = [
   { id: "design", label: "תצוגת עיצוב" },
   { id: "names", label: "מוצרים · שמות" },
   { id: "approvals", label: "מודלים לאישור" },
+  { id: "eventApprovals", label: "אישור מודלים לחגים" },
   { id: "stock", label: "מלאי" },
   { id: "materials", label: "גלילים" },
   { id: "params", label: "פרמטרים" },
@@ -205,6 +207,7 @@ export default function AdminClient() {
       {tab === "printer" && <PrinterTab />}
       {tab === "names" && <NamesTab />}
       {tab === "approvals" && <ApprovalsTab />}
+      {tab === "eventApprovals" && <EventApprovalsTab />}
       {tab === "stock" && <StockTab />}
       {tab === "materials" && <MaterialsTab />}
       {tab === "params" && <ParamsTab />}
