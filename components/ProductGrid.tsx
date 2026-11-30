@@ -19,6 +19,7 @@ import { clipSrc } from "@/lib/assets";
 import { designHref, isPersonalizable } from "@/lib/designable";
 import RestockModal from "@/components/RestockModal";
 import Pager, { usePaged } from "@/components/Pager";
+import { useEventOnlyIds } from "@/lib/use-events";
 import type { MaterialId, Product, ProductArtId } from "@/lib/types";
 
 /** One card in any listing. Products, fidgets and configurator picks all map onto this. */
@@ -345,11 +346,17 @@ export function useInStockFirst<T>(items: T[], materialOf: (t: T) => MaterialId 
   }, [items, stock, materials, palette]);
 }
 
-export default function ProductGrid({ cards }: { cards: ListingCard[] }) {
-  const ordered = useInStockFirst(cards, (c) => c.material);
+export default function ProductGrid({ cards, showEventOnly = false }: { cards: ListingCard[]; showEventOnly?: boolean }) {
+  // Event-only products live on their event page and nowhere else (lib/events.ts).
+  const eventOnly = useEventOnlyIds();
+  const visible = useMemo(
+    () => (showEventOnly || !eventOnly.size ? cards : cards.filter((c) => !eventOnly.has(c.itemId ?? c.id))),
+    [cards, eventOnly, showEventOnly],
+  );
+  const ordered = useInStockFirst(visible, (c) => c.material);
   const { shown, at, pages, go } = usePaged(ordered);
 
-  if (!cards.length) {
+  if (!visible.length) {
     // An empty shelf still leads somewhere: anything can be printed to order.
     return (
       <div className="text-center py-16 space-y-4">

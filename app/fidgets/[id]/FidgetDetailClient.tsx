@@ -18,6 +18,9 @@ import { MATERIAL_BY_ID } from "@/lib/materials";
 import { fidgetGrams } from "@/lib/products";
 import { estimateCost, parseHours } from "@/lib/costing";
 import AdminCostPanel from "@/components/AdminCostPanel";
+import EventPicker from "@/components/events/EventPicker";
+import EventLockNotice from "@/components/events/EventLockNotice";
+import { useEventLock } from "@/lib/use-events";
 import AdminUnlock from "@/components/AdminUnlock";
 import ShippingEstimate from "@/components/ShippingEstimate";
 import RestockModal from "@/components/RestockModal";
@@ -50,6 +53,8 @@ const AMS_OPTIONS = [
 export default function FidgetDetailClient({ id }: { id: string }) {
   // The built-in palette plus any spool the owner added in /admin.
   const FILAMENTS = useFilaments();
+  // An event-only product outside its event: explained, not sold.
+  const eventLock = useEventLock(id);
   const addItem = useOrderStore((s) => s.addItem);
   const cartCount = useOrderStore((s) => s.items.length);
 
@@ -542,6 +547,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
             </div>
           )}
 
+          <EventPicker productId={id} />
           {adminUnlocked && (
             <AdminCostPanel
               itemId={id}
@@ -555,7 +561,9 @@ export default function FidgetDetailClient({ id }: { id: string }) {
           )}
 
           {/* ── CTA ─────────────────────────────────────────────────────── */}
-          {sellable ? (
+          {eventLock ? (
+            <EventLockNotice event={eventLock} />
+          ) : sellable ? (
             <button
               type="button"
               onClick={handleAddToCart}

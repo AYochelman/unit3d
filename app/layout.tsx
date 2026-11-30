@@ -14,6 +14,8 @@ import GoogleTag from "@/components/GoogleTag";
 import CookieConsent from "@/components/CookieConsent";
 import BlackFridayBar from "@/components/bf/BlackFridayBar";
 import BlackFridayPopup from "@/components/bf/BlackFridayPopup";
+import EventBar from "@/components/events/EventBar";
+import EventPopup from "@/components/events/EventPopup";
 import { GiftWatcher } from "@/components/gift/Gift";
 import DesignPreview from "@/components/DesignPreview";
 
@@ -88,6 +90,7 @@ export default function RootLayout({
       <body className="min-h-dvh flex flex-col">
         <a href="#main" className="skip-link">דלג לתוכן הראשי</a>
         <BlackFridayBar />
+        <EventBar />
         <Header />
         <main id="main" tabIndex={-1} className="flex-1">
           {children}
@@ -104,6 +107,7 @@ export default function RootLayout({
         <GoogleTag />
         <CookieConsent />
         <BlackFridayPopup />
+        <EventPopup />
         <GiftWatcher />
       </body>
     </html>
