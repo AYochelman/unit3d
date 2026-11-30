@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-11-30T23:32:17.416Z
+// Collected: 2026-11-30T23:37:55.961Z
 
 import type { Candidate } from "./candidates";
 
@@ -2657,23 +2657,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "dad · best dad · fathers day · happy fathers day · number 1 dad · dad gift"
     },
     {
-      "id": "2173569",
-      "title": "Chupa Chups Lollipop Opener Keychain / Magnet",
-      "slug": "chupa-chups-lollipop-opener-keychain-magnet",
-      "license": "Standard Digital File License",
-      "creator": "mixersnk",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US97a8c3c3c2206f/design/2025-12-29_f843b1039a6598.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 9899,
-      "likes": 2611,
-      "grams": 20,
-      "hours": 0.96,
-      "colors": 3,
-      "suggested": "home",
-      "warnings": [],
-      "via": "search: dad",
-      "tags": "chupachups · chupa chups · lollipop · lollipop opener · candy · candy tool"
-    },
-    {
       "id": "1440395",
       "title": "The Double Drill",
       "slug": "the-double-drill",
@@ -2933,44 +2916,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "dummy13 · lucky13 · man · articulated · felxi · flexy"
     },
     {
-      "id": "229928",
-      "title": "Iron Man Helmet MK3/MK4/MK7/MK2",
-      "slug": "iron-man-helmet-mk3-mk4-mk7-mk2",
-      "license": "Standard Digital File License",
-      "creator": "mirkobuilt3D",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US84179b916f071d/design/2024-03-05_476b423077a26.jpeg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 32011,
-      "likes": 12016,
-      "grams": 535,
-      "hours": 21.07,
-      "colors": 1,
-      "suggested": "trendy",
-      "warnings": [
-        "הדפסה ארוכה"
-      ],
-      "via": "search: men",
-      "tags": "iron man · iron man helmet · iron man 3 · helmet · mk2 · mk3"
-    },
-    {
-      "id": "2529578",
-      "title": "Spider-Man / NO AMS / AMS FRIENDLY",
-      "slug": "spider-man-no-ams-ams-friendly",
-      "license": "Standard Digital File License",
-      "creator": "model lover",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US134c7cd639d0e9/design/d2ab4cea021244b5.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 31023,
-      "likes": 13748,
-      "grams": 236,
-      "hours": 7.51,
-      "colors": 4,
-      "suggested": "statues",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: men",
-      "tags": "spider man · spider man 2 · spider man art · spider man big brick · Spiderman · spiderman 2"
-    },
-    {
       "id": "3079101",
       "title": "Stellar Spin Fidget",
       "slug": "stellar-spin-fidget",
@@ -3039,42 +2984,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "sensory fidget star · fidget toys · sensory · sensory activities · desk toys · fidget star"
     },
     {
-      "id": "1832786",
-      "title": "Spidey Disc Launcher MK-II (Multi-Shot)",
-      "slug": "spidey-disc-launcher-mk-ii-multi-shot",
-      "license": "Standard Digital File License",
-      "creator": "MechBrick.",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US5a4b10fa938ed9/design/2025-10-07_69209481d6fc28.gif?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 25319,
-      "likes": 16508,
-      "grams": 25,
-      "hours": 1.37,
-      "colors": 1,
-      "suggested": "trendy",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: men",
-      "tags": "spidey · spider-man · disc · disk · shooter · frisbee"
-    },
-    {
-      "id": "1676883",
-      "title": "Iron Man MK I.",
-      "slug": "iron-man-mk-i",
-      "license": "Standard Digital File License",
-      "creator": "EngineerForge",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USfcf38075ff0ad8/design/2025-08-11_a21550586585e8.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 11212,
-      "likes": 13139,
-      "grams": 56,
-      "hours": 3.48,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: men",
-      "tags": "Iron Man · iron man · mk1 · ironman · ironman mk1 · iron man mk1"
-    },
-    {
       "id": "813117",
       "title": "Bald Man's Comb",
       "slug": "bald-man-s-comb",
@@ -3090,26 +2999,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: men",
       "tags": "comb · funny comb · toy · bald comb · prank · fidget"
-    },
-    {
-      "id": "651372",
-      "title": "Miles Morales PS5 Textured Helmet",
-      "slug": "miles-morales-ps5-textured-helmet",
-      "license": "Standard Digital File License",
-      "creator": "Budwin",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US8d735101427453/design/2024-09-19_9100364a3f4cf.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 23827,
-      "likes": 11124,
-      "grams": 760,
-      "hours": 33.73,
-      "colors": 3,
-      "suggested": "trendy",
-      "warnings": [
-        "מותג",
-        "הדפסה ארוכה"
-      ],
-      "via": "search: men",
-      "tags": "spider man · spider-man · ps5 · miles · morales · budwin"
     },
     {
       "id": "707471",
@@ -3676,101 +3565,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "ratchet · noisemaker · clacker · rattle · stadium · cheering"
     },
     {
-      "id": "1930856",
-      "title": "ghotam cat (GHOTAM KITTY) CAT MASK BATMAN",
-      "slug": "ghotam-cat-ghotam-kitty-cat-mask-batman",
-      "license": "Standard Digital File License",
-      "creator": "umberto",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USf1a6c0272cc46e/design/2025-10-27_cca452906222a.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 17821,
-      "likes": 2874,
-      "grams": 20,
-      "hours": 0.89,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: mask",
-      "tags": "cat · mask · CAT 40 · Cat · cat 02 bookmark · cats"
-    },
-    {
-      "id": "1788386",
-      "title": "Cubone skull - Keychain",
-      "slug": "cubone-skull-keychain",
-      "license": "Standard Digital File License",
-      "creator": "DC93",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US9e03bdf13801f/design/2025-09-12_3b52cadea066d8.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 14985,
-      "likes": 6615,
-      "grams": 7,
-      "hours": 0.58,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: mask",
-      "tags": "cubone · cubone 2d art · cubone air pods · cubone mask · cubone keychain · cubonekeychain"
-    },
-    {
-      "id": "105338",
-      "title": "Multicolour Majora's Mask",
-      "slug": "multicolour-majora-s-mask",
-      "license": "BY-SA",
-      "creator": "3DPrintDogs",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US7a5839b2157ecb/design/2023-12-24_plyt639u35eb.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 14847,
-      "likes": 6235,
-      "grams": 544,
-      "hours": 20.48,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "מותג",
-        "הדפסה ארוכה"
-      ],
-      "via": "search: mask",
-      "tags": "mask · multimaterial · multicolor · zelda · majoras · link"
-    },
-    {
-      "id": "834860",
-      "title": "Venom Helmet with Movable Jaw",
-      "slug": "venom-helmet-with-movable-jaw",
-      "license": "Standard Digital File License",
-      "creator": "Budwin",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USdd66df63b1ec0d/design/2024-11-29_0815b964fbce6.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 14556,
-      "likes": 7603,
-      "grams": 877,
-      "hours": 42.52,
-      "colors": 3,
-      "suggested": "trendy",
-      "warnings": [
-        "מותג",
-        "הדפסה ארוכה"
-      ],
-      "via": "search: mask",
-      "tags": "venom · spider-man · spider man · helmet · mask · props"
-    },
-    {
-      "id": "1598095",
-      "title": "Batman Dog Mask for Short-Nosed Breeds",
-      "slug": "batman-dog-mask-for-short-nosed-breeds",
-      "license": "Standard Digital File License",
-      "creator": "StevieWander",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US9425468844733a/design/2025-07-11_bd30a466ebfac8.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 12499,
-      "likes": 5154,
-      "grams": 80,
-      "hours": 3.91,
-      "colors": 1,
-      "suggested": "pets",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: mask",
-      "tags": "batman · mask · pug · french · frenchie · frenchy"
-    },
-    {
       "id": "432989",
       "title": "V for Vendetta Mask",
       "slug": "v-for-vendetta-mask",
@@ -3856,25 +3650,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "cat · mask · body · 3dbody3dcats · props · prop"
     },
     {
-      "id": "723985",
-      "title": "Shy Guy Mask",
-      "slug": "shy-guy-mask",
-      "license": "Standard Digital File License",
-      "creator": "risenbylayers",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US47c460e90dbc9f/design/2024-10-22_93736e11ad9d4.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 9738,
-      "likes": 6861,
-      "grams": 4,
-      "hours": 0.3,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: mask",
-      "tags": "shy guy · shy · guy · mask · mario · halloween"
-    },
-    {
       "id": "713458",
       "title": "Scary Movie Mask",
       "slug": "scary-movie-mask",
@@ -3890,26 +3665,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: mask",
       "tags": "scary movie · mask · Halloween · scream"
-    },
-    {
-      "id": "564327",
-      "title": "Dr Doom Mask - Marvel Doctor Doom Helmet FREE STL",
-      "slug": "dr-doom-mask-marvel-doctor-doom-helmet-free-stl",
-      "license": "Standard Digital File License",
-      "creator": "3dprintart",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US2c3680aafb1b96/design/2024-07-30_328390d996f83.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 8602,
-      "likes": 3344,
-      "grams": 263,
-      "hours": 10.2,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "מותג",
-        "הדפסה ארוכה"
-      ],
-      "via": "search: mask",
-      "tags": "doctor · doctor doom · drdoom · dr doom helmet · ironman · cosplay"
     },
     {
       "id": "719825",
@@ -3929,43 +3684,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "moustache · moustaches · mask · costum · halloween"
     },
     {
-      "id": "649877",
-      "title": "Dog and Cat Mask (cubone from Pokèmon)",
-      "slug": "dog-and-cat-mask-cubone-from-pokemon",
-      "license": "Standard Digital File License",
-      "creator": "Notorious",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US22e5caf0a7cbc6/design/2024-09-18_913574cd01459.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 8090,
-      "likes": 7792,
-      "grams": 246,
-      "hours": 8,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: mask",
-      "tags": "dog · dog accesory · mask · mask for halloween · halloween · cat"
-    },
-    {
-      "id": "1514497",
-      "title": "Dr. Doom Mask (Life Size)",
-      "slug": "dr-doom-mask-life-size",
-      "license": "Standard Digital File License",
-      "creator": "sarwtin",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US23f6e907d0e95c/design/2025-06-16_e507909914fcb8.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 8077,
-      "likes": 6654,
-      "grams": 310,
-      "hours": 12.11,
-      "colors": 2,
-      "suggested": "statues",
-      "warnings": [
-        "מותג",
-        "הדפסה ארוכה"
-      ],
-      "via": "search: mask",
-      "tags": "marvel · dr doom · mask · COSPLAY"
-    },
-    {
       "id": "1845965",
       "title": "Evil pumpkin mask",
       "slug": "evil-pumpkin-mask",
@@ -3983,25 +3701,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       ],
       "via": "search: mask",
       "tags": "Halloween · mask · trick or treat · creepy · scary · contest"
-    },
-    {
-      "id": "1196904",
-      "title": "bane mask",
-      "slug": "bane-mask",
-      "license": "CC0",
-      "creator": "chrischarchar",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US93200836686f4e/design/2025-03-10_14c3c32d3ece1.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 6442,
-      "likes": 5755,
-      "grams": 142,
-      "hours": 8.15,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: mask",
-      "tags": "bane · batman · COSPLAY · mask"
     },
     {
       "id": "2506323",
@@ -4626,25 +4325,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "nameplate · desk · desk nameplate · office · home · decor"
     },
     {
-      "id": "1203839",
-      "title": "M107 155mm Artillery Round - Whiskey Bottle Holder",
-      "slug": "m107-155mm-artillery-round-whiskey-bottle-holder",
-      "license": "Standard Digital File License",
-      "creator": "Rad Dad",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US59b5be13b63b39/design/2025-03-15_d2db3de436191.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 822,
-      "likes": 673,
-      "grams": 527,
-      "hours": 9.78,
-      "colors": 3,
-      "suggested": "home",
-      "warnings": [
-        "הדפסה ארוכה"
-      ],
-      "via": "search: veteran",
-      "tags": "m107 · artillery · army · military · war · marines"
-    },
-    {
       "id": "2027266",
       "title": "14 military toy soldiers",
       "slug": "14-military-toy-soldiers",
@@ -4734,23 +4414,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       ],
       "via": "search: israel",
       "tags": "israel · israeli · israel flag · israeli flag · flag glasses · glasses"
-    },
-    {
-      "id": "3179602",
-      "title": "benjamin netanyahu",
-      "slug": "benjamin-netanyahu",
-      "license": "Standard Digital File License",
-      "creator": "israel agent",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USaa0ca584c8421f/design/37bdaaca23bdf170.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 1046,
-      "likes": 496,
-      "grams": 17,
-      "hours": 3.16,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: israel",
-      "tags": "funny · israel · 3D · statue · benjamin netanyahu"
     },
     {
       "id": "1645606",
@@ -4910,23 +4573,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "crusader · crusader king · crusade · jeruzalem · israel · christ"
     },
     {
-      "id": "2632707",
-      "title": "Bibi Netanyahu",
-      "slug": "bibi-netanyahu",
-      "license": "Standard Digital File License",
-      "creator": "ETG",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US8a4551851a61d0/design/1e2728462d4f97a1.jpeg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 339,
-      "likes": 176,
-      "grams": 199,
-      "hours": 7.88,
-      "colors": 1,
-      "suggested": "trendy",
-      "warnings": [],
-      "via": "search: israeli",
-      "tags": "bibi · bust · netanyahu · israel · prime minister · King"
-    },
-    {
       "id": "138706",
       "title": "Israel flag keychain heart, Blue and white, Star of David",
       "slug": "israel-flag-keychain-heart-blue-and-white-star-of",
@@ -4959,25 +4605,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: israeli",
       "tags": "jerusalem · ancient 3d model · diorama · miniature · history"
-    },
-    {
-      "id": "1121643",
-      "title": "Kubbetü's-Sahre - Dome of the Rock",
-      "slug": "kubbetu-s-sahre-dome-of-the-rock",
-      "license": "Standard Digital File License",
-      "creator": "ArchiTech",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US71025cedde4dbc/design/2025-02-24_78f8e7e7d9645.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 278,
-      "likes": 159,
-      "grams": 602,
-      "hours": 41.2,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "הדפסה ארוכה"
-      ],
-      "via": "search: israeli",
-      "tags": "jerusalem · kudos · israel · palestine · islam · islamic"
     },
     {
       "id": "866974",
@@ -5014,23 +4641,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "israel · israeli flag · star of david · national flag · country · nation"
     },
     {
-      "id": "243355",
-      "title": "Palestine Map kufiyah Keychain (Watani Series)",
-      "slug": "palestine-map-kufiyah-keychain-watani-series",
-      "license": "Standard Digital File License",
-      "creator": "TriDee Design",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US7ae09ef28a9bd6/design/2024-10-20_501c420516e4f.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 542,
-      "likes": 266,
-      "grams": 5,
-      "hours": 0.33,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: israel",
-      "tags": "palestine · flag · map · key accessory · key accessories · key accessory design"
-    },
-    {
       "id": "952087",
       "title": "Hamsa",
       "slug": "hamsa",
@@ -5046,23 +4656,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: israeli",
       "tags": "hamsa · hand · hand of fatima · jew · jewish · design"
-    },
-    {
-      "id": "1779236",
-      "title": "Saudi national Day Tag اليوم الوطني السعودي",
-      "slug": "saudi-national-day-tag-lywm-lwtny-ls-wdy",
-      "license": "Standard Digital File License",
-      "creator": "Badr",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US47828f981137d2/design/2025-09-09_3454c12a108868.jpeg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 283,
-      "likes": 161,
-      "grams": 4,
-      "hours": 0.25,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: israeli",
-      "tags": "tag · saudi arabia · saudi · ksa · flag"
     }
   ],
   "backtoschool": [
@@ -5120,23 +4713,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "tags": "organizer · organiser · desk · pen · Holder · holder"
     },
     {
-      "id": "2484840",
-      "title": "Darth Vader Pen Holder - Custom Desk Decoration!",
-      "slug": "darth-vader-pen-holder-custom-desk-decoration",
-      "license": "Standard Digital File License",
-      "creator": "ShapeShift 3D Creations",
-      "image": "https://makerworld.bblmw.com/makerworld/model/US26fe609bef57ad/design/d7ab15866ec5e8a5.jpeg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 26102,
-      "likes": 9151,
-      "grams": 67,
-      "hours": 3.38,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [],
-      "via": "search: pencil holder",
-      "tags": "pen · PEN · Pencil · penholder · pen holder · penholder 3d print"
-    },
-    {
       "id": "1258888",
       "title": "Asanoha Pen Holder - Desk Organizer",
       "slug": "asanoha-pen-holder-desk-organizer",
@@ -5190,25 +4766,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       ],
       "via": "search: pencil holder",
       "tags": "-笔筒 · 笔筒 · 笔架 · 收纳 · 马克笔 · 格架"
-    },
-    {
-      "id": "2439563",
-      "title": "Batman Pen Holder - Custom Desktop Decor!",
-      "slug": "batman-pen-holder-custom-desktop-decor",
-      "license": "Standard Digital File License",
-      "creator": "ShapeShift 3D Creations",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USa24be6461e2133/design/c985cf4fc32a8f7e.jpeg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 16884,
-      "likes": 5871,
-      "grams": 64,
-      "hours": 3.18,
-      "colors": 1,
-      "suggested": "statues",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: pencil holder",
-      "tags": "art · sculpture · sculpture 2026 · sculpture 3d print · Art · pen"
     },
     {
       "id": "744856",
@@ -5568,6 +5125,25 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: pencil",
       "tags": "brillenetui · federpenal · pencil case · sliding lid pencil case"
+    },
+    {
+      "id": "3332997",
+      "title": "Schreibtisch Organizer",
+      "slug": "desk-organizer",
+      "license": "Standard Digital File License",
+      "creator": "H3DL | Design",
+      "image": "https://makerworld.bblmw.com/makerworld/model/USbe1d2c8d6e54d4/design/4fccf87bfe59d7fe.png?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 14557,
+      "likes": 10622,
+      "grams": 312,
+      "hours": 12.72,
+      "colors": 1,
+      "suggested": "office",
+      "warnings": [
+        "הדפסה ארוכה"
+      ],
+      "via": "search: pencil",
+      "tags": "schreibtisch · schreibtisch organizer · schreibtisch accessoire · desk · organizer · stiftehalter"
     }
   ],
   "roshhashana": [
@@ -6351,25 +5927,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: halloween",
       "tags": "ghost · ghostface · face · spooky · black · mini"
-    },
-    {
-      "id": "1682146",
-      "title": "Charizard pokemon Skeleton Figure Dragon Fossil",
-      "slug": "charizard-pokemon-skeleton-figure-dragon-fossil",
-      "license": "Standard Digital File License",
-      "creator": "Mad power",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USb57a8bf63b6503/design/2025-08-06_aec4b6fd81115.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 21521,
-      "likes": 7952,
-      "grams": 23,
-      "hours": 1.64,
-      "colors": 1,
-      "suggested": "flexi",
-      "warnings": [
-        "מותג"
-      ],
-      "via": "search: halloween",
-      "tags": "fantasy skeleton · monster bones · articulated dragon · 3d print · creepy cute · kawaii skeleton"
     },
     {
       "id": "1769257",
