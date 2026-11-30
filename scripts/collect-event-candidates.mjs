@@ -37,6 +37,15 @@ const BRAND =
   /(kaws|bearbrick|smiski|hello kitty|spider[- ]?man|marvel|batman|superman|disney|pokemon|pikachu|mario|zelda|nintendo|star wars|mandalorian|jujutsu|demon slayer|one piece|naruto|dragon ball|warhammer|lego|ferrari|nike|adidas|panda by bambu)/i;
 
 const log = (...a) => console.log(...a);
+
+/**
+ * Does this model actually belong to the holiday? MakerWorld's search is
+ * loose — "purim" brought back statues of Shiva, "victory day" a Fortnite
+ * crown — so a model is kept only when one of the holiday's own words appears,
+ * as a whole phrase, in its title or tags.
+ */
+const esc = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const matcher = (words) => new RegExp(`(^|[^a-z])(${words.map(esc).join("|")})([^a-z]|$)`, "i");
 const read = (f, fallback) => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return fallback; } };
 
 /** The queue as it stands, so answered models drop out and the rest stay. */
@@ -54,6 +63,8 @@ async function main() {
   const inShop = new Set([...fs.readFileSync(CATALOGUE, "utf8").matchAll(/"id": "mw-(\d+)"/g)].map((m) => m[1]));
   const queue = currentQueue();
   const out = {};
+  // One holiday per model: offered to the first holiday that finds it.
+  const offered = new Set();
 
   for (const [event, words] of Object.entries(sources)) {
     if (event.startsWith("_")) continue;
@@ -61,14 +72,18 @@ async function main() {
     const no = new Set((rejected[event] ?? []).map(String));
     const answered = new Set(pending.filter((d) => d.event === event).map((d) => String(d.id)));
     // What is still waiting from last time, minus anything answered since.
-    const keep = (queue[event] ?? []).filter((r) => !ok.has(r.id) && !no.has(r.id) && !answered.has(r.id) && !inShop.has(r.id));
+    const fits = matcher(words);
+    const keep = (queue[event] ?? []).filter(
+      (r) => !ok.has(r.id) && !no.has(r.id) && !answered.has(r.id) && !inShop.has(r.id) && !offered.has(r.id) && fits.test(`${r.title} ${r.tags}`),
+    );
+    for (const r of keep) offered.add(r.id);
     out[event] = keep;
     if (ONLY && !ONLY.has(event)) continue;
     if (ok.size >= ENOUGH) { log(c.d(`  ${event}: ${ok.size} אושרו — מספיק`)); continue; }
     const need = WAITING - keep.length;
     if (need <= 0) { log(c.d(`  ${event}: ${keep.length} כבר ממתינים`)); continue; }
 
-    const taken = new Set([...keep.map((r) => r.id), ...ok, ...no, ...answered, ...inShop]);
+    const taken = new Set([...keep.map((r) => r.id), ...ok, ...no, ...answered, ...inShop, ...offered]);
     const ids = [];
     search: for (const w of words) {
       for (const sort of ["downloadCount", "likeCount"]) {
@@ -82,7 +97,7 @@ async function main() {
             ids.push([id, w]);
           }
           await sleep(200);
-          if (ids.length >= need * 2) break search;
+          if (ids.length >= need * 4) break search;
         }
       }
     }
@@ -95,7 +110,7 @@ async function main() {
       if (!d) continue;
       const title = readableTitle((d.title || "").trim(), d.slug);
       const text = `${title} ${d.tags.join(" ")}`;
-      if (isRealWeapon(text)) continue;
+      if (isRealWeapon(text) || !fits.test(text) || offered.has(id)) continue;
       // An NC licence can never be sold; not worth the owner's time here.
       if (/(^|-)NC(-|$)/i.test(d.license)) continue;
       const p = platesFrom(d.instances, d.defaultInstanceId);
@@ -123,6 +138,7 @@ async function main() {
         via: `search: ${word}`,
         tags: d.tags.join(" · "),
       });
+      offered.add(id);
       added++;
     }
     log(`  ${c.g(event)}: ${keep.length} ממתינים + ${added} חדשים · ${ok.size}/${ENOUGH} אושרו`);

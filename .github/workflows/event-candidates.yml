@@ -82,7 +82,8 @@ jobs:
           git commit -m "Holiday queue: apply answers and top up"
           for i in 1 2 3 4 5; do
             if git push; then break; fi
-            git pull --rebase origin main || exit 1
+            # A clash on a generated file: this run's version wins, it is the newer one.
+            git pull --rebase -X theirs origin main || exit 1
             sleep $((i * 3))
           done
           echo "changed=true" >> "$GITHUB_OUTPUT"
