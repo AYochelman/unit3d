@@ -4,6 +4,7 @@ import { create } from "zustand";
 import type { Filament, Material, MaterialId } from "./types";
 import { DEFAULT_COST_SETTINGS, type CostSettings } from "./costing";
 import { stockKey, type Interest, type StockMap } from "./inventory";
+import type { EventPicks } from "./events";
 import { HE_NAME_OVERRIDES } from "./he-names.overrides";
 import { REMOVED_BY_OWNER, SHELF_MOVES } from "./shop-overrides";
 import type { OrderDecision, PlacedOrder } from "./orders";
@@ -76,6 +77,8 @@ export type AdminExport = {
    * "fidget:<id>". Absent or null means the site picks one by the date.
    */
   daily?: string | null;
+  /** Products picked for each holiday / event (lib/events.ts). */
+  events?: Record<string, EventPicks>;
 };
 
 type AdminState = {
@@ -151,6 +154,10 @@ type AdminState = {
   /** "מוצר היום" — see AdminExport.daily. */
   daily: string | null;
   setDaily(key: string | null): void;
+  /** See AdminExport.events. */
+  events: Record<string, EventPicks>;
+  /** "off" removes it from the event, "also" adds it, "only" adds it and hides it from the regular shelves. */
+  setEventPick(eventId: string, id: string, mode: "off" | "also" | "only"): void;
 
   unlock(pin: string): boolean;
   /**
@@ -230,6 +237,16 @@ export const useAdminStore = create<AdminState>((set, get) => ({
   ghToken: "",   // hydrated from the device on first render, see AdminUnlock
   daily: null,
   setDaily: (key) => set({ daily: key }),
+  events: {},
+  setEventPick: (eventId, id, mode) =>
+    set((st) => {
+      const cur = st.events[eventId] ?? { ids: [], only: [] };
+      const ids = cur.ids.filter((x) => x !== id);
+      const only = cur.only.filter((x) => x !== id);
+      if (mode !== "off") ids.push(id);
+      if (mode === "only") only.push(id);
+      return { events: { ...st.events, [eventId]: { ids, only } } };
+    }),
 
   unlock: (pin) => {
     const ok = pin.trim() === ADMIN_PASSWORD;
@@ -418,8 +435,8 @@ export const useAdminStore = create<AdminState>((set, get) => ({
     set({ settings: DEFAULT_COST_SETTINGS, overrides: {}, stock: {}, parts: {}, interest: [], pricing: DEFAULT_PRICING, materials: [], colors: [] }),
 
   exportJson: () => {
-    const { settings, overrides, stock, parts, interest, pricing, shelves, materials, colors, daily } = get();
-    const payload: AdminExport = { version: 1, settings, overrides, pricing, stock, parts, interest, shelves, materials, colors, daily };
+    const { settings, overrides, stock, parts, interest, pricing, shelves, materials, colors, daily, events } = get();
+    const payload: AdminExport = { version: 1, settings, overrides, pricing, stock, parts, interest, shelves, materials, colors, daily, events };
     return JSON.stringify(payload, null, 2);
   },
 
@@ -438,6 +455,7 @@ export const useAdminStore = create<AdminState>((set, get) => ({
         materials: parsed.materials ?? [],
         colors: parsed.colors ?? [],
         daily: parsed.daily ?? null,
+        events: parsed.events ?? {},
       });
       return true;
     } catch {

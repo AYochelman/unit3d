@@ -1,4 +1,5 @@
 "use client";
+import { useEventOnlyIds } from "@/lib/use-events";
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import { create } from "zustand";
@@ -146,13 +147,15 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
   const typed = q.trim().length >= 2;
   const dTyped = dq.trim().length >= 2;
 
+  // Event-only products are found on their event page, not in search.
+  const eventOnly = useEventOnlyIds();
   const groups = useMemo(() => {
     if (!cat || !dTyped) return [];
-    const found = cat.findProducts(dq, 40).filter((f) => !shelves.length || shelves.includes(f.shelf));
+    const found = cat.findProducts(dq, 40).filter((f) => (!shelves.length || shelves.includes(f.shelf)) && !eventOnly.has(f.id));
     const by = new Map<ImportedShelf, Found[]>();
     for (const f of found) by.set(f.shelf, [...(by.get(f.shelf) ?? []), f]);
     return [...by.entries()].map(([shelf, list]) => ({ shelf, list: list.slice(0, 4), more: list.length > 4 }));
-  }, [cat, dq, dTyped, shelves]);
+  }, [cat, dq, dTyped, shelves, eventOnly]);
 
   const idle: { title: string; rows: Row[] }[] = useMemo(() => {
     const out: { title: string; rows: Row[] }[] = [];
