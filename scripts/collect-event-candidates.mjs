@@ -39,6 +39,19 @@ const BRAND =
 const log = (...a) => console.log(...a);
 
 /**
+ * Never offered for a holiday: brands and characters the shop cannot sell,
+ * politics, and ammunition. The regular queue only warns about brands; here
+ * the owner asked for models to approve, so these are not worth his time.
+ */
+const DROP = new RegExp(
+  [BRAND.source.slice(1, -1),
+   "iron ?man|spidey|miles morales|avengers|darth vader|majora|chupa chups|fortnite|minecraft|sonic|hogwarts|harry potter|grogu|stitch|bluey|cubone|squid game|labubu",
+   "netanyahu|trump|biden|putin|palestin|kufiy|saudi|hamas|hezbollah",
+   "artillery|ammo|ammunition|bullet|grenade|155mm|shell casing"].join("|"),
+  "i",
+);
+
+/**
  * Does this model actually belong to the holiday? MakerWorld's search is
  * loose — "purim" brought back statues of Shiva, "victory day" a Fortnite
  * crown — so a model is kept only when one of the holiday's own words appears,
@@ -74,7 +87,8 @@ async function main() {
     // What is still waiting from last time, minus anything answered since.
     const fits = matcher(words);
     const keep = (queue[event] ?? []).filter(
-      (r) => !ok.has(r.id) && !no.has(r.id) && !answered.has(r.id) && !inShop.has(r.id) && !offered.has(r.id) && fits.test(`${r.title} ${r.tags}`),
+      (r) => !ok.has(r.id) && !no.has(r.id) && !answered.has(r.id) && !inShop.has(r.id) && !offered.has(r.id)
+        && fits.test(`${r.title} ${r.tags}`) && !DROP.test(`${r.title} ${r.tags}`),
     );
     for (const r of keep) offered.add(r.id);
     out[event] = keep;
@@ -110,7 +124,7 @@ async function main() {
       if (!d) continue;
       const title = readableTitle((d.title || "").trim(), d.slug);
       const text = `${title} ${d.tags.join(" ")}`;
-      if (isRealWeapon(text) || !fits.test(text) || offered.has(id)) continue;
+      if (isRealWeapon(text) || DROP.test(text) || !fits.test(text) || offered.has(id)) continue;
       // An NC licence can never be sold; not worth the owner's time here.
       if (/(^|-)NC(-|$)/i.test(d.license)) continue;
       const p = platesFrom(d.instances, d.defaultInstanceId);
