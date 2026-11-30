@@ -1,14 +1,11 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useDesignPreview } from "@/lib/design-preview";
 
 /**
- * The five Design Lab previews (lib/design-preview.ts → UNSLOP).
- *
- * Nothing here runs for a visitor: every piece checks the owner's switches,
- * which live in memory in the browser that set them (or come from
- * `?unslop=…` in the address). Ideas 1 and 4 are CSS on html[data-unslop];
- * 2, 3 and 5 are the components below and in ScrollPrint.tsx.
+ * What is left of the Design Lab's "unslop" previews (lib/design-preview.ts).
+ * The loader below is live for everyone; the boot and useUnslop serve the
+ * previews still waiting for a decision (ScrollPrint.tsx).
  */
 export const useUnslop = (id: number) => useDesignPreview((s) => s.unslop.includes(id));
 
@@ -29,15 +26,22 @@ export default function UnslopBoot() {
 }
 
 /**
- * Idea 3: the logo "printed" layer by layer before the page shows. Once per
- * page load, about a second and a half.
+ * The printer loading screen (owner's pick, 30.11): the logo "printed" layer
+ * by layer, a second and a half, once per entry to the site. Coming back to
+ * the home page from another page does not play it again (`played` lives as
+ * long as the page does), and anyone who asked for less motion never sees it.
+ * The page is already rendered underneath, so search engines and slow phones
+ * lose nothing; it only covers it.
  */
+let played = false;
 export function UnslopLoader() {
-  const on = useUnslop(3);
+  // Rendered into the static HTML so it covers the very first paint; a
+  // return visit to the home page (or reduced motion) drops it on mount.
   const [pct, setPct] = useState(0);
   const [gone, setGone] = useState(false);
   useEffect(() => {
-    if (!on) return;
+    if (played || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { queueMicrotask(() => setGone(true)); return; }
+    played = true;
     const t0 = performance.now();
     let raf = 0;
     const tick = (t: number) => {
@@ -48,11 +52,13 @@ export function UnslopLoader() {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [on]);
-  if (!on || gone) return null;
+  }, []);
+  if (gone) return null;
   return (
     <div
-      className="fixed inset-0 z-[90] grid place-items-center bg-ink-950 transition-opacity duration-300"
+      // u3d-loader: a CSS fade at 1.9s whatever the script does, so a blocked
+      // or failed script can never leave the page covered.
+      className="u3d-loader fixed inset-0 z-[90] grid place-items-center bg-ink-950 transition-opacity duration-300"
       style={{ opacity: pct >= 100 ? 0 : 1 }}
       aria-hidden
     >
@@ -81,82 +87,5 @@ export function UnslopLoader() {
         </div>
       </div>
     </div>
-  );
-}
-
-/**
- * Idea 2: a photo shown as a slicer preview (green, in layers); a finger or
- * the cursor wipes it away to the real print, and it slowly grows back.
- */
-export function RevealImg({ src, alt, className }: { src: string; alt: string; className?: string }) {
-  const img = useRef<HTMLImageElement>(null);
-  const cv = useRef<HTMLCanvasElement>(null);
-  useEffect(() => {
-    const el = img.current, c = cv.current;
-    if (!el || !c) return;
-    let raf = 0, alive = true;
-    const slicer = document.createElement("canvas");
-    const setup = () => {
-      const w = el.clientWidth, h = el.clientHeight;
-      if (!w || !h) return false;
-      // Sit exactly on the picture, whatever size the slide gave it.
-      Object.assign(c.style, { left: `${el.offsetLeft}px`, top: `${el.offsetTop}px`, width: `${w}px`, height: `${h}px` });
-      const dpr = Math.min(2, window.devicePixelRatio);
-      for (const k of [c, slicer]) { k.width = w * dpr; k.height = h * dpr; }
-      const s = slicer.getContext("2d")!;
-      // A slicer preview: one green, shaded by the shape, in visible layers.
-      s.filter = "grayscale(1) contrast(1.4) brightness(1.1)";
-      s.drawImage(el, 0, 0, slicer.width, slicer.height);
-      s.filter = "none";
-      s.globalCompositeOperation = "multiply";
-      s.fillStyle = "#089a47";
-      s.fillRect(0, 0, slicer.width, slicer.height);
-      s.globalCompositeOperation = "source-over";
-      s.fillStyle = "rgba(0,0,0,0.35)";
-      for (let y = 0; y < slicer.height; y += 3 * dpr) s.fillRect(0, y, slicer.width, dpr);
-      const ctx = c.getContext("2d")!;
-      ctx.drawImage(slicer, 0, 0);
-      return true;
-    };
-    const start = () => {
-      if (!setup()) return;
-      const ctx = c.getContext("2d")!;
-      // Grow back: paint the slicer image faintly over everything each frame.
-      const loop = () => {
-        if (!alive) return;
-        ctx.globalCompositeOperation = "source-over";
-        ctx.globalAlpha = 0.025;
-        ctx.drawImage(slicer, 0, 0);
-        ctx.globalAlpha = 1;
-        raf = requestAnimationFrame(loop);
-      };
-      raf = requestAnimationFrame(loop);
-    };
-    if (el.complete && el.naturalWidth) start();
-    else el.addEventListener("load", start, { once: true });
-    const wipe = (e: PointerEvent) => {
-      const r = c.getBoundingClientRect();
-      const k = c.width / r.width;
-      const ctx = c.getContext("2d")!;
-      const x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k, rad = Math.min(46, r.width * 0.12) * k;
-      const g = ctx.createRadialGradient(x, y, 0, x, y, rad);
-      g.addColorStop(0, "rgba(0,0,0,1)");
-      g.addColorStop(1, "rgba(0,0,0,0)");
-      ctx.globalCompositeOperation = "destination-out";
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.arc(x, y, rad, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.globalCompositeOperation = "source-over";
-    };
-    c.addEventListener("pointermove", wipe);
-    return () => { alive = false; cancelAnimationFrame(raf); c.removeEventListener("pointermove", wipe); };
-  }, [src]);
-  return (
-    <span className="relative flex h-full w-full items-center justify-center">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img ref={img} src={src} alt={alt} className={className} />
-      <canvas ref={cv} className="absolute rounded-xl touch-pan-y" aria-hidden />
-    </span>
   );
 }
