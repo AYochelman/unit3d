@@ -13,5 +13,7 @@ export default function ConfiguratorFromQuery() {
   const product = (Object.hasOwn(CONFIG_PRODUCT_BY_ID, raw) ? raw : undefined) as ConfigProductId | undefined;
   // ?from=<catalogue id> — which shelf product sent the customer here.
   const from = params?.get("item") || params?.get("from") || undefined;
-  return <ConfiguratorClient key={`${product ?? "default"}:${from ?? ""}`} initialProduct={product} fromItem={from} />;
+  // ?name=<text> — a name the visitor already typed (the home page keychain).
+  const name = (params?.get("name") ?? "").trim().slice(0, 16) || undefined;
+  return <ConfiguratorClient key={`${product ?? "default"}:${from ?? ""}:${name ?? ""}`} initialProduct={product} fromItem={from} initialText={name} />;
 }

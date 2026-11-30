@@ -132,9 +132,11 @@ function itemOverride(id?: string): Partial<ConfigProduct> & { href?: string; im
 export default function ConfiguratorClient({
   initialProduct,
   fromItem,
+  initialText,
 }: {
   initialProduct?: ConfigProductId;
   fromItem?: string;
+  initialText?: string;
 }) {
   // The built-in palette plus any spool the owner added in /admin.
   const FILAMENTS = useFilaments();
@@ -154,7 +156,7 @@ export default function ConfiguratorClient({
     product: startProduct,
     model: CONFIG_PRODUCT_BY_ID[startProduct].models?.items[0]?.id ?? "",
     shape: "round",
-    text: defaultText(startProduct),
+    text: initialText ?? defaultText(startProduct),
     number: "12345",
     font: "sans",
     color: CONFIG_PRODUCT_BY_ID[startProduct].material === "tpu" ? "black" : "orange",
