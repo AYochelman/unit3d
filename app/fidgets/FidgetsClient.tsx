@@ -14,6 +14,7 @@ import Pager, { usePaged } from "@/components/Pager";
 import { applyListing, DEFAULT_LISTING, type ListingState } from "@/lib/listing";
 import { fidgetKind, FIDGET_KIND_TABS, FIDGET_KIND_LABEL, type FidgetKindFilter } from "@/lib/fidget-kind";
 import { useOrderStore } from "@/lib/order-store";
+import { useEventOnlyIds } from "@/lib/use-events";
 import { fmtILS } from "@/lib/format";
 import { useLivePrice } from "@/lib/live-price";
 import { fidgetGrams } from "@/lib/products";
@@ -226,6 +227,7 @@ export default function FidgetsClient() {
     return kind === "all" ? withPhoto : withPhoto.filter((f) => fidgetKind(f) === kind);
   }, [kind]);
 
+  const eventOnly = useEventOnlyIds();
   const items = useMemo(() => {
     const withStats = pool.map((f) => ({
       ...f,
@@ -238,8 +240,9 @@ export default function FidgetsClient() {
       shelf: "fidget",
       shots: f.images?.length ?? (f.thumbnail ? 1 : 0),
     }));
-    return applyListing(withStats, listing);
-  }, [pool, listing]);
+    // Event-only fidgets live on their event page (lib/events.ts).
+    return applyListing(withStats.filter((f) => !eventOnly.has(f.id)), listing);
+  }, [pool, listing, eventOnly]);
   const { shown, at, pages, go } = usePaged(items);
 
   const addToOrder = (id: string, variantId?: string) => {

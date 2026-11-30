@@ -29,39 +29,42 @@ export const TRENDING: Pick[] = [
   { kind: "product", id: "off-headphone-stand", tag: "לגיימרים" },
 ];
 
+/** A fidget as a shelf card — the same fields the fidget page itself prices by. */
+export function fidgetToCard(f: (typeof FIDGETS)[number], tag?: string): ListingCard {
+  const st = fidgetStats(f);
+  return {
+    id: `fidget-${f.id}`,
+    itemId: f.id,
+    href: `/fidgets/${f.id}`,
+    name: f.name,
+    desc: f.desc,
+    price: f.price,
+    size: f.size,
+    time: f.time,
+    grams: fidgetGrams(f),
+    hours: parseHours(f.time),
+    hue: f.hue,
+    image: f.thumbnail ?? f.images?.[0],
+    tag,
+    category: "פידג'ט",
+    colors: st.colors,
+    rating: st.rating,
+    orders: st.orders,
+    // Downloads were missing here once, so a fidget on /trendy was ranked on
+    // `orders` alone — an assigned number, against measured ones.
+    downloads: f.downloads,
+    shelf: "fidget",
+    shots: f.images?.length ?? (f.thumbnail ? 1 : 0),
+  };
+}
+
 export function trendingCards(): ListingCard[] {
   const cards: ListingCard[] = [];
   for (const p of TRENDING) {
     if (p.kind === "fidget") {
       const f = FIDGETS.find((x) => x.id === p.id);
       if (!f) continue;
-      const st = fidgetStats(f);
-      cards.push({
-        id: `fidget-${f.id}`,
-        itemId: f.id,
-        href: `/fidgets/${f.id}`,
-        name: f.name,
-        desc: f.desc,
-        price: f.price,
-        size: f.size,
-        time: f.time,
-        grams: fidgetGrams(f),
-        hours: parseHours(f.time),
-        hue: f.hue,
-        image: f.thumbnail ?? f.images?.[0],
-        tag: p.tag,
-        category: "פידג'ט",
-        colors: st.colors,
-        rating: st.rating,
-        orders: st.orders,
-        // Downloads were missing here, so a fidget on /trendy was ranked on
-        // `orders` alone — an assigned number, against measured ones. With the
-        // shelf and the gallery size it now scores the same way as everything
-        // else on the page.
-        downloads: f.downloads,
-        shelf: "fidget",
-        shots: f.images?.length ?? (f.thumbnail ? 1 : 0),
-      });
+      cards.push(fidgetToCard(f, p.tag));
     } else if (p.kind === "product") {
       const pr = PRODUCT_BY_ID[p.id];
       if (!pr) continue;
@@ -109,4 +112,12 @@ export function trendingCards(): ListingCard[] {
   }
   // Same rule as the shelves: nothing without a picture.
   return cards.filter((c) => !!c.image);
+}
+
+/** Any product or fidget by id, as a shelf card — for event pages. */
+export function cardFor(id: string): ListingCard | null {
+  const pr = PRODUCT_BY_ID[id];
+  if (pr) return productToCard(pr);
+  const f = FIDGETS.find((x) => x.id === id);
+  return f ? fidgetToCard(f) : null;
 }

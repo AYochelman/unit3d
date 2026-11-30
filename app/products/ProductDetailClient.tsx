@@ -17,6 +17,9 @@ import { PRODUCT_BY_ID, CATEGORY_LABEL } from "@/lib/products";
 import AdminCostPanel from "@/components/AdminCostPanel";
 import AdminUnlock from "@/components/AdminUnlock";
 import ShelfMover from "@/components/admin/ShelfMover";
+import EventPicker from "@/components/events/EventPicker";
+import EventLockNotice from "@/components/events/EventLockNotice";
+import { useEventLock } from "@/lib/use-events";
 import { CATEGORY_TO_SHELF, IMPORTED } from "@/lib/imported";
 import DesignerCredit from "@/components/DesignerCredit";
 import ShippingEstimate from "@/components/ShippingEstimate";
@@ -61,6 +64,8 @@ const bfLiveAtClick = () => bfPhase(Date.now(), bfForced()) === "live";
 export default function ProductDetailClient({ id }: { id: string }) {
   // The built-in palette plus any spool the owner added in /admin.
   const FILAMENTS = useFilaments();
+  // An event-only product outside its event: explained, not sold.
+  const eventLock = useEventLock(id);
   const ALL_MATERIALS = useMaterials();
   const p = PRODUCT_BY_ID[id];
   const addItem = useOrderStore((s) => s.addItem);
@@ -207,7 +212,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
   const backHref = BACK_BY_CATEGORY[p.category] ?? "/home";
   const source = p.category === "pets" ? "pets" : "office";
 
-  const showBuyBar = sellable && !quoteOnly;
+  const showBuyBar = sellable && !quoteOnly && !eventLock;
 
   const handleAdd = () => {
     const lines = [
@@ -603,7 +608,9 @@ export default function ProductDetailClient({ id }: { id: string }) {
             />
           )}
 
-          {sellable && quoteOnly ? (
+          {eventLock ? (
+            <EventLockNotice event={eventLock} />
+          ) : sellable && quoteOnly ? (
             <div className="space-y-2">
               <Link
                 href="/contact"
@@ -669,6 +676,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
             productId={id}
             current={(p.categories ?? [p.category]).map((c) => CATEGORY_TO_SHELF[c]).filter(Boolean)}
           />
+          <EventPicker productId={id} />
 
           <RestockModal
             open={askRestock}

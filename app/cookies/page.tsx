@@ -13,7 +13,7 @@ export default function CookiesPage() {
     <LegalPage
       current="/cookies"
       title="מדיניות עוגיות"
-      lead="רשימה קצרה: עוגייה שזוכרת את הבחירה שלך, עוגייה שזוכרת שחלון המבצע כבר נפתח, ועוגיות של Google Analytics — רק אם אישרת."
+      lead="רשימה קצרה: עוגייה שזוכרת את הבחירה שלך, עוגיות שזוכרות שחלון מבצע או חג כבר נפתח, ועוגיות של Google Analytics — רק אם אישרת."
     >
       <Section n="1" title="Google Analytics — רק בהסכמה">
         <p>
@@ -30,7 +30,7 @@ export default function CookiesPage() {
         <p className="text-ink-400 text-sm">בדחייה, או בשינוי הבחירה לדחייה, עוגיות ה־Analytics שכבר הוצבו נמחקות.</p>
       </Section>
 
-      <Section n="2" title="שתי עוגיות שזוכרות בשבילך">
+      <Section n="2" title="עוגיות שזוכרות בשבילך">
         <dl className="mt-1">
           <Row k="u3d_consent">
             שומרת &quot;אישרת&quot; או &quot;דחית&quot; לשנה, כדי שלא נשאל אותך שוב בכל עמוד. היא
@@ -39,6 +39,10 @@ export default function CookiesPage() {
           <Row k="u3d_bf_seen">
             זוכרת שחלון המבצע כבר נפתח לך, כדי שלא יקפוץ שוב בכל עמוד. מכילה רק &quot;1&quot;,
             ונמחקת כשסוגרים את הדפדפן.
+          </Row>
+          <Row k="u3d_event_seen">
+            אותו דבר לחלון של חג או אירוע (למשל חנוכה): מכילה רק את שם האירוע, ונמחקת כשסוגרים
+            את הדפדפן.
           </Row>
         </dl>
       </Section>
@@ -85,7 +89,7 @@ export default function CookiesPage() {
         <p>
           בכל דפדפן: F12 ← לשונית Application (או Storage) ← Cookies. לפני שבחרת לא תראה שם כלום;
           אחרי דחייה — רק <span dir="ltr">u3d_consent</span>, ובזמן מבצע גם{" "}
-          <span dir="ltr">u3d_bf_seen</span>.
+          <span dir="ltr">u3d_bf_seen</span> או <span dir="ltr">u3d_event_seen</span>.
         </p>
       </Section>
     </LegalPage>
