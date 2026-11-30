@@ -9,7 +9,6 @@ import { useAdminStore } from "@/lib/admin-store";
 import { useLivePricer } from "@/lib/live-price";
 import { dailyPick } from "@/lib/daily";
 import { fmtILS } from "@/lib/format";
-import { RevealImg, useUnslop } from "./Unslop";
 
 /**
  * The five things this shop does, one at a time.
@@ -114,7 +113,6 @@ function useSlides(): Slide[] {
 
 export default function HeroCarousel() {
   const slides = useSlides();
-  const reveal = useUnslop(2);
   const [at, setAt] = useState(0);
   // Which "art" slides turned out to have a real photograph behind them.
   //
@@ -207,8 +205,6 @@ export default function HeroCarousel() {
                     playsInline
                     className="max-h-full w-auto max-w-full rounded-xl object-contain"
                   />
-                ) : reveal ? (
-                  <RevealImg src={photoSrc(s.photo!)} alt={s.title} className="max-h-full w-auto max-w-full rounded-xl object-contain" />
                 ) : (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img

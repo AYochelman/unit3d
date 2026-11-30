@@ -60,7 +60,7 @@ export default function DesignLabTab() {
       </div>
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">5 רעיונות מהסרטון · לנסות על דף הבית</h2>
+        <h2 className="font-black text-lg">רעיונות מהסרטון · לנסות על דף הבית</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           מסמנים את מה שרוצים לראות ולוחצים &quot;לראות בדף הבית&quot;. הכל רק בדפדפן הזה, עד רענון — מבקרים לא רואים כלום.
           אחרי שתחליט, אני מפעיל את מה שבחרת לכולם ומוחק את השאר.
@@ -81,7 +81,7 @@ export default function DesignLabTab() {
           <button type="button" onClick={() => router.push("/")} disabled={!unslop.length} className="h-10 px-5 rounded-xl bg-flame text-white font-bold text-sm hover:bg-flame-600 disabled:opacity-40">
             לראות בדף הבית
           </button>
-          <button type="button" onClick={() => setUnslop([1, 2, 3, 4, 5])} className="h-10 px-4 rounded-xl border border-ink-700 text-sm text-ink-200 hover:border-ink-500">הכל</button>
+          <button type="button" onClick={() => setUnslop(UNSLOP.map((u) => u.id))} className="h-10 px-4 rounded-xl border border-ink-700 text-sm text-ink-200 hover:border-ink-500">הכל</button>
           {unslop.length > 0 && <button type="button" onClick={() => setUnslop([])} className="h-10 px-4 rounded-xl border border-ink-700 text-sm text-ink-200 hover:border-ink-500">לכבות הכל</button>}
         </div>
       </section>
