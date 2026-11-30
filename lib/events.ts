@@ -14,7 +14,9 @@
  * Black Friday keeps its own bar and popup (lib/black-friday.ts) while it is
  * live; this strip takes over the moment it ends.
  */
-export type EventId = "hanukkah" | "xmas" | "valentine" | "purim" | "pesach";
+export type EventId =
+  | "hanukkah" | "xmas" | "novygod" | "tubishvat" | "valentine" | "feb23" | "march8" | "purim" | "pesach"
+  | "victory" | "independence" | "backtoschool" | "roshhashana" | "halloween" | "singles";
 
 export type ShopEvent = {
   id: EventId;
@@ -57,14 +59,36 @@ export const EVENTS: ShopEvent[] = [
   },
   {
     id: "xmas",
-    name: "חג המולד והשנה החדשה",
+    name: "חג המולד",
     showFrom: il("2026-12-13T00:00:00"),
     start: il("2026-12-20T00:00:00"),
-    end: il("2027-01-02T00:00:00"),
-    line: "מתנות לחג ולשנה החדשה",
-    lead: "קישוטים, מתנות קטנות ודברים עם שם — לחג המולד ולשנה החדשה.",
+    end: il("2026-12-26T00:00:00"),
+    line: "קישוטים ומתנות לחג",
+    lead: "קישוטים לעץ, מתנות קטנות ודברים עם שם — לחג המולד.",
     colors: { bg: "#eaf6ff", fg: "#0b3d66", accent: "#2a9df4", onAccent: "#ffffff" },
     seed: ["home-door-sign-custom", "mystery-box"],
+  },
+  {
+    id: "novygod",
+    name: "נובי גוד",
+    showFrom: il("2026-12-26T00:00:00"),
+    start: il("2026-12-29T00:00:00"),
+    end: il("2027-01-02T00:00:00"),
+    line: "С Новым годом! מתנות לשנה החדשה",
+    lead: "הלילה הכי חגיגי בשנה: קישוטים לעץ, מתנות קטנות ודברים עם שם — לנובי גוד ולשנה החדשה.",
+    colors: { bg: "#10213f", fg: "#ffffff", accent: "#9fd8ff", onAccent: "#10213f" },
+    seed: ["mystery-box", "home-door-sign-custom"],
+  },
+  {
+    id: "tubishvat",
+    name: "ט״ו בשבט",
+    showFrom: il("2027-01-16T00:00:00"),
+    start: il("2027-01-21T00:00:00"),
+    end: il("2027-01-24T00:00:00"),
+    line: "עציצים, אדניות וירוק בבית",
+    lead: "חג האילנות: עציצים מודפסים, אדניות ומעמדים לצמחים — לבית ולמשרד.",
+    colors: { bg: "#1f3d1c", fg: "#ffffff", accent: "#a7d65a", onAccent: "#1f3d1c" },
+    seed: [],
   },
   {
     id: "valentine",
@@ -76,6 +100,28 @@ export const EVENTS: ShopEvent[] = [
     lead: "משהו קטן, אישי ומודפס במיוחד — עם שם, תאריך או מילה שרק שניכם מבינים.",
     colors: { bg: "#3a0a1f", fg: "#ffffff", accent: "#ff4d7d", onAccent: "#ffffff" },
     seed: ["pet-heart", "home-door-sign-custom"],
+  },
+  {
+    id: "feb23",
+    name: "23 בפברואר",
+    showFrom: il("2027-02-15T00:00:00"),
+    start: il("2027-02-20T00:00:00"),
+    end: il("2027-02-24T00:00:00"),
+    line: "מתנה לגברים שבחיים שלך",
+    lead: "יום מגיני המולדת: מתנות לגברים — לשולחן העבודה, לרכב ולמפתחות, עם שם.",
+    colors: { bg: "#23301f", fg: "#ffffff", accent: "#d9a441", onAccent: "#23301f" },
+    seed: ["biz-card-stand"],
+  },
+  {
+    id: "march8",
+    name: "8 במרץ",
+    showFrom: il("2027-03-01T00:00:00"),
+    start: il("2027-03-05T00:00:00"),
+    end: il("2027-03-09T00:00:00"),
+    line: "יום האישה — פרחים שלא נובלים",
+    lead: "יום האישה הבינלאומי: פרחים מודפסים, קופסאות תכשיטים ומתנות אישיות לנשים שבחיים שלך.",
+    colors: { bg: "#3d1f4d", fg: "#ffffff", accent: "#f7d23e", onAccent: "#3d1f4d" },
+    seed: ["home-door-sign-custom"],
   },
   {
     id: "purim",
@@ -99,6 +145,73 @@ export const EVENTS: ShopEvent[] = [
     colors: { bg: "#0f3d2e", fg: "#ffffff", accent: "#e8d27a", onAccent: "#0f3d2e" },
     seed: ["mystery-box"],
   },
+  {
+    id: "victory",
+    name: "9 במאי",
+    showFrom: il("2027-05-03T00:00:00"),
+    start: il("2027-05-07T00:00:00"),
+    end: il("2027-05-10T00:00:00"),
+    line: "יום הניצחון",
+    lead: "יום הניצחון: מתנות לוותיקים ולמשפחה, ופריטי זיכרון עם שם.",
+    colors: { bg: "#3a0d0d", fg: "#ffffff", accent: "#f2b134", onAccent: "#3a0d0d" },
+    seed: [],
+  },
+  {
+    // ⚠️ Yom Ha'atzmaut moves when 5 Iyar is near Shabbat — confirm the date.
+    id: "independence",
+    name: "יום העצמאות",
+    showFrom: il("2027-05-10T00:00:00"),
+    start: il("2027-05-11T00:00:00"),
+    end: il("2027-05-13T00:00:00"),
+    line: "כחול-לבן, על השולחן ובחוץ",
+    lead: "יום העצמאות: מחזיקים לדגל, פריטים כחול-לבן ומתנות למנגל.",
+    colors: { bg: "#0b3f8f", fg: "#ffffff", accent: "#ffffff", onAccent: "#0b3f8f" },
+    seed: [],
+  },
+  {
+    id: "backtoschool",
+    name: "חזרה לבית הספר",
+    showFrom: il("2027-08-20T00:00:00"),
+    start: il("2027-08-25T00:00:00"),
+    end: il("2027-09-02T00:00:00"),
+    line: "לקלמר, לשולחן ולתיק",
+    lead: "חזרה ללימודים: מארגנים לשולחן, סימניות, מחזיקים לתיק — עם השם של הילד.",
+    colors: { bg: "#13294b", fg: "#ffffff", accent: "#ffd23f", onAccent: "#13294b" },
+    seed: [],
+  },
+  {
+    id: "roshhashana",
+    name: "ראש השנה",
+    showFrom: il("2027-09-20T00:00:00"),
+    start: il("2027-09-28T00:00:00"),
+    end: il("2027-10-04T00:00:00"),
+    line: "שנה טובה ומתוקה",
+    lead: "ראש השנה: כלים לדבש ולתפוח, מתנות לחג לעובדים וללקוחות, ושלטים עם ברכה.",
+    colors: { bg: "#4a1420", fg: "#ffffff", accent: "#f2b84b", onAccent: "#4a1420" },
+    seed: ["biz-card-stand", "home-door-sign-custom"],
+  },
+  {
+    id: "halloween",
+    name: "האלווין",
+    showFrom: il("2027-10-20T00:00:00"),
+    start: il("2027-10-27T00:00:00"),
+    end: il("2027-11-01T00:00:00"),
+    line: "דלעות, רוחות וקצת אימה",
+    lead: "האלווין: דלעות, רוחות, גולגולות וקישוטים מפחידים — מודפסים.",
+    colors: { bg: "#140c05", fg: "#ffffff", accent: "#ff8a1f", onAccent: "#140c05" },
+    seed: [],
+  },
+  {
+    id: "singles",
+    name: "יום הרווקים 11.11",
+    showFrom: il("2027-11-05T00:00:00"),
+    start: il("2027-11-10T00:00:00"),
+    end: il("2027-11-12T00:00:00"),
+    line: "מפנקים את עצמכם",
+    lead: "יום הרווקים (Double 11): היום הכי גדול בעולם לקניות — מתנה לעצמך, בלי תירוצים.",
+    colors: { bg: "#8f0010", fg: "#ffffff", accent: "#ffd34d", onAccent: "#8f0010" },
+    seed: ["mystery-box"],
+  },
 ];
 
 export const EVENT_BY_ID = Object.fromEntries(EVENTS.map((e) => [e.id, e])) as Record<EventId, ShopEvent>;
@@ -119,6 +232,15 @@ export function currentEvent(now: number, forced?: string | null): { event: Shop
 
 /** Is this event on (between showFrom and end) — when its products can be ordered. */
 export const eventOpen = (e: ShopEvent, now: number) => now >= e.showFrom.getTime() && now < e.end.getTime();
+
+/**
+ * Models approved for a holiday in its own queue (/admin → "אישור מודלים לחגים").
+ * Each is event-only by definition: it came in for that holiday.
+ */
+export { EVENT_ITEMS } from "./event-items.generated";
+import { EVENT_ITEMS } from "./event-items.generated";
+/** Every holiday-queue product id — kept out of shelves, search, "new", the daily pick. */
+export const EVENT_ONLY_STATIC: ReadonlySet<string> = new Set(Object.values(EVENT_ITEMS).flat());
 
 /** The owner's picks for one event: on the event page, and which of those are event-only. */
 export type EventPicks = { ids: string[]; only: string[] };

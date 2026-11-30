@@ -1,5 +1,6 @@
 import { PRODUCTS, fidgetGrams } from "./products";
 import { FIDGETS } from "./data";
+import { EVENT_ONLY_STATIC } from "./events";
 import { parseHours } from "./costing";
 import { heName } from "./he-names";
 import type { MaterialId } from "./types";
@@ -33,7 +34,7 @@ export function dailyChoices(): DailyItem[] {
   if (cache) return cache;
   const out: DailyItem[] = [];
   for (const p of PRODUCTS) {
-    if (!p.image) continue;
+    if (!p.image || EVENT_ONLY_STATIC.has(p.id)) continue;
     out.push({
       key: `product:${p.id}`, id: p.id, href: `/products/${p.id}`,
       name: heName(p.id, p.name), desc: p.desc, image: p.image,

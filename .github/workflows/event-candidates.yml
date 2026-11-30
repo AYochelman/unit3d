@@ -1,0 +1,94 @@
+# The holiday approval queue (/admin → "אישור מודלים לחגים"), apart from the
+# regular one: applies the owner's holiday answers the moment he saves them,
+# and once a day tops every holiday back up to 30 waiting models until it has
+# 20 approved (scripts/collect-event-candidates.mjs).
+name: Event candidates
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/event-decisions.json"
+  schedule:
+    # Every day at 05:10 UTC.
+    - cron: "10 5 * * *"
+  workflow_dispatch:
+    inputs:
+      event:
+        description: "רק לחגים האלה (למשל hanukkah,xmas). ריק = כולם"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+# Same group as the regular queue: both append to lib/imported.generated.ts.
+concurrency:
+  group: candidates
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install
+        run: npm ci
+
+      - name: Apply the owner's holiday answers
+        run: npm run apply:event-approvals
+
+      - name: Top up each holiday's queue
+        env:
+          EVENT: ${{ inputs.event }}
+        run: npm run collect:event-candidates
+
+      - name: Fetch photos for anything approved
+        run: npm run fetch:images
+        continue-on-error: true
+
+      - name: Hebrew names and descriptions for anything new
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/translate-names.mjs
+
+      - name: Type check
+        run: npx tsc --noEmit
+
+      - name: Commit
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in lib/event-candidates.generated.ts lib/event-items.generated.ts \
+                   lib/imported.generated.ts data/makerworld-raw.json \
+                   data/event-approved.json data/event-rejected.json public/event-decisions.json \
+                   lib/localImages.generated.ts lib/he-names.overrides.ts \
+                   lib/he-names.auto.generated.ts lib/he-descs.auto.generated.ts \
+                   public/img/catalog; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "nothing new"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Holiday queue: apply answers and top up"
+          for i in 1 2 3 4 5; do
+            if git push; then break; fi
+            git pull --rebase origin main || exit 1
+            sleep $((i * 3))
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Publish the site
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main

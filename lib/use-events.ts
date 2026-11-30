@@ -2,7 +2,7 @@
 import { useMemo } from "react";
 import { useAdminStore } from "./admin-store";
 import { useNow } from "@/components/bf/BlackFridayBar";
-import { EVENTS, EVENT_BY_ID, currentEvent, eventOpen, type EventId, type EventPicks, type ShopEvent } from "./events";
+import { EVENTS, EVENT_BY_ID, EVENT_ITEMS, EVENT_ONLY_STATIC, currentEvent, eventOpen, type EventId, type EventPicks, type ShopEvent } from "./events";
 
 /** `?event=<id>` previews an event's strip and popup outside its dates. */
 let forced: string | null | undefined;
@@ -21,13 +21,18 @@ export function useCurrentEvent() {
 /** The owner's picks for an event, or its seed until he has picked. */
 export function useEventPicks(id: EventId): EventPicks {
   const saved = useAdminStore((s) => s.events[id]);
-  return saved ?? { ids: EVENT_BY_ID[id].seed, only: [] };
+  return useMemo(() => {
+    const base = saved ?? { ids: EVENT_BY_ID[id].seed, only: [] };
+    const queued = EVENT_ITEMS[id] ?? [];
+    // Holiday-queue models first: they were chosen for exactly this.
+    return { ids: [...new Set([...queued, ...base.ids])], only: [...new Set([...queued, ...base.only])] };
+  }, [saved, id]);
 }
 
 /** Every product id that is event-only somewhere — kept off the regular shelves. */
 export function useEventOnlyIds(): Set<string> {
   const events = useAdminStore((s) => s.events);
-  return useMemo(() => new Set(Object.values(events).flatMap((p) => p.only)), [events]);
+  return useMemo(() => new Set([...EVENT_ONLY_STATIC, ...Object.values(events).flatMap((p) => p.only)]), [events]);
 }
 
 /**
@@ -40,7 +45,7 @@ export function useEventLock(id: string): ShopEvent | null {
   if (now == null) return null;
   const f = eventForced();
   for (const e of EVENTS) {
-    if (!events[e.id]?.only.includes(id)) continue;
+    if (!events[e.id]?.only.includes(id) && !(EVENT_ITEMS[e.id] ?? []).includes(id)) continue;
     if (f === e.id || eventOpen(e, now)) return null;
     return e;
   }

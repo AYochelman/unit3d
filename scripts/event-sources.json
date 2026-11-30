@@ -1,0 +1,18 @@
+{
+  "_note": "Search words per holiday for scripts/collect-event-candidates.mjs. English, as MakerWorld is searched. Add words freely; order is the order they are tried.",
+  "hanukkah": ["hanukkah", "menorah", "dreidel", "chanukah", "jewish", "star of david", "candle holder"],
+  "xmas": ["christmas ornament", "christmas tree", "santa", "snowflake ornament", "nativity", "christmas village", "gingerbread"],
+  "novygod": ["new year", "new year ornament", "snowman", "fir tree", "snow globe", "christmas ball", "winter decoration"],
+  "tubishvat": ["planter", "self watering pot", "plant pot", "bonsai", "succulent", "seed starter", "tree"],
+  "valentine": ["valentine", "heart", "love", "heart box", "couple", "rose", "i love you"],
+  "feb23": ["men gift", "desk organizer", "wallet", "car accessory", "keychain", "bottle opener", "beer"],
+  "march8": ["flower", "tulip", "rose vase", "jewelry box", "ring holder", "mimosa", "women"],
+  "purim": ["purim", "mask", "carnival mask", "noisemaker", "costume accessory", "crown", "clown"],
+  "pesach": ["passover", "seder plate", "matzah", "spring decoration", "egg holder", "kids toy", "puzzle"],
+  "victory": ["victory day", "veteran", "medal display", "memorial", "eternal flame", "red star"],
+  "independence": ["israel", "flag holder", "star of david", "israel map", "jerusalem", "blue white"],
+  "backtoschool": ["pencil holder", "desk organizer", "bookmark", "ruler", "school", "pen holder", "name tag"],
+  "roshhashana": ["rosh hashanah", "honey dish", "apple", "pomegranate", "shofar", "jewish new year"],
+  "halloween": ["halloween", "pumpkin", "ghost", "skull", "spider", "witch", "bat"],
+  "singles": ["gift box", "desk toy", "fidget", "self care", "phone stand", "headphone stand", "gadget"]
+}

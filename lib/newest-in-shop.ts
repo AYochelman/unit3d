@@ -1,5 +1,6 @@
 import { photoById, type Photo } from "./photos";
 import { sellableModels } from "./imported";
+import { EVENT_ONLY_STATIC } from "./events";
 
 /**
  * The newest models on the shelves.
@@ -20,6 +21,8 @@ import { sellableModels } from "./imported";
  * itself every time a model is approved, with nothing for anyone to remember.
  */
 export const NEWEST_IN_SHOP: Photo[] = sellableModels()
+  // Holiday-only models are not news on the home page.
+  .filter((m) => !EVENT_ONLY_STATIC.has(m.id))
   .filter((m) => !!m.image)
   .slice(-8)
   .reverse()
