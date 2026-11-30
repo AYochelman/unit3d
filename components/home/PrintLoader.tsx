@@ -1,29 +1,5 @@
 "use client";
 import { useEffect, useState } from "react";
-import { useDesignPreview } from "@/lib/design-preview";
-
-/**
- * What is left of the Design Lab's "unslop" previews (lib/design-preview.ts).
- * The loader below is live for everyone; the boot and useUnslop serve the
- * previews still waiting for a decision (ScrollPrint.tsx).
- */
-export const useUnslop = (id: number) => useDesignPreview((s) => s.unslop.includes(id));
-
-/** Reads `?unslop=125` once, and mirrors the switches onto <html> for the CSS ones. */
-export default function UnslopBoot() {
-  const unslop = useDesignPreview((s) => s.unslop);
-  const setUnslop = useDesignPreview((s) => s.setUnslop);
-  useEffect(() => {
-    const q = new URLSearchParams(window.location.search).get("unslop");
-    if (q) setUnslop([...q].map(Number).filter((n) => n >= 1 && n <= 5));
-  }, [setUnslop]);
-  useEffect(() => {
-    const el = document.documentElement;
-    if (unslop.length) el.dataset.unslop = unslop.join(" ");
-    else delete el.dataset.unslop;
-  }, [unslop]);
-  return null;
-}
 
 /**
  * The printer loading screen (owner's pick, 30.11): the logo "printed" layer
@@ -34,7 +10,7 @@ export default function UnslopBoot() {
  * lose nothing; it only covers it.
  */
 let played = false;
-export function UnslopLoader() {
+export default function PrintLoader() {
   // Rendered into the static HTML so it covers the very first paint; a
   // return visit to the home page (or reduced motion) drops it on mount.
   const [pct, setPct] = useState(0);
