@@ -238,9 +238,6 @@ type PreviewState = {
   setProductLook: (l: ProductLook | null) => void;
   signature: SignatureId | null;
   setSignature: (s: SignatureId | null) => void;
-  /** Which of the five "unslop" ideas (UNSLOP below) are switched on, in this browser only. */
-  unslop: number[];
-  setUnslop: (ids: number[]) => void;
 };
 export const useDesignPreview = create<PreviewState>((set) => ({
   design: null,
@@ -249,20 +246,8 @@ export const useDesignPreview = create<PreviewState>((set) => ({
   setProductLook: (productLook) => set({ productLook }),
   signature: null,
   setSignature: (signature) => set({ signature }),
-  unslop: [],
-  setUnslop: (unslop) => set({ unslop: [...new Set(unslop)].sort() }),
 }));
 
-/**
- * Ideas from a design video (28.11), each one a switch the owner can try on
- * the real home page before anything is decided. Off for every visitor;
- * on only in the browser that switched it on, until a reload. `?unslop=125`
- * in the address turns those on too, for sharing a preview link.
- */
-export const UNSLOP: { id: number; title: string; what: string; take: string }[] = [
-  // 1 (less text) and 3 (printing loader) went live on 30.11; 2 and 4 were dropped.
-  { id: 5, title: "המחזיק מודפס, בגלילה", what: "גרסת הניסוי: מחזיק עם שם בתלת-מימד, ובכל גלילה המדפסת מוסיפה שכבה. יחליף את סקשן המחזיק בדף הבית אחרי שנבחר איך הוא מופעל.", take: "ממתין להחלטה על צורת ההפעלה." },
-];
 
 const toRgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)).join(" ");
 

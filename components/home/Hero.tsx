@@ -5,7 +5,7 @@ import HeroCarousel from "./HeroCarousel";
 import ShelfMarquee from "./ShelfMarquee";
 import HeroVideo from "./HeroVideo";
 import HeroTitle from "./HeroTitle";
-import UnslopBoot, { UnslopLoader } from "./Unslop";
+import PrintLoader from "./PrintLoader";
 
 export default function Hero() {
   return (
@@ -15,8 +15,7 @@ export default function Hero() {
       {/* Less text, one big title (owner's pick, 30.11): the live badge, the
           paragraph and the four facts are gone; the logo, the title and two
           buttons are what the eye lands on. */}
-      <UnslopBoot />
-      <UnslopLoader />
+      <PrintLoader />
       {/* Banner — the printer at work behind the text and CTAs */}
       <div className="hero-banner relative isolate overflow-clip bg-ink-950">
         <div className="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
