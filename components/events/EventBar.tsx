@@ -25,7 +25,7 @@ export default function EventBar() {
       className="relative z-40 block w-full overflow-hidden border-b"
       style={{ background: e.colors.bg, color: e.colors.fg, borderColor: `${e.colors.accent}55` }}
     >
-      <span className="bf-bar-shine" aria-hidden />
+      <span className="bf-bar-shine" style={{ ["--shine" as string]: e.colors.accent }} aria-hidden />
       <span className="relative mx-auto flex max-w-7xl items-center justify-center gap-2 sm:gap-3 px-4 h-10 text-[13px] sm:text-sm">
         <span className="font-black" style={{ color: e.colors.accent }}>{e.name}</span>
         <span className="hidden sm:inline opacity-80">{e.line}</span>

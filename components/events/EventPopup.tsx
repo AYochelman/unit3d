@@ -10,6 +10,8 @@ import { useCurrentEvent, useEventPicks } from "@/lib/use-events";
 import type { ShopEvent } from "@/lib/events";
 
 const NO_AUTO = ["/admin", "/contact", "/event"];
+/** The popup waits until a day before the event starts (owner, 1.12); the strip shows earlier. */
+const POPUP_LEAD_MS = 24 * 60 * 60 * 1000;
 const AUTO_AFTER_MS = 6000;
 
 /**
@@ -24,10 +26,13 @@ const markSeen = (id: string) => { document.cookie = `${COOKIE}=${id}; path=/; S
 
 export default function EventPopup() {
   const cur = useCurrentEvent();
-  const bf = usePhase(useNow(60_000));
+  const now = useNow(60_000);
+  const bf = usePhase(now);
   const path = usePathname() ?? "";
   const [open, setOpen] = useState(false);
-  const id = cur?.event.id;
+  // Not yet a day before the start: no popup (a preview link still shows it).
+  const due = !!cur && now != null && (now >= cur.event.start.getTime() - POPUP_LEAD_MS || cur.forced);
+  const id = due ? cur?.event.id : undefined;
   useEffect(() => {
     if (!id || (bf && bf !== "over") || seen(id) || NO_AUTO.some((p) => path.startsWith(p))) return;
     const t = setTimeout(() => { markSeen(id); setOpen(true); }, AUTO_AFTER_MS);
