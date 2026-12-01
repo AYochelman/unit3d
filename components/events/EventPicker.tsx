@@ -23,7 +23,7 @@ export default function EventPicker({ productId }: { productId: string }) {
         const mode = picks?.only.includes(productId) ? "only" : picks?.ids.includes(productId) ? "also" : "off";
         return (
           <div key={e.id} className="flex items-center gap-2 text-xs">
-            <span className="w-28 shrink-0 font-semibold" style={{ color: e.colors.accent === "#2a9df4" ? e.colors.accent : undefined }}>{e.name}</span>
+            <span className="w-40 shrink-0 font-semibold" style={{ color: e.colors.accent === "#2a9df4" ? e.colors.accent : undefined }}>{e.name}</span>
             {(["off", "also", "only"] as const).map((m) => (
               <button
                 key={m}

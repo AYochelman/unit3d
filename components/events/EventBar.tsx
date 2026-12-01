@@ -27,11 +27,16 @@ export default function EventBar() {
     >
       <span className="bf-bar-shine" style={{ ["--shine" as string]: e.colors.accent }} aria-hidden />
       <span className="relative mx-auto flex max-w-7xl items-center justify-center gap-2 sm:gap-3 px-4 h-10 text-[13px] sm:text-sm">
-        <span className="font-black" style={{ color: e.colors.accent }}>{e.name}</span>
+        {/* "23 בפברואר · יום מגיני המולדת": on a phone only the part before the
+            dot, so the strip stays one line; the event page shows it in full. */}
+        <span className="font-black whitespace-nowrap" style={{ color: e.colors.accent }}>
+          {e.name.split(" · ")[0]}
+          {e.name.includes(" · ") && <span className="hidden sm:inline"> · {e.name.split(" · ").slice(1).join(" · ")}</span>}
+        </span>
         <span className="hidden sm:inline opacity-80">{e.line}</span>
         <span className="opacity-60">·</span>
-        <span className="opacity-80">{phase === "live" ? "נגמר בעוד" : "מתחיל בעוד"}</span>
-        <Countdown to={phase === "live" ? e.end : e.start} now={now} className="font-bold" />
+        <span className="opacity-80 whitespace-nowrap">{phase === "live" ? "נגמר בעוד" : "מתחיל בעוד"}</span>
+        <Countdown to={phase === "live" ? e.end : e.start} now={now} className="font-bold whitespace-nowrap" />
         <Icon name="arrowLeft" size={14} className="opacity-70" />
       </span>
     </Link>
