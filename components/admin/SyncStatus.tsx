@@ -24,6 +24,15 @@ const hoursAgo = (iso?: string | null) => (iso ? (Date.now() - new Date(iso).get
  * the run found nothing, or he had just rejected the lot. This says which.
  * public/sync-status.json is written by the three scripts and committed.
  */
+/** The extension version in the repository (extension/manifest.json). */
+import manifest from "../../extension/manifest.json";
+const EXT_VERSION: string = manifest.version;
+const older = (a: string, b: string) => {
+  const x = a.split(".").map(Number), y = b.split(".").map(Number);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) < (y[i] ?? 0);
+  return false;
+};
+
 type Beat = { state: "swept" | "idle" | "signed-out" | "error"; at: string; count?: number; error?: string; version?: string };
 
 /** The extension's own heartbeat, read live: row 2 of collected_models. */
@@ -72,7 +81,25 @@ export default function SyncStatus() {
                 : beat.state === "swept"
                   ? `התוסף סרק ב-${when(beat.at)} — ${beat.count ?? 0} מודלים. הריצה הלילית תקלוט אותם.`
                   : `התוסף חי (בדק ב-${when(beat.at)}); הסריקה הבאה כשיעברו 20 שעות מהקודמת.`;
-        return <p className={cls}><b>דופק התוסף:</b> {what}</p>;
+        // Which version answered: the extension loads from the folder on his
+        // computer, so a fix pushed here reaches Chrome only after git pull and
+        // ⟳ in chrome://extensions — and "No current window" came back on 1.12
+        // from a Chrome still running the version before its fix (1.2.1).
+        const old = !!beat?.version && older(beat.version, EXT_VERSION);
+        return (
+          <>
+            <p className={cls}>
+              <b>דופק התוסף:</b> {what}
+              {beat?.version && <span className="text-ink-400"> (גרסה <bdi dir="ltr">{beat.version}</bdi>)</span>}
+            </p>
+            {(old || (beat?.state === "error" && /no current window/i.test(beat.error ?? ""))) && (
+              <p className="text-amber-300">
+                בכרום רצה גרסה {old ? <bdi dir="ltr">{beat?.version}</bdi> : "ישנה"} של התוסף, והתיקון לשגיאה הזו נמצא בגרסה <bdi dir="ltr">{EXT_VERSION}</bdi>.
+                במחשב: <bdi dir="ltr">git pull</bdi> בתיקיית האתר, ואז ב-<bdi dir="ltr">chrome://extensions</bdi> ללחוץ ⟳ על התוסף.
+              </p>
+            )}
+          </>
+        );
       })()}
       <p className={stale ? "text-amber-300" : "text-ink-200"}>
         <b>התוסף בכרום</b> סרק לאחרונה ב-{when(s.sweep?.readAt)}
