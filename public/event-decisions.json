@@ -780,6 +780,12 @@
       "decision": "approved",
       "shelf": "home",
       "at": "2026-12-01T16:39:03.191Z"
+    },
+    {
+      "id": "1027357",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-01T16:41:18.716Z"
     }
   ]
 }
