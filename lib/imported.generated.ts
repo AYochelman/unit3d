@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times last rechecked: 2026-11-01T10:50:39.198Z
-// Items: 703
+// Items: 704
 
 import type { ImportedModel } from "./imported";
 
@@ -23530,6 +23530,28 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "also": [
       "home"
     ]
+  },
+  {
+    "id": "mw-3706934",
+    "name": "Spiky Clicky Ball 6X",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 5.05,
+    "grams": 58,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USa37e0997989c0e/design/243b0b2963f96f96.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Kong 3D",
+    "sourceUrl": "https://makerworld.com/en/models/3706934-spiky-clicky-ball-6x",
+    "license": "Standard Digital File License",
+    "downloads": 273,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 5,
+    "gramsAms": 56
   }
 ];
 
