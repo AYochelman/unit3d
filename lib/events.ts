@@ -106,7 +106,7 @@ export const EVENTS: ShopEvent[] = [
   },
   {
     id: "feb23",
-    name: "23 בפברואר",
+    name: "23 בפברואר · יום מגיני המולדת",
     showFrom: il("2027-02-15T00:00:00"),
     start: il("2027-02-20T00:00:00"),
     end: il("2027-02-24T00:00:00"),
@@ -117,7 +117,7 @@ export const EVENTS: ShopEvent[] = [
   },
   {
     id: "march8",
-    name: "8 במרץ",
+    name: "8 במרץ · יום האישה",
     showFrom: il("2027-03-01T00:00:00"),
     start: il("2027-03-05T00:00:00"),
     end: il("2027-03-09T00:00:00"),
@@ -150,7 +150,7 @@ export const EVENTS: ShopEvent[] = [
   },
   {
     id: "victory",
-    name: "9 במאי",
+    name: "9 במאי · יום הניצחון",
     showFrom: il("2027-05-03T00:00:00"),
     start: il("2027-05-07T00:00:00"),
     end: il("2027-05-10T00:00:00"),
@@ -206,7 +206,7 @@ export const EVENTS: ShopEvent[] = [
   },
   {
     id: "singles",
-    name: "יום הרווקים 11.11",
+    name: "11.11 · יום הרווקים",
     showFrom: il("2027-11-05T00:00:00"),
     start: il("2027-11-10T00:00:00"),
     end: il("2027-11-12T00:00:00"),
