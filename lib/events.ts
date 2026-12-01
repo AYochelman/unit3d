@@ -39,7 +39,10 @@ export type ShopEvent = {
     /** Text on an accent button. */
     onAccent: string;
   };
-  /** Shown on the event page until the owner picks his own. */
+  /**
+   * Shown on the event page before the owner picks anything. Empty by his
+   * call (1.12): an event page shows only what he approved or added.
+   */
   seed: string[];
 };
 
@@ -55,7 +58,7 @@ export const EVENTS: ShopEvent[] = [
     line: "מתנות לחנוכה, מודפסות אצלנו",
     lead: "שמונה ימים, שמונה סיבות לפנק. מתנות אישיות שמודפסות אצלנו בסטודיו — עם שם, בצבעים שתבחרו.",
     colors: { bg: "#0b2a6f", fg: "#ffffff", accent: "#f5c542", onAccent: "#0b2a6f" },
-    seed: ["home-door-sign-custom", "mystery-box", "biz-card-stand"],
+    seed: [],
   },
   {
     id: "xmas",
@@ -66,7 +69,7 @@ export const EVENTS: ShopEvent[] = [
     line: "קישוטים ומתנות לחג",
     lead: "קישוטים לעץ, מתנות קטנות ודברים עם שם — לחג המולד.",
     colors: { bg: "#eaf6ff", fg: "#0b3d66", accent: "#2a9df4", onAccent: "#ffffff" },
-    seed: ["home-door-sign-custom", "mystery-box"],
+    seed: [],
   },
   {
     id: "novygod",
@@ -77,7 +80,7 @@ export const EVENTS: ShopEvent[] = [
     line: "С Новым годом! מתנות לשנה החדשה",
     lead: "הלילה הכי חגיגי בשנה: קישוטים לעץ, מתנות קטנות ודברים עם שם — לנובי גוד ולשנה החדשה.",
     colors: { bg: "#10213f", fg: "#ffffff", accent: "#9fd8ff", onAccent: "#10213f" },
-    seed: ["mystery-box", "home-door-sign-custom"],
+    seed: [],
   },
   {
     id: "tubishvat",
@@ -99,7 +102,7 @@ export const EVENTS: ShopEvent[] = [
     line: "מתנה עם השם שלה. או שלו",
     lead: "משהו קטן, אישי ומודפס במיוחד — עם שם, תאריך או מילה שרק שניכם מבינים.",
     colors: { bg: "#3a0a1f", fg: "#ffffff", accent: "#ff4d7d", onAccent: "#ffffff" },
-    seed: ["pet-heart", "home-door-sign-custom"],
+    seed: [],
   },
   {
     id: "feb23",
@@ -110,7 +113,7 @@ export const EVENTS: ShopEvent[] = [
     line: "מתנה לגברים שבחיים שלך",
     lead: "יום מגיני המולדת: מתנות לגברים — לשולחן העבודה, לרכב ולמפתחות, עם שם.",
     colors: { bg: "#23301f", fg: "#ffffff", accent: "#d9a441", onAccent: "#23301f" },
-    seed: ["biz-card-stand"],
+    seed: [],
   },
   {
     id: "march8",
@@ -121,7 +124,7 @@ export const EVENTS: ShopEvent[] = [
     line: "יום האישה — פרחים שלא נובלים",
     lead: "יום האישה הבינלאומי: פרחים מודפסים, קופסאות תכשיטים ומתנות אישיות לנשים שבחיים שלך.",
     colors: { bg: "#3d1f4d", fg: "#ffffff", accent: "#f7d23e", onAccent: "#3d1f4d" },
-    seed: ["home-door-sign-custom"],
+    seed: [],
   },
   {
     id: "purim",
@@ -132,7 +135,7 @@ export const EVENTS: ShopEvent[] = [
     line: "למשלוחי המנות ולתחפושת",
     lead: "פידג'טים, צעצועים ותוספות לתחפושת — ומשהו קטן לשים במשלוח המנות.",
     colors: { bg: "#3b0a57", fg: "#ffffff", accent: "#ffcc00", onAccent: "#3b0a57" },
-    seed: ["mystery-box"],
+    seed: [],
   },
   {
     id: "pesach",
@@ -143,7 +146,7 @@ export const EVENTS: ShopEvent[] = [
     line: "לשולחן הסדר ולחופש",
     lead: "לשולחן החג, למתנה למארחים, ולילדים בחופש.",
     colors: { bg: "#0f3d2e", fg: "#ffffff", accent: "#e8d27a", onAccent: "#0f3d2e" },
-    seed: ["mystery-box"],
+    seed: [],
   },
   {
     id: "victory",
@@ -188,7 +191,7 @@ export const EVENTS: ShopEvent[] = [
     line: "שנה טובה ומתוקה",
     lead: "ראש השנה: כלים לדבש ולתפוח, מתנות לחג לעובדים וללקוחות, ושלטים עם ברכה.",
     colors: { bg: "#4a1420", fg: "#ffffff", accent: "#f2b84b", onAccent: "#4a1420" },
-    seed: ["biz-card-stand", "home-door-sign-custom"],
+    seed: [],
   },
   {
     id: "halloween",
@@ -210,7 +213,7 @@ export const EVENTS: ShopEvent[] = [
     line: "מפנקים את עצמכם",
     lead: "יום הרווקים (Double 11): היום הכי גדול בעולם לקניות — מתנה לעצמך, בלי תירוצים.",
     colors: { bg: "#8f0010", fg: "#ffffff", accent: "#ffd34d", onAccent: "#8f0010" },
-    seed: ["mystery-box"],
+    seed: [],
   },
 ];
 
@@ -219,10 +222,10 @@ export const EVENT_BY_ID = Object.fromEntries(EVENTS.map((e) => [e.id, e])) as R
 export type EventPhase = "soon" | "live";
 
 /** The event the strip should show now, if any. `?event=<id>` previews one. */
-export function currentEvent(now: number, forced?: string | null): { event: ShopEvent; phase: EventPhase } | null {
+export function currentEvent(now: number, forced?: string | null): { event: ShopEvent; phase: EventPhase; forced?: boolean } | null {
   if (forced && forced in EVENT_BY_ID) {
     const e = EVENT_BY_ID[forced as EventId];
-    return { event: e, phase: now < e.start.getTime() ? "soon" : "live" };
+    return { event: e, phase: now < e.start.getTime() ? "soon" : "live", forced: true };
   }
   for (const e of EVENTS) {
     if (now >= e.showFrom.getTime() && now < e.end.getTime()) return { event: e, phase: now < e.start.getTime() ? "soon" : "live" };

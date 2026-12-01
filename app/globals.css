@@ -343,7 +343,8 @@
 
 /* ── Black Friday (components/bf) ─────────────────────────────────────────── */
 /* A light sweep across the bar, every few seconds. */
-.bf-bar-shine { position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,61,90,.35) 50%, transparent 70%); transform: translateX(-100%); animation: bf-shine 4s var(--ease-in-out) infinite; }
+/* --shine: the event strip passes its own colour; Black Friday keeps the red. */
+.bf-bar-shine { position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, color-mix(in srgb, var(--shine, #ff3d5a) 35%, transparent) 50%, transparent 70%); transform: translateX(-100%); animation: bf-shine 4s var(--ease-in-out) infinite; }
 @keyframes bf-shine { 0%, 55% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
 .bf-head { background: radial-gradient(120% 140% at 100% 0%, rgba(255,61,90,.28), transparent 60%); }
 /* A small gift for the deal card, its ribbon catching the eye. */
