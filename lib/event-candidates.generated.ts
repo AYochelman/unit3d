@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-01T16:49:52.642Z
+// Collected: 2026-12-01T23:47:41.484Z
 
 import type { Candidate } from "./candidates";
 
@@ -1228,23 +1228,6 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       ],
       "via": "search: self watering",
       "tags": "planter · pot · watering · self watering · self watering flower pot · selfwatering"
-    },
-    {
-      "id": "1342261",
-      "title": "Plant Watering Bird – Self-Watering Helper",
-      "slug": "plant-watering-bird-self-watering-helper",
-      "license": "Standard Digital File License",
-      "creator": "UniversalMaker",
-      "image": "https://makerworld.bblmw.com/makerworld/model/USf16ea9363fe7eb/design/2025-04-19_ac4fbc66b74a9.jpg?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 10160,
-      "likes": 5208,
-      "grams": 93,
-      "hours": 5.09,
-      "colors": 1,
-      "suggested": "office",
-      "warnings": [],
-      "via": "search: self watering",
-      "tags": "plant · pot · bird · gardening"
     },
     {
       "id": "1291372",
@@ -3918,8 +3901,8 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "license": "Standard Digital File License",
       "creator": "H3DL | Design",
       "image": "https://makerworld.bblmw.com/makerworld/model/USbe1d2c8d6e54d4/design/4fccf87bfe59d7fe.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 14802,
-      "likes": 10740,
+      "downloads": 14916,
+      "likes": 10819,
       "grams": 312,
       "hours": 12.72,
       "colors": 1,
