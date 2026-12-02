@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times last rechecked: 2026-12-01T22:00:11.346Z
-// Items: 776
+// Items: 783
 
 import type { ImportedModel } from "./imported";
 
@@ -27180,6 +27180,180 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USab26debcf84abe/design/2025-12-30_35807b3066379.jpg"
     ],
     "colorHex": "#AE96D4"
+  },
+  {
+    "id": "mw-1877116",
+    "name": "vaso nike basketball",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 9.07,
+    "grams": 280,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USe8f9d5bdcb7bb8/design/7bd92c45cfe3a4aa.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Derek Studio",
+    "sourceUrl": "https://makerworld.com/en/models/1877116-vaso-nike-basketball",
+    "license": "Standard Digital File License",
+    "downloads": 1835,
+    "hue": 260,
+    "art": "planter",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-2702211",
+    "name": "Ball Wall Holder Mount - Low Poly Hand -Basketball",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 10.92,
+    "grams": 327,
+    "size": "~250mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8ff2f4ae752bb5/design/25aaf77a64499d59.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Niiiick",
+    "sourceUrl": "https://makerworld.com/en/models/2702211-ball-wall-holder-mount-low-poly-hand-basketball",
+    "license": "Standard Digital File License",
+    "downloads": 1143,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "home"
+    ]
+  },
+  {
+    "id": "mw-3207975",
+    "name": "Supreme Ashtray",
+    "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
+    "shelf": "smoke",
+    "hours": 2.37,
+    "grams": 114,
+    "size": "~100mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US59b457b4a2d417/design/c76f3b898c45cd23.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Shaggy",
+    "sourceUrl": "https://makerworld.com/en/models/3207975-supreme-ashtray",
+    "license": "Standard Digital File License",
+    "downloads": 228,
+    "hue": 25,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3291422",
+    "name": "Specchio decorativo - Instagram&TikTok",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 1.92,
+    "grams": 55,
+    "size": "~100mm",
+    "colors": 3,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USb9a0668ff9beee/design/287a1cbf9e24d402.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "miky mako",
+    "sourceUrl": "https://makerworld.com/en/models/3291422-decorative-mirror-instagram-tiktok",
+    "license": "Standard Digital File License",
+    "downloads": 155,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "home"
+    ]
+  },
+  {
+    "id": "mw-3388903",
+    "name": "Rayquaza Skull - Pokemon",
+    "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
+    "shelf": "screen",
+    "hours": 2.08,
+    "grams": 17,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US61fa0bf070fd6f/design/047f8a7d7b7684ca.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "JTLab 3D",
+    "sourceUrl": "https://makerworld.com/en/models/3388903-rayquaza-skull-pokemon",
+    "license": "Standard Digital File License - Community Use",
+    "downloads": 308,
+    "hue": 340,
+    "art": "lowpoly",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
+    "licenseChecked": true,
+    "also": [
+      "statues"
+    ]
+  },
+  {
+    "id": "mw-3471652",
+    "name": "INSTALIKE",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 1.14,
+    "grams": 32,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/DSM00000003471652/design/4c8bfe6825373ebe.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Zakov3D",
+    "sourceUrl": "https://makerworld.com/en/models/3471652-instalike",
+    "license": "BY-NC",
+    "downloads": 260,
+    "hue": 145,
+    "art": "keychain",
+    "status": "hold",
+    "holds": [
+      "license-nc"
+    ],
+    "licenseChecked": true,
+    "also": [
+      "home"
+    ]
+  },
+  {
+    "id": "mw-3584873",
+    "name": "KAWS-Style Collectible Figure with Duffel Bag",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 2.72,
+    "grams": 32,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USc908cb5911a898/design/55f624b72f48192d.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Pixelll",
+    "sourceUrl": "https://makerworld.com/en/models/3584873-kaws-style-collectible-figure-with-duffel-bag",
+    "license": "Standard Digital File License",
+    "downloads": 88,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 32,
+        "h": 2.72
+      },
+      {
+        "g": 89,
+        "h": 6.49
+      },
+      {
+        "g": 184,
+        "h": 12.27
+      }
+    ]
   }
 ];
 
