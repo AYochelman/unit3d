@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 29
-// Collected: 2026-12-01T23:42:44.996Z
+// Collected: 2026-12-02T01:27:54.732Z
 
 import type { Candidate } from "./candidates";
 
@@ -15,8 +15,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License - Community Use",
     "creator": "JTLab 3D",
     "image": "https://makerworld.bblmw.com/makerworld/model/US61fa0bf070fd6f/design/047f8a7d7b7684ca.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 300,
-    "likes": 470,
+    "downloads": 304,
+    "likes": 472,
     "grams": 17,
     "hours": 2.08,
     "colors": 1,
@@ -34,8 +34,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Pixelll",
     "image": "https://makerworld.bblmw.com/makerworld/model/USc908cb5911a898/design/55f624b72f48192d.jpeg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 74,
-    "likes": 51,
+    "downloads": 81,
+    "likes": 54,
     "grams": 32,
     "hours": 2.72,
     "colors": 1,
@@ -53,7 +53,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Niiiick",
     "image": "https://makerworld.bblmw.com/makerworld/model/US8ff2f4ae752bb5/design/25aaf77a64499d59.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1138,
+    "downloads": 1139,
     "likes": 1380,
     "grams": 327,
     "hours": 10.92,
@@ -71,7 +71,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "miky mako",
     "image": "https://makerworld.bblmw.com/makerworld/model/USb9a0668ff9beee/design/287a1cbf9e24d402.jpg?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 154,
-    "likes": 330,
+    "likes": 332,
     "grams": 55,
     "hours": 1.92,
     "colors": 3,
@@ -88,7 +88,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "Shaggy",
     "image": "https://makerworld.bblmw.com/makerworld/model/US59b457b4a2d417/design/c76f3b898c45cd23.jpg?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 225,
-    "likes": 179,
+    "likes": 181,
     "grams": 114,
     "hours": 2.37,
     "colors": 2,
@@ -124,7 +124,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "Derek Studio",
     "image": "https://makerworld.bblmw.com/makerworld/model/USe8f9d5bdcb7bb8/design/7bd92c45cfe3a4aa.png?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 1825,
-    "likes": 1571,
+    "likes": 1572,
     "grams": 280,
     "hours": 9.07,
     "colors": 1,
