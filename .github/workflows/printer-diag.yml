@@ -49,11 +49,15 @@ jobs:
             const m30 = last30.reduce((a, r) => a + (Number(r.minutes) || 0), 0);
             console.log(JSON.stringify({ jobs: j.length, ok, failed: j.length - ok, hours: +(min / 60).toFixed(1), jobsWithoutMinutes: noMin, first: j[0]?.finished_at, last: j.at(-1)?.finished_at, last30days: { jobs: last30.length, hours: +(m30 / 60).toFixed(1) }, longest: j.reduce((a, r) => (Number(r.minutes) || 0) > (Number(a?.minutes) || 0) ? r : a, null) }));
           ")"
+          # Timelapses: the newest the agent filed, against the newest finished job —
+          # recent jobs with old timelapses means the timelapse upload stopped.
+          echo "::notice title=timelapse job::$(curl -s "${H[@]}" "$SB/rest/v1/shop_settings?key=eq.agent_timelapse&select=value" | head -c 600)"
+          echo "::notice title=timelapses::$(curl -s "${H[@]}" "$SB/rest/v1/printer_timelapses?select=file,recorded_at,size_mb&order=recorded_at.desc&limit=4" | head -c 600) · total $(curl -s -I "${H[@]}" -H 'Prefer: count=exact' "$SB/rest/v1/printer_timelapses?select=file&limit=1" | grep -i content-range | tr -d '\r')"
           if [ -n "$LIVE" ]; then
             echo "::notice title=live status::$(curl -s -m 10 "$LIVE/live/status.json" | head -c 700)"
           fi
           # GitHub keeps only 10 notices per step, so the samples go last.
-          for i in $(seq 1 4); do
+          for i in $(seq 1 3); do
             echo "::notice title=sample $i::$(curl -s "${H[@]}" "$SB/rest/v1/printer_status?id=eq.live&select=state,nozzle_temp,bed_temp,job_name,progress,updated_at" | head -c 300)"
             sleep 3
           done

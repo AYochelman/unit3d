@@ -264,8 +264,14 @@ export default function LivestreamClient() {
           <div
             ref={frameRef}
             className="relative w-full rounded-2xl overflow-hidden border border-ink-800 bg-ink-950 group/frame"
-            style={{ aspectRatio: String(frameRatio) }}
+            style={{ aspectRatio: String(frameRatio), containerType: "size" }}
           >
+            {/* The picture area: exactly the stream's shape, centred. On the
+                page it is the whole frame; in fullscreen on a phone (a tall
+                frame) it sits in the middle, and the still underneath is cut
+                to it — before, the still had its own proportions and showed
+                as a second picture above and below the video (2.12). */}
+            <div className="absolute inset-0 m-auto" style={{ width: `min(100cqw, calc(100cqh * ${frameRatio}))`, aspectRatio: String(frameRatio) }}>
             {showVideo && (
               <LiveVideo
                 key={stream}
@@ -290,10 +296,11 @@ export default function LivestreamClient() {
                 // playing video covers it anyway — and the moment the player
                 // has no frame, this is what shows instead of black. Toggling
                 // it with the video was what turned a stall into a flash.
-                className="absolute inset-0 h-full w-full object-contain z-[1] transition-opacity duration-300"
+                className="absolute inset-0 h-full w-full object-cover z-[1] transition-opacity duration-300"
                 style={{ opacity: shot === "ok" ? 1 : 0 }}
               />
             )}
+            </div>
             {shot !== "ok" && !videoOn && (
               <>
                 <div className="absolute inset-0 printer-grid opacity-40" />
