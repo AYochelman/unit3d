@@ -1,15 +1,19 @@
 {
-  "readAt": "2026-12-01T23:42:25.818Z",
+  "readAt": "2026-12-02T01:27:36.356Z",
   "signedIn": true,
   "blocked": [
-    "Flexi (Cloudflare)",
-    "Mine (Cloudflare)",
-    "Statue (Cloudflare)",
-    "Game (Cloudflare)"
+    "p2s (Cloudflare)",
+    "mine (Cloudflare)",
+    "statue (Cloudflare)",
+    "others (Cloudflare)",
+    "fidget (Cloudflare)",
+    "buisness (Cloudflare)",
+    "game (Cloudflare)",
+    "flexi (Cloudflare)"
   ],
   "probes": [],
-  "inCollections": 91,
+  "inCollections": 0,
   "likesNotInShop": 0,
   "newForApproval": 12,
-  "alreadyHandled": 510
+  "alreadyHandled": 419
 }
