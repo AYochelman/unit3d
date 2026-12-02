@@ -22,7 +22,9 @@ export const isGift = (it: CartItem) => it.meta?.gift === true;
 
 /** What counts toward the gift: priced lines that are not gifts of any kind. */
 export const giftTotal = (items: CartItem[]) =>
-  items.filter((it) => !isGift(it) && it.meta?.bfFree !== true).reduce((s, it) => s + (it.price ?? 0), 0);
+  // A soldier kit counts its own gifts (one per ₪100, lib/soldier-kit.ts), so
+  // it is left out here rather than earning the cart gift a second time.
+  items.filter((it) => !isGift(it) && it.meta?.bfFree !== true && it.meta?.kit !== true).reduce((s, it) => s + (it.price ?? 0), 0);
 
 export const giftMissing = (items: CartItem[]) => Math.max(0, GIFT.threshold - giftTotal(items));
 
