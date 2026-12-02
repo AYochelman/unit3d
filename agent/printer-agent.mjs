@@ -1483,6 +1483,29 @@ const tlState = readState();
 let timelapseFails = 0;
 
 /**
+ * What the timelapse job last saw, sent to shop_settings ("agent_timelapse").
+ *
+ * On 2.12 the site had no timelapse newer than 29.10 while the printer had
+ * printed fifty jobs since — and every reason the job stops (nothing on the
+ * card, a folder moved by a firmware update, an upload refused, the card not
+ * answering) was written only to the log on the Pi. Now the reason is where
+ * /admin and the "Printer diagnosis" workflow can read it.
+ */
+async function reportTimelapse(info) {
+  try {
+    await fetch(`${SB}/rest/v1/shop_settings?on_conflict=key`, {
+      method: "POST",
+      headers: { ...sbHeaders, Prefer: "resolution=merge-duplicates,return=minimal" },
+      body: JSON.stringify({ key: "agent_timelapse", value: { ...info, version: VERSION, at: new Date().toISOString() } }),
+    });
+  } catch { /* the next round reports again */ }
+}
+
+/** Where printers have kept their timelapses across firmware versions. */
+const TL_FOLDERS = ["/timelapse", "timelapse", "/video", "/sdcard/timelapse", "/emmc/timelapse", "/internal/timelapse", "/mnt/sdcard/timelapse", "/data/timelapse"];
+const isClip = (f) => /\.(mp4|avi)$/i.test(f.name) && f.size > 100_000;
+
+/**
  * What the site already holds, asked once at startup.
  *
  * The local file is the fast path; this is what makes a fresh install, or a
@@ -1516,18 +1539,32 @@ async function pushTimelapses(keep = true) {
   let ftp;
   try {
     ftp = await connectPrinterFtps({ host, password: accessCode });
-    const dir = cfg.timelapse?.folder || "/timelapse";
+    let dir = cfg.timelapse?.folder || "/timelapse";
+    let listed = (await ftp.list(dir).catch(() => [])).filter(isClip);
+    // An empty folder may just be the wrong folder: firmware updates have
+    // moved it. Look in the others before concluding there is nothing.
+    if (!listed.length && !cfg.timelapse?.folder) {
+      for (const d of TL_FOLDERS) {
+        if (d === dir) continue;
+        const l = (await ftp.list(d).catch(() => [])).filter(isClip);
+        if (l.length) { log(`timelapse: found clips in ${d} instead of ${dir}`); dir = d; listed = l; break; }
+      }
+    }
     // Ordered by the time in each clip's own name, which is the printer's
     // clock at second precision -- not the listing time, which is neither.
-    const files = (await ftp.list(dir))
-      .filter((f) => /\.(mp4|avi)$/i.test(f.name) && f.size > 100_000)
+    const files = listed
       .map((f) => ({ ...f, at: recordedAt(f.name, f.modifiedAt) }))
       .sort((a, b) => a.at - b.at);
 
     // New means "not on the site and not already ruled out", by name. No
     // time-based gate: a name is either in the set or it is not.
     const fresh = files.filter((f) => !tlState.done.has(f.name));
-    if (!fresh.length) return;
+    const newest = files.at(-1);
+    const seen = { dir, onCard: files.length, newestOnCard: newest?.name ?? null, newestAt: newest ? newest.at.toISOString() : null, notOnSite: fresh.length };
+    if (!fresh.length) {
+      await reportTimelapse({ ...seen, saved: 0, note: files.length ? "everything on the card is already on the site" : "no timelapse videos on the printer's card — is Timelapse on in the slicer when sending a print?" });
+      return;
+    }
     log(`timelapse: card holds ${files.length}, ${fresh.length} not on the site yet`);
 
     if (!keep) {
@@ -1546,9 +1583,11 @@ async function pushTimelapses(keep = true) {
 
     // Oldest first, a few at a time: a card with a year of prints on it should
     // not turn the first run into an hour-long upload.
+    let saved = 0;
+    let refused = 0;
     for (const f of fresh.slice(0, cfg.timelapse?.perRun ?? 4)) {
       const body = await ftp.download(`${dir}/${f.name}`);
-      if (!body || body.length < 100_000) { log("timelapse: came back empty -", f.name); continue; }
+      if (!body || body.length < 100_000) { log("timelapse: came back empty -", f.name); refused++; continue; }
       // R2 when it is set up — a clip is tens of MB and every play of it was
       // Supabase egress.
       let url = `${SB}/storage/v1/object/public/printer/timelapse/${encodeURIComponent(f.name)}`;
@@ -1558,7 +1597,7 @@ async function pushTimelapses(keep = true) {
         if (r?.ok) { ok = true; url = `${PUBLIC_URL}/timelapse/${encodeURIComponent(f.name)}`; }
       }
       if (!ok) ok = await upload("printer", `timelapse/${f.name}`, body, "video/mp4");
-      if (!ok) continue;
+      if (!ok) { refused++; continue; }
       tlState.done.add(f.name);
       tlState.cutoff = Math.max(tlState.cutoff, +f.at);
       writeState(tlState);
@@ -1573,14 +1612,17 @@ async function pushTimelapses(keep = true) {
         }),
       });
       log(`timelapse saved: ${f.name} (${Math.round(body.length / 1048576)} MB)`);
+      saved++;
     }
     timelapseFails = 0;
+    await reportTimelapse({ ...seen, saved, ...(refused ? { note: `${refused} could not be downloaded or uploaded (storage refused or the file was still being written)` } : {}) });
   } catch (e) {
     const msg = e instanceof Error ? e.message : String(e);
     // Say it the first time and then rarely: this runs on a slow loop, and a
     // printer that is simply asleep should not fill the window with red.
     if (++timelapseFails === 1 || timelapseFails % 12 === 0) {
       log("timelapse: could not read the printer's card -", msg);
+      void reportTimelapse({ error: `could not read the printer's card: ${msg}`.slice(0, 300) });
       if (timelapseFails === 1) log("  (everything else keeps working. it will try again.)");
     }
   } finally {
