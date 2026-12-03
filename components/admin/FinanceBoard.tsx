@@ -79,9 +79,9 @@ export default function FinanceBoard({
           <Stat label="מצטבר עד סוף החודש" value={signed(month.running)} tone={month.running >= 0 ? "good" : "bad"} />
         </div>
         <div className="grid grid-cols-3 gap-2 sm:gap-3">
-          <Stat label="כל ההכנסות אי פעם" value={fmtILS(all.income)} sub={`${all.orders} הזמנות מאושרות`} />
-          <Stat label="כל ההוצאות אי פעם" value={fmtILS(all.out)} />
-          <Stat label="החודש הכי טוב" value={all.best ? signed(all.best.profit) : "-"} sub={all.best ? monthLabel(all.best.month) : undefined}/>
+          <Stat label="כל ההכנסות אי פעם" value={fmtILS(all.income)} tone="good" sub={`${all.orders} הזמנות מאושרות`} />
+          <Stat label="כל ההוצאות אי פעם" value={fmtILS(all.out)} tone="bad" />
+          <Stat label="החודש הכי טוב" value={all.best ? signed(all.best.profit) : "-"} tone={all.best ? (all.best.profit >= 0 ? "good" : "bad") : undefined} sub={all.best ? monthLabel(all.best.month) : undefined} />
         </div>
         {/* The bottom line, literally: everything in minus everything out since
             the first month in the books. Last and largest on purpose (owner, 28.11). */}
@@ -162,7 +162,7 @@ export default function FinanceBoard({
                 <td className="px-3 py-2 font-mono text-good" dir="ltr">{fmtILS(m.income)}</td>
                 <td className="px-3 py-2 font-mono text-bad" dir="ltr">{fmtILS(m.expenses)}</td>
                 <td className={cn("px-3 py-2 font-mono font-bold", m.profit >= 0 ? "text-good" : "text-bad")} dir="ltr">{signed(m.profit)}</td>
-                <td className={cn("px-3 py-2 font-mono", m.running >= 0 ? "text-ink-200" : "text-bad")} dir="ltr">{signed(m.running)}</td>
+                <td className={cn("px-3 py-2 font-mono", m.running >= 0 ? "text-good" : "text-bad")} dir="ltr">{signed(m.running)}</td>
               </tr>
             ))}
           </tbody>
