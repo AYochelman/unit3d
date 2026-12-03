@@ -236,6 +236,24 @@ export default function CatalogClient() {
             <Icon name="arrowLeft" size={14} />
           </span>
         </a>
+
+        {/* The soldier kit (owner, 2.12): three products at a kit price, for a whole team. */}
+        <Link
+          href="/soldier-kit"
+          className="mt-3 flex items-center gap-3 px-4 py-3 rounded-2xl border-2 border-flame/60 bg-flame/10 hover:bg-flame/15 hover:border-flame transition-colors"
+        >
+          <span className="inline-flex items-center justify-center h-9 w-9 rounded-xl bg-flame text-white shrink-0">
+            <Icon name="gift" size={18} />
+          </span>
+          <span className="flex-1 min-w-0">
+            <span className="block font-black text-ink-50">ערכה לחייל</span>
+            <span className="block text-sm text-ink-300">בוחרים 3 מוצרים במחיר מוזל, לכמה אנשים שרוצים — ועל כל ₪100 מתנה מאיתנו</span>
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-flame font-bold text-sm whitespace-nowrap">
+            <span className="hidden sm:inline">להרכבת ערכה</span>
+            <Icon name="arrowLeft" size={14} />
+          </span>
+        </Link>
       </header>
 
       {/* Sticky toolbar */}
