@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-01T23:47:41.484Z
+// Collected: 2026-12-03T04:54:16.217Z
 
 import type { Candidate } from "./candidates";
 
@@ -3901,8 +3901,8 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "license": "Standard Digital File License",
       "creator": "H3DL | Design",
       "image": "https://makerworld.bblmw.com/makerworld/model/USbe1d2c8d6e54d4/design/4fccf87bfe59d7fe.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 14916,
-      "likes": 10819,
+      "downloads": 15353,
+      "likes": 11028,
       "grams": 312,
       "hours": 12.72,
       "colors": 1,
