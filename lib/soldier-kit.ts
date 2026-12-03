@@ -1,7 +1,8 @@
 import { PRODUCT_BY_ID, CONFIG_PRODUCT_BY_ID } from "./products";
 import { heName } from "./he-names";
 import { GIFT } from "./promos";
-import type { MaterialId } from "./types";
+import { UNIT_FORMS, unitFormItemId, type UnitFormId } from "./unitForms";
+import type { MaterialId, ProductArtId } from "./types";
 
 /**
  * "ערכה לחייל" (owner, 2.12): a unit's emblem or a photo (optional), a line
@@ -15,12 +16,30 @@ export const KIT_PICK = 3;
 
 type KitItem = { id: string; productId: string; kitPrice: number; name?: string };
 
-const ITEMS: KitItem[] = [
+/**
+ * Everything the soldiers' page offers to put an emblem on (lib/unitForms.ts),
+ * with the photographs the owner uploaded for each (owner, 3.12). The kit price
+ * beside each is the soldier price — keychain, dog tag, lighter and ashtray
+ * are the owner's; the rest are a first guess until he sets them.
+ */
+const FORM_KIT_PRICE: Record<UnitFormId, number> = {
+  keychain: 10,
+  dogtag: 10,
+  pokerchip: 5,
+  magnet: 15,
+  lighter: 12,
+  ashtray: 15,
+  cigcase: 20,
+  grinder: 20,
+  airpods: 20,
+  phonecase: 40,
+  desk: 40,
+  wall: 120,
+};
+
+/** The kit's extras that are not on the soldiers' page. */
+const EXTRAS: KitItem[] = [
   { id: "clipper", productId: "mw-1141565", kitPrice: 10, name: "קייס לקליפר" },
-  { id: "ashtray", productId: "mw-697819", kitPrice: 15, name: "מאפרה קטנה" },
-  { id: "lighter", productId: "mw-96585", kitPrice: 12, name: "שרוול למצית עם שם" },
-  { id: "dogtag", productId: "mw-2335039", kitPrice: 10, name: "דיסקית צבאית" },
-  { id: "keychain", productId: "cfg-keychain", kitPrice: 10, name: "מחזיק מפתחות עם הסמל" },
   { id: "opener", productId: "mw-2968430", kitPrice: 12, name: "פותחן בקבוקים למחזיק" },
   { id: "coaster", productId: "mw-40121", kitPrice: 10, name: "תחתית לכוס עם הסמל" },
 ];
@@ -28,19 +47,34 @@ const ITEMS: KitItem[] = [
 export type KitOption = KitItem & {
   name: string;
   image?: string;
+  /** The line drawing when there is no photograph yet. */
+  art?: ProductArtId;
   /** For the live regular price. */
   price: number; grams: number; hours: number; material?: MaterialId;
 };
 
+const FORM_OPTIONS: KitOption[] = UNIT_FORMS.map((f) => ({
+  id: f.id,
+  productId: unitFormItemId(f.id),
+  kitPrice: FORM_KIT_PRICE[f.id],
+  name: f.label,
+  image: f.photo,
+  art: f.art,
+  price: f.price, grams: f.grams, hours: f.hours, material: f.material,
+}));
+
 /** The kit's choices, resolved against the catalogue; one that no longer exists is left out. */
-export const KIT_OPTIONS: KitOption[] = ITEMS.flatMap((it) => {
-  if (it.productId.startsWith("cfg-")) {
-    const c = CONFIG_PRODUCT_BY_ID[it.productId.slice(4) as keyof typeof CONFIG_PRODUCT_BY_ID];
-    return c ? [{ ...it, name: it.name ?? c.label, image: c.image, price: c.basePrice, grams: c.grams, hours: c.hours, material: c.material }] : [];
-  }
-  const p = PRODUCT_BY_ID[it.productId];
-  return p ? [{ ...it, name: it.name ?? heName(p.id, p.name), image: p.image, price: p.price, grams: p.grams, hours: p.hours, material: p.material }] : [];
-});
+export const KIT_OPTIONS: KitOption[] = [
+  ...FORM_OPTIONS,
+  ...EXTRAS.flatMap((it) => {
+    if (it.productId.startsWith("cfg-")) {
+      const c = CONFIG_PRODUCT_BY_ID[it.productId.slice(4) as keyof typeof CONFIG_PRODUCT_BY_ID];
+      return c ? [{ ...it, name: it.name ?? c.label, image: c.image, price: c.basePrice, grams: c.grams, hours: c.hours, material: c.material }] : [];
+    }
+    const p = PRODUCT_BY_ID[it.productId];
+    return p ? [{ ...it, name: it.name ?? heName(p.id, p.name), image: p.image, price: p.price, grams: p.grams, hours: p.hours, material: p.material }] : [];
+  }),
+];
 
 /** One gift on us for every full GIFT.threshold (₪100) of the kit order. */
 export const kitGifts = (total: number) => Math.floor(total / GIFT.threshold);
