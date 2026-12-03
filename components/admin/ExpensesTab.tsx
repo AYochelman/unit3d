@@ -231,13 +231,13 @@ export default function ExpensesTab() {
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         {[
-          { label: "עלות חודשית", value: fmtILS(totals.monthly), tone: "flame" },
-          { label: "בשנה (מנויים)", value: fmtILS(totals.yearly), tone: "ink" },
-          { label: "חד פעמיים השנה", value: fmtILS(totals.oneOffYear), tone: "ink" },
-          { label: "סה\"כ השנה", value: fmtILS(totals.yearAll), tone: "ink" },
+          { label: "עלות חודשית", value: fmtILS(totals.monthly) },
+          { label: "בשנה (מנויים)", value: fmtILS(totals.yearly) },
+          { label: "חד פעמיים השנה", value: fmtILS(totals.oneOffYear) },
+          { label: "סה\"כ השנה", value: fmtILS(totals.yearAll) },
         ].map((s) => (
           <div key={s.label} className="p-4 rounded-2xl bg-ink-900 border border-ink-800">
-            <div className={cn("font-mono text-2xl font-black tabular-nums", s.tone === "flame" ? "text-flame" : "text-ink-50")} dir="ltr">
+            <div className="font-mono text-2xl font-black tabular-nums text-bad" dir="ltr">
               {s.value}
             </div>
             <div className="text-[11px] text-ink-400 mt-1">{s.label}</div>
