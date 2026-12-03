@@ -34,6 +34,12 @@ export const KIND_HE: Record<ChangeKind, string> = {
 
 export const CHANGELOG: ChangeDay[] = [
   {
+    date: "2026-12-03",
+    items: [
+      { kind: "admin", text: "קוד הנחה RG10 — 10% על כל הסל, בתוקף עד יום ראשון 6.12 כולל" },
+    ],
+  },
+  {
     date: "2026-12-02",
     items: [
       { kind: "feature", text: "ערכה לחייל (עמוד חדש, עוד לא מקושר): סמל או תמונה ותיאור — שניהם לא חובה, שלושה מוצרים במחיר מיוחד, לכמה אנשים, ומתנה מאיתנו על כל ₪100" },
