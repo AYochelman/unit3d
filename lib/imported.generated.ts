@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times last rechecked: 2026-12-01T22:00:11.346Z
-// Items: 783
+// Items: 787
 
 import type { ImportedModel } from "./imported";
 
@@ -27354,6 +27354,91 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "h": 12.27
       }
     ]
+  },
+  {
+    "id": "mw-2537315",
+    "name": "Bonsai Tree Coaster Set and Display Stand",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 15.71,
+    "grams": 414,
+    "size": "~250mm",
+    "colors": 3,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US1434a7989a3c85/design/7dd1627f78a5bc13.gif?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Eddie",
+    "sourceUrl": "https://makerworld.com/en/models/2537315-bonsai-tree-coaster-set-and-display-stand",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 872,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3704083",
+    "name": "Jason & Lucia Edge Sitters - GTA6 Figurines!",
+    "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
+    "shelf": "screen",
+    "hours": 6.32,
+    "grams": 75,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US21f2469d2bd67e/design/f08238a285a7cc6e.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ShapeShift 3D Creations",
+    "sourceUrl": "https://makerworld.com/en/models/3704083-jason-lucia-edge-sitters-gta6-figurines",
+    "license": "Standard Digital File License",
+    "downloads": 452,
+    "hue": 340,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "trendy"
+    ]
+  },
+  {
+    "id": "mw-3706934",
+    "name": "Spiky Clicky Ball 6X",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 5.05,
+    "grams": 58,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USa37e0997989c0e/design/243b0b2963f96f96.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Kong 3D",
+    "sourceUrl": "https://makerworld.com/en/models/3706934-spiky-clicky-ball-6x",
+    "license": "Standard Digital File License",
+    "downloads": 640,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 5,
+    "gramsAms": 56
+  },
+  {
+    "id": "mw-3708680",
+    "name": "Cotton Pad Dispenser | Japandi",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 7.22,
+    "grams": 148,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US7385a420b2d6df/design/42993875c3c4cc0e.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Kien Designs",
+    "sourceUrl": "https://makerworld.com/en/models/3708680-cotton-pad-dispenser-japandi",
+    "license": "Standard Digital File License",
+    "downloads": 142,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
   }
 ];
 
