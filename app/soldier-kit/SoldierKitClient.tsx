@@ -6,6 +6,7 @@ import Icon from "@/components/ui/Icon";
 import { Field, Textarea } from "@/components/ui/Field";
 import { useOrderStore } from "@/lib/order-store";
 import { useLivePricer } from "@/lib/live-price";
+import ProductArt from "@/components/ProductArt";
 import { photoSrc } from "@/lib/assets";
 import { fmtILS } from "@/lib/format";
 import { GIFT } from "@/lib/promos";
@@ -140,7 +141,11 @@ export default function SoldierKitClient() {
                     {o.image ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={photoSrc(o.image)} alt={o.name} className="w-full aspect-square object-cover bg-ink-800" loading="lazy" />
-                    ) : <div className="w-full aspect-square bg-ink-800" />}
+                    ) : (
+                      <div className="w-full aspect-square bg-ink-800 grid place-items-center">
+                        {o.art && <ProductArt art={o.art} color="#9fe3b8" size={96} />}
+                      </div>
+                    )}
                     <div className="p-3">
                       <div className="font-bold text-sm leading-snug">{o.name}</div>
                       <div className="mt-1 flex items-baseline gap-2">
