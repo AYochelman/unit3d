@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-03T04:54:16.217Z
+// Collected: 2026-12-04T05:54:34.244Z
 
 import type { Candidate } from "./candidates";
 
@@ -305,6 +305,23 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: dreidel",
       "tags": "spinning · spinning top · Fidget · spinning fidget · toy · office"
+    },
+    {
+      "id": "2585524",
+      "title": "Dreidel - Jewish Spinning Top",
+      "slug": "dreidel-jewish-spinning-top",
+      "license": "Standard Digital File License",
+      "creator": "IAmGarlicBread",
+      "image": "https://makerworld.bblmw.com/makerworld/model/US3dff0b850d61c3/design/e7a34c2f6e9d9d0a.png?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 240,
+      "likes": 32,
+      "grams": 6,
+      "hours": 0.58,
+      "colors": 1,
+      "suggested": "fidget",
+      "warnings": [],
+      "via": "search: hanukah",
+      "tags": "jew · dreidel · jewish · top · spin · spinning"
     }
   ],
   "xmas": [],
@@ -3144,6 +3161,25 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: veteran",
       "tags": "greentoysoldier · toysoldier · greenarmy · soldier · army · green"
+    },
+    {
+      "id": "2617773",
+      "title": "Birthday, anniversary medal (editing profile)",
+      "slug": "birthday-anniversary-medal-editing-profile",
+      "license": "Standard Digital File License",
+      "creator": "TabaLuga",
+      "image": "https://makerworld.bblmw.com/makerworld/model/US70c56d398b8a15/design/3bd77d97bb682691.png?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 626,
+      "likes": 209,
+      "grams": 901,
+      "hours": 25.64,
+      "colors": 1,
+      "suggested": "home",
+      "warnings": [
+        "הדפסה ארוכה"
+      ],
+      "via": "search: victory day",
+      "tags": "birthday · anniversary · medal · gift · celebration · trophy"
     }
   ],
   "independence": [
@@ -3424,6 +3460,25 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: israel",
       "tags": "david · star of david · religious · home decor · jewish · jewish decor"
+    },
+    {
+      "id": "1724679",
+      "title": "Shabbat Play Set",
+      "slug": "shabbat-play-set",
+      "license": "Standard Digital File License",
+      "creator": "3D_Abba",
+      "image": "https://makerworld.bblmw.com/makerworld/model/US1f34c9e9f56e99/design/2025-08-22_02aecdeb902ec.jpg?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 136,
+      "likes": 158,
+      "grams": 1230,
+      "hours": 58.01,
+      "colors": 9,
+      "suggested": "fidget",
+      "warnings": [
+        "הדפסה ארוכה"
+      ],
+      "via": "search: israeli",
+      "tags": "shabbat · jewish · children toys · kid toy · israel · judaism"
     }
   ],
   "backtoschool": [
@@ -3901,8 +3956,8 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "license": "Standard Digital File License",
       "creator": "H3DL | Design",
       "image": "https://makerworld.bblmw.com/makerworld/model/USbe1d2c8d6e54d4/design/4fccf87bfe59d7fe.png?x-oss-process=image/resize,w_400/format,webp",
-      "downloads": 15353,
-      "likes": 11028,
+      "downloads": 15701,
+      "likes": 11197,
       "grams": 312,
       "hours": 12.72,
       "colors": 1,
