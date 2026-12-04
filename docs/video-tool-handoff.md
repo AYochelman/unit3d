@@ -81,8 +81,11 @@
 
 כל אלה נמצאים בקונטיינר של הסשן בתיקיית ה-scratchpad, ונמחקים כשהקונטיינר משתחרר.
 
-**ב-Google Drive של הבעלים** (תיקייה פרטית "Unit3D · סרטונים מהסשן (4.12.2026)"), באישור שלו: name-3d, door-signs, before-after, chips-B-post, chips-B-split, chips-C-timer, וחמש תמונות השער.
-החיבור ל-Drive מעלה רק עד כ-7.5MB לקובץ, ולכן **לא עלו**: שני הסיפורים, how-print-voiced, 10gifts, chips-A-boom, plate-asmr, chips-calm, chips-story (שתי הגרסאות), nahal-v6. גרסאות הנחל v1-v5 הן טיוטות ולא הועלו.
+**ב-Google Drive של הבעלים** (תיקייה פרטית "Unit3D · סרטונים מהסשן (4.12.2026)"), באישור שלו:
+- בשורש: name-3d, door-signs, before-after, chips-B-post, chips-B-split, chips-C-timer, וחמש תמונות השער. כולם במקור, בלי שינוי.
+- בתת-תיקייה "חלקים · סרטונים ארוכים": שני הסיפורים, how-print-voiced, 10gifts, chips-A-boom, plate-asmr, chips-calm, chips-story בשתי הגרסאות ו-nahal-v6, מחולקים ל-`partNofM`. כל חלק מתנגן לבד. החיבור ל-Drive מגביל לכ-7.5MB לקובץ, ולכן הם קודדו מחדש ב-CRF 17 (בלי הבדל נראה לעין) עם keyframe כל חצי שנייה, וחולקו.
+- איחוד בחזרה לקובץ אחד: `ffmpeg -f concat -safe 0 -i list.txt -c copy out.mp4`.
+- גרסאות הנחל v1-v5 הן טיוטות ולא הועלו.
 
 ## 7. משימות פתוחות
 
