@@ -29,7 +29,7 @@ shot(3.88, 5.58, () => { const s = yard(); box(2.6, 0.9, 0.08, 0x8a5a36, 0, 1.75
 shot(5.58, 6.84, () => { const s = yard(); s.h = add(s, hero(), 0, 1.3, 0); return s; }, (s, lt) => { const k = eback(lt / 0.3); cam([0, 1.5, 5.0 - lt * 0.2], [0, 0.95, 0], 50); face(s.h, 'sad');
   pose(s.h, { armLz: -1.0 * k, armRz: 1.0 * k, armL: -0.2, armR: -0.2, headZ: 0.12 * Math.sin(lt * 5), bounce: 0.05 * k }); });
 // 4 — thirty soldiers over one pile
-shot(6.84, 10.94, () => { const s = yard(); [7, 5, 2].forEach((n, r) => { for (let j = 0; j < n; j++) kitbag(s.g, (j - (n - 1) / 2) * 0.6, 1.7, ((j + r) % 3 - 1) * 0.14).position.y = r * 0.88; });
+shot(6.84, 10.94, () => { const s = yard(); for (let j = 0; j < 5; j++) kitbag(s.g, (j - 2) * 0.6, 1.7, (j % 3 - 1) * 0.14); for (const x of [0.94, -0.06]) { const k = kitbag(s.g, x, 1.7, 0); k.position.y = 1.14; k.rotation.z = Math.PI / 2; }
   s.c = [[-2.3, 1.2, 0.9], [-1.5, 0.3, 0.5], [0, -0.1, 0], [1.5, 0.3, -0.5], [2.3, 1.2, -0.9], [-2.0, 2.6, 1.3], [2.0, 2.6, -1.3]].map((p, i) => add(s, sol(i), p[0], p[1], p[2])); return s; }, (s, lt, t, L) => {
   s.c.forEach((c, i) => { face(c, i % 2 ? 'sus' : 'shock'); pose(c, { armR: i % 3 === 0 ? -2.6 : 0, armRz: i % 3 === 0 ? -0.05 : 0, armL: 0, headX: 0.25, headY: 0.25 * Math.sin(lt * 3 + i), bounce: 0.03 * Math.abs(Math.sin(lt * 7 + i)) }); });
   const k = eio(lt / L); cam([lerp(-1.6, 1.6, k), 2.6, 8.2 - k], [0, 0.9, 1], 50); label('30 חיילים', [0, 2.75, 0], { k: ramp(lt, 0.95, 0.16), cls: 'tag' }); label('ערימה אחת', [0, 1.75, 1.7], { k: ramp(lt, 2.45, 0.16), cls: 'big' }); });
