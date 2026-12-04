@@ -42,6 +42,7 @@
     ".next",
     "data",
     "out",
-    "supabase/functions"
+    "supabase/functions",
+    "video-studio"
   ]
 }
