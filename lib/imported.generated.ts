@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times last rechecked: 2026-12-01T22:00:11.346Z
-// Items: 877
+// Items: 880
 
 import type { ImportedModel } from "./imported";
 
@@ -29532,6 +29532,73 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "hoursAms": 13.43,
     "gramsAms": 182
+  },
+  {
+    "id": "mw-3701698",
+    "name": "Buckme Kreditkartenhalter GTA 6 Vice City EC-Karte",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.36,
+    "grams": 7,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US65192fe2f949bf/design/745b711f6d2ebec7.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "eat.sleep.make.repeat",
+    "sourceUrl": "https://makerworld.com/en/models/3701698-buckme-credit-card-holder-gta-6-vice-city-ec-card",
+    "license": "Standard Digital File License",
+    "downloads": 336,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 0.35,
+    "gramsAms": 8
+  },
+  {
+    "id": "mw-3724109",
+    "name": "NORHOLM Sculptural Wave",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 11.41,
+    "grams": 673,
+    "size": "~250mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USc1238ae9839cf0/design/c3b2ff62ef4e5cca.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "NORHOLM",
+    "sourceUrl": "https://makerworld.com/en/models/3724109-norholm-sculptural-wave",
+    "license": "Standard Digital File License",
+    "downloads": 43,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "home"
+    ]
+  },
+  {
+    "id": "mw-3730553",
+    "name": "Nothing Like a Hot Pug of Coffee (No AMS)",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 9.83,
+    "grams": 138,
+    "size": "~160mm",
+    "colors": 6,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USb2f076a1d2d980/design/0ff84391f47cc9e4.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "krackO",
+    "sourceUrl": "https://makerworld.com/en/models/3730553-nothing-like-a-hot-pug-of-coffee-no-ams",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 130,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 43.43,
+    "gramsAms": 866
   }
 ];
 
