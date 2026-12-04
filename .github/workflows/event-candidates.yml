@@ -32,7 +32,13 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
+      # The newest main, not the commit that triggered the run: runs of this
+      # group wait for each other, and a waiting run that starts from its old
+      # commit rebases onto the generated files the run before it wrote, and
+      # dies on the conflict (4.12, after the holiday run applied 14 models).
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
