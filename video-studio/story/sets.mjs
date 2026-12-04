@@ -29,7 +29,7 @@ export function corridor(n, o = {}) {
     if (i < n - 1) { box(0.16, 0.26, 0.12, 0xfff1b8, x + D / 2, 2.35, 0.06, g).castShadow = false; }
     doors.push({ x, pv, sign: null });
   }
-  const addSign = (i, t) => { const s = grp(g, doors[i].x, 1.62, 0.16); box(0.7, 0.425, 0.05, 0xffffff, 0, 0, 0, s); plane(0.7, 0.425, t, 0, 0, 0.027, s); doors[i].sign = s; return s; };
+  const addSign = (i, t, dx = 0) => { const s = grp(g, doors[i].x + dx, 1.62, dx ? 0.03 : 0.16); box(0.7, 0.425, 0.05, 0xffffff, 0, 0, 0, s); plane(0.7, 0.425, t, 0, 0, 0.027, s); doors[i].sign = s; return s; };
   return { g, doors, addSign };
 }
 export function pizzaBox(parent) { const p = grp(parent, 0, 0.26, 0.52); box(0.62, 0.08, 0.62, 0xf5efe2, 0, 0, 0, p); box(0.63, 0.02, 0.2, 0xd8342b, 0, 0.045, 0, p); return p; }

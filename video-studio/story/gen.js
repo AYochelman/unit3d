@@ -3,6 +3,9 @@ const fs = require('fs'), path = require('path');
 const { faces, img, logoSvg } = require('../tools/fxlib');
 const [name, endImg, endQ, endSub] = process.argv.slice(2);
 const TAG = `<div style="position:relative;width:200px;height:270px;margin-top:40px"><div style="position:absolute;left:62px;top:-64px;width:76px;height:76px;border:12px solid #9aa3a0;border-radius:50%"></div><div style="position:absolute;inset:0;background:#089a47;border-radius:26px;box-shadow:0 12px 0 #056b31,0 24px 30px rgba(0,0,0,.35);text-align:center;color:#fff;font-weight:900;font-size:58px;line-height:1"><div style="width:26px;height:26px;border-radius:50%;background:#e9efe6;margin:14px auto 6px"></div><svg width="96" height="104" viewBox="0 0 96 104"><path d="M6 6h84v48c0 26-42 46-42 46S6 80 6 54z" fill="#fff"/><path d="M48 22l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#089a47"/></svg><div style="margin-top:6px">עומר</div></div></div>`;
+// End-card door sign drawn in HTML, so no customer photo or real family name is needed.
+const SIGN = `<div style="width:290px;height:176px;border-radius:26px;background:#089a47;padding:11px;box-shadow:0 10px 0 #056b31,0 22px 30px rgba(0,0,0,.35)"><div style="width:100%;height:100%;border-radius:17px;background:#fff;display:flex;align-items:center;justify-content:center;gap:16px;color:#16201a"><div style="text-align:center;line-height:1.05"><div style="font-size:29px;font-weight:700">משפחת</div><div style="font-size:60px;font-weight:900">כהן</div></div><svg width="62" height="62" viewBox="0 0 60 60"><path d="M30 4 4 30h10v24h32V30h10z" fill="#089a47"/></svg></div></div>`;
+const DRAWN = { tag: TAG, sign: SIGN };
 const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>${faces}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:540px;height:960px;overflow:hidden;background:#000;font-family:Heebo,sans-serif;direction:rtl}
@@ -37,7 +40,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#000;font-family:H
 </style></head><body>
 <canvas id="gl" width="1080" height="1920"></canvas>
 <div class="ov" id="phone" style="display:none"><div id="ph"><div id="scr"><div class="bar">unit-3d.com</div><div class="h" id="phH"></div><div class="l" id="phL"></div><div class="f"><span id="phName"></span><i id="phCur"></i></div><div class="pv" id="phPv"></div><div class="btn" id="phBtn">הזמנה</div></div></div><div id="thumb"></div></div>
-<div class="ov" id="endc" style="display:none"><div class="q" id="endQ">${endQ}</div><div class="im" id="endIm" style="${endImg==='tag'?'background:#e9efe6;display:flex;align-items:center;justify-content:center':''}">${endImg==='tag'?TAG:`<img src="${img(endImg)}">`}</div><div class="s">${endSub}</div><div class="lg">${logoSvg(190)}</div><div class="u">unit-3d.com</div></div>
+<div class="ov" id="endc" style="display:none"><div class="q" id="endQ">${endQ}</div><div class="im" id="endIm" style="${DRAWN[endImg]?`background:${endImg==='sign'?'#8a5a36':'#e9efe6'};display:flex;align-items:center;justify-content:center`:''}">${DRAWN[endImg]||`<img src="${img(endImg)}">`}</div><div class="s">${endSub}</div><div class="lg">${logoSvg(190)}</div><div class="u">unit-3d.com</div></div>
 <div id="labels"></div><div id="cap"></div>
 <script>window.DOMIDS=['phone','endc'];</script>
 <script type="module" src="./${name}.mjs"></script></body></html>`;

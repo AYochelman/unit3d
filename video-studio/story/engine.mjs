@@ -25,8 +25,25 @@ export function cam(p, l, fov = 40) { camera.position.set(...p); camera.fov = fo
 
 const mats = {};
 export const M = c => mats[c] || (mats[c] = new THREE.MeshLambertMaterial({ color: c }));
-export function box(w, h, d, c, x = 0, y = 0, z = 0, parent) {
-  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), typeof c === 'object' ? c : M(c));
+// Rounded box: every prop and body part gets soft edges. Set pieces (anything longer than 2.6) stay sharp so walls and floors keep clean seams.
+const geos = {};
+function rgeo(w, h, d, r) {
+  const key = [w, h, d, r].join('_'); if (geos[key]) return geos[key];
+  const seg = 7, g = new THREE.BoxGeometry(1, 1, 1, seg, seg, seg).toNonIndexed(), P = g.attributes.position.array, N = g.attributes.normal.array;
+  const bx = w / 2 - r, by = h / 2 - r, bz = d / 2 - r, hs = 0.5 / seg, n = new THREE.Vector3();
+  for (let i = 0; i < P.length; i += 3) { const x = P[i], y = P[i + 1], z = P[i + 2];
+    n.set(x - Math.sign(x) * hs, y - Math.sign(y) * hs, z - Math.sign(z) * hs).normalize();
+    P[i] = bx * Math.sign(x) + n.x * r; P[i + 1] = by * Math.sign(y) + n.y * r; P[i + 2] = bz * Math.sign(z) + n.z * r;
+    N[i] = n.x; N[i + 1] = n.y; N[i + 2] = n.z; }
+  return geos[key] = g;
+}
+export const ROUND = { k: 0.3, max: 0.1 };
+export function box(w, h, d, c, x = 0, y = 0, z = 0, parent, r) {
+  const mn = Math.min(w, h, d), mx = Math.max(w, h, d);
+  if (r == null) r = mx > 2.6 || mn < 0.016 ? 0 : Math.min(mn * ROUND.k, ROUND.max);
+  r = Math.min(r, mn / 2);
+  const m = new THREE.Mesh(r > 0.004 ? rgeo(w, h, d, +r.toFixed(4)) : new THREE.BoxGeometry(w, h, d), typeof c === 'object' ? c : M(c));
+  m.userData.size = [w, h, d, r];
   m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; if (parent) parent.add(m); return m;
 }
 export function grp(parent, x = 0, y = 0, z = 0) { const g = new THREE.Group(); g.position.set(x, y, z); if (parent) parent.add(g); return g; }
@@ -69,30 +86,31 @@ function faceTex(expr, o = {}) {
   });
 }
 // ---------- characters ----------
+let charN = 0;
 export function makeChar(o = {}) {
   const skin = o.skin || 0xf2c9a0, shirt = o.shirt || 0x089a47, pants = o.pants || 0x2b3a67, s = o.scale || 1;
-  const c = grp(null); c.o = o; const b = c.body = grp(c); b.scale.setScalar(s);
+  const c = grp(null); c.o = o; c.userData.char = ++charN; const b = c.body = grp(c); b.scale.setScalar(s);
   c.legL = grp(b, -0.16, 0.55, 0); c.legR = grp(b, 0.16, 0.55, 0);
-  for (const l of [c.legL, c.legR]) { box(0.27, 0.45, 0.27, pants, 0, -0.225, 0, l); box(0.29, 0.12, 0.34, o.shoes || 0x2a2a2a, 0, -0.49, 0.03, l); }
-  c.torso = grp(b, 0, 0.55, 0); box(0.64, 0.64, 0.36, shirt, 0, 0.32, 0, c.torso);
-  if (o.dress) box(0.72, 0.5, 0.44, shirt, 0, -0.12, 0, c.torso);
-  if (o.tie) box(0.1, 0.36, 0.02, o.tie, 0, 0.42, 0.19, c.torso);
-  if (o.coat) { box(0.68, 0.3, 0.4, shirt, 0, -0.1, 0, c.torso); box(0.66, 0.08, 0.38, 0x4a3520, 0, 0.12, 0.005, c.torso); }
-  if (o.pocket) box(0.16, 0.14, 0.02, o.pocket, -0.17, 0.44, 0.19, c.torso);
-  c.armL = grp(c.torso, -0.43, 0.6, 0); c.armR = grp(c.torso, 0.43, 0.6, 0);
-  for (const a of [c.armL, c.armR]) { box(0.2, 0.4, 0.2, shirt, 0, -0.18, 0, a); box(0.19, 0.2, 0.19, skin, 0, -0.48, 0, a); }
-  c.head = grp(c.torso, 0, 0.66, 0); box(0.54, 0.5, 0.5, skin, 0, 0.25, 0, c.head);
-  c.face = plane(0.52, 0.5, faceTex('neutral', o.faceOpt), 0, 0.25, 0.252, c.head);
-  const hair = o.hair;
-  if (hair != null) { box(0.58, 0.14, 0.54, hair, 0, 0.55, 0, c.head); box(0.58, 0.3, 0.12, hair, 0, 0.38, -0.22, c.head);
-    if (o.long) { box(0.1, 0.5, 0.5, hair, -0.3, 0.26, 0, c.head); box(0.1, 0.5, 0.5, hair, 0.3, 0.26, 0, c.head); box(0.58, 0.55, 0.1, hair, 0, 0.22, -0.27, c.head); }
-    if (o.bun) box(0.24, 0.24, 0.24, hair, 0, 0.62, -0.2, c.head); }
-  const h = o.hat;
-  if (h === 'cap') { box(0.58, 0.16, 0.56, o.hatColor, 0, 0.57, 0, c.head); box(0.5, 0.05, 0.26, o.hatColor, 0, 0.5, 0.36, c.head); }
-  if (h === 'fedora') { box(0.86, 0.05, 0.84, o.hatColor, 0, 0.51, 0, c.head); box(0.56, 0.24, 0.52, o.hatColor, 0, 0.64, 0, c.head); box(0.57, 0.07, 0.53, 0x2a1c10, 0, 0.56, 0, c.head); }
-  if (h === 'chef') { box(0.5, 0.16, 0.5, 0xffffff, 0, 0.57, 0, c.head); box(0.62, 0.3, 0.6, 0xffffff, 0, 0.78, 0, c.head); }
-  if (h === 'beret') { const bb = box(0.66, 0.1, 0.62, o.hatColor, 0.04, 0.55, 0, c.head); bb.rotation.z = -0.14; }
-  if (h === 'helmet') { box(0.62, 0.26, 0.6, o.hatColor, 0, 0.58, 0, c.head); }
+  for (const l of [c.legL, c.legR]) { box(0.27, 0.47, 0.27, pants, 0, -0.215, 0, l, 0.07); box(0.29, 0.14, 0.36, o.shoes || 0x2a2a2a, 0, -0.48, 0.035, l, 0.06); }
+  c.torso = grp(b, 0, 0.55, 0); box(0.64, 0.66, 0.38, shirt, 0, 0.32, 0, c.torso, 0.13);
+  if (o.dress) box(0.74, 0.5, 0.46, shirt, 0, -0.1, 0, c.torso, 0.12);
+  if (o.tie) box(0.1, 0.34, 0.03, o.tie, 0, 0.4, 0.19, c.torso, 0.012);
+  if (o.coat) { box(0.7, 0.34, 0.44, shirt, 0, -0.08, 0, c.torso, 0.1); box(0.68, 0.08, 0.42, 0x4a3520, 0, 0.13, 0, c.torso, 0.03); }
+  if (o.pocket) box(0.16, 0.14, 0.03, o.pocket, -0.16, 0.42, 0.185, c.torso, 0.012);
+  c.armL = grp(c.torso, -0.44, 0.58, 0); c.armR = grp(c.torso, 0.44, 0.58, 0);
+  for (const a of [c.armL, c.armR]) { box(0.21, 0.44, 0.21, shirt, 0, -0.16, 0, a, 0.09); box(0.19, 0.22, 0.19, skin, 0, -0.47, 0, a, 0.085); }
+  c.head = grp(c.torso, 0, 0.66, 0); box(0.54, 0.5, 0.5, skin, 0, 0.25, 0, c.head, 0.15);
+  c.face = plane(0.52, 0.5, faceTex('neutral', o.faceOpt), 0, 0.25, 0.256, c.head);
+  const hair = o.hair, h = o.hat;
+  if (hair != null) { if (!h) box(0.6, 0.2, 0.56, hair, 0, 0.5, -0.01, c.head, 0.1); box(0.6, 0.36, 0.16, hair, 0, 0.36, -0.21, c.head, 0.075);
+    if (o.long) { box(0.12, 0.52, 0.42, hair, -0.26, 0.24, -0.06, c.head, 0.055); box(0.12, 0.52, 0.42, hair, 0.26, 0.24, -0.06, c.head, 0.055); box(0.6, 0.58, 0.14, hair, 0, 0.2, -0.24, c.head, 0.065); }
+    if (o.bun) box(0.26, 0.26, 0.26, hair, 0, 0.64, -0.2, c.head, 0.12); }
+  if (h === 'cap') { box(0.62, 0.24, 0.58, o.hatColor, 0, 0.5, -0.005, c.head, 0.11); box(0.5, 0.05, 0.3, o.hatColor, 0, 0.44, 0.36, c.head, 0.024); }
+  if (h === 'fedora') { box(0.88, 0.05, 0.86, o.hatColor, 0, 0.47, 0, c.head, 0.024); box(0.6, 0.3, 0.56, o.hatColor, 0, 0.58, 0, c.head, 0.11); box(0.62, 0.07, 0.58, 0x2a1c10, 0, 0.525, 0, c.head, 0.03); }
+  if (h === 'chef') { box(0.56, 0.2, 0.54, 0xffffff, 0, 0.52, 0, c.head, 0.07); box(0.68, 0.34, 0.64, 0xffffff, 0, 0.78, 0, c.head, 0.16); }
+  if (h === 'beret') { const bb = box(0.7, 0.16, 0.64, o.hatColor, 0.04, 0.5, -0.01, c.head, 0.078); bb.rotation.z = -0.14; }
+  if (h === 'helmet') { box(0.64, 0.32, 0.62, o.hatColor, 0, 0.5, 0, c.head, 0.15); }
+  for (const [n, g] of [['legL', c.legL], ['legR', c.legR], ['armL', c.armL], ['armR', c.armR], ['head', c.head], ['torso', c.torso]]) g.children.forEach((m, i) => { if (m.isMesh) m.userData.part = n[0] === 'a' && i === 1 ? 'hand' + n[3] : n; });
   c.expr = 'neutral'; return c;
 }
 export function face(c, expr) { if (c.expr === expr) return; c.expr = expr; c.face.material.map = faceTex(expr, c.o.faceOpt); c.face.material.needsUpdate = true; }
@@ -116,12 +134,14 @@ export function label(text, p, o = {}) {   // p: [x,y,z] world; o.k pop 0..1; o.
   let d = labs[labN]; if (!d) { d = labs[labN] = document.createElement('div'); $('labels').appendChild(d); } labN++;
   v3.set(...p).project(camera); const x = (v3.x * .5 + .5) * 540, y = (-v3.y * .5 + .5) * 960, k = o.k == null ? 1 : o.k;
   d.className = 'pill ' + (o.cls || ''); d.textContent = text; d.style.display = k > 0.01 ? 'block' : 'none';
-  d.style.left = clamp(x, 110, 430) + 'px'; d.style.top = Math.max(y, 78) + 'px'; d.style.transform = 'translate(-50%,-100%) scale(' + eback(k) + ') rotate(' + (o.rot || 0) + 'deg)';
+  const hw = d.offsetWidth / 2 + 10; d.style.left = clamp(x, Math.min(hw, 270), Math.max(540 - hw, 270)) + 'px'; d.style.top = Math.max(y, 78) + 'px'; d.style.transform = 'translate(-50%,-100%) scale(' + eback(k) + ') rotate(' + (o.rot || 0) + 'deg)';
 }
 export const dom = (id, on) => { $(id).style.display = on ? 'block' : 'none'; return $(id); };
 export function start() {
-  window.DUR = DUR;
-  window.draw = t => {
+  // ?speed=1.5 plays the story faster; the end card keeps its real length.
+  const SP = +new URLSearchParams(location.search).get('speed') || 1, E = end == null ? DUR : end;
+  window.DUR = E / SP + (DUR - E); window.SHOTS = shots; window.SCENE = scene;
+  window.draw = tv => { const t = tv * SP < E ? tv * SP : E + (tv - E / SP);
     labN = 0; for (const id of window.DOMIDS || []) $(id).style.display = 'none';
     const s = shots.find(s => t >= s.a && t < s.b) || shots[shots.length - 1];
     for (const o of shots) if (o.st && o.st.g) o.st.g.visible = (o === s);
