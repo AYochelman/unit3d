@@ -89,6 +89,27 @@
       "shelf": "trendy",
       "he": "מסכת גוסט מ-Call of Duty",
       "at": "2026-12-04T14:00:00.000Z"
+    },
+    {
+      "id": "473000",
+      "decision": "approved",
+      "shelf": "trendy",
+      "he": "מטבע לעגלת סופר (5 שקלים)",
+      "at": "2026-12-04T14:05:00.000Z"
+    },
+    {
+      "id": "663889",
+      "decision": "approved",
+      "shelf": "trendy",
+      "he": "ביפר / זימונית",
+      "at": "2026-12-04T14:05:00.000Z"
+    },
+    {
+      "id": "1752938",
+      "decision": "approved",
+      "shelf": "trendy",
+      "he": "עט מגנטי HX8",
+      "at": "2026-12-04T14:05:00.000Z"
     }
   ]
 }
