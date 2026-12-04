@@ -1,0 +1,20 @@
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch({ args: ['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'] });
+  const p = await b.newPage({ viewport: { width: 540, height: 960 }, deviceScaleFactor: 1 });
+  await p.goto('http://localhost:3123/configurator?product=name_keychain', { waitUntil: 'networkidle', timeout: 120000 });
+  await p.getByRole('button', { name: 'דחייה' }).click().catch(() => {});
+  if(!process.env.NOCLOCK) await p.clock.install();
+  const W = async () => { if(process.env.NOCLOCK) await p.waitForTimeout(700); else { await p.clock.runFor(700); await p.waitForTimeout(100);} };
+  const n = () => p.locator('input[type=text]').count();
+  await p.getByRole('button', { name: /^סטייל 2/ }).click();
+  await p.getByRole('button', { name: 'המשך' }).click(); await W(); await p.getByRole('button', { name: 'המשך' }).click(); await W();
+  console.log('after next x2', await n()); await p.screenshot({path:'/tmp/claude-0/-home-user-unit3d/00f7f9b7-296f-50be-9c4d-1401d5fec52a/scratchpad/nv/nav.png'}); console.log(await p.evaluate(()=>document.querySelector('h2,h3')?.innerText));
+  await p.locator('input[type=text]').first().fill('נועה');
+  await p.getByRole('button', { name: 'הקודם' }).click(); await W(); await p.getByRole('button', { name: 'הקודם' }).click(); await W();
+  console.log('styles visible', await p.getByRole('button', { name: /^סטייל 4/ }).count());
+  await p.getByRole('button', { name: /^סטייל 4/ }).click();
+  await p.getByRole('button', { name: 'המשך' }).click(); await W(); await p.getByRole('button', { name: 'המשך' }).click(); await W();
+  console.log('back to text', await n(), await p.locator('input[type=text]').first().inputValue());
+  await b.close();
+})();
