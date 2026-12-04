@@ -127,7 +127,8 @@ export const UNIT_FORMS: UnitForm[] = [
     material: "pla",
     group: "emblem",
     art: "pokerchip",
-    photo: CONFIG_PRODUCT_BY_ID.poker_chip.image,
+    // The owner's own support-company chip (4.12), not the generic designer art.
+    photo: "/studio/pokerchip-emblem.webp",
     price: 12,
   },
   {
