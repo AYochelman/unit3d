@@ -1,4 +1,12 @@
 {
   "version": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "id": "2164279",
+      "decision": "approved",
+      "shelf": "trendy",
+      "he": "פקק מזיגה – ראש אייל",
+      "at": "2026-12-04T14:00:00.000Z"
+    }
+  ]
 }
