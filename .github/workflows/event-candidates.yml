@@ -40,6 +40,13 @@ jobs:
       - name: Install
         run: npm ci
 
+      # Both queues share one concurrency group, and GitHub keeps only the
+      # newest WAITING run of a group: a holiday save made while a run is busy
+      # cancels a waiting regular-queue run outright (4.12: eleven approvals
+      # bumped three times). So whichever run survives applies both files.
+      - name: Apply the owner's regular answers
+        run: npm run apply:approvals
+
       - name: Apply the owner's holiday answers
         run: npm run apply:event-approvals
 
@@ -69,6 +76,7 @@ jobs:
           for p in lib/event-candidates.generated.ts lib/event-items.generated.ts \
                    lib/imported.generated.ts data/makerworld-raw.json \
                    data/event-approved.json data/event-rejected.json public/event-decisions.json \
+                   public/model-decisions.json data/rejected-models.json public/sync-status.json \
                    lib/localImages.generated.ts lib/he-names.overrides.ts \
                    lib/he-names.auto.generated.ts lib/he-descs.auto.generated.ts \
                    public/img/catalog; do

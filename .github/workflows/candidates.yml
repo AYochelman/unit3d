@@ -54,6 +54,12 @@ jobs:
       - name: Apply the owner's decisions
         run: npm run apply:approvals
 
+      # The other half of the shared group (see event-candidates.yml): a
+      # holiday answer waiting behind this run must not be lost if it is the
+      # one GitHub cancels.
+      - name: Apply the owner's holiday answers
+        run: npm run apply:event-approvals
+
       # Anything the owner pasted. The runner can reach the MakerWorld API, so
       # this is the path that works even when the machine asking cannot.
       - name: Queue what the owner sent
@@ -108,6 +114,8 @@ jobs:
                    data/rejected-models.json public/model-decisions.json \
                    public/sync-status.json lib/he-names.overrides.ts \
                    lib/he-names.auto.generated.ts lib/he-descs.auto.generated.ts \
+                   lib/event-candidates.generated.ts lib/event-items.generated.ts \
+                   data/event-approved.json data/event-rejected.json public/event-decisions.json \
                    public/img/catalog public/img/catalog-video; do
             if [ -e "$p" ]; then git add "$p"; fi
           done
