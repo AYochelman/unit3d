@@ -2,80 +2,46 @@
 //
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
-// Items: 4
-// Collected: 2026-12-04T14:29:04.828Z
+// Items: 2
+// Collected: 2026-12-04T15:31:54.759Z
 
 import type { Candidate } from "./candidates";
 
 export const CANDIDATES: Candidate[] = [
   {
-    "id": "3694852",
-    "title": "Name Makeup Holder - Personalized Organizer",
-    "slug": "name-makeup-holder-personalized-organizer",
-    "license": "Standard Digital File License - Community Use",
-    "creator": "sid",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US904c22532d229e/design/16d841abebcab413.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1267,
-    "likes": 231,
-    "grams": 171,
-    "hours": 5.15,
-    "colors": 2,
-    "suggested": "office",
-    "warnings": [],
-    "via": "trending",
-    "tags": "makeup organizer · makeup holder · name · personalized · custom name · brush holder"
-  },
-  {
-    "id": "3715440",
-    "title": "Martelo Fidget Sanfonado",
-    "slug": "accordion-fidget-hammer",
-    "license": "Standard Digital File License",
-    "creator": "NetoPontes",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US8b94065ea6c452/design/682573cca49307d4.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 475,
-    "likes": 162,
-    "grams": 50,
-    "hours": 2.93,
-    "colors": 2,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "trending",
-    "tags": "martelo · hammer · Fidget · NO AMS"
-  },
-  {
-    "id": "3714143",
-    "title": "Ultimate Arc Gyro Spinner Fidget (Print in place)",
-    "slug": "ultimate-arc-gyro-spinner-fidget-print-in-place",
-    "license": "Standard Digital File License",
-    "creator": "AbyssalCactus",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US9ae5614959f2e9/design/3e453da49d16f679.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 469,
-    "likes": 113,
-    "grams": 22,
-    "hours": 0.83,
-    "colors": 1,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "trending",
-    "tags": "fidget · fidget toy · toy · Fidget · fun · cool"
-  },
-  {
-    "id": "3705991",
-    "title": "Chaveiros Avengers Doomsday Coleção Doutor Destino",
-    "slug": "avengers-doomsday-doctor-doom-keychain-collection",
-    "license": "Standard Digital File License",
-    "creator": "BeyeB Studio",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USac045d962a68c3/design/c286f432e4a1957e.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 369,
-    "likes": 235,
-    "grams": 39,
-    "hours": 2.46,
-    "colors": 4,
-    "suggested": "trendy",
+    "id": "3741833",
+    "title": "Head Elf (No AMS)",
+    "slug": "head-elf-no-ams",
+    "license": "MakerWorld Exclusive License",
+    "creator": "joeygemma",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USe21b05012ea24f/design/c1b2750b29bfc8bc.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 123,
+    "likes": 59,
+    "grams": 186,
+    "hours": 12.04,
+    "colors": 7,
+    "suggested": "statues",
     "warnings": [
-      "מותג"
+      "רישיון בלעדי"
     ],
     "via": "trending",
-    "tags": "Avengers · vingadores · drdoom · doom · marvel · Marvel"
+    "tags": "head elf · boss elf · elf foreman · foreman · foreman elf · rudolph"
+  },
+  {
+    "id": "3742247",
+    "title": "Ralph Lauren Reindeer Girl  |No AMS AMS",
+    "slug": "ralph-lauren-reindeer-girl-no-ams-ams",
+    "license": "Standard Digital File License",
+    "creator": "Arcadium.3D",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US52dbe68bec6572/design/a695df92aadc4a2f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 66,
+    "likes": 77,
+    "grams": 250,
+    "hours": 16.33,
+    "colors": 8,
+    "suggested": "statues",
+    "warnings": [],
+    "via": "trending",
+    "tags": "reindeer · Christmas · ralphlauren · polo · fashion · Figurine"
   }
 ];

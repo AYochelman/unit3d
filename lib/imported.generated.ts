@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times last rechecked: 2026-12-01T22:00:11.346Z
-// Items: 880
+// Items: 884
 
 import type { ImportedModel } from "./imported";
 
@@ -29599,6 +29599,94 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "hoursAms": 43.43,
     "gramsAms": 866
+  },
+  {
+    "id": "mw-3694852",
+    "name": "Name Makeup Holder - Personalized Organizer",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 5.15,
+    "grams": 171,
+    "size": "~160mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US904c22532d229e/design/16d841abebcab413.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "sid",
+    "sourceUrl": "https://makerworld.com/en/models/3694852-name-makeup-holder-personalized-organizer",
+    "license": "Standard Digital File License - Community Use",
+    "downloads": 1288,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3705991",
+    "name": "Chaveiros Avengers Doomsday Coleção Doutor Destino",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 2.46,
+    "grams": 39,
+    "size": "~60mm",
+    "colors": 4,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USac045d962a68c3/design/c286f432e4a1957e.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "BeyeB Studio",
+    "sourceUrl": "https://makerworld.com/en/models/3705991-avengers-doomsday-doctor-doom-keychain-collection",
+    "license": "Standard Digital File License",
+    "downloads": 386,
+    "hue": 145,
+    "art": "keychain",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
+    "licenseChecked": true,
+    "hoursAms": 2.03,
+    "gramsAms": 31
+  },
+  {
+    "id": "mw-3714143",
+    "name": "Ultimate Arc Gyro Spinner Fidget (Print in place)",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 0.83,
+    "grams": 22,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US9ae5614959f2e9/design/3e453da49d16f679.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "AbyssalCactus",
+    "sourceUrl": "https://makerworld.com/en/models/3714143-ultimate-arc-gyro-spinner-fidget-print-in-place",
+    "license": "Standard Digital File License",
+    "downloads": 477,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 0.92,
+    "gramsAms": 25
+  },
+  {
+    "id": "mw-3715440",
+    "name": "Martelo Fidget Sanfonado",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 2.93,
+    "grams": 50,
+    "size": "~100mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8b94065ea6c452/design/682573cca49307d4.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "NetoPontes",
+    "sourceUrl": "https://makerworld.com/en/models/3715440-accordion-fidget-hammer",
+    "license": "Standard Digital File License",
+    "downloads": 495,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 2.11,
+    "gramsAms": 51
   }
 ];
 

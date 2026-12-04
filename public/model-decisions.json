@@ -1,29 +1,4 @@
 {
   "version": 1,
-  "decisions": [
-    {
-      "id": "3694852",
-      "decision": "approved",
-      "shelf": "office",
-      "at": "2026-12-04T15:28:50.729Z"
-    },
-    {
-      "id": "3705991",
-      "decision": "approved",
-      "shelf": "trendy",
-      "at": "2026-12-04T15:28:50.729Z"
-    },
-    {
-      "id": "3714143",
-      "decision": "approved",
-      "shelf": "fidget",
-      "at": "2026-12-04T15:28:50.729Z"
-    },
-    {
-      "id": "3715440",
-      "decision": "approved",
-      "shelf": "fidget",
-      "at": "2026-12-04T15:28:50.729Z"
-    }
-  ]
+  "decisions": []
 }
