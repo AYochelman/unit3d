@@ -86,7 +86,9 @@ export const UNIT_FORMS: UnitForm[] = [
     material: "pla",
     group: "emblem",
     art: "keychain",
-    photo: CONFIG_PRODUCT_BY_ID.keychain.image,
+    // The owner's wolf-shield keychain (4.12): an emblem on the body, which is
+    // what this screen is choosing, rather than the designer's plain keychain.
+    photo: "/studio/keychain-emblem.webp",
     price: 65,
   },
   {
