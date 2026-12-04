@@ -1,4 +1,114 @@
 {
   "version": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "id": "1027357",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "3276231",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "3378369",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "3596405",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "1141461",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "2068853",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "165579",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "2062804",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "1000117",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "3437120",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "1961309",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "2583212",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "952087",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "statues",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "2282535",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "2585524",
+      "event": "hanukkah",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "2884121",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    },
+    {
+      "id": "808327",
+      "event": "hanukkah",
+      "decision": "rejected",
+      "at": "2026-12-04T13:42:50.508Z"
+    }
+  ]
 }
