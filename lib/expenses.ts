@@ -166,17 +166,17 @@ drop policy if exists "owner reads expenses"   on public.expenses;
 drop policy if exists "owner adds expenses"    on public.expenses;
 drop policy if exists "owner edits expenses"   on public.expenses;
 drop policy if exists "owner deletes expenses" on public.expenses;
-create policy "owner reads expenses"   on public.expenses for select to authenticated using (true);
-create policy "owner adds expenses"    on public.expenses for insert to authenticated with check (true);
-create policy "owner edits expenses"   on public.expenses for update to authenticated using (true) with check (true);
-create policy "owner deletes expenses" on public.expenses for delete to authenticated using (true);
+create policy "owner reads expenses"   on public.expenses for select to authenticated using (public.is_admin());
+create policy "owner adds expenses"    on public.expenses for insert to authenticated with check (public.is_admin());
+create policy "owner edits expenses"   on public.expenses for update to authenticated using (public.is_admin()) with check (public.is_admin());
+create policy "owner deletes expenses" on public.expenses for delete to authenticated using (public.is_admin());
 
 drop policy if exists "owner reads settings"  on public.shop_settings;
 drop policy if exists "owner writes settings" on public.shop_settings;
 drop policy if exists "owner edits settings"  on public.shop_settings;
-create policy "owner reads settings"  on public.shop_settings for select to authenticated using (true);
-create policy "owner writes settings" on public.shop_settings for insert to authenticated with check (true);
-create policy "owner edits settings"  on public.shop_settings for update to authenticated using (true) with check (true);
+create policy "owner reads settings"  on public.shop_settings for select to authenticated using (public.is_admin());
+create policy "owner writes settings" on public.shop_settings for insert to authenticated with check (public.is_admin());
+create policy "owner edits settings"  on public.shop_settings for update to authenticated using (public.is_admin()) with check (public.is_admin());
 
 insert into public.expenses (id, name, amount, currency, cycle, date, note) values
   ('x-emailjs',   'EmailJS',             11,    'USD', 'monthly', '2026-09-09', '\u05de\u05d9\u05d9\u05dc \u05d0\u05d9\u05e9\u05d5\u05e8 \u05d4\u05d6\u05de\u05e0\u05d4'),

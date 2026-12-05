@@ -168,6 +168,38 @@ export type SiteEvent = {
  */
 export type ReadProblem = { kind: "missing" | "denied" | "session" | "other"; detail: string } | null;
 
+/**
+ * One row of site_events, coerced.
+ *
+ * Anyone with the public key can insert here, so a row is not trusted for its
+ * shape: every rendered field becomes a string (an object in `source` used to
+ * crash the traffic tab), and a row without a readable date is dropped.
+ */
+function toEvent(v: unknown): SiteEvent | null {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+  const r = v as Record<string, unknown>;
+  const s = (x: unknown, max = 300): string => (typeof x === "string" ? x.slice(0, max) : "");
+  const n = (x: unknown): string | null => (typeof x === "string" && x ? x.slice(0, 300) : null);
+  const created = s(r.created_at, 40);
+  // The day chart slices the first ten characters as a date, so only ISO counts.
+  if (!/^\d{4}-\d{2}-\d{2}T/.test(created) || Number.isNaN(Date.parse(created))) return null;
+  const props = r.props && typeof r.props === "object" && !Array.isArray(r.props) ? (r.props as Record<string, unknown>) : null;
+  return {
+    id: typeof r.id === "number" && Number.isFinite(r.id) ? r.id : 0,
+    created_at: created,
+    // Shown as text whatever it is; the cast only keeps the union for callers.
+    name: s(r.name, 60) as EventName,
+    visit: s(r.visit, 100),
+    path: s(r.path, 300),
+    source: s(r.source, 60),
+    referrer: n(r.referrer),
+    utm_campaign: n(r.utm_campaign),
+    device: s(r.device, 30),
+    lang: n(r.lang),
+    props,
+  };
+}
+
 /** Everything in the window, newest first. Aggregated in the browser. */
 export async function readEvents(token: string, days = 30): Promise<{ rows: SiteEvent[]; problem: ReadProblem }> {
   const c = await shopConfig();
@@ -178,7 +210,11 @@ export async function readEvents(token: string, days = 30): Promise<{ rows: Site
       `${c.supabaseUrl}/rest/v1/site_events?select=*&created_at=gte.${since}&order=created_at.desc&limit=20000`,
       { headers: { ...headers(c), Authorization: `Bearer ${token}` }, cache: "no-store" },
     );
-    if (res.ok) return { rows: (await res.json()) as SiteEvent[], problem: null };
+    if (res.ok) {
+      const raw: unknown = await res.json();
+      const rows = Array.isArray(raw) ? raw.map(toEvent).filter((e): e is SiteEvent => e !== null) : [];
+      return { rows, problem: null };
+    }
     const body = (await res.json().catch(() => ({}))) as { code?: string; message?: string };
     const detail = `HTTP ${res.status}${body.code ? ` · ${body.code}` : ""}${body.message ? ` · ${body.message}` : ""}`;
     // PGRST205 / 42P01: the table is not there. 42501: there, but this user may not read it.
@@ -244,8 +280,8 @@ create policy site_events_insert_public on public.site_events
 
 drop policy if exists site_events_read_owner on public.site_events;
 create policy site_events_read_owner on public.site_events
-  for select to authenticated using (true);
+  for select to authenticated using (public.is_admin());
 
 drop policy if exists site_events_delete_owner on public.site_events;
 create policy site_events_delete_owner on public.site_events
-  for delete to authenticated using (true);`;
+  for delete to authenticated using (public.is_admin());`;

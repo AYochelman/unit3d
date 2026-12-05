@@ -143,6 +143,11 @@ export type PlacedOrder = {
    * never has one — there is nothing travelling.
    */
   shipment?: Shipment;
+  /**
+   * The secret that goes with the ref in a tracking link (`makeTrackToken`).
+   * Written to `orders.track_token`; absent on orders from before it existed.
+   */
+  trackToken?: string;
 };
 
 /** Is this line printed and ready? */
@@ -172,7 +177,22 @@ export const fulfilment = (o: PlacedOrder): Fulfilment => {
 export const orderTotal = (o: PlacedOrder): number | null =>
   o.itemsTotal == null
     ? null
-    : Math.max(0, o.itemsTotal - (o.discount?.off ?? 0)) + DELIVERY_BY_ID[o.delivery].price;
+    : Math.max(0, o.itemsTotal - (o.discount?.off ?? 0)) + (DELIVERY_BY_ID[o.delivery]?.price ?? 0);
+
+/**
+ * The secret half of a tracking link.
+ *
+ * A ref is five digits, so anyone can walk all of them; `order_status()` in
+ * Supabase answers a ref alone only when the row has no token. 16 random bytes,
+ * base64url: 22 characters nobody can guess.
+ */
+export function makeTrackToken(): string {
+  const bytes = new Uint8Array(16);
+  crypto.getRandomValues(bytes);
+  let bin = "";
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
 
 /** UNIT3D-48213 — short enough to read down a phone. */
 export const makeRef = (): string => `UNIT3D-${Math.floor(Math.random() * 90000 + 10000)}`;

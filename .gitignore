@@ -76,3 +76,6 @@ agent/supabase-key.txt
 
 # Which sweep this machine already folded in — per-machine, not shared.
 data/collected-state.json
+
+# Owner-only coupon notes and private codes (F40); never served or committed
+data/coupons-notes.json

@@ -1,5 +1,6 @@
 import { NEXT_ORDER_DISCOUNT, isValidCoupon } from "./coupon";
 import { fmtILS } from "./format";
+import { sha256Hex } from "./sha256";
 
 /**
  * Discount codes Erez writes himself.
@@ -9,12 +10,27 @@ import { fmtILS } from "./format";
  * unit, or one customer, so the shop has to be told they exist. They live in
  * public/coupons.json — written from /admin like every other setting, read by
  * every visitor's browser on load — which means the terms are public. That is
- * fine for what a code is; the honest limit is that it cannot enforce
+ * fine for a promo code; the honest limit is that it cannot enforce
  * "once per customer" without a backend, so the count below is a stated cap he
  * can see, not a lock.
+ *
+ * A code meant for one customer is marked `private`, and the published file
+ * then carries only its SHA-256 (`codeHash`), never the code itself, so the
+ * list cannot be read off the site. Notes never go to the site at all — see
+ * publicCoupons(). A hash only hides a code that is hard to guess: a private
+ * code should be long and random: suggestCode()'s four random characters can
+ * be found from the hash offline in seconds, so add at least six more.
  */
 export type Coupon = {
+  /**
+   * The code as typed. For a hashed (private) entry loaded from the site this
+   * is a placeholder ("#" + the start of the hash) that never matches anything.
+   */
   code: string;
+  /** SHA-256 hex from codeHash(code). When set, matching is by hash only. */
+  codeHash?: string;
+  /** Meant for one customer: published as a hash, not as the code. */
+  private?: boolean;
   /**
    * "percent" — off the items total; "amount" — a flat sum in shekels;
    * "price" — one product sells for `value` shekels a unit (itemId).
@@ -25,20 +41,54 @@ export type Coupon = {
   itemId?: string;
   /** For "price": the product's name, for the customer and the admin. */
   itemName?: string;
-  /** What it is for, in his words. Shown only in /admin. */
+  /** What it is for, in his words. Shown only in /admin; stripped by publicCoupons(). */
   note?: string;
   /** Last day it works, inclusive (YYYY-MM-DD). Empty = no end. */
   until?: string;
   /** Smallest items total it applies to. */
   minTotal?: number;
   active: boolean;
-  createdAt: string;
+  /** Set by /admin; not published. */
+  createdAt?: string;
 };
 
 export type AppliedDiscount = { code: string; label: string; off: number };
 
 export const normalizeCode = (s: string): string =>
   s.trim().toUpperCase().replace(/\s+/g, "");
+
+/** What is hashed for a private code: a fixed prefix plus the normalized code. */
+export const codeHash = (code: string): string => sha256Hex(`unit3d-coupon:${normalizeCode(code)}`);
+
+/** Does this list entry match a typed (already normalized) code? */
+const matches = (c: Coupon, code: string): boolean =>
+  c.codeHash ? c.codeHash === codeHash(code) : normalizeCode(c.code) === code;
+
+/**
+ * The list as it may be published to public/coupons.json: no notes, no
+ * creation time, and private codes reduced to their hash. Already-hashed
+ * entries (loaded back from the site) pass through unchanged.
+ */
+export function publicCoupons(list: Coupon[]): Coupon[] {
+  return list.map((c) => {
+    const { note, createdAt, private: isPrivate, ...rest } = c;
+    if (rest.codeHash || !isPrivate) return rest;
+    const hash = codeHash(rest.code);
+    return { ...rest, code: `#${hash.slice(0, 8)}`, codeHash: hash };
+  });
+}
+
+/** Keeps only well-formed entries from the fetched file. */
+export const parseCoupons = (raw: unknown): Coupon[] =>
+  Array.isArray(raw)
+    ? raw.filter(
+        (c): c is Coupon =>
+          !!c && typeof c === "object" &&
+          typeof (c as Coupon).code === "string" &&
+          typeof (c as Coupon).value === "number" &&
+          ((c as Coupon).codeHash === undefined || /^[0-9a-f]{64}$/.test(String((c as Coupon).codeHash))),
+      )
+    : [];
 
 const expired = (c: Coupon, now: Date): boolean => {
   if (!c.until) return false;
@@ -72,7 +122,7 @@ export function discountFor(
 ): { applied?: AppliedDiscount; error?: string } {
   const code = normalizeCode(typed);
   if (!code) return {};
-  const hit = list.find((c) => normalizeCode(c.code) === code);
+  const hit = list.find((c) => matches(c, code));
 
   // One product at a fixed price: only its own lines count, so the rest of
   // the basket may even be priced by quote.
@@ -83,7 +133,7 @@ export function discountFor(
     if (!mine.length) return { error: `הקוד חל רק על ${hit.itemName ?? "מוצר אחד"} — הוסף אותו להזמנה.` };
     const off = mine.reduce((sum, l) => sum + Math.max(0, (l.price ?? 0) - hit.value * l.qty), 0);
     if (off <= 0) return { error: "המוצר כבר במחיר הזה או פחות." };
-    return { applied: { code: normalizeCode(hit.code), label: couponLabel(hit), off: Math.round(off) } };
+    return { applied: { code, label: couponLabel(hit), off: Math.round(off) } };
   }
 
   if (itemsTotal == null) return { error: "בהזמנה יש פריט לתמחור — נסגור את ההנחה בוואטסאפ." };
@@ -104,7 +154,7 @@ export function discountFor(
   const raw = hit.kind === "percent" ? (itemsTotal * hit.value) / 100 : hit.value;
   const off = Math.min(itemsTotal, Math.round(raw));
   if (off <= 0) return { error: "הקוד לא מוריד מהסכום הזה." };
-  return { applied: { code: normalizeCode(hit.code), label: couponLabel(hit), off } };
+  return { applied: { code, label: couponLabel(hit), off } };
 }
 
 /** A code that reads well out loud: no O/0, no I/1, no S/5. */

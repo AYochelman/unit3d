@@ -14,6 +14,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import mqtt from "mqtt";
 import { VERSION } from "./version.mjs";
+import { connectPrinterMqtt } from "./printer-tls.mjs";
+import { tightenConfigFile } from "./config-file.mjs";
 import { HINT } from "./hints.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -26,6 +28,7 @@ if (!fs.existsSync(FILE)) {
   bad("config.json is missing", `${HINT.settings} first`);
   process.exit(1);
 }
+tightenConfigFile(FILE);
 const cfg = JSON.parse(fs.readFileSync(FILE, "utf8"));
 const { host, serial, accessCode } = cfg.printer ?? {};
 const SB = (cfg.supabase?.url ?? "").replace(/\/$/, "");
@@ -63,10 +66,12 @@ let lastReport = null;
 
 function mqttCheck() {
   return new Promise((resolve) => {
-    const c = mqtt.connect(`mqtts://${host}:8883`, {
+    // The certificate is pinned on first use (printer-tls.mjs), so a stranger
+    // answering in the printer's place never receives the access code.
+    const c = connectPrinterMqtt(mqtt, host, {
       username: "bblp", password: accessCode,
-      rejectUnauthorized: false, reconnectPeriod: 0, connectTimeout: 8000,
-    });
+      reconnectPeriod: 0, connectTimeout: 8000,
+    }, (m) => console.log(`          ${m}`));
     let settled = false;
     const end = (v) => {
       if (settled) return;
@@ -95,7 +100,9 @@ function mqttCheck() {
 if (mqttOpen) {
   const r = await mqttCheck();
   if (r === "ok") ok("the printer accepted the access code");
-  else if (/FIN|closed|ECONNRESET|EPROTO/i.test(r)) {
+  else if (/DIFFERENT TLS certificate|presented no certificate/.test(r)) {
+    bad("the printer's TLS certificate is not the one recorded before - the access code was NOT sent", r);
+  } else if (/FIN|closed|ECONNRESET|EPROTO/i.test(r)) {
     bad("the printer closed the connection", `Settings > LAN Only: turn ON 'Developer Mode'. if it is already on, the access code on that screen may have changed - ${HINT.settings} and retype it.`);
   } else if (/auth|Not authorized|Connection refused/i.test(r)) {
     bad("the access code was refused", `read it again from the printer's LAN screen and ${HINT.settings}.`);

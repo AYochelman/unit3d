@@ -16,6 +16,7 @@ const SITE = Deno.env.get("SITE_URL") ?? "https://unit-3d.com";
 // nothing bigger, and it is the cheapest and fastest (owner's call). Effort is
 // set low below so a visitor waits about a second, not five.
 const MODEL = "claude-haiku-5-5";
+const WHATSAPP = "https://wa.me/972509300990";
 const ALLOWED_ORIGINS = [SITE, "https://www.unit-3d.com", "http://localhost:3000"];
 
 const client = new Anthropic(); // ANTHROPIC_API_KEY from the function's secrets
@@ -39,7 +40,7 @@ const SYSTEM = `אתה העוזר של Unit 3D באתר — סטודיו קטן 
 - שאלה שלא קשורה לחנות: משפט אחד ידידותי וחזרה לעניין.
 
 קישורים: אם יש עמוד שעוזר, הוסף בסוף התשובה עד 3 שורות בפורמט המדויק:
-LINK: <כיתוב קצר> | <נתיב שמתחיל ב-/ מהמידע, או ${"https://wa.me/972509300990"}>
+LINK: <כיתוב קצר> | <נתיב שמתחיל ב-/ מהמידע, או ${WHATSAPP}>
 בלי קישורים אחרים.`;
 
 class KnowledgeError extends Error {
@@ -55,14 +56,102 @@ async function loadKnowledge(): Promise<string> {
   return knowledge.text;
 }
 
-// A crude per-instance limit: enough to stop one tab from looping, not a wall.
+// Rate limits. The real one is persistent: public.helpbot_take() in Postgres
+// counts calls per UTC day, per IP and in total, and only service_role may run
+// it. If that call fails (migration not applied yet, database unreachable),
+// a per-instance memory limit takes over so the bot keeps working.
+const PER_IP_PER_DAY = 30;
+const GLOBAL_PER_DAY = 500;
+const SUPABASE_URL = Deno.env.get("SUPABASE_URL");
+const SERVICE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+
+// Request size caps: the body is read only up to MAX_BODY bytes, and each
+// message and the whole conversation are clamped before they reach the model.
+const MAX_BODY = 16_000;
+const MAX_MESSAGE = 600;
+const MAX_TURNS = 8;
+const MAX_TOTAL = 3_000;
+
+// The client IP as the platform saw it. cf-connecting-ip is set by Cloudflare
+// and overwritten on every request. Otherwise the LAST x-forwarded-for entry,
+// which the gateway appended; earlier entries are whatever the client sent.
+function clientIp(req: Request): string {
+  const cf = req.headers.get("cf-connecting-ip")?.trim();
+  if (cf) return cf.slice(0, 64);
+  const parts = (req.headers.get("x-forwarded-for") ?? "").split(",").map((p) => p.trim()).filter(Boolean);
+  return (parts[parts.length - 1] ?? "?").slice(0, 64);
+}
+
+// Fallback: per-instance, 10-minute window. Stale keys are pruned and the map
+// is capped, so unique keys cannot grow memory without bound.
+const WINDOW = 10 * 60_000;
 const hits = new Map<string, number[]>();
-function limited(ip: string): boolean {
+function limitedInMemory(ip: string): boolean {
   const now = Date.now();
-  const recent = (hits.get(ip) ?? []).filter((t) => now - t < 10 * 60_000);
+  if (hits.size > 5_000) {
+    for (const [k, ts] of hits) if (!ts.length || now - ts[ts.length - 1] >= WINDOW) hits.delete(k);
+    if (hits.size > 5_000) hits.clear();
+  }
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW);
   recent.push(now);
   hits.set(ip, recent);
   return recent.length > 30;
+}
+
+// true = allowed, false = over the limit, null = the RPC is unavailable.
+async function takePersistent(ip: string): Promise<boolean | null> {
+  if (!SUPABASE_URL || !SERVICE_KEY) return null;
+  try {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/helpbot_take`, {
+      method: "POST",
+      headers: {
+        apikey: SERVICE_KEY,
+        authorization: `Bearer ${SERVICE_KEY}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({ p_key: `ip:${ip}`, p_per_key: PER_IP_PER_DAY, p_global: GLOBAL_PER_DAY }),
+      signal: AbortSignal.timeout(3_000),
+    });
+    if (!res.ok) {
+      console.error(`helpbot_take ${res.status}`);
+      return null;
+    }
+    const v = await res.json();
+    return typeof v === "boolean" ? v : null;
+  } catch (e) {
+    console.error("helpbot_take failed", e instanceof Error ? e.name : "error");
+    return null;
+  }
+}
+
+async function allowed(ip: string): Promise<boolean> {
+  const persistent = await takePersistent(ip);
+  if (persistent !== null) return persistent;
+  return !limitedInMemory(ip);
+}
+
+// Reads the body as text, giving up past `max` bytes (content-length may be
+// absent with chunked encoding, so the stream itself is counted too).
+async function readCapped(req: Request, max: number): Promise<string | null> {
+  if (Number(req.headers.get("content-length") ?? "0") > max) return null;
+  if (!req.body) return "";
+  const reader = req.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > max) {
+      await reader.cancel();
+      return null;
+    }
+    chunks.push(value);
+  }
+  const buf = new Uint8Array(size);
+  let off = 0;
+  for (const c of chunks) { buf.set(c, off); off += c.byteLength; }
+  return new TextDecoder().decode(buf);
 }
 
 function cors(origin: string | null) {
@@ -83,28 +172,36 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers });
   if (req.method !== "POST") return json({ error: "method" }, 405, headers);
 
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "?";
-  if (limited(ip)) return json({ error: "rate" }, 429, headers);
-
   let history: { role: "user" | "assistant"; content: string }[];
   try {
-    const body = await req.json();
+    const raw = await readCapped(req, MAX_BODY);
+    if (raw === null) return json({ error: "size" }, 413, headers);
+    const body = JSON.parse(raw);
     history = (Array.isArray(body?.messages) ? body.messages : [])
       .filter((m: { role?: string; content?: unknown }) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string")
-      .slice(-8)
-      .map((m: { role: "user" | "assistant"; content: string }) => ({ role: m.role, content: m.content.slice(0, 600) }));
+      .slice(-MAX_TURNS)
+      .map((m: { role: "user" | "assistant"; content: string }) => ({ role: m.role, content: m.content.slice(0, MAX_MESSAGE) }));
   } catch {
     return json({ error: "body" }, 400, headers);
+  }
+  // Keep only the newest turns that fit in the total budget.
+  let total = 0;
+  for (let i = history.length - 1; i >= 0; i--) {
+    total += history[i].content.length;
+    if (total > MAX_TOTAL) { history = history.slice(i + 1); break; }
   }
   // The API wants the conversation to open with the visitor.
   while (history.length && history[0].role !== "user") history.shift();
   if (!history.length || history[history.length - 1].role !== "user") return json({ error: "empty" }, 400, headers);
 
+  // Counted only for requests that would actually reach the model.
+  if (!(await allowed(clientIp(req)))) return json({ error: "rate" }, 429, headers);
+
   try {
     const info = await loadKnowledge();
     const response = await client.messages.create({
       model: MODEL,
-      max_tokens: 1024,
+      max_tokens: 600, // 1-4 sentences plus up to 3 LINK lines
       output_config: { effort: "low" },
       // The instructions and the shop's facts are the same on every call:
       // cached, they cost a tenth after the first message.
@@ -118,7 +215,7 @@ Deno.serve(async (req) => {
     if (response.stop_reason === "refusal") return json({ text: null, reason: "refusal" }, 200, headers);
     const raw = response.content.map((b) => (b.type === "text" ? b.text : "")).join("").trim();
 
-    // Split the LINK lines off, and keep only links into the site or WhatsApp.
+    // Split the LINK lines off, and keep only links into the site or the shop's own WhatsApp.
     const links: { label: string; href: string }[] = [];
     const text = raw
       .split("\n")
@@ -126,7 +223,7 @@ Deno.serve(async (req) => {
         const m = line.match(/^LINK:\s*(.+?)\s*\|\s*(\S+)\s*$/);
         if (!m) return true;
         const href = m[2];
-        if ((href.startsWith("/") && !href.startsWith("//")) || href.startsWith("https://wa.me/")) {
+        if ((href.startsWith("/") && !href.startsWith("//")) || href === WHATSAPP || href.startsWith(`${WHATSAPP}?`)) {
           if (links.length < 3) links.push({ label: m[1].slice(0, 40), href });
         }
         return false;

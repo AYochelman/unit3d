@@ -1,6 +1,7 @@
 "use client";
 import type { Review, ReviewSeg } from "./types";
 import { shopConfig, isConfigured, type ShopConfig } from "./orders-remote";
+import { REVIEW_BUCKET } from "./review-photo";
 
 /**
  * Reviews customers write, published the moment they press send.
@@ -61,6 +62,56 @@ const headers = (c: ShopConfig, token?: string) => {
     "Content-Type": "application/json",
   };
 };
+
+/**
+ * Where a review photo may come from: the shop's own public bucket, nowhere else.
+ *
+ * Anyone can insert a review with the public key, and `photo` is free text in
+ * the table. An outside URL there made every visitor's browser (and the
+ * owner's, in moderation) fetch an image from a host the writer picked: a
+ * tracking pixel past the consent banner, and a picture that can change after
+ * it was approved. So a photo is shown only when it lives in review-photos.
+ */
+export function reviewPhotoPrefix(c: ShopConfig): string {
+  return c.supabaseUrl ? `${c.supabaseUrl}/storage/v1/object/public/${REVIEW_BUCKET}/` : "";
+}
+
+export function trustedReviewPhoto(photo: unknown, c: ShopConfig): string | null {
+  if (typeof photo !== "string") return null;
+  const prefix = reviewPhotoPrefix(c);
+  if (!prefix || !photo.startsWith(prefix) || photo.length > 400) return null;
+  const rest = photo.slice(prefix.length);
+  // One object name, no climbing out of the bucket and no tricks in the path.
+  if (!rest || !/^[A-Za-z0-9._\/-]+$/.test(rest) || rest.includes("..")) return null;
+  return photo;
+}
+
+const SEGS: readonly ReviewSeg[] = ["private", "soldier", "family", "b2b"];
+
+/** A row anyone could have written, coerced to the shape the cards expect. */
+function cleanRow(v: unknown, c: ShopConfig): RemoteReview | null {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+  const r = v as Record<string, unknown>;
+  const t = (x: unknown, max: number) => (typeof x === "string" ? x.slice(0, max) : "");
+  const id = typeof r.id === "string" || typeof r.id === "number" ? String(r.id).slice(0, 60) : "";
+  if (!id) return null;
+  const stars = typeof r.stars === "number" && Number.isFinite(r.stars) ? Math.min(5, Math.max(0, Math.round(r.stars))) : 0;
+  return {
+    id,
+    created_at: t(r.created_at, 40),
+    name: t(r.name, 60),
+    tag: t(r.tag, 80) || null,
+    seg: SEGS.find((x) => x === r.seg) ?? "private",
+    stars,
+    txt: t(r.txt, 2000),
+    item: t(r.item, 120) || null,
+    photo: trustedReviewPhoto(r.photo, c),
+    hidden: r.hidden === true,
+  };
+}
+
+const cleanRows = (raw: unknown, c: ShopConfig): RemoteReview[] =>
+  Array.isArray(raw) ? raw.map((r) => cleanRow(r, c)).filter((r): r is RemoteReview => r !== null) : [];
 
 /** Hebrew dates the way the rest of the site says them. */
 function said(iso: string): string {
@@ -163,8 +214,7 @@ export async function publicReviews(): Promise<Review[]> {
       { headers: headers(c), cache: "no-store" },
     );
     if (!res.ok) return [];
-    const rows = (await res.json()) as RemoteReview[];
-    return rows.map(toReview);
+    return cleanRows(await res.json(), c).map(toReview);
   } catch {
     return [];
   }
@@ -187,7 +237,7 @@ export async function adminReviews(token: string): Promise<{ rows: RemoteReview[
       headers: headers(c, token),
       cache: "no-store",
     });
-    if (res.ok) return { rows: (await res.json()) as RemoteReview[] };
+    if (res.ok) return { rows: cleanRows(await res.json(), c) };
     const body = await res.text().catch(() => "");
     return {
       rows: [],

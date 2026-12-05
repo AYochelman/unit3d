@@ -1,5 +1,7 @@
 # Read-only: what the printer agent last reported. Prints the status row, the
 # latest jobs and the live status file as annotations. Changes nothing.
+# Annotations are public (public repo): never print host names, LAN IPs, OS
+# users or paths here; mask them with ::add-mask:: if they must pass through.
 name: Printer diagnosis
 
 on:
@@ -35,7 +37,19 @@ jobs:
           case "$KEY" in ey*) H+=(-H "Authorization: Bearer $KEY");; esac
           row=$(curl -s "${H[@]}" "$SB/rest/v1/printer_status?id=eq.live&select=*")
           echo "::notice title=status row::$(echo "$row" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const r=JSON.parse(s)[0]||{};for(const k of Object.keys(r))if(/key|token|secret|url/i.test(k))delete r[k];console.log(JSON.stringify(r).slice(0,900))})")"
-          echo "::notice title=agent info::$(curl -s "${H[@]}" "$SB/rest/v1/shop_settings?key=eq.agent_info&select=value" | head -c 400)"
+          # agent_info holds the agent's hostname, LAN IPs, OS user, install path
+          # and the printer's LAN IP. This repo's run logs are public, so those
+          # values are masked first and only what tells "is it alive, which
+          # version" is printed.
+          curl -s "${H[@]}" "$SB/rest/v1/shop_settings?key=eq.agent_info&select=value" > agent_info.json
+          node -e "
+            let v = {};
+            try { v = (JSON.parse(require('fs').readFileSync('agent_info.json', 'utf8'))[0] || {}).value || {}; } catch {}
+            const secret = [v.host, v.user, v.dir, v.printer, ...(Array.isArray(v.ips) ? v.ips : [])];
+            for (const s of secret) if (typeof s === 'string' && s.length > 2) console.log('::add-mask::' + s);
+            const age = v.at ? Math.round((Date.now() - Date.parse(v.at)) / 60000) : null;
+            console.log('::notice title=agent info::' + JSON.stringify({ version: v.version ?? null, platform: v.platform ?? null, at: v.at ?? null, minutesAgo: age, ipCount: Array.isArray(v.ips) ? v.ips.length : 0, printerSet: !!v.printer }));
+          "
           echo "::notice title=access code set at::$(curl -s "${H[@]}" "$SB/rest/v1/shop_settings?key=eq.printer_access_code&select=at:value->>at" | head -c 200)"
           # Usage, for maintenance: every finished job the agent has filed.
           curl -s "${H[@]}" "$SB/rest/v1/printer_jobs?select=name,finished_at,ok,minutes,layers&order=finished_at.asc&limit=5000" > jobs.json
@@ -51,7 +65,7 @@ jobs:
           ")"
           # Timelapses: the newest the agent filed, against the newest finished job —
           # recent jobs with old timelapses means the timelapse upload stopped.
-          echo "::notice title=timelapse job::$(curl -s "${H[@]}" "$SB/rest/v1/shop_settings?key=eq.agent_timelapse&select=value" | head -c 600)"
+          echo "::notice title=timelapse job::$(curl -s "${H[@]}" "$SB/rest/v1/shop_settings?key=eq.agent_timelapse&select=value" | sed -E 's/[0-9]{1,3}([.][0-9]{1,3}){3}/<ip>/g; s#(/home|/Users|/opt|/srv|C:)[^\" ,]*#<path>#g' | head -c 600)"
           echo "::notice title=timelapses::$(curl -s "${H[@]}" "$SB/rest/v1/printer_timelapses?select=file,recorded_at,size_mb&order=recorded_at.desc&limit=4" | head -c 600) · total $(curl -s -I "${H[@]}" -H 'Prefer: count=exact' "$SB/rest/v1/printer_timelapses?select=file&limit=1" | grep -i content-range | tr -d '\r')"
           if [ -n "$LIVE" ]; then
             echo "::notice title=live status::$(curl -s -m 10 "$LIVE/live/status.json" | head -c 700)"

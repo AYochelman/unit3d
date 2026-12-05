@@ -45,8 +45,44 @@ async function readBeat(): Promise<Beat | null> {
     cache: "no-store",
   }).catch(() => null);
   if (!res?.ok) return null;
-  const rows = (await res.json()) as { doc: Beat }[];
-  return rows[0]?.doc ?? null;
+  const rows: unknown = await res.json().catch(() => null);
+  return Array.isArray(rows) && isObj(rows[0]) ? toBeat(rows[0].doc) : null;
+}
+
+// Row 2 (and the sweep row behind sync-status.json) can be written with the
+// public key, so neither is trusted for its shape: every field is checked and
+// a wrong one is dropped, never rendered.
+const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
+const sOpt = (v: unknown, max = 300): string | undefined => (typeof v === "string" && v ? v.slice(0, max) : undefined);
+const nOpt = (v: unknown): number | undefined => (typeof v === "number" && Number.isFinite(v) ? v : undefined);
+const BEAT_STATES: readonly Beat["state"][] = ["swept", "idle", "signed-out", "error"];
+
+function toBeat(v: unknown): Beat | null {
+  if (!isObj(v)) return null;
+  const state = BEAT_STATES.find((x) => x === v.state);
+  const at = sOpt(v.at, 40);
+  if (!state || !at) return null;
+  const version = sOpt(v.version, 20);
+  return {
+    state,
+    at,
+    count: nOpt(v.count),
+    error: sOpt(v.error),
+    // older() splits it on dots: only a dotted number is a version.
+    version: version && /^\d+(\.\d+)*$/.test(version) ? version : undefined,
+  };
+}
+
+function toStatus(v: unknown): Status | null {
+  if (!isObj(v)) return null;
+  const sw = isObj(v.sweep) ? v.sweep : null;
+  const ni = isObj(v.nightly) ? v.nightly : null;
+  const de = isObj(v.decisions) ? v.decisions : null;
+  return {
+    ...(sw ? { sweep: { readAt: sOpt(sw.readAt, 40) ?? null, checkedAt: sOpt(sw.checkedAt, 40), models: nOpt(sw.models), likes: nOpt(sw.likes), newToQueue: nOpt(sw.newToQueue) } } : {}),
+    ...(ni ? { nightly: { ranAt: sOpt(ni.ranAt, 40), blockedCollections: nOpt(ni.blockedCollections), collections: nOpt(ni.collections), newForApproval: nOpt(ni.newForApproval), alreadyHandled: nOpt(ni.alreadyHandled) } } : {}),
+    ...(de ? { decisions: { appliedAt: sOpt(de.appliedAt, 40), approved: nOpt(de.approved), rejected: nOpt(de.rejected) } } : {}),
+  };
 }
 
 export default function SyncStatus() {
@@ -58,7 +94,7 @@ export default function SyncStatus() {
   useEffect(() => {
     fetch(`${BASE}/sync-status.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
-      .then((j) => setS(j))
+      .then((j: unknown) => setS(toStatus(j)))
       .catch(() => setS(null));
   }, []);
   if (!s) return null;

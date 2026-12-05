@@ -46,7 +46,16 @@ const EVENT_HE: Record<string, string> = {
   search: "חיפוש",
 };
 
-const he = (m: Record<string, string>, k: string) => m[k] ?? k;
+// Keys come from site_events, which anyone can write: an own-property lookup
+// only, so "__proto__" or "constructor" come back as themselves, never as an
+// object React would throw on.
+const he = (m: Record<string, string>, k: unknown): string => {
+  const key = typeof k === "string" ? k : String(k ?? "");
+  return Object.prototype.hasOwnProperty.call(m, key) ? m[key] : key;
+};
+/** A prop value as text; anything that is not a plain scalar is dropped. */
+const plain = (v: unknown): string =>
+  typeof v === "string" ? v.slice(0, 200) : typeof v === "number" || typeof v === "boolean" ? String(v) : "";
 const day = (iso: string) => iso.slice(0, 10);
 
 /** Counts by key, biggest first. */
@@ -314,7 +323,7 @@ export default function TrafficTab() {
         <Bars title="מאיפה הגיעו" rows={tally(rows.filter((r) => r.name === "page_view"), (r) => r.source)}
           label={(k) => he(SOURCE_HE, k)} empty="—" />
         <Bars title="העמודים הנצפים" rows={tally(views, (r) => r.path)} empty="—" />
-        <Bars title="המוצרים שנפתחו" rows={tally(rows.filter((r) => r.name === "product_open"), (r) => String(r.props?.name ?? r.props?.id ?? ""))}
+        <Bars title="המוצרים שנפתחו" rows={tally(rows.filter((r) => r.name === "product_open"), (r) => plain(r.props?.name ?? r.props?.id))}
           empty="עוד לא נפתח מוצר" />
         <Bars title="קמפיינים מתויגים" rows={tally(rows, (r) => r.utm_campaign)}
           empty="אף קישור עם utm_campaign עוד לא הובא" />

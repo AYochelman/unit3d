@@ -17,7 +17,7 @@ import { CONTACT, cleanPhone, phoneLooksReal } from "@/lib/contact";
 import { Field, Input, Select, Textarea } from "@/components/ui/Field";
 import { useOrderStore, type CartItem } from "@/lib/order-store";
 import { readOrder } from "@/lib/order-link";
-import { COURIER_CITIES, DELIVERY, DELIVERY_OPEN, deliveryPrice, makeRef, needsAddress, orderWhatsapp, type DeliveryId, type PlacedOrder } from "@/lib/orders";
+import { COURIER_CITIES, DELIVERY, DELIVERY_OPEN, deliveryPrice, makeRef, makeTrackToken, needsAddress, orderWhatsapp, type DeliveryId, type PlacedOrder } from "@/lib/orders";
 import { placeOrder, sendOrderEmail } from "@/lib/orders-remote";
 import { track } from "@/lib/analytics";
 import { PRODUCTS } from "@/lib/products";
@@ -224,6 +224,8 @@ export default function ContactClient() {
             // sending; the message just carries the free text instead of lines.
             const order: PlacedOrder = {
               ref,
+              // The secret half of a tracking link, saved with the row (lib/orders-remote.ts).
+              trackToken: makeTrackToken(),
               at: new Date().toISOString(),
               customer: {
                 name: name.trim(),

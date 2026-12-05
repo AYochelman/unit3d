@@ -84,10 +84,11 @@ export default function YoutubeLive({ token }: { token: string }) {
           <span className={cn("h-2.5 w-2.5 rounded-full", s === "live" ? "bg-bad animate-pulse" : s === "connected" || s === "key-only" ? "bg-good" : s === "off" ? "bg-ink-600" : "bg-amber-400")} />
           {pending ? "נשלח לסוכן, מחכה שיקלוט (עד 5 דקות)…" : STATE_TEXT[s]}
         </div>
-        {s === "needs-code" && status?.code && (
+        {/* code and url arrive only as a pair, and only for Google's own device page (youtubeStatus). */}
+        {s === "needs-code" && status?.code && status.url && (
           <div className="space-y-1">
             <p className="text-[12px] text-ink-300">
-              פתח בטלפון את <a href={status.url} target="_blank" rel="noreferrer" className="text-flame underline" dir="ltr">{status.url}</a>, הקלד את הקוד, ובחר את חשבון הגוגל של הערוץ:
+              פתח בטלפון את <a href={status.url} target="_blank" rel="noopener noreferrer" className="text-flame underline" dir="ltr">{status.url}</a>, הקלד את הקוד, ובחר את חשבון הגוגל של הערוץ:
             </p>
             <div className="font-mono text-2xl font-black tracking-widest text-center py-2" dir="ltr">{status.code}</div>
             {status.until && <p className="text-[11px] text-ink-500">הקוד תקף עד {when(status.until)}. אם פג — קוד חדש יופיע כאן לבד.</p>}
@@ -95,7 +96,7 @@ export default function YoutubeLive({ token }: { token: string }) {
         )}
         {s === "live" && status?.video && (
           <p className="text-[12px] text-ink-300">
-            {status.title} · <a href={`https://youtu.be/${status.video}`} target="_blank" rel="noreferrer" className="text-flame underline">לצפייה</a>
+            {status.title} · <a href={`https://youtu.be/${status.video}`} target="_blank" rel="noopener noreferrer" className="text-flame underline">לצפייה</a>
           </p>
         )}
         {s === "error" && status?.why && <p className="text-[11px] text-bad" dir="ltr">{status.why}</p>}

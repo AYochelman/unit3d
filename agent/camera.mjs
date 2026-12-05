@@ -13,9 +13,9 @@ import fs from "node:fs";
 import path from "node:path";
 import net from "node:net";
 import { spawnSync } from "node:child_process";
-import tls from "node:tls";
 import { fileURLToPath } from "node:url";
 import mqtt from "mqtt";
+import { connectPrinterMqtt, connectPinned } from "./printer-tls.mjs";
 import { banner } from "./version.mjs";
 import { HINT } from "./hints.mjs";
 
@@ -37,10 +37,11 @@ console.log("  This takes about 20 seconds.");
 let ipcam = null;
 step("1. asking the printer to turn its chamber light on");
 await new Promise((resolve) => {
-  const c = mqtt.connect(`mqtts://${host}:8883`, {
+  // Certificate pinned on first use (printer-tls.mjs) before the code is sent.
+  const c = connectPrinterMqtt(mqtt, host, {
     username: "bblp", password: accessCode,
-    rejectUnauthorized: false, connectTimeout: 8000, reconnectPeriod: 0,
-  });
+    connectTimeout: 8000, reconnectPeriod: 0,
+  }, (m) => console.log(`        ${m}`));
   const done = (fn) => { try { c.end(true); } catch {} fn(); resolve(); };
   c.on("error", (e) => done(() => bad(`could not reach the printer: ${e.message}`,
     "check the IP and access code, and that Developer Mode is on in Settings > LAN Only.")));
@@ -71,9 +72,10 @@ await new Promise((resolve) => {
 step("2. asking the printer for a picture");
 
 // P-series printers hand out JPEG frames on port 6000 after an 80-byte login.
-// Whether that port speaks TLS or plain TCP has differed between models and
-// firmware, and a wrong guess looks exactly like "no camera" - so try both and
-// say which one answered.
+// The login carries the access code, so it goes out over TLS only, with the
+// printer's certificate pinned. Plain TCP is tried only when config.json says
+// so by hand (camera.mode = "plain") - never as an automatic fallback, which
+// anyone on the LAN could force by breaking the TLS attempt.
 function grab(mode) {
   return new Promise((resolve) => {
     const auth = Buffer.alloc(80);
@@ -102,7 +104,7 @@ function grab(mode) {
     };
 
     if (mode === "tls") {
-      sock = tls.connect({ host, port: 6000, rejectUnauthorized: false, timeout: 15_000 }, () => sock.write(auth));
+      sock = connectPinned({ host, port: 6000, timeout: 15_000, log: (m) => console.log(`        ${m}`) }, () => sock.write(auth));
     } else {
       sock = net.connect({ host, port: 6000, timeout: 15_000 }, () => sock.write(auth));
     }
@@ -115,7 +117,7 @@ function grab(mode) {
 
 let jpeg = null;
 let worked = "";
-for (const mode of ["tls", "plain"]) {
+for (const mode of [cfg.camera?.mode === "plain" ? "plain" : "tls"]) {
   const r = await grab(mode);
   if (r.jpeg && r.jpeg.length > 1000) {
     jpeg = r.jpeg;

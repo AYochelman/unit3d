@@ -13,6 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline/promises";
 import { fileURLToPath } from "node:url";
+import { writeConfigFile } from "./config-file.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const FILE = path.join(HERE, "config.json");
@@ -127,7 +128,7 @@ serial = await ask(
 );
 const accessCode = await ask(
   "Access code", old?.printer?.accessCode,
-  (v) => v.length >= 6,
+  (v) => /^[A-Za-z0-9]{8}$/.test(v),
   "the 8-character code on the printer's LAN screen, next to the IP.",
 );
 const model = await ask("Printer model", old?.printer?.model || "Bambu Lab P2S", (v) => v.length > 1);
@@ -222,7 +223,8 @@ const config = {
   statusEverySeconds: old?.statusEverySeconds ?? 2,
 };
 
-fs.writeFileSync(FILE, JSON.stringify(config, null, 2) + "\n", "utf8");
+// Owner-only (0600): it holds the service key and the access code.
+writeConfigFile(FILE, config);
 console.log(`\n  saved: ${FILE}`);
 console.log("  this file stays on this computer. it is not uploaded anywhere.\n");
 rl.close();

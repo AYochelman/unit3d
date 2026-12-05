@@ -22,7 +22,6 @@ import fs from "node:fs";
 import path from "node:path";
 import net from "node:net";
 import { spawn, spawnSync } from "node:child_process";
-import tls from "node:tls";
 import os from "node:os";
 import { fileURLToPath } from "node:url";
 import mqtt from "mqtt";
@@ -31,6 +30,12 @@ import { VERSION } from "./version.mjs";
 import { HINT } from "./hints.mjs";
 import { makeOrderMail } from "./order-mail.mjs";
 import { makeYoutube, rtmpOutput, cleanTitle } from "./youtube.mjs";
+import { connectPrinterMqtt, connectPinned } from "./printer-tls.mjs";
+import { writeConfigFile, tightenConfigFile } from "./config-file.mjs";
+import {
+  validAccessCode, validStreamKey, validClientId, validClientSecret, cleanTemplate, teeSafe,
+  checkLiveTarget, socialReason, TITLE_TEMPLATE_MAX, DESCRIPTION_TEMPLATE_MAX,
+} from "./settings-guard.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const CONFIG_PATH = path.join(HERE, "config.json");
@@ -39,6 +44,8 @@ if (!fs.existsSync(CONFIG_PATH)) {
   console.error(`config.json is missing. ${HINT.settings}`);
   process.exit(1);
 }
+// It holds the service key and the access code: owner-only (0600) from now on.
+tightenConfigFile(CONFIG_PATH);
 const cfg = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
 const { host, serial, accessCode, model = "Bambu Lab" } = cfg.printer ?? {};
 const SB = (cfg.supabase?.url ?? "").replace(/\/$/, "");
@@ -194,13 +201,15 @@ function filamentName() {
   return type ? String(type) : null;
 }
 
-const client = mqtt.connect(`mqtts://${host}:8883`, {
+// The printer's certificate is self-signed, so it is pinned on first use
+// rather than checked against a CA (printer-tls.mjs): a different certificate
+// later means someone else is answering, and the access code is not sent.
+const client = connectPrinterMqtt(mqtt, host, {
   username: "bblp",
   password: accessCode,
-  rejectUnauthorized: false,
   reconnectPeriod: 5000,
   connectTimeout: 10_000,
-});
+}, log);
 
 client.on("connect", () => {
   log("connected to the printer at", host);
@@ -231,16 +240,49 @@ client.on("reconnect", () => log("reconnecting..."));
 // the agent reads it every minute (the service key reads the private table),
 // saves it to config.json, and restarts: systemd brings it back with the new
 // code, and every connection — MQTT, camera, FTPS — uses it from there.
+//
+// The row is not proof that the owner wrote it, so a code is only saved once
+// the printer itself has accepted it. While the current code works there is
+// nothing to replace (a printer has one code at a time), and a code that the
+// printer refuses leaves config.json exactly as it was.
+let codeRefused = "";   // the last remote code that failed, so it is said once
+async function testAccessCode(code) {
+  return new Promise((resolve) => {
+    const c = connectPrinterMqtt(mqtt, host, { username: "bblp", password: code, reconnectPeriod: 0, connectTimeout: 10_000 }, log);
+    let settled = false;
+    const end = (v) => { if (settled) return; settled = true; try { c.end(true); } catch { /* gone */ } resolve(v); };
+    c.on("connect", () => end(true));
+    c.on("error", () => end(false));
+    c.on("close", () => end(false));
+    setTimeout(() => end(false), 15_000);
+  });
+}
+
 async function checkRemoteAccessCode() {
   try {
     const res = await fetch(`${SB}/rest/v1/shop_settings?key=eq.printer_access_code&select=value`, { headers: sbHeaders, cache: "no-store" });
     if (!res.ok) return;
     const v = (await res.json())[0]?.value;
     const code = String((v && typeof v === "object" ? v.code : v) ?? "").trim();
-    if (!code || code === accessCode || !/^[A-Za-z0-9]{6,16}$/.test(code)) return;
+    if (!code || code === accessCode || code === codeRefused) return;
+    if (!validAccessCode(code)) {
+      codeRefused = code;
+      log("access code from the site ignored: not 8 letters or digits - config.json unchanged");
+      return;
+    }
+    if (client.connected) {
+      codeRefused = code;
+      log("access code from the site ignored: the current code still works - config.json unchanged");
+      return;
+    }
+    if (!(await testAccessCode(code))) {
+      codeRefused = code;
+      log("access code from the site ignored: the printer did not accept it - config.json unchanged");
+      return;
+    }
     const next = { ...cfg, printer: { ...cfg.printer, accessCode: code } };
-    fs.writeFileSync(CONFIG_PATH, JSON.stringify(next, null, 2) + "\n", "utf8");
-    log("a new printer access code arrived from the site - saved, restarting with it");
+    writeConfigFile(CONFIG_PATH, next);
+    log("a new printer access code arrived from the site and the printer accepted it - saved, restarting with it");
     process.exit(1);
   } catch (e) {
     log("access code check failed:", e.message);
@@ -263,7 +305,9 @@ async function reportWhereIAm() {
       headers: { ...sbHeaders, Prefer: "resolution=merge-duplicates,return=minimal" },
       body: JSON.stringify({
         key: "agent_info",
-        value: { host: os.hostname(), ips, platform: `${os.platform()} ${os.arch()}`, user: os.userInfo().username, dir: HERE, version: VERSION, printer: host, at: new Date().toISOString() },
+        // Only what /admin -> "מדפסת" shows (components/admin/PrinterTab.tsx).
+        // The printer's own address is not shown there, so it is not sent.
+        value: { host: os.hostname(), ips, platform: `${os.platform()} ${os.arch()}`, user: os.userInfo().username, dir: HERE, version: VERSION, at: new Date().toISOString() },
       }),
     });
   } catch { /* the next round tries again */ }
@@ -281,7 +325,7 @@ setInterval(reportWhereIAm, 10 * 60_000);
 // What the agent has to say back (the sign-in code, "live as …") goes to
 // "youtube_status".
 function saveConfig(next) {
-  fs.writeFileSync(CONFIG_PATH, JSON.stringify(next, null, 2) + "\n", "utf8");
+  writeConfigFile(CONFIG_PATH, next);
   for (const k of Object.keys(cfg)) delete cfg[k];
   Object.assign(cfg, next);
 }
@@ -295,7 +339,18 @@ async function setSetting(key, value) {
 }
 
 const youtube = makeYoutube({ cfg, saveConfig, report: (v) => setSetting("youtube_status", v), log });
-const ytKey = () => (cfg.youtube?.enabled === false ? "" : cfg.youtube?.streamKey || "");
+// Checked where it is used as well as where it arrives: the key goes into
+// ffmpeg's tee output spec, where | [ ] : \ ' have meaning, and a config.json
+// written by an older agent was never checked at all.
+let ytKeyWarned = false;
+const ytKey = () => {
+  if (cfg.youtube?.enabled === false) return "";
+  const k = cfg.youtube?.streamKey || "";
+  if (!k) return "";
+  if (validStreamKey(k)) return k;
+  if (!ytKeyWarned) { ytKeyWarned = true; log("youtube: the saved stream key is not a valid key (letters, digits, - and _ only) - not streaming to YouTube"); }
+  return "";
+};
 
 async function checkRemoteYoutube() {
   try {
@@ -310,9 +365,26 @@ async function checkRemoteYoutube() {
       log("youtube: disconnected from the site");
     } else {
       next = { ...before };
-      for (const k of ["streamKey", "clientId", "clientSecret", "titleTemplate", "descriptionTemplate"]) {
+      // Each field must have the shape the real setting has. One bad field
+      // refuses the whole row: half of somebody else's settings is no better.
+      const checks = {
+        streamKey: validStreamKey,
+        clientId: validClientId,
+        clientSecret: validClientSecret,
+        titleTemplate: (s) => s.length <= TITLE_TEMPLATE_MAX * 2,
+        descriptionTemplate: (s) => s.length <= DESCRIPTION_TEMPLATE_MAX * 2,
+      };
+      const bad = Object.keys(checks).filter((k) => v[k] != null && (typeof v[k] !== "string" || (v[k].trim() && !checks[k](v[k].trim()))));
+      if (bad.length) {
+        log(`youtube: settings from the site refused - invalid ${bad.join(", ")}. config.json unchanged`);
+        await setSetting("youtube_setup", { received: true, refused: bad, hasKey: !!before.streamKey, hasClient: !!before.clientId });
+        return;
+      }
+      for (const k of ["streamKey", "clientId", "clientSecret"]) {
         if (typeof v[k] === "string" && v[k].trim()) next[k] = v[k].trim();
       }
+      if (typeof v.titleTemplate === "string" && v.titleTemplate.trim()) next.titleTemplate = cleanTemplate(v.titleTemplate, TITLE_TEMPLATE_MAX, false);
+      if (typeof v.descriptionTemplate === "string" && v.descriptionTemplate.trim()) next.descriptionTemplate = cleanTemplate(v.descriptionTemplate, DESCRIPTION_TEMPLATE_MAX, true);
       if (typeof v.enabled === "boolean") next.enabled = v.enabled;
       // A different OAuth client cannot use the old client's sign-in.
       if (next.clientId !== before.clientId) next.refreshToken = "";
@@ -364,9 +436,13 @@ function liveText() {
   const mins = num(p.mc_remaining_time);
   const time = mins == null ? "" : mins >= 60 ? `${Math.floor(mins / 60)} שעות ו-${mins % 60} דקות` : `${mins} דקות`;
   const vars = { name, model, filament: filamentName() || "PLA", layers: String(num(p.total_layer_num) ?? ""), time, ref };
+  // The templates are cleaned again here: a config.json from before the checks
+  // may hold anything.
+  const titleTpl = cleanTemplate(cfg.youtube?.titleTemplate, TITLE_TEMPLATE_MAX, false) || DEFAULT_TITLE;
+  const descTpl = cleanTemplate(cfg.youtube?.descriptionTemplate, DESCRIPTION_TEMPLATE_MAX, true) || DEFAULT_DESCRIPTION;
   ytText = {
-    title: cleanTitle(fill(cfg.youtube?.titleTemplate || DEFAULT_TITLE, vars)),
-    description: fill(cfg.youtube?.descriptionTemplate || DEFAULT_DESCRIPTION, vars).replace(/[<>]/g, "").slice(0, 4900),
+    title: cleanTitle(fill(titleTpl, vars)),
+    description: fill(descTpl, vars).replace(/[<>]/g, "").slice(0, 4900),
   };
   ytTextFor = job;
   return ytText;
@@ -572,10 +648,12 @@ const branded = () => cfg.live?.branding !== false && fs.existsSync(BRAND_H);
 // Older ffmpeg builds do not verify by default and do not know the option at
 // all, so it is dropped the moment one of them says so.
 let tlsFlag = true;
+// The input may only open what an RTSP(S)-over-TCP stream needs.
 const RTSP_IN = (url) => [
   "-nostdin", "-loglevel", "error",
   "-rtsp_transport", "tcp",
   ...(tlsFlag ? ["-tls_verify", "0"] : []),
+  "-protocol_whitelist", "rtsp,rtsps,rtp,tcp,tls,udp",
   "-i", url,
 ];
 
@@ -653,9 +731,14 @@ function stopStream() {
 }
 
 // ─── The older way: single JPEG frames on port 6000 ──────────────────────────
-// Whether that port speaks TLS or plain TCP has differed between firmwares, so
-// try both and remember whichever answered.
-let camMode = cfg.camera?.mode || "";
+// Whether that port speaks TLS or plain TCP has differed between firmwares.
+// The login carries the access code, so it only ever goes out over TLS (with
+// the printer's certificate pinned) - there is no automatic fallback to plain
+// TCP, which a LAN attacker could force just by resetting the TLS attempt.
+// A printer that really speaks plain TCP only has to be set so by hand in
+// config.json: camera.mode = "plain".
+const camMode = cfg.camera?.mode === "plain" ? "plain" : "tls";
+if (camMode === "plain") log("camera: config.json camera.mode is \"plain\" - the access code goes to port 6000 unencrypted");
 
 function grabOnce(mode) {
   return new Promise((resolve) => {
@@ -681,7 +764,7 @@ function grabOnce(mode) {
     };
 
     if (mode === "plain") sock = net.connect({ host, port: 6000, timeout: 12_000 }, () => sock.write(auth));
-    else sock = tls.connect({ host, port: 6000, rejectUnauthorized: false, timeout: 12_000 }, () => sock.write(auth));
+    else sock = connectPinned({ host, port: 6000, timeout: 12_000, log }, () => sock.write(auth));
     sock.on("data", onData);
     sock.on("error", () => done(null));
     sock.on("timeout", () => done(null));
@@ -690,16 +773,8 @@ function grabOnce(mode) {
 }
 
 async function grabFrame() {
-  for (const mode of camMode ? [camMode] : ["tls", "plain"]) {
-    const jpeg = await grabOnce(mode);
-    if (jpeg && jpeg.length > 1000) {
-      if (camMode !== mode) log(`camera: the ${mode === "tls" ? "encrypted" : "plain"} connection works - using it from now on`);
-      camMode = mode;
-      return jpeg;
-    }
-  }
-  camMode = "";
-  return null;
+  const jpeg = await grabOnce(camMode);
+  return jpeg && jpeg.length > 1000 ? jpeg : null;
 }
 
 // A camera that never answers should be said out loud once, not swallowed on a
@@ -922,6 +997,12 @@ function startLive() {
   runId = Date.now().toString(36);
   hlsStartedFor = url;
   hlsYtKey = ytKey();
+  // The key is already limited to [A-Za-z0-9_-]; this is the last line of
+  // defence for the tee spec, whose | [ ] \ ' would add outputs of their own.
+  if (hlsYtKey && !teeSafe(rtmpOutput(hlsYtKey))) {
+    log("youtube: the stream key cannot be used safely - streaming to the site only");
+    hlsYtKey = "";
+  }
 
   const authed = url.replace(/^rtsps?:\/\//i, (m) => `${m}bblp:${encodeURIComponent(accessCode)}@`);
   // Re-encoding rather than copying the printer's video: it forces a keyframe
@@ -1228,22 +1309,23 @@ let social = [];                 // [{ platform, url }] — in memory only, neve
 const socialProcs = new Map();   // platform → { proc, started }
 const socialWhy = {};            // platform → what happened last, for /admin
 
-const joinKey = (url, key) => {
-  const u = String(url || "").trim();
-  const k = String(key || "").trim();
-  if (!k) return u;
-  return u.endsWith("/") ? u + k : `${u}/${k}`;
-};
-
 async function checkSocialTargets() {
   try {
     const res = await fetch(`${SB}/rest/v1/shop_settings?key=eq.${TARGETS_KEY}&select=value`, { headers: sbHeaders, cache: "no-store" });
     if (!res.ok) return;
     const v = (await res.json())[0]?.value;
     if (!v || typeof v !== "object" || v.received) return;
-    const next = (Array.isArray(v.targets) ? v.targets : [])
-      .filter((t) => t && /^rtmps?:\/\//i.test(String(t.url || "").trim()))
-      .map((t) => ({ platform: String(t.platform || "other").replace(/[^a-z]/gi, "").slice(0, 16) || "other", url: joinKey(t.url, t.key) }));
+    // Only rtmp(s) on 1935/443 to a public host: the row is not proof that the
+    // owner wrote it, and an unchecked URL turns this machine into a probe of
+    // the home network (settings-guard.mjs).
+    const next = [];
+    for (const t of (Array.isArray(v.targets) ? v.targets : []).slice(0, 4)) {
+      if (!t || typeof t !== "object") continue;
+      const platform = String(t.platform || "other").replace(/[^a-z]/gi, "").slice(0, 16) || "other";
+      const r = await checkLiveTarget(t);
+      if (r.error) { log(`social live: ${platform} target refused - ${r.error}`); socialWhy[platform] = "refused: invalid target"; continue; }
+      next.push({ platform, url: r.url });
+    }
     stopSocial();
     social = next;
     for (const t of social) socialWhy[t.platform] = "waiting";
@@ -1295,7 +1377,7 @@ function socialTick(on) {
     if (running && Date.now() - running.started < 15_000) continue;
     const args = [
       "-nostdin", "-loglevel", "error",
-      "-re", "-i", playlist,
+      "-re", "-protocol_whitelist", "file", "-i", playlist,
       "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
       ...(vBrand ? ["-loop", "1", "-i", BRAND_V] : []),
       "-filter_complex", verticalFilter(vBrand),
@@ -1313,7 +1395,8 @@ function socialTick(on) {
     proc.stderr?.on("data", (d) => {
       if (said++ >= 3) return;
       const text = String(d).replace(/rtmps?:\/\/[^\s]+/gi, "rtmp://<target>").trim();
-      if (text) { log(`${t.platform}:`, text.slice(0, 200)); socialWhy[t.platform] = text.slice(0, 120); }
+      // The full text stays in the local log; the shared row gets a category.
+      if (text) { log(`${t.platform}:`, text.slice(0, 200)); socialWhy[t.platform] = socialReason(text); }
     });
     proc.on("exit", (code) => {
       entry.proc = null;

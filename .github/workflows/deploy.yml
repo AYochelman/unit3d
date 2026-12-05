@@ -89,6 +89,25 @@ jobs:
         with:
           enablement: true
 
+      # The coupon list is served to every visitor. Whatever /admin committed,
+      # the served copy carries no owner notes and no plaintext private codes
+      # (same rule as publicCoupons in lib/coupons.ts).
+      - name: Strip private coupon fields
+        run: |
+          node -e '
+            const fs = require("fs"), { createHash } = require("crypto");
+            const f = "public/coupons.json";
+            if (!fs.existsSync(f)) process.exit(0);
+            const norm = (s) => String(s).trim().toUpperCase().replace(/\s+/g, "");
+            const list = JSON.parse(fs.readFileSync(f, "utf8"));
+            const out = (Array.isArray(list) ? list : []).map(({ note, createdAt, private: p, ...c }) => {
+              if (c.codeHash || !p) return c;
+              const h = createHash("sha256").update("unit3d-coupon:" + norm(c.code), "utf8").digest("hex");
+              return { ...c, code: "#" + h.slice(0, 8), codeHash: h };
+            });
+            fs.writeFileSync(f, JSON.stringify(out, null, 2) + "\n");
+          '
+
       - name: Build static export
         env:
           STATIC_EXPORT: "1"
@@ -128,6 +147,8 @@ jobs:
           npm run build
           mkdir -p ../out/preview
           cp -r out/. ../out/preview/
+          # The preview serves the live, already-stripped coupon list.
+          if [ -f ../out/coupons.json ]; then cp ../out/coupons.json ../out/preview/coupons.json; fi
 
       - name: Say what the preview did
         run: |

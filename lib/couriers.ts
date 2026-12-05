@@ -66,6 +66,37 @@ export type Shipment = {
 };
 
 /**
+ * Hosts whose tracking pages this file already links to. A pasted link on one
+ * of these is a carrier's page whoever pasted it.
+ */
+const COURIER_HOSTS = ["israelpost.co.il", "ups.com", "fedex.com", "dhl.com"];
+
+const onCourierHost = (host: string): boolean =>
+  COURIER_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
+
+/**
+ * A pasted tracking link, or nothing.
+ *
+ * `shipment` sits on the order row, and before the orders insert is locked
+ * down an anonymous insert can carry one. So a pasted link is used only when it
+ * is https, and, unless the caller vouches for it (`trustPasted`: the owner
+ * set it), only when its host is a carrier listed here.
+ */
+export function safePastedUrl(raw: string | undefined, trustPasted = true): string | undefined {
+  const pasted = raw?.trim();
+  if (!pasted) return undefined;
+  let u: URL;
+  try {
+    u = new URL(pasted);
+  } catch {
+    return undefined;
+  }
+  if (u.protocol !== "https:" || u.username || u.password) return undefined;
+  if (!trustPasted && !onCourierHost(u.hostname.toLowerCase())) return undefined;
+  return u.href;
+}
+
+/**
  * Where to send the customer to follow the parcel.
  *
  * A pasted link wins over a built one: it was seen working by a person, the
@@ -73,11 +104,11 @@ export type Shipment = {
  * neither, and the letter then prints the number without pretending it is
  * clickable.
  */
-export function trackUrl(s: Shipment | undefined): string | undefined {
+export function trackUrl(s: Shipment | undefined, opts: { trustPasted?: boolean } = {}): string | undefined {
   if (!s) return undefined;
-  const pasted = s.url?.trim();
+  const pasted = safePastedUrl(s.url, opts.trustPasted ?? true);
   if (pasted) return pasted;
-  const code = s.code.trim();
+  const code = (s.code ?? "").trim();
   if (!code) return undefined;
   return COURIER_BY_ID[s.courier]?.track?.(code);
 }

@@ -1,3 +1,6 @@
+-- ⚠ 5.12.2026: superseded by supabase/migrations/20261205_01_security_lockdown.sql.
+-- Do not re-run the create policy lines below: they reopen the data to any signed-in user.
+
 -- ═══════════════════════════════════════════════════════════════════════════
 --  Unit 3D · ביקורות + תמונות. הדבקה אחת ב-SQL Editor → Run.
 --  אפשר להריץ שוב בלי נזק.

@@ -6,7 +6,7 @@ import Pill from "@/components/ui/Pill";
 import { Field, Input, Select } from "@/components/ui/Field";
 import AdminSaveToSite from "@/components/AdminSaveToSite";
 import { useAdminStore } from "@/lib/admin-store";
-import { couponLabel, couponState, normalizeCode, suggestCode, type Coupon } from "@/lib/coupons";
+import { couponLabel, couponState, normalizeCode, publicCoupons, suggestCode, type Coupon } from "@/lib/coupons";
 import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import { PRODUCTS, PRODUCT_BY_ID, fidgetGrams } from "@/lib/products";
@@ -106,7 +106,7 @@ export default function CouponsTab() {
     }, () => {});
   };
 
-  const siteFile = () => `${JSON.stringify(coupons, null, 2)}\n`;
+  const siteFile = () => `${JSON.stringify(publicCoupons(coupons), null, 2)}\n`;
 
   return (
     <div className="space-y-4">

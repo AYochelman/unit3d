@@ -1,6 +1,6 @@
 "use client";
-import type { Shipment } from "./couriers";
-import type { OrderDecision, PlacedOrder } from "./orders";
+import { COURIERS, type CourierId, type Shipment } from "./couriers";
+import { makeTrackToken, type DeliveryId, type OrderDecision, type OrderLine, type PlacedOrder } from "./orders";
 import { liveEmailHtml, liveEmailSubject, orderEmailHtml, orderEmailSubject, readyEmailHtml, readyEmailSubject } from "./order-email";
 import { CONTACT } from "./contact";
 
@@ -81,23 +81,37 @@ export type PlaceResult = "saved" | "not-configured" | "failed";
 export async function placeOrder(o: PlacedOrder): Promise<PlaceResult> {
   const c = await shopConfig();
   if (!isConfigured(c)) return "not-configured";
-  try {
-    const res = await fetch(`${c.supabaseUrl}/rest/v1/orders`, {
+  const row = {
+    ref: o.ref,
+    placed_at: o.at,
+    customer: o.customer,
+    inquiry: o.inquiry,
+    delivery: o.delivery,
+    note: o.note ?? "",
+    lines: o.lines,
+    items_total: o.itemsTotal,
+    decision: "pending",
+  };
+  // The tracking secret. Without it order_status() answers anyone who guesses
+  // the five-digit ref (docs/order-tracking.md).
+  const trackToken = o.trackToken || makeTrackToken();
+  const post = (body: object) =>
+    fetch(`${c.supabaseUrl}/rest/v1/orders`, {
       method: "POST",
       headers: { ...headers(c), Prefer: "return=minimal" },
-      body: JSON.stringify({
-        ref: o.ref,
-        placed_at: o.at,
-        customer: o.customer,
-        inquiry: o.inquiry,
-        delivery: o.delivery,
-        note: o.note ?? "",
-        lines: o.lines,
-        items_total: o.itemsTotal,
-        decision: "pending",
-      }),
+      body: JSON.stringify(body),
     });
-    return res.ok ? "saved" : "failed";
+  try {
+    const res = await post({ ...row, track_token: trackToken });
+    if (res.ok) return "saved";
+    // A table that has not had the column added yet (PGRST204, "Could not find
+    // the 'track_token' column"). The order matters more than the token: send
+    // it once more without one.
+    const why = await res.text().catch(() => "");
+    if (res.status === 400 && /PGRST204|track_token/.test(why)) {
+      return (await post(row)).ok ? "saved" : "failed";
+    }
+    return "failed";
   } catch {
     return "failed";
   }
@@ -153,6 +167,45 @@ export async function adminSignOut(access: string): Promise<boolean> {
   }
 }
 
+/**
+ * Is this signed-in user the shop's owner, or just someone with an account?
+ *
+ * A valid Supabase session proves only that somebody signed in. Until the
+ * database itself answers "admin or not", every tab used to treat any session
+ * as the owner's. `public.is_admin()` is that answer.
+ *
+ * - "admin": the function says yes.
+ * - "not-admin": the function says no. The caller signs out.
+ * - "legacy": the function is not deployed yet (404 / PGRST202). Behaves as
+ *   before, so the admin keeps working until the migration runs.
+ * - "error": anything else (network, 5xx). The caller does not open the tabs,
+ *   but keeps the saved sign-in so a retry can succeed.
+ */
+export type AdminCheck = "admin" | "not-admin" | "legacy" | "error";
+
+export async function adminCheck(token: string): Promise<AdminCheck> {
+  const c = await shopConfig();
+  if (!isConfigured(c) || !token) return "error";
+  try {
+    const res = await fetch(`${c.supabaseUrl}/rest/v1/rpc/is_admin`, {
+      method: "POST",
+      headers: headers(c, token),
+      body: "{}",
+      cache: "no-store",
+    });
+    if (res.ok) {
+      const v: unknown = await res.json().catch(() => null);
+      return v === true ? "admin" : "not-admin";
+    }
+    if (res.status === 404) return "legacy";
+    const body: unknown = await res.json().catch(() => null);
+    const code = body && typeof body === "object" ? (body as { code?: unknown }).code : undefined;
+    return code === "PGRST202" ? "legacy" : "error";
+  } catch {
+    return "error";
+  }
+}
+
 async function authRequest(grant: string, body: Record<string, string>): Promise<Session | null> {
   const c = await shopConfig();
   if (!isConfigured(c)) return null;
@@ -170,45 +223,101 @@ async function authRequest(grant: string, body: Record<string, string>): Promise
   }
 }
 
-type Row = {
-  ref: string;
-  placed_at: string | null;
-  created_at: string | null;
-  customer: PlacedOrder["customer"] | null;
-  inquiry: string | null;
-  delivery: PlacedOrder["delivery"] | null;
-  note: string | null;
-  lines: PlacedOrder["lines"] | null;
-  items_total: number | null;
-  decision: OrderDecision | null;
-  decision_note: string | null;
-  decided_at: string | null;
-  progress: boolean[] | null;
-  live_email_at: string | null;
-  ready_email_at: string | null;
-  shipment: Shipment | null;
-};
+/**
+ * Rows anyone can write.
+ *
+ * The anon key may INSERT into orders, and `customer`, `lines` and `shipment`
+ * are free jsonb. A single row with an object where a name should be used to
+ * make React throw and take the whole orders queue down with it. So nothing
+ * from the table is trusted for its shape: every field is coerced to what the
+ * UI expects, and a row with no usable ref is dropped.
+ */
+type Row = Record<string, unknown>;
 
-const toOrder = (r: Row): PlacedOrder => ({
-  ref: r.ref,
-  at: r.placed_at || r.created_at || new Date().toISOString(),
-  customer: r.customer ?? { name: "", phone: "", kind: "" },
-  inquiry: r.inquiry ?? "",
-  delivery: r.delivery ?? "pickup",
-  note: r.note ?? "",
-  lines: Array.isArray(r.lines) ? r.lines : [],
-  itemsTotal: r.items_total,
-  decision: r.decision ?? "pending",
-  decisionNote: r.decision_note ?? "",
-  ...(Array.isArray(r.progress) ? { progress: r.progress } : {}),
-  ...(r.decided_at ? { decidedAt: r.decided_at } : {}),
-  // A row written before the column existed simply has no shipment, which is
-  // also what an order that has not left yet looks like. Same absence, and
-  // nothing downstream has to tell the two apart.
-  ...(r.shipment ? { shipment: r.shipment } : {}),
-  ...(r.live_email_at ? { liveEmailAt: r.live_email_at } : {}),
-  ...(r.ready_email_at ? { readyEmailAt: r.ready_email_at } : {}),
-});
+const str = (v: unknown, max = 2000): string =>
+  typeof v === "string" ? v.slice(0, max) : typeof v === "number" && Number.isFinite(v) ? String(v) : "";
+const optStr = (v: unknown, max = 2000): string | undefined => str(v, max) || undefined;
+const num = (v: unknown): number | null => (typeof v === "number" && Number.isFinite(v) ? v : null);
+const isObj = (v: unknown): v is Row => !!v && typeof v === "object" && !Array.isArray(v);
+const isoOrNull = (v: unknown): string | null =>
+  typeof v === "string" && v.length <= 40 && !Number.isNaN(Date.parse(v)) ? v : null;
+
+const DELIVERIES: readonly DeliveryId[] = ["pickup", "post", "courier"];
+const DECISIONS: readonly OrderDecision[] = ["pending", "approved", "rejected", "refunded"];
+const COURIER_IDS = new Set<string>(COURIERS.map((c) => c.id));
+
+function toCustomer(v: unknown): PlacedOrder["customer"] {
+  const c = isObj(v) ? v : {};
+  const email = optStr(c.email, 320);
+  const unit = optStr(c.unit, 300);
+  const company = optStr(c.company, 500);
+  const address = optStr(c.address, 500);
+  return {
+    name: str(c.name, 200),
+    phone: str(c.phone, 40),
+    kind: str(c.kind, 100),
+    ...(email ? { email } : {}),
+    ...(unit ? { unit } : {}),
+    ...(company ? { company } : {}),
+    ...(address ? { address } : {}),
+  };
+}
+
+function toLine(v: unknown): OrderLine | null {
+  if (!isObj(v)) return null;
+  const qty = num(v.qty);
+  const itemId = optStr(v.itemId, 200);
+  const designSvg = optStr(v.designSvg, 200_000);
+  return {
+    title: str(v.title, 300) || "שורה לא תקינה",
+    summary: Array.isArray(v.summary) ? v.summary.map((x) => str(x, 300)).filter(Boolean).slice(0, 40) : [],
+    qty: qty != null && qty > 0 ? Math.min(Math.floor(qty), 100_000) : 1,
+    price: num(v.price),
+    ...(itemId ? { itemId } : {}),
+    ...(designSvg ? { designSvg } : {}),
+  };
+}
+
+function toShipment(v: unknown): Shipment | undefined {
+  if (!isObj(v)) return undefined;
+  const courier = typeof v.courier === "string" && COURIER_IDS.has(v.courier) ? (v.courier as CourierId) : "other";
+  const url = optStr(v.url, 600);
+  return { courier, code: str(v.code, 100), ...(url ? { url } : {}), at: isoOrNull(v.at) ?? "" };
+}
+
+const toOrder = (r: Row): PlacedOrder | null => {
+  const ref = str(r.ref, 60);
+  // Refs key plain objects in the admin (notes, mail state), so a ref that
+  // names something on Object.prototype ("__proto__") is not a ref.
+  if (!/^[\w-]{1,60}$/.test(ref) || ref in Object.prototype) return null;
+  const lines = Array.isArray(r.lines)
+    ? r.lines.map(toLine).filter((l): l is OrderLine => l !== null).slice(0, 200)
+    : [];
+  const decidedAt = isoOrNull(r.decided_at);
+  const shipment = toShipment(r.shipment);
+  const liveEmailAt = isoOrNull(r.live_email_at);
+  const readyEmailAt = isoOrNull(r.ready_email_at);
+  return {
+    ref,
+    at: isoOrNull(r.placed_at) || isoOrNull(r.created_at) || new Date().toISOString(),
+    customer: toCustomer(r.customer),
+    inquiry: str(r.inquiry, 300),
+    delivery: DELIVERIES.find((d) => d === r.delivery) ?? "pickup",
+    note: str(r.note, 5000),
+    lines,
+    itemsTotal: num(r.items_total),
+    decision: DECISIONS.find((d) => d === r.decision) ?? "pending",
+    decisionNote: str(r.decision_note, 2000),
+    ...(Array.isArray(r.progress) ? { progress: r.progress.slice(0, 200).map((x) => x === true) } : {}),
+    ...(decidedAt ? { decidedAt } : {}),
+    // A row written before the column existed simply has no shipment, which is
+    // also what an order that has not left yet looks like. Same absence, and
+    // nothing downstream has to tell the two apart.
+    ...(shipment ? { shipment } : {}),
+    ...(liveEmailAt ? { liveEmailAt } : {}),
+    ...(readyEmailAt ? { readyEmailAt } : {}),
+  };
+};
 
 /** Everything that came in, newest first. */
 export async function adminOrders(token: string): Promise<PlacedOrder[]> {
@@ -219,8 +328,19 @@ export async function adminOrders(token: string): Promise<PlacedOrder[]> {
     cache: "no-store",
   });
   if (!res.ok) throw new Error(String(res.status));
-  const rows = (await res.json()) as Row[];
-  return rows.map(toOrder);
+  const rows: unknown = await res.json();
+  if (!Array.isArray(rows)) return [];
+  const out: PlacedOrder[] = [];
+  for (const r of rows) {
+    if (!isObj(r)) continue;
+    try {
+      const o = toOrder(r);
+      if (o) out.push(o);
+    } catch {
+      /* a row we cannot read is skipped, never fatal */
+    }
+  }
+  return out;
 }
 
 /** Which items came off the plate, written back to the same row. */

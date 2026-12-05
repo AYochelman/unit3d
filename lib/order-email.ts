@@ -287,7 +287,8 @@ const READY: Record<PlacedOrder["delivery"], { title: string; lead: string; subj
 function trackingRow(o: PlacedOrder): string {
   const s = o.shipment;
   if (!s) return "";
-  const url = trackUrl(s);
+  // Same rule as the admin: an off-list pasted link only on an order the owner decided.
+  const url = trackUrl(s, { trustPasted: o.decision !== "pending" && !!o.decidedAt });
   // dir="ltr" on the code alone, not on the row: a tracking number is Latin
   // and digits, and letting it inherit RTL reorders it. The label beside it
   // stays Hebrew, which is why only the code is isolated.

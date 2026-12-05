@@ -1,5 +1,7 @@
 # ביקורות שמתפרסמות לבד
 
+> **⚠ מ-5.12.2026:** ההרשאות שבקובץ הזה (`to authenticated using (true)`) פתחו את הנתונים לכל מי שנרשם. הן הוחלפו ב-`supabase/migrations/20261205_01_security_lockdown.sql`. **לא להריץ שוב את שורות ה-`create policy` שכאן**, אחרת הפרצה חוזרת.
+
 הביקורת של לקוח נכתבת ישירות לטבלה ומופיעה באתר מיד — בלי אישור ובלי שלב ביניים.
 הקוד באתר כבר מוכן (`lib/reviews-remote.ts`, `components/ReviewForm.tsx`,
 `components/admin/ReviewsTab.tsx`). מה שנשאר: להריץ פעם אחת את ה-SQL הזה בפרויקט

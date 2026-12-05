@@ -11,16 +11,17 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import mqtt from "mqtt";
+import { connectPrinterMqtt } from "./printer-tls.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const cfg = JSON.parse(fs.readFileSync(path.join(HERE, "config.json"), "utf8"));
 const { host, serial, accessCode } = cfg.printer;
 const want = (process.argv[2] || "").toLowerCase();
 
-const client = mqtt.connect(`mqtts://${host}:8883`, {
+// Certificate pinned on first use (printer-tls.mjs) before the code is sent.
+const client = connectPrinterMqtt(mqtt, host, {
   username: "bblp",
   password: accessCode,
-  rejectUnauthorized: false,
   connectTimeout: 10_000,
   reconnectPeriod: 0,
 });

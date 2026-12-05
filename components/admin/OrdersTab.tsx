@@ -18,6 +18,7 @@ import {
 import { adminDecide, adminOrders, adminProgress, isConfigured, markLiveEmailSent, markReadyEmailSent, saveShipment, sendLiveEmail, sendOrderEmail, sendReadyEmail, shopConfig, type EmailResult, type ShopConfig } from "@/lib/orders-remote";
 import { COURIERS, COURIER_BY_ID, courierName, trackUrl, type CourierId, type Shipment } from "@/lib/couriers";
 import { useSupabaseSession } from "@/lib/use-supabase-session";
+import RowBoundary from "./RowBoundary";
 import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";
 
@@ -371,8 +372,8 @@ export default function OrdersTab() {
       ) : (
         <div className="space-y-2">
           {shown.map((o) => (
+            <RowBoundary key={o.ref}>
             <OrderRow
-              key={o.ref}
               order={o}
               open={openRef === o.ref}
               onToggle={() => setOpenRef(openRef === o.ref ? null : o.ref)}
@@ -387,6 +388,7 @@ export default function OrdersTab() {
               onSendLive={() => void tellLive(o, true)}
               onRemove={isRemote(o.ref) ? null : () => removeLocal(o.ref)}
             />
+            </RowBoundary>
           ))}
         </div>
       )}
@@ -472,7 +474,9 @@ function ShipmentBox({ order: o, onShip }: { order: PlacedOrder; onShip: (s: Shi
   const [url, setUrl] = useState(o.shipment?.url ?? "");
   const known = !!COURIER_BY_ID[courier]?.track;
   const saved = o.shipment;
-  const link = trackUrl(saved);
+  // A pasted link on a row the owner never touched may have come from whoever
+  // inserted the order: show it only once he has decided on it.
+  const link = trackUrl(saved, { trustPasted: o.decision !== "pending" && !!o.decidedAt });
   const dirty =
     courier !== (saved?.courier ?? "israel-post") ||
     code.trim() !== (saved?.code ?? "") ||
@@ -526,7 +530,7 @@ function ShipmentBox({ order: o, onShip }: { order: PlacedOrder; onShip: (s: Shi
           <span className="text-ink-500">עוד לא נשלח</span>
         )}
         {link && (
-          <a href={link} target="_blank" rel="noreferrer" className="text-flame hover:underline">
+          <a href={link} target="_blank" rel="noopener noreferrer" className="text-flame hover:underline">
             פתח מעקב ←
           </a>
         )}

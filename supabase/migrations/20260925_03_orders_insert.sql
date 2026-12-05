@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════════
---  NOT APPLIED. Step 1 of this file WILL break ordering if applied alone.
+--  SUPERSEDED by 20261205_01_security_lockdown.sql — do not run this file.
 --
 --  Finding C: anon may insert an order, and the only condition is that `ref`
 --  is between 6 and 40 characters. The INSERT grant also covers the columns

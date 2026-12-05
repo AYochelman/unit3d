@@ -16,6 +16,7 @@ import rejectedFile from "../../data/rejected-models.json";
 const REJECTED = new Set(((rejectedFile as { rejected?: (string | number)[] }).rejected ?? []).map((id) => String(id).replace(/^mw-/, "")));
 const CANDIDATES = QUEUED.filter((c) => !REJECTED.has(String(c.id).replace(/^mw-/, "")));
 import SyncStatus from "./SyncStatus";
+import RowBoundary from "./RowBoundary";
 import { SHELF_LABEL, SHELVES, type Decision, type DecisionsFile, type ModelDecision } from "@/lib/candidates";
 import { fetchRepoQueue, useApprovalsStore } from "@/lib/approvals-store";
 import { useAdminStore } from "@/lib/admin-store";
@@ -153,7 +154,7 @@ export default function ApprovalsTab() {
             התור מתמלא מהסריקה של התוסף בכרום, פעם ביום. למטה — מתי זה קרה לאחרונה ומה יצא מזה.
           </p>
         </div>
-        <SyncStatus />
+        <RowBoundary fallback={null}><SyncStatus /></RowBoundary>
       </div>
     );
   }

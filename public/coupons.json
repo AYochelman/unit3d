@@ -1,12 +1,11 @@
 [
   {
-    "code": "חיר",
+    "code": "#706c2897",
     "kind": "percent",
     "value": 10,
     "minTotal": 20,
-    "note": "הודעה של גניגר",
     "active": true,
-    "createdAt": "2026-10-02T11:07:43.503Z"
+    "codeHash": "706c2897d57cd8118e2c1ddf0060d914a4a96e04ff44a3242024e92e2a44172d"
   },
   {
     "code": "אינסטגרם",
@@ -14,9 +13,7 @@
     "value": 15,
     "itemId": "mw-2851979",
     "itemName": "מעבר בקבוק שמן זית",
-    "note": "אינסטגרם · מעבר בקבוק שמן זית ב-15₪",
-    "active": true,
-    "createdAt": "2026-10-10T17:00:00.000Z"
+    "active": true
   },
   {
     "code": "INSTAGRAM",
@@ -24,17 +21,13 @@
     "value": 15,
     "itemId": "mw-2851979",
     "itemName": "מעבר בקבוק שמן זית",
-    "note": "אינסטגרם · מעבר בקבוק שמן זית ב-15₪",
-    "active": true,
-    "createdAt": "2026-10-10T17:00:00.000Z"
+    "active": true
   },
   {
     "code": "RG10",
     "kind": "percent",
     "value": 10,
-    "note": "10% עד יום ראשון 6.12",
     "until": "2026-12-06",
-    "active": true,
-    "createdAt": "2026-12-03T11:00:00.000Z"
+    "active": true
   }
 ]

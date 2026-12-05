@@ -216,14 +216,14 @@ async function main() {
   fs.writeFileSync(PENDING, JSON.stringify(out, null, 2) + "\n", "utf8");
 
   patchStatus("sweep", {
-    readAt: readAt ?? null,
+    readAt: typeof readAt === "string" && !Number.isNaN(Date.parse(readAt)) ? readAt : null,
     checkedAt: new Date().toISOString(),
-    models: (doc.ids ?? []).length,
-    likes: doc.likes?.length ?? 0,
+    models: Array.isArray(doc.ids) ? Math.min(doc.ids.length, 100000) : 0,
+    likes: Array.isArray(doc.likes) ? Math.min(doc.likes.length, 100000) : 0,
     newToQueue: added,
   });
   const when = readAt ? new Date(readAt).toLocaleString("he-IL") : "—";
-  console.log(c.b(`\n  נקרא מ${from} (${when}): ${(doc.ids ?? []).length} מודלים · ${added} חדשים לתור`));
+  console.log(c.b(`\n  נקרא מ${from} (${when}): ${(Array.isArray(doc.ids) ? doc.ids.length : 0)} מודלים · ${added} חדשים לתור`));
   if (doc.likes?.length) console.log(c.d(`  ${doc.likes.length} לייקים — נשארים לייקים, לא נכנסים כהחלטה`));
 
   if (KEEP) {

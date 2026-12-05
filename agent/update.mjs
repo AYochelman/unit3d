@@ -37,7 +37,7 @@ const BRANCH = "main";
 const ARCHIVE = `https://codeload.github.com/${REPO}/tar.gz/refs/heads/${BRANCH}`;
 
 // Anything the owner's machine owns rather than the repository.
-const KEEP = new Set(["config.json", "ffmpeg.exe", "ffmpeg", "camera-test.jpg", ".cam.jpg"]);
+const KEEP = new Set(["config.json", ".printer-cert.json", "ffmpeg.exe", "ffmpeg", "camera-test.jpg", ".cam.jpg"]);
 
 console.log(`\n  Unit 3D · updating the agent\n  currently version ${VERSION}\n`);
 

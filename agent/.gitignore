@@ -4,3 +4,4 @@ ffmpeg.exe
 ffmpeg
 .ffmpeg-tmp/
 .hls/
+.printer-cert.json

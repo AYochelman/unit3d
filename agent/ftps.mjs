@@ -17,6 +17,7 @@
  */
 import net from "node:net";
 import tls from "node:tls";
+import { verifyPrinterCert } from "./printer-tls.mjs";
 
 const CRLF = "\r\n";
 
@@ -31,8 +32,10 @@ const CRLF = "\r\n";
  * hands over only resumes reliably on 1.2.
  *
  * The certificate is the printer's own, self-signed, on a machine addressed by
- * IP on the LAN — there is no authority that could vouch for it, and the access
- * code is what proves identity here.
+ * IP on the LAN — there is no authority that could vouch for it. So it is
+ * pinned on first use instead (printer-tls.mjs): the control connection is
+ * checked before USER/PASS go out, and every data connection either resumes
+ * that verified session or presents the same pinned certificate.
  */
 const TLS_BASE = {
   rejectUnauthorized: false,
@@ -117,7 +120,12 @@ export async function connectPrinterFtps({ host, password, user = "bblp", port =
    */
   const login = async () => {
     control = await new Promise((resolve, reject) => {
-      const s = tls.connect({ ...TLS_BASE, host, port, timeout: 15_000 }, () => resolve(s));
+      const s = tls.connect({ ...TLS_BASE, host, port, timeout: 15_000 }, () => {
+        // The password is the printer's access code: never to a stranger.
+        const err = verifyPrinterCert(s, host, port, onNote);
+        if (err) { s.destroy(); reject(err); return; }
+        resolve(s);
+      });
       s.on("error", reject);
       s.on("timeout", () => { s.destroy(); reject(new Error("timed out reaching the printer's card")); });
     });
@@ -180,7 +188,13 @@ export async function connectPrinterFtps({ host, password, user = "bblp", port =
 
   const upgrade = (socket, opts) =>
     new Promise((resolve, reject) => {
-      const t = tls.connect({ ...opts, socket }, () => resolve(t));
+      const t = tls.connect({ ...opts, socket }, () => {
+        // A resumed session passes (only the verified server holds it); a
+        // full handshake must show the pinned certificate.
+        const err = verifyPrinterCert(t, host, port, onNote);
+        if (err) { t.destroy(); reject(err); return; }
+        resolve(t);
+      });
       t.once("error", reject);
       setTimeout(() => reject(new Error("no handshake")), 8000);
     });

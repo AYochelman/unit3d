@@ -18,7 +18,7 @@ const auth = async (token: string) => {
   };
 };
 
-export const validAccessCode = (s: string) => /^[A-Za-z0-9]{6,16}$/.test(s.trim());
+export const validAccessCode = (s: string) => /^[A-Za-z0-9]{8}$/.test(s.trim());
 
 export async function saveAccessCode(token: string, code: string): Promise<boolean> {
   const a = await auth(token);
@@ -76,7 +76,16 @@ export async function agentInfo(token: string): Promise<AgentInfo | null> {
   try {
     const res = await fetch(`${a.url}/rest/v1/shop_settings?key=eq.agent_info&select=value`, { headers: a.headers, cache: "no-store" });
     if (!res.ok) return null;
-    return ((await res.json())[0]?.value as AgentInfo | undefined) ?? null;
+    const raw: unknown = await res.json();
+    const v: unknown = Array.isArray(raw) && raw[0] && typeof raw[0] === "object" ? (raw[0] as { value?: unknown }).value : null;
+    if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+    const r = v as Record<string, unknown>;
+    const t = (x: unknown) => (typeof x === "string" ? x.slice(0, 200) : "");
+    return {
+      host: t(r.host), platform: t(r.platform), user: t(r.user), dir: t(r.dir),
+      version: t(r.version), printer: t(r.printer), at: t(r.at),
+      ips: Array.isArray(r.ips) ? r.ips.filter((x): x is string => typeof x === "string").slice(0, 10) : [],
+    };
   } catch {
     return null;
   }
@@ -125,17 +134,49 @@ export type YoutubeStatus = {
   at: string;
 };
 
+/**
+ * The only places Google sends a device-code sign-in. The youtube_status row
+ * can be written by more than the agent until shop_settings is locked to the
+ * admin, so a code is shown only together with one of these exact addresses;
+ * a forged row cannot point the owner anywhere else.
+ */
+const GOOGLE_DEVICE_URLS = new Set(["https://www.google.com/device", "https://google.com/device"]);
+const YT_STATES: readonly YoutubeStatus["state"][] = ["off", "key-only", "signing-in", "needs-code", "connected", "live", "signed-out", "error"];
+
+/** The agent's report, with every field checked; anything off-shape is dropped. */
+function toYoutubeStatus(v: unknown): YoutubeStatus | null {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+  const r = v as Record<string, unknown>;
+  const state = YT_STATES.find((x) => x === r.state);
+  if (!state) return null;
+  const s = (x: unknown, max = 300) => (typeof x === "string" && x ? x.slice(0, max) : undefined);
+  const url = s(r.url);
+  const code = s(r.code, 40);
+  const device = !!url && GOOGLE_DEVICE_URLS.has(url) && !!code && /^[A-Z0-9-]{4,20}$/i.test(code);
+  const video = s(r.video, 20);
+  return {
+    state,
+    ...(device ? { code, url } : {}),
+    until: s(r.until, 40),
+    title: s(r.title, 200),
+    video: video && /^[A-Za-z0-9_-]{11}$/.test(video) ? video : undefined,
+    why: s(r.why, 500),
+    at: s(r.at, 40) ?? "",
+  };
+}
+
 export async function youtubeStatus(token: string): Promise<{ status: YoutubeStatus | null; pending: boolean }> {
   const a = await auth(token);
   if (!a) return { status: null, pending: false };
   try {
     const res = await fetch(`${a.url}/rest/v1/shop_settings?key=in.(youtube_status,youtube_setup)&select=key,value`, { headers: a.headers, cache: "no-store" });
     if (!res.ok) return { status: null, pending: false };
-    const rows = (await res.json()) as { key: string; value: Record<string, unknown> }[];
+    const raw: unknown = await res.json();
+    const rows = Array.isArray(raw) ? raw.filter((r): r is { key: unknown; value: unknown } => !!r && typeof r === "object") : [];
     const setup = rows.find((r) => r.key === "youtube_setup")?.value;
     return {
-      status: (rows.find((r) => r.key === "youtube_status")?.value as YoutubeStatus | undefined) ?? null,
-      pending: !!setup && !setup.received,
+      status: toYoutubeStatus(rows.find((r) => r.key === "youtube_status")?.value),
+      pending: !!setup && typeof setup === "object" && !(setup as Record<string, unknown>).received,
     };
   } catch {
     return { status: null, pending: false };
@@ -174,17 +215,32 @@ export type LiveNow = {
   at: string;
 };
 
+/** shop_settings rows are checked for shape before anything renders them. */
+function toLiveNow(v: unknown): LiveNow | null {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return null;
+  const r = v as Record<string, unknown>;
+  const n = (x: unknown, max = 2000) => (typeof x === "string" && x ? x.slice(0, max) : null);
+  const social: Record<string, string> = {};
+  if (r.social && typeof r.social === "object" && !Array.isArray(r.social)) {
+    for (const [k, val] of Object.entries(r.social as Record<string, unknown>)) {
+      if (typeof val === "string") social[k.slice(0, 40)] = val.slice(0, 200);
+    }
+  }
+  return { printing: r.printing === true, title: n(r.title, 300), description: n(r.description), topic: n(r.topic, 200), social, at: n(r.at, 40) ?? "" };
+}
+
 export async function liveNow(token: string): Promise<{ now: LiveNow | null; pending: boolean }> {
   const a = await auth(token);
   if (!a) return { now: null, pending: false };
   try {
     const res = await fetch(`${a.url}/rest/v1/shop_settings?key=in.(live_now,live_targets)&select=key,value`, { headers: a.headers, cache: "no-store" });
     if (!res.ok) return { now: null, pending: false };
-    const rows = (await res.json()) as { key: string; value: Record<string, unknown> }[];
+    const raw: unknown = await res.json();
+    const rows = Array.isArray(raw) ? raw.filter((r): r is { key: unknown; value: unknown } => !!r && typeof r === "object") : [];
     const t = rows.find((r) => r.key === "live_targets")?.value;
     return {
-      now: (rows.find((r) => r.key === "live_now")?.value as LiveNow | undefined) ?? null,
-      pending: !!t && !t.received,
+      now: toLiveNow(rows.find((r) => r.key === "live_now")?.value),
+      pending: !!t && typeof t === "object" && !(t as Record<string, unknown>).received,
     };
   } catch {
     return { now: null, pending: false };

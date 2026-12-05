@@ -1,5 +1,7 @@
 # תמונה בביקורת
 
+> **⚠ מ-5.12.2026:** ההרשאות שבקובץ הזה (`to authenticated using (true)`) פתחו את הנתונים לכל מי שנרשם. הן הוחלפו ב-`supabase/migrations/20261205_01_security_lockdown.sql`. **לא להריץ שוב את שורות ה-`create policy` שכאן**, אחרת הפרצה חוזרת.
+
 לקוח יכול לצרף תמונה לביקורת, והיא מופיעה באתר יחד איתה — באותו רגע, בלי אישור,
 כמו הביקורת עצמה. הקוד באתר מוכן (`lib/review-photo.ts`, `components/ReviewForm.tsx`,
 `components/admin/ReviewsTab.tsx`). מה שנשאר: הרצה חד-פעמית ב-Supabase — **עמודה

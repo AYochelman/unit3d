@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════════
---  NOT APPLIED. Read this before running any of it.
+--  SUPERSEDED by 20261205_01_security_lockdown.sql — do not run this file.
 --
 --  Finding A: every policy on the private tables reads `TO authenticated
 --  USING (true)`. That is not "the owner can see his orders" — it is "anyone
