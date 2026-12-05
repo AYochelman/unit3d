@@ -15,6 +15,7 @@ import { canPrint, startingMaterial } from "@/lib/offer";
 import { useFilaments, useMaterials } from "@/lib/palette";
 import { useLivePrice, useQuoteOnly } from "@/lib/live-price";
 import { track } from "@/lib/analytics";
+import { tilt } from "@/lib/pointer-motion";
 import { clipSrc } from "@/lib/assets";
 import { designHref, isPersonalizable } from "@/lib/designable";
 import RestockModal from "@/components/RestockModal";
@@ -287,7 +288,7 @@ export function ListingCardView({ c }: { c: ListingCard }) {
    */
   if (c.personalizable && c.designHref) {
     return (
-      <div className={cn(shell, "h-full")} {...hover}>
+      <div className={cn(shell, "h-full")} {...hover} {...tilt()}>
         <Link href={c.href} className="flex flex-col flex-1" onClick={() => track("product_open", { id: c.id, name: c.name })}>
           {body}
         </Link>
@@ -310,7 +311,7 @@ export function ListingCardView({ c }: { c: ListingCard }) {
   // An ordinary product opens on one click. Only the designer asks first —
   // being dropped into an editor is a bigger jump than opening a page.
   return (
-    <Link href={c.href} className={cn(shell, "h-full")} onClick={() => track("product_open", { id: c.id, name: c.name })} {...hover}>
+    <Link href={c.href} className={cn(shell, "h-full")} onClick={() => track("product_open", { id: c.id, name: c.name })} {...hover} {...tilt()}>
       {body}
       <div className="px-3 pb-3 flex items-center justify-between">
         {priceRow}
