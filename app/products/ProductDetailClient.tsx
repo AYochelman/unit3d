@@ -49,6 +49,8 @@ import ColorSwatch from "@/components/ui/ColorSwatch";
 import OtherFinishColors from "@/components/OtherFinishColors";
 import { ColorModeCards, PhotoColorsBadge, SingleColorNote, photoAmsColors } from "@/components/ColorMode";
 import CheaperOptions from "@/components/CheaperOptions";
+import VariantPicker from "@/components/VariantPicker";
+import type { ModelVariant } from "@/lib/variants.generated";
 
 /** MakerWorld plates have no names, so sizes are named by their order. */
 const PLATE_LABEL = ["קטן", "בינוני", "גדול", "ענק"];
@@ -62,7 +64,7 @@ const AMS_OPTIONS = [
 /** Read at the click, not during render: the clock is not render state. */
 const bfLiveAtClick = () => bfPhase(Date.now(), bfForced()) === "live";
 
-export default function ProductDetailClient({ id }: { id: string }) {
+export default function ProductDetailClient({ id, variants }: { id: string; variants?: ModelVariant[] }) {
   // The built-in palette plus any spool the owner added in /admin.
   const FILAMENTS = useFilaments();
   // An event-only product outside its event: explained, not sold.
@@ -101,6 +103,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
   const [optionId, setOptionId] = useState(p?.options?.items[0]?.id);
   // Lightest plate first, so the price the customer lands on is the cheapest one.
   const [plateIdx, setPlateIdx] = useState(0);
+  const [varIdx, setVarIdx] = useState(0);
   const [scale, setScale] = useState<number>(0);
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
@@ -156,15 +159,21 @@ export default function ProductDetailClient({ id }: { id: string }) {
 
   // Several models are published in more than one size. The shop quotes the
   // smallest, and picking a bigger one adds what it actually costs.
-  const plates = p.plates ?? [];
+  // A published version (MakerWorld profile) replaces the size list when there is one.
+  const variant = variants?.[varIdx];
+  const variantMulti = !!variant && variant.colors > 1;
+  const est = (g: number, h: number, c: number) => estimateCost({ grams: g, hours: h, material, colors: c }, settings).recommendedPrice;
+  const variantDelta = (v: ModelVariant) => Math.ceil(est(v.g, v.h, v.colors) - est(variants![0].g, variants![0].h, variants![0].colors));
+  const variantExtra = variant && varIdx > 0 ? variantDelta(variant) : 0;
+  const plates = variants ? [] : p.plates ?? [];
   const plate = plates[Math.min(plateIdx, Math.max(0, plates.length - 1))];
   const plateExtra =
     plate && plates.length > 1
       ? Math.max(0, suggestPrice(plate.g, plate.h, 1) - suggestPrice(plates[0].g, plates[0].h, 1))
       : 0;
 
-  const pickedG = plate?.g ?? p.grams;
-  const pickedH = plate?.h ?? p.hours;
+  const pickedG = variant?.g ?? plate?.g ?? p.grams;
+  const pickedH = variant?.h ?? plate?.h ?? p.hours;
   const scaleRatio = scale > 0 && pickedG > 0 ? (pickedG + scale) / pickedG : 1;
   const scaleAdd = scaleExtra(pickedG, pickedH, scale);
   const color = FILAMENTS.find((f) => f.id === colorId) ?? FILAMENTS[0];
@@ -182,14 +191,14 @@ export default function ProductDetailClient({ id }: { id: string }) {
     const many = estimateCost({ ...unit, material, colors }, settings).recommendedPrice;
     return Math.max(flat, Math.ceil(many - one));
   };
-  const amsSurcharge = amsOn ? amsExtra(amsColors) : 0;
+  const amsSurcharge = amsOn && !variantMulti ? amsExtra(amsColors) : 0;
   // How many filaments the photographed print used (the designer's own slice).
   const photoColors = p.colors ?? 1;
   // Only the DELTA from the product's own default material is a surcharge —
   // the listed catalogue price already includes that default.
   const baseMatAdd = MATERIAL_BY_ID[p.material ?? "pla"].priceAdd;
   const matSurcharge = Math.max(0, mat.priceAdd - baseMatAdd);
-  const unitPrice = basePrice + plateExtra + scaleAdd + matSurcharge + (option?.priceAdd ?? 0) + amsSurcharge;
+  const unitPrice = basePrice + variantExtra + plateExtra + scaleAdd + matSurcharge + (option?.priceAdd ?? 0) + amsSurcharge;
   // Same quantity tier as the cart (lib/pricing.ts), so 5 units cost the
   // same whether chosen here or raised to 5 inside the cart.
   const total = lineTotal(unitPrice, qty);
@@ -197,11 +206,11 @@ export default function ProductDetailClient({ id }: { id: string }) {
   // An AMS print is a different plate: MakerWorld publishes its own weight and
   // time for it, and they are far higher than the single-colour ones. Costing
   // the AMS option off the plain figures is how a two-colour job gets underpriced.
-  const amsUnit = amsOn && p.gramsAms && p.hoursAms ? amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, amsColors, settings) : null;
+  const amsUnit = amsOn && !variantMulti && varIdx === 0 && p.gramsAms && p.hoursAms ? amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, amsColors, settings) : null;
   const grams = override?.grams ?? Math.round((amsUnit ? amsUnit.grams : pickedG) * scaleRatio);
   const hours = override?.hours ?? (amsUnit ? amsUnit.hours : pickedH) * scaleRatio;
   // Show the customer the time for the plate they actually chose.
-  const timeLabel = amsUnit ? fmtHours(amsUnit.hours) : plate ? fmtHours(plate.h) : p.time;
+  const timeLabel = amsUnit ? fmtHours(amsUnit.hours) : variant ? fmtHours(variant.h) : plate ? fmtHours(plate.h) : p.time;
 
   // Availability follows the filament we actually have on the shelf.
   const matInStock = isMaterialInStock(stock, material, filamentsFor(FILAMENTS, material));
@@ -220,6 +229,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
 
   const handleAdd = () => {
     const lines = [
+      ...(variant ? [`גרסה: ${varIdx === 0 ? "כמו בתמונה" : `${varIdx + 1}${variant.name ? ` (${variant.name})` : ""}`}${variantMulti ? ` · ${variant.colors} צבעים` : ""}`] : []),
       `גודל: ${p.size}`,
       `זמן הדפסה: ${timeLabel}`,
       `חומר: ${mat.name}`,
@@ -228,7 +238,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
     if (option) lines.push(`${p.options!.label}: ${option.label}`);
     if (p.engraving && engrave1) lines.push(`${p.engraving.label}: "${engrave1}"`);
     if (p.engraving?.second && engrave2) lines.push(`${p.engraving.second.label}: "${engrave2}"`);
-    if (amsOn) lines.push(`AMS ${amsColors} צבעים (+${fmtILS(amsSurcharge)})`);
+    if (amsOn && !variantMulti) lines.push(`AMS ${amsColors} צבעים (+${fmtILS(amsSurcharge)})`);
     if (qty > 1) lines.push(`כמות: ${qty}`);
     // Ordered during Black Friday: the limited edition, one more item on us.
     if (id === "mystery-box" && bfLiveAtClick()) {
@@ -239,7 +249,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
       summary: lines,
       price: total,
       source,
-      meta: { productId: id, colorId, material, amsOn, amsColors, engrave1, engrave2, optionId, qty, baseUnitPrice: unitPrice },
+      meta: { productId: id, variantId: variant?.id, colorId, material, amsOn, amsColors, engrave1, engrave2, optionId, qty, baseUnitPrice: unitPrice },
     });
     setAdded(true);
     setTimeout(() => setAdded(false), 2500);
@@ -346,6 +356,10 @@ export default function ProductDetailClient({ id }: { id: string }) {
             <span className="text-ink-700">·</span>
             <span className="flex items-center gap-1.5"><Icon name="layers" size={11} />{grams}g</span>
           </div>
+
+          {variants && (
+            <VariantPicker variants={variants} index={varIdx} onPick={(i) => { setVarIdx(i); if (variants[i].colors > 1) setAmsOn(false); }} delta={variantDelta} />
+          )}
 
           {/* Sizes the designer actually published, cheapest first */}
           {plates.length > 1 && (
@@ -511,7 +525,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
           </div>
 
           {/* One colour or several — two cards with their prices, not a switch. */}
-          {p.ams && (
+          {p.ams && !variantMulti && (
             <ColorModeCards
               photoColors={photoColors}
               amsOn={amsOn}

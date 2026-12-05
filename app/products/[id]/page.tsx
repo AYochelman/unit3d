@@ -1,5 +1,6 @@
 import { PRODUCTS, PRODUCT_BY_ID } from "@/lib/products";
 import ProductDetailClient from "../ProductDetailClient";
+import { VARIANTS } from "@/lib/variants.generated";
 import JsonLd from "@/components/seo/JsonLd";
 import { abs, breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
 
@@ -58,7 +59,7 @@ export default async function ProductPage({ params }: Props) {
           />
         </>
       )}
-      <ProductDetailClient id={id} />
+      <ProductDetailClient id={id} variants={VARIANTS[id]} />
     </>
   );
 }

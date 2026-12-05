@@ -1,5 +1,6 @@
 import { FIDGETS } from "@/lib/data";
 import FidgetDetailClient from "./FidgetDetailClient";
+import { VARIANTS } from "@/lib/variants.generated";
 import JsonLd from "@/components/seo/JsonLd";
 import { abs, breadcrumbJsonLd, productJsonLd } from "@/lib/seo";
 
@@ -57,7 +58,7 @@ export default async function FidgetDetailPage({ params }: Props) {
           />
         </>
       )}
-      <FidgetDetailClient id={id} />
+      <FidgetDetailClient id={id} variants={VARIANTS[id]} />
     </>
   );
 }

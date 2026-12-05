@@ -422,7 +422,7 @@ export default function ReviewForm({ itemName, compact }: Props) {
         </button>
       </div>
       <p className="mt-2 text-[11px] text-ink-500 leading-relaxed">
-        הביקורת מתפרסמת באתר מיד, בלי אישור מראש. אפשר לבקש מאיתנו להוריד אותה בכל רגע.
+        הביקורת תעלה לאתר אחרי שנעבור עליה. אפשר לבקש מאיתנו להוריד אותה בכל רגע.
       </p>
     </form>
   );
