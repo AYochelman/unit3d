@@ -210,3 +210,26 @@ alter table public.orders
 ידע שכבר הודיע, ובכל סימון מחדש הלקוח יקבל מייל נוסף. הכתיבה של החותם היא
 בקשה נפרדת משלה בכוונה, כך שעמודה חסרה מפילה את הזיכרון ולא את סימון הפריט
 עצמו.
+
+---
+
+# מ-5.12.2026: המיילים יוצאים מהשרת (`order-email`)
+
+עד עכשיו הדפדפן שלח ל-EmailJS נמען, נושא ו-HTML מלא, ולכן כל מי שהחזיק את
+המפתח הציבורי יכול היה לשלוח כל מייל לכל כתובת בשם החנות. עכשיו הדפדפן אומר
+רק "הזמנה X, מייל Y", והפונקציה `supabase/functions/order-email` קוראת את
+ההזמנה מהמסד וכותבת את המייל בעצמה.
+
+הפעלה, פעם אחת (אחרי `supabase/migrations/20261205_01_security_lockdown.sql`):
+
+```bash
+supabase secrets set EMAILJS_SERVICE_ID=service_xxx EMAILJS_TEMPLATE_ID=template_xxx \
+  EMAILJS_PUBLIC_KEY=xxxx EMAILJS_PRIVATE_KEY=xxxx
+supabase functions deploy order-email --no-verify-jwt
+```
+
+ואז ב-EmailJS → Account → Security: להדליק **Use Private Key** ו-**Allow EmailJS
+API for non-browser applications**. מהרגע הזה המפתח הציבורי לבד כבר לא שולח כלום.
+
+עד שהפונקציה עולה, האתר שולח בדרך הישנה. שום דבר לא נשבר בדרך.
+שינוי בעיצוב מייל ב-`lib/order-email.ts`: `npm run build:email-fn`, קומיט ופריסה מחדש של הפונקציה.

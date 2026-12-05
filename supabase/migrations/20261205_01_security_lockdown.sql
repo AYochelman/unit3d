@@ -321,6 +321,18 @@ end $$;
 revoke all on function public.helpbot_take(text, int, int) from public, anon, authenticated;
 grant execute on function public.helpbot_take(text, int, int) to service_role;
 
+-- ── step 7 · order emails sent by the server (F12, F16, F19) ───────────────
+-- The order-email edge function records each letter here, so a confirmation
+-- goes out once per order. RLS on, no policies: only service_role touches it.
+create table if not exists public.order_emails (
+  ref     text not null,
+  kind    text not null check (kind in ('placed', 'live', 'ready')),
+  sent_at timestamptz not null default now(),
+  primary key (ref, kind)
+);
+alter table public.order_emails enable row level security;
+revoke all on public.order_emails from anon, authenticated;
+
 commit;
 
 -- ── after running · prove it (read only) ───────────────────────────────────

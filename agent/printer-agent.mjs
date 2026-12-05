@@ -305,9 +305,9 @@ async function reportWhereIAm() {
       headers: { ...sbHeaders, Prefer: "resolution=merge-duplicates,return=minimal" },
       body: JSON.stringify({
         key: "agent_info",
-        // Only what /admin -> "מדפסת" shows (components/admin/PrinterTab.tsx).
-        // The printer's own address is not shown there, so it is not sent.
-        value: { host: os.hostname(), ips, platform: `${os.platform()} ${os.arch()}`, user: os.userInfo().username, dir: HERE, version: VERSION, at: new Date().toISOString() },
+        // Only what /admin -> "מדפסת" shows. The OS user, install path and the
+        // printer's own address are not sent: nobody needs them on the site (F46).
+        value: { host: os.hostname(), ips, platform: `${os.platform()} ${os.arch()}`, version: VERSION, at: new Date().toISOString() },
       }),
     });
   } catch { /* the next round tries again */ }

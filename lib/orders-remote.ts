@@ -285,7 +285,7 @@ function toShipment(v: unknown): Shipment | undefined {
   return { courier, code: str(v.code, 100), ...(url ? { url } : {}), at: isoOrNull(v.at) ?? "" };
 }
 
-const toOrder = (r: Row): PlacedOrder | null => {
+export const toOrder = (r: Row): PlacedOrder | null => {
   const ref = str(r.ref, 60);
   // Refs key plain objects in the admin (notes, mail state), so a ref that
   // names something on Object.prototype ("__proto__") is not a ref.
@@ -434,16 +434,60 @@ async function sendMail(o: PlacedOrder, subject: string, html: string): Promise<
   }
 }
 
+/**
+ * The server route (supabase/functions/order-email). The browser names the
+ * order and the letter; the function reads the order and writes the letter,
+ * so nobody can make the shop mail arbitrary text to arbitrary people.
+ *
+ * null = the function is not there yet (not deployed, or no EmailJS secrets),
+ * and the caller falls back to the old browser-side send. Once the owner turns
+ * on EmailJS's private key, that fallback stops working by itself.
+ */
+async function viaServer(body: Record<string, unknown>, token?: string): Promise<EmailResult | null> {
+  const c = await shopConfig();
+  if (!isConfigured(c)) return null;
+  try {
+    const res = await fetch(`${c.supabaseUrl}/functions/v1/order-email`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        apikey: c.supabaseAnonKey,
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
+      },
+      body: JSON.stringify(body),
+    });
+    const j: unknown = await res.json().catch(() => null);
+    const r = isObj(j) ? j.result : undefined;
+    if (r === undefined || r === "not-configured") return null;
+    return r === "sent" || r === "no-address" ? r : "failed";
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * The customer's confirmation. Call it only after placeOrder() resolved
+ * "saved": the server reads the row, so the row must be there first.
+ */
 export async function sendOrderEmail(o: PlacedOrder): Promise<EmailResult> {
-  return sendMail(o, orderEmailSubject(o), orderEmailHtml(o));
+  if (!o.customer.email?.trim()) return "no-address";
+  const server = await viaServer({ kind: "placed", ref: o.ref, token: o.trackToken });
+  return server ?? sendMail(o, orderEmailSubject(o), orderEmailHtml(o));
+}
+
+/** The owner's test letter from /admin, to the address he typed. */
+export async function sendTestEmail(token: string | null, o: PlacedOrder): Promise<EmailResult> {
+  const server = token ? await viaServer({ kind: "test", to: o.customer.email ?? "" }, token) : null;
+  return server ?? sendMail(o, orderEmailSubject(o), orderEmailHtml(o));
 }
 
 /**
  * "It is on the printer", sent from Erez's own browser at the click that
  * approves the order. Same pipe, the middle of the job.
  */
-export async function sendLiveEmail(o: PlacedOrder): Promise<EmailResult> {
-  return sendMail(o, liveEmailSubject(o), liveEmailHtml(o));
+export async function sendLiveEmail(o: PlacedOrder, token?: string | null): Promise<EmailResult> {
+  const server = token ? await viaServer({ kind: "live", ref: o.ref }, token) : null;
+  return server ?? sendMail(o, liveEmailSubject(o), liveEmailHtml(o));
 }
 
 /**
@@ -453,8 +497,9 @@ export async function sendLiveEmail(o: PlacedOrder): Promise<EmailResult> {
  * admin rather than from the customer's browser for the obvious reason: the
  * customer is not there when their order comes off the bench.
  */
-export async function sendReadyEmail(o: PlacedOrder): Promise<EmailResult> {
-  return sendMail(o, readyEmailSubject(o), readyEmailHtml(o));
+export async function sendReadyEmail(o: PlacedOrder, token?: string | null): Promise<EmailResult> {
+  const server = token ? await viaServer({ kind: "ready", ref: o.ref }, token) : null;
+  return server ?? sendMail(o, readyEmailSubject(o), readyEmailHtml(o));
 }
 
 /** Records that the customer has been told, so a re-tick does not tell them twice. */

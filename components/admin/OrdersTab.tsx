@@ -15,7 +15,7 @@ import {
   DELIVERY_BY_ID, deliveryPrice, decodeOrder, doneCount, fulfilment, lineDone, orderTotal, parseOrderMessage,
   type Fulfilment, type OrderDecision, type PlacedOrder,
 } from "@/lib/orders";
-import { adminDecide, adminOrders, adminProgress, isConfigured, markLiveEmailSent, markReadyEmailSent, saveShipment, sendLiveEmail, sendOrderEmail, sendReadyEmail, shopConfig, type EmailResult, type ShopConfig } from "@/lib/orders-remote";
+import { adminDecide, adminOrders, adminProgress, isConfigured, markLiveEmailSent, markReadyEmailSent, saveShipment, sendLiveEmail, sendReadyEmail, sendTestEmail, shopConfig, type EmailResult, type ShopConfig } from "@/lib/orders-remote";
 import { COURIERS, COURIER_BY_ID, courierName, trackUrl, type CourierId, type Shipment } from "@/lib/couriers";
 import { useSupabaseSession } from "@/lib/use-supabase-session";
 import RowBoundary from "./RowBoundary";
@@ -94,7 +94,7 @@ export default function OrdersTab() {
   const sendTest = async () => {
     setTestState("sending");
     const now = new Date();
-    const r = await sendOrderEmail({
+    const r = await sendTestEmail(token, {
       ref: `UNIT3D-TEST${now.getMinutes()}${now.getSeconds()}`,
       at: now.toISOString(),
       customer: { name: "בדיקה", phone: "050-930-0990", email: testTo.trim(), kind: "לקוח פרטי" },
@@ -206,7 +206,7 @@ export default function OrdersTab() {
   const tellLive = async (o: PlacedOrder, force = false) => {
     if (!force && o.liveEmailAt) return;
     setMailing(o.ref);
-    const r = await sendLiveEmail(o);
+    const r = await sendLiveEmail(o, isRemote(o.ref) ? token : null);
     setMailing("");
     setMailed((m) => ({ ...m, [o.ref]: r }));
     if (r !== "sent") return;
@@ -267,7 +267,7 @@ export default function OrdersTab() {
   const tellCustomer = async (o: PlacedOrder, force = false) => {
     if (!force && (fulfilment(o) !== "ready" || o.readyEmailAt)) return;
     setMailing(o.ref);
-    const r = await sendReadyEmail(o);
+    const r = await sendReadyEmail(o, isRemote(o.ref) ? token : null);
     setMailing("");
     setMailed((m) => ({ ...m, [o.ref]: r }));
     if (r !== "sent") return;

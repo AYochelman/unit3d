@@ -278,12 +278,14 @@ export default function ContactClient() {
             track("order_sent", { items: order.lines.length, total: order.itemsTotal, delivery: order.delivery });
 
             setFiled("pending");
-            void placeOrder(order).then((r) => setFiled(r === "saved" ? "saved" : "failed"));
-
-            // And the customer's own copy of what they just ordered.
+            // And the customer's own copy of what they just ordered. It waits
+            // for the row: the server writes the letter from the saved order.
             setMailed("pending");
             setMailTo(order.customer.email ?? "");
-            void sendOrderEmail(order).then(setMailed);
+            void placeOrder(order).then((r) => {
+              setFiled(r === "saved" ? "saved" : "failed");
+              void sendOrderEmail(order).then(setMailed);
+            });
 
             if (items.length) {
               setOrdered(items);

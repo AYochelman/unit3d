@@ -35,7 +35,8 @@
     "translate:names": "node scripts/translate-names.mjs",
     "check:sources": "node scripts/check-sources.mjs",
     "collect:event-candidates": "node scripts/collect-event-candidates.mjs",
-    "apply:event-approvals": "node scripts/apply-event-approvals.mjs"
+    "apply:event-approvals": "node scripts/apply-event-approvals.mjs",
+    "build:email-fn": "node scripts/build-email-fn.mjs"
   },
   "dependencies": {
     "clipper-lib": "^6.4.2",
@@ -56,6 +57,7 @@
     "@types/react-dom": "19.0.3",
     "@types/three": "^0.170.0",
     "autoprefixer": "10.4.20",
+    "esbuild": "^0.28.2",
     "eslint": "9.18.0",
     "eslint-config-next": "^16.2.6",
     "playwright": "^1.49.1",

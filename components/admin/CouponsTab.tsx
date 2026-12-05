@@ -55,6 +55,7 @@ export default function CouponsTab() {
   const [until, setUntil] = useState("");
   const [minTotal, setMinTotal] = useState("");
   const [note, setNote] = useState("");
+  const [isPrivate, setIsPrivate] = useState(false);
   const [itemId, setItemId] = useState("");
   const [query, setQuery] = useState("");
   // The price the customer sees today, so "₪15 instead of …" is the real saving.
@@ -73,6 +74,7 @@ export default function CouponsTab() {
   const add = () => {
     const clean = normalizeCode(code);
     const v = Number(value);
+    if (isPrivate && clean.length < 10) { setErr("קוד ללקוח אחד צריך לפחות 10 תווים, אחרת אפשר לנחש אותו."); return; }
     if (clean.length < 3) { setErr("קוד קצר מדי."); return; }
     if (!Number.isFinite(v) || v <= 0) { setErr("ההנחה חייבת להיות מספר גדול מאפס."); return; }
     if (kind === "percent" && v > 90) { setErr("אחוז ההנחה גבוה מדי."); return; }
@@ -89,12 +91,14 @@ export default function CouponsTab() {
       until: until || undefined,
       minTotal: minTotal ? Math.round(Number(minTotal)) : undefined,
       note: note.trim() || undefined,
+      ...(isPrivate ? { private: true } : {}),
       active: true,
       createdAt: new Date().toISOString(),
     });
     setCode(suggestCode());
     setValue(kind === "percent" ? "10" : "20");
     setNote("");
+    setIsPrivate(false);
     setItemId("");
     setQuery("");
   };
@@ -193,9 +197,13 @@ export default function CouponsTab() {
             <Input type="number" min={0} dir="ltr" value={minTotal} onChange={(e) => setMinTotal(e.target.value)} />
           </Field>
         </div>
-        <Field label="למה הקוד" optional hint="רק אתה רואה את זה">
+        <Field label="למה הקוד" optional hint="לא עולה לאתר. נשאר רק עד שהדף נסגר">
           <Input placeholder="יריד חנוכה · פלוגה ב׳ · פיצוי על איחור" value={note} onChange={(e) => setNote(e.target.value)} />
         </Field>
+        <label className="flex items-center gap-2 text-xs text-ink-400">
+          <input type="checkbox" checked={isPrivate} onChange={(e) => { setIsPrivate(e.target.checked); setErr(""); }} />
+          קוד ללקוח אחד: לא יופיע גלוי בקובץ של האתר (לפחות 10 תווים)
+        </label>
         <div className="flex items-center gap-2">
           <Btn size="sm" icon="plus" onClick={add}>יצירת קוד</Btn>
           {err && <span className="text-xs text-bad">{err}</span>}

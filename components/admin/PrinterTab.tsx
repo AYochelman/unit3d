@@ -89,8 +89,8 @@ export default function PrinterTab() {
             </div>
             {info && (
               <div className="text-[11px] text-ink-400" dir="ltr">
-                {info.host} · {info.ips.join(", ")} · {info.platform} · {info.user}@ · v{info.version}
-                <div className="text-ink-500">{info.dir} · reported {when(info.at)}</div>
+                {info.host} · {info.ips.join(", ")} · {info.platform} · v{info.version}
+                <div className="text-ink-500">reported {when(info.at)}</div>
               </div>
             )}
             {fresh && status.state === "offline" && (
