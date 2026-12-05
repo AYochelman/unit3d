@@ -79,3 +79,6 @@ data/collected-state.json
 
 # Owner-only coupon notes and private codes (F40); never served or committed
 data/coupons-notes.json
+
+# graphify knowledge graph (local)
+graphify-out/
