@@ -41,6 +41,9 @@ import ColorSwatch from "@/components/ui/ColorSwatch";
 import OtherFinishColors from "@/components/OtherFinishColors";
 import { ColorModeCards, PhotoColorsBadge, SingleColorNote, photoAmsColors } from "@/components/ColorMode";
 import CheaperOptions from "@/components/CheaperOptions";
+import VariantPicker from "@/components/VariantPicker";
+import { fmtHours } from "@/lib/costing";
+import type { ModelVariant } from "@/lib/variants.generated";
 import SafetyNote, { isSmallParts } from "@/components/SafetyNote";
 
 // ─── AMS multi-colour options ─────────────────────────────────────────────────
@@ -51,7 +54,7 @@ const AMS_OPTIONS = [
 ] as const;
 
 // ─── Component ────────────────────────────────────────────────────────────────
-export default function FidgetDetailClient({ id }: { id: string }) {
+export default function FidgetDetailClient({ id, variants: profiles }: { id: string; variants?: ModelVariant[] }) {
   // The built-in palette plus any spool the owner added in /admin.
   const FILAMENTS = useFilaments();
   // An event-only product outside its event: explained, not sold.
@@ -79,6 +82,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
   const [added, setAdded]         = useState(false);
   const [askRestock, setAskRestock] = useState(false);
   const [scale, setScale] = useState<number>(0);
+  const [profIdx, setProfIdx] = useState(0);
 
   const ALL_MATERIALS = useMaterials();
   // Fidgets are a PLA product; a fidget in ABS is not the same fidget. So the
@@ -131,12 +135,18 @@ export default function FidgetDetailClient({ id }: { id: string }) {
     const many = estimateCost({ ...unit, material, colors }, settings).recommendedPrice;
     return Math.max(flat, Math.ceil(many - one));
   };
-  const displayTime   = variant?.time ?? f.time;
-  const pickedG       = fidgetGrams(f);
-  const pickedH       = parseHours(displayTime);
+  // A published MakerWorld profile, when the model has several (VariantPicker).
+  const profile       = profiles?.[profIdx];
+  const profileMulti  = !!profile && profile.colors > 1;
+  const est = (g: number, h: number, c: number) => estimateCost({ grams: g, hours: h, material, colors: c }, settings).recommendedPrice;
+  const profileDelta  = (v: ModelVariant) => Math.ceil(est(v.g, v.h, v.colors) - est(profiles![0].g, profiles![0].h, profiles![0].colors));
+  const profileExtra  = profile && profIdx > 0 ? profileDelta(profile) : 0;
+  const displayTime   = profile ? fmtHours(profile.h) : variant?.time ?? f.time;
+  const pickedG       = profile?.g ?? fidgetGrams(f);
+  const pickedH       = profile?.h ?? parseHours(displayTime);
   const scaleRatio    = scale > 0 && pickedG > 0 ? (pickedG + scale) / pickedG : 1;
   const scaleAdd      = scaleExtra(pickedG, pickedH, scale);
-  const amsSurcharge  = amsOn ? amsExtra(amsColors) : 0;
+  const amsSurcharge  = amsOn && !profileMulti ? amsExtra(amsColors) : 0;
   // How many filaments the photographed print used (the designer's own slice).
   // A variant picker already says what it prints in, with its own photo — no
   // gap between picture and price to warn about there.
@@ -145,7 +155,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
   // Fidget list prices assume PLA+, so only the delta above it is a surcharge.
   const baseMatAdd    = MATERIAL_BY_ID.pla_plus.priceAdd;
   const matSurcharge  = Math.max(0, mat.priceAdd - baseMatAdd);
-  const unitPrice     = basePrice + scaleAdd + (variant?.surcharge ?? 0) + amsSurcharge + matSurcharge;
+  const unitPrice     = basePrice + profileExtra + scaleAdd + (variant?.surcharge ?? 0) + amsSurcharge + matSurcharge;
   // The quantity tier the cart applies (lib/pricing.ts): without it, five
   // fidgets carted from here went in at full price, and the 10% only came off
   // if the quantity was then changed inside the cart.
@@ -174,7 +184,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
 
   // The AMS plate is its own print: heavier and much slower than the
   // single-colour one, so costing has to switch to it when AMS is on.
-  const amsUnit       = amsOn && f.gramsAms && f.hoursAms ? amsUnitPlate(pickedG, pickedH, f.gramsAms, f.hoursAms, amsColors, settings) : null;
+  const amsUnit       = amsOn && !profileMulti && profIdx === 0 && f.gramsAms && f.hoursAms ? amsUnitPlate(pickedG, pickedH, f.gramsAms, f.hoursAms, amsColors, settings) : null;
   const weightG       = override?.grams ?? Math.round((amsUnit ? amsUnit.grams : pickedG) * scaleRatio);
   const hours         = override?.hours ?? (amsUnit ? amsUnit.hours : pickedH) * scaleRatio;
 
@@ -187,7 +197,8 @@ export default function FidgetDetailClient({ id }: { id: string }) {
       `חומר: ${mat.name}`,
     ];
     if (variant) lines.push(`גרסה: ${variant.label}`);
-    if (amsOn) lines.push(`AMS ${amsColors} צבעים (+${fmtILS(amsSurcharge)})`);
+    if (profile) lines.push(`גרסה: ${profIdx === 0 ? "כמו בתמונה" : `${profIdx + 1}${profile.name ? ` (${profile.name})` : ""}`}${profileMulti ? ` · ${profile.colors} צבעים` : ""}`);
+    if (amsOn && !profileMulti) lines.push(`AMS ${amsColors} צבעים (+${fmtILS(amsSurcharge)})`);
     if (qty > 1) lines.push(`כמות: ${qty}`);
 
     addItem({
@@ -195,7 +206,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
       summary: lines,
       price: totalPrice,
       source: "fidgets",
-      meta: { fidgetId: id, colorId, material, amsOn, amsColors, qty, variantId, baseUnitPrice: unitPrice },
+      meta: { fidgetId: id, profileId: profile?.id, colorId, material, amsOn, amsColors, qty, variantId, baseUnitPrice: unitPrice },
     });
 
     setAdded(true);
@@ -469,8 +480,12 @@ export default function FidgetDetailClient({ id }: { id: string }) {
             </div>
           </div>
 
+          {profiles && (
+            <VariantPicker variants={profiles} index={profIdx} onPick={(i) => { setProfIdx(i); if (profiles[i].colors > 1) setAmsOn(false); }} delta={profileDelta} />
+          )}
+
           {/* ── One colour or several: two cards with their prices ───────── */}
-          <ColorModeCards
+          {!profileMulti && <ColorModeCards
             photoColors={photoColors}
             amsOn={amsOn}
             amsColors={amsColors}
@@ -479,7 +494,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
             options={AMS_OPTIONS}
             onSingle={() => setAmsOn(false)}
             onMulti={(n) => { setAmsColors(n); setAmsOn(true); }}
-          />
+          />}
 
           {/* ── Quantity ───────────────────────────────────────────────── */}
           <div>
