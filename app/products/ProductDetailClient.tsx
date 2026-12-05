@@ -162,7 +162,7 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
   // A published version (MakerWorld profile) replaces the size list when there is one.
   const variant = variants?.[varIdx];
   const variantMulti = !!variant && variant.colors > 1;
-  const est = (g: number, h: number, c: number) => estimateCost({ grams: g, hours: h, material, colors: c }, settings).recommendedPrice;
+  const est = (g: number, h: number, c: number) => estimateCost({ grams: g, hours: h, material, colors: c, purged: true }, settings).recommendedPrice;
   const variantDelta = (v: ModelVariant) => Math.ceil(est(v.g, v.h, v.colors) - est(variants![0].g, variants![0].h, variants![0].colors));
   const variantExtra = variant && varIdx > 0 ? variantDelta(variant) : 0;
   const plates = variants ? [] : p.plates ?? [];
@@ -187,8 +187,8 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
     const flat = AMS_OPTIONS.find((o) => o.colors === colors)!.surcharge;
     if (!p?.hoursAms || !p?.gramsAms) return flat;
     const one = estimateCost({ grams: p.grams, hours: p.hours, material, colors: 1 }, settings).recommendedPrice;
-    const unit = amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, colors, settings);
-    const many = estimateCost({ ...unit, material, colors }, settings).recommendedPrice;
+    const unit = amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, p.colors ?? 1, settings);
+    const many = estimateCost({ ...unit, material, colors, purged: true }, settings).recommendedPrice;
     return Math.max(flat, Math.ceil(many - one));
   };
   const amsSurcharge = amsOn && !variantMulti ? amsExtra(amsColors) : 0;
@@ -206,7 +206,7 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
   // An AMS print is a different plate: MakerWorld publishes its own weight and
   // time for it, and they are far higher than the single-colour ones. Costing
   // the AMS option off the plain figures is how a two-colour job gets underpriced.
-  const amsUnit = amsOn && !variantMulti && varIdx === 0 && p.gramsAms && p.hoursAms ? amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, amsColors, settings) : null;
+  const amsUnit = amsOn && !variantMulti && varIdx === 0 && p.gramsAms && p.hoursAms ? amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, p.colors ?? 1, settings) : null;
   const grams = override?.grams ?? Math.round((amsUnit ? amsUnit.grams : pickedG) * scaleRatio);
   const hours = override?.hours ?? (amsUnit ? amsUnit.hours : pickedH) * scaleRatio;
   // Show the customer the time for the plate they actually chose.
@@ -623,6 +623,7 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
               hours={hours}
               material={material}
               colors={amsOn ? amsColors : 1}
+              purged={!!amsUnit || variantMulti}
               qty={qty}
               price={unitPrice}
             />

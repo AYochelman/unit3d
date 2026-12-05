@@ -41,6 +41,8 @@ export type CostInput = {
   material: MaterialId;
   /** Number of colours on the part (1 = single colour). */
   colors?: number;
+  /** `grams` is a slicer's multi-colour figure, purge already in it: add no AMS waste on top. */
+  purged?: boolean;
   /**
    * How many separate printed pieces the product is.
    *
@@ -76,7 +78,7 @@ export type CostBreakdown = {
 export function estimateCost(input: CostInput, s: CostSettings): CostBreakdown {
   const qty = Math.max(1, input.qty ?? 1);
   const colors = Math.max(1, input.colors ?? 1);
-  const waste = 1 + s.amsWastePerColor * (colors - 1);
+  const waste = input.purged ? 1 : 1 + s.amsWastePerColor * (colors - 1);
   const gramsUsed = input.grams * waste;
   const spool = s.spoolPrices[input.material] ?? 100;
 
@@ -113,12 +115,14 @@ export function estimateCost(input: CostInput, s: CostSettings): CostBreakdown {
  * that plate often carries several copies (mw-2989492: 120g alone, 1018g on a
  * 7-up AMS plate). Pricing one unit off the whole plate quoted ₪187 for a ₪30
  * item. When the AMS plate is more than twice one purged copy, divide it back
- * to one unit.
+ * to one unit. `plateColors` is the plate's own colour count (the photo), not
+ * the customer's pick: the plate holds the same copies whatever they choose.
+ * The result is a slicer figure, so cost it with `purged: true`.
  */
 export function amsUnitPlate(
-  grams: number, hours: number, gramsAms: number, hoursAms: number, colors: number, s: CostSettings,
+  grams: number, hours: number, gramsAms: number, hoursAms: number, plateColors: number, s: CostSettings,
 ): { grams: number; hours: number } {
-  const unitG = grams * (1 + s.amsWastePerColor * (Math.max(1, colors) - 1));
+  const unitG = grams * (1 + s.amsWastePerColor * (Math.max(2, plateColors) - 1));
   const copies = unitG > 0 && gramsAms > unitG * 2 ? Math.round(gramsAms / unitG) : 1;
   return { grams: gramsAms / copies, hours: hoursAms / copies };
 }

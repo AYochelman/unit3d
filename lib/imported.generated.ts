@@ -51,7 +51,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 33.54,
-    "grams": 563,
+    "grams": 503,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb4325284d7c1f5/design/dd827ac1b5f7486c.png?x-oss-process=image/resize,w_400/format,webp",
@@ -72,7 +72,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb4325284d7c1f5/design/063ba572a67b5628.png",
       "https://makerworld.bblmw.com/makerworld/model/USb4325284d7c1f5/design/1fc46a16194026a3.png",
       "https://makerworld.bblmw.com/makerworld/model/USb4325284d7c1f5/design/8c2e20cd8a00aaf7.png"
-    ]
+    ],
+    "gramsAms": 563,
+    "hoursAms": 33.54
   },
   {
     "id": "mw-2336776",
@@ -122,7 +124,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 35.58,
-    "grams": 206,
+    "grams": 166,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe027330b95323f/design/cd53258c8dc02555.png?x-oss-process=image/resize,w_400/format,webp",
@@ -157,7 +159,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe027330b95323f/design/d6b9a866e0eb61d8.gif",
       "https://makerworld.bblmw.com/makerworld/model/USe027330b95323f/design/8aeaa38e93824f29.gif",
       "https://makerworld.bblmw.com/makerworld/model/USe027330b95323f/design/7405e12a46249684.gif"
-    ]
+    ],
+    "gramsAms": 206,
+    "hoursAms": 35.58
   },
   {
     "id": "mw-239395",
@@ -361,7 +365,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 8.62,
-    "grams": 217,
+    "grams": 160,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbbb5d2114d3a3a/design/4c69eddb13e409ba.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -387,7 +391,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbbb5d2114d3a3a/design/2229f7e6da0098ac.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USbbb5d2114d3a3a/design/e5b37bda7cedc816.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USbbb5d2114d3a3a/design/f4757f1c3b58c8e6.jpg"
-    ]
+    ],
+    "gramsAms": 217,
+    "hoursAms": 8.62
   },
   {
     "id": "mw-1543681",
@@ -549,7 +555,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 5.12,
-    "grams": 138,
+    "grams": 123,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6c30f4160c3a80/design/2025-09-03_1d7a4c1bc92fc8.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -575,7 +581,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6c30f4160c3a80/design/2025-09-03_727d8f78abea2.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US6c30f4160c3a80/design/2025-09-03_540b1f9ab42d88.gif",
       "https://makerworld.bblmw.com/makerworld/model/US6c30f4160c3a80/design/2025-09-03_2ea753fb2c3ef.png"
-    ]
+    ],
+    "gramsAms": 138,
+    "hoursAms": 5.12
   },
   {
     "id": "mw-1954658",
@@ -731,7 +739,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 8.02,
-    "grams": 89,
+    "grams": 79,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US82bcca28b3efca/design/8ec367190df833eb.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -757,7 +765,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US82bcca28b3efca/design/bd591af3768097fd.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US82bcca28b3efca/design/4758307e7f6febee.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US82bcca28b3efca/design/e8e42a94b66b71f1.jpg"
-    ]
+    ],
+    "gramsAms": 89,
+    "hoursAms": 8.02
   },
   {
     "id": "mw-2734706",
@@ -1449,7 +1459,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 6.22,
-    "grams": 127,
+    "grams": 102,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USffc7ff5180d0c4/design/2025-05-04_7ef5dd293b873.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -1471,7 +1481,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USffc7ff5180d0c4/design/2025-05-04_d81f7cd20740f8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USffc7ff5180d0c4/design/2025-05-08_224f5be7d8ae5.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USffc7ff5180d0c4/design/2025-05-04_20ebbd307ac6d.jpg"
-    ]
+    ],
+    "gramsAms": 127,
+    "hoursAms": 6.22
   },
   {
     "id": "mw-2715471",
@@ -1509,7 +1521,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 2.3,
-    "grams": 27,
+    "grams": 24,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USdcf4ef070069bf/design/8accdb6d9cb5351e.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -1534,7 +1546,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USdcf4ef070069bf/design/1d49985f5979bdd8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USdcf4ef070069bf/design/53a99537642a7d7e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USdcf4ef070069bf/design/15b96b133ccef6e8.jpg"
-    ]
+    ],
+    "gramsAms": 27,
+    "hoursAms": 2.3
   },
   {
     "id": "mw-2633270",
@@ -1760,7 +1774,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 0.83,
-    "grams": 19,
+    "grams": 17,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US3de6cd0098205d/design/f45e492836b9b6df.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -1787,7 +1801,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US3de6cd0098205d/design/27e750fec953d0a3.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US3de6cd0098205d/design/e9ef5de90ef7a307.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US3de6cd0098205d/design/f46650e7393b755d.jpg"
-    ]
+    ],
+    "gramsAms": 19,
+    "hoursAms": 0.83
   },
   {
     "id": "mw-1971172",
@@ -1966,7 +1982,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 10.46,
-    "grams": 402,
+    "grams": 359,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US5138160b733efe/design/86912350f0925356.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -1998,7 +2014,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US5138160b733efe/design/e8919a24a57c11f2.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US5138160b733efe/design/ed98ffcb0e70a375.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US5138160b733efe/design/efc8dac507bd9c51.jpg"
-    ]
+    ],
+    "gramsAms": 402,
+    "hoursAms": 10.46
   },
   {
     "id": "mw-1074963",
@@ -2205,7 +2223,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 10.62,
-    "grams": 350,
+    "grams": 282,
     "size": "~250mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US12972a5af2a9ce/design/2025-09-15_4b3ed7814e194.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -2229,7 +2247,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US12972a5af2a9ce/design/2025-09-15_b01b976725ee8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US12972a5af2a9ce/design/2025-09-15_c8631d33a19988.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US12972a5af2a9ce/design/e2fae28a05aff7b6.jpg"
-    ]
+    ],
+    "gramsAms": 350,
+    "hoursAms": 10.62
   },
   {
     "id": "mw-2955037",
@@ -2325,7 +2345,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 3.22,
-    "grams": 136,
+    "grams": 121,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US491e278269d15c/design/2025-03-29_1cebe1f11b126.png?x-oss-process=image/resize,w_400/format,webp",
@@ -2352,7 +2372,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US491e278269d15c/design/2025-03-29_b8c88234b432c.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US491e278269d15c/design/2025-03-29_00c1b67a8e76b.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US491e278269d15c/design/2025-03-29_c78e2c7e452a6.png"
-    ]
+    ],
+    "gramsAms": 136,
+    "hoursAms": 3.22
   },
   {
     "id": "mw-1876976",
@@ -2391,7 +2413,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 6.56,
-    "grams": 102,
+    "grams": 75,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US10d4d23ee80015/design/2025-07-15_10941ad119162.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -2413,7 +2435,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US10d4d23ee80015/design/2025-07-15_10941ad119162.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US10d4d23ee80015/design/2025-07-15_3f4ae7edc536.png"
-    ]
+    ],
+    "gramsAms": 102,
+    "hoursAms": 6.56
   },
   {
     "id": "mw-1842643",
@@ -2481,7 +2505,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "screen",
     "hours": 1.64,
-    "grams": 44,
+    "grams": 35,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbe7688652c4923/design/2024-12-04_c28b22fd6955f8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -2505,7 +2529,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbe7688652c4923/design/2024-12-04_0049edf7ec6bb8.png",
       "https://makerworld.bblmw.com/makerworld/model/USbe7688652c4923/design/2024-12-04_0f2a2748c0455.png",
       "https://makerworld.bblmw.com/makerworld/model/USbe7688652c4923/design/2025-01-19_cec4554e568dd8.webp"
-    ]
+    ],
+    "gramsAms": 44,
+    "hoursAms": 1.64
   },
   {
     "id": "mw-1532701",
@@ -2553,7 +2579,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 9.53,
-    "grams": 223,
+    "grams": 180,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US35230994ff2dc8/design/49ffb6b6607b8560.gif?x-oss-process=image/resize,w_400/format,jpeg",
@@ -2578,7 +2604,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US35230994ff2dc8/design/0741ff58f92cde83.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US35230994ff2dc8/design/9bdbf060ba7991ac.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US35230994ff2dc8/design/0f304af86a27e80c.jpeg"
-    ]
+    ],
+    "gramsAms": 223,
+    "hoursAms": 9.53
   },
   {
     "id": "mw-1292618",
@@ -2689,7 +2717,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 10.52,
-    "grams": 257,
+    "grams": 207,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc43d344240789b/design/2023-12-30_1a77ad5e5ca1b.gif?x-oss-process=image/resize,w_400/format,jpeg",
@@ -2711,7 +2739,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc43d344240789b/design/2023-12-30_b94c2c132d3ad8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc43d344240789b/design/2023-12-30_84338af7c7d418.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc43d344240789b/design/2023-12-30_b76f806594e278.jpg"
-    ]
+    ],
+    "gramsAms": 257,
+    "hoursAms": 10.52
   },
   {
     "id": "mw-2870508",
@@ -2764,7 +2794,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 14.7,
-    "grams": 325,
+    "grams": 262,
     "size": "~250mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US57263c4fa5dd7e/design/9e02bacde7f13b3b.png?x-oss-process=image/resize,w_400/format,webp",
@@ -2787,7 +2817,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US57263c4fa5dd7e/design/74a4d8ae4f37833a.gif",
       "https://makerworld.bblmw.com/makerworld/model/US57263c4fa5dd7e/design/ef163a5c22d329d7.gif",
       "https://makerworld.bblmw.com/makerworld/model/US57263c4fa5dd7e/design/4cf92eef239bb5c0.jpeg"
-    ]
+    ],
+    "gramsAms": 325,
+    "hoursAms": 14.7
   },
   {
     "id": "mw-2822595",
@@ -3117,7 +3149,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 11.89,
-    "grams": 511,
+    "grams": 456,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf8909b60bfdf0f/design/2026-01-16_2948632dec2fc.png?x-oss-process=image/resize,w_400/format,webp",
@@ -3146,7 +3178,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf8909b60bfdf0f/design/2026-01-16_71dd3a612511a8.gif",
       "https://makerworld.bblmw.com/makerworld/model/USf8909b60bfdf0f/design/b684e3d31925a219.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf8909b60bfdf0f/design/8cebea96062aed2e.jpeg"
-    ]
+    ],
+    "gramsAms": 511,
+    "hoursAms": 11.89
   },
   {
     "id": "mw-2606112",
@@ -3344,7 +3378,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "screen",
     "hours": 6.73,
-    "grams": 90,
+    "grams": 73,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US113aa2120cebe8/design/bb27710d7fa29a07.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -3372,7 +3406,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US113aa2120cebe8/design/394609ad1602905c.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US113aa2120cebe8/design/83733dd752cfcbea.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US113aa2120cebe8/design/279921fa85c10680.jpeg"
-    ]
+    ],
+    "gramsAms": 90,
+    "hoursAms": 6.73
   },
   {
     "id": "mw-1903673",
@@ -3412,7 +3448,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 16.1,
-    "grams": 345,
+    "grams": 308,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US8ca2edc946da42/design/2024-12-20_a8ba5cc8084fe.gif?x-oss-process=image/resize,w_400/format,jpeg",
@@ -3436,7 +3472,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US8ca2edc946da42/design/2024-12-20_fb0e943822234.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US8ca2edc946da42/design/2024-12-20_7e1bf2ce6d798.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US8ca2edc946da42/design/2024-12-20_415cef889397d.jpg"
-    ]
+    ],
+    "gramsAms": 345,
+    "hoursAms": 16.1
   },
   {
     "id": "mw-1369010",
@@ -3444,7 +3482,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 9.55,
-    "grams": 108,
+    "grams": 87,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US54c7f67236e1cd/design/2025-04-29_e9be53e65938d.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -3467,7 +3505,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US54c7f67236e1cd/design/2025-04-29_e9be53e65938d.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US54c7f67236e1cd/design/2025-04-29_f7fb2d22a24648.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US54c7f67236e1cd/design/2025-04-29_4a1c42ffd58ab.jpeg"
-    ]
+    ],
+    "gramsAms": 108,
+    "hoursAms": 9.55
   },
   {
     "id": "mw-641029",
@@ -3538,7 +3578,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 7.08,
-    "grams": 101,
+    "grams": 90,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4ae9fc305c5aff/design/68acef09ab3d4958.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -3561,7 +3601,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4ae9fc305c5aff/design/cfa73ff43ba94065.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US4ae9fc305c5aff/design/6b52ea8d8e29e774.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US4ae9fc305c5aff/design/4956f3e529babb2e.jpg"
-    ]
+    ],
+    "gramsAms": 101,
+    "hoursAms": 7.08
   },
   {
     "id": "mw-2845609",
@@ -3639,7 +3681,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 56.94,
-    "grams": 624,
+    "grams": 459,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USec157644f9f4bc/design/2760784dd8b2c307.png?x-oss-process=image/resize,w_400/format,webp",
@@ -3672,7 +3714,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USec157644f9f4bc/design/a5364795193ad8c5.png",
       "https://makerworld.bblmw.com/makerworld/model/USec157644f9f4bc/design/a0c2adbc53549220.png",
       "https://makerworld.bblmw.com/makerworld/model/USec157644f9f4bc/design/bc2abfc0f9346cc3.png"
-    ]
+    ],
+    "gramsAms": 624,
+    "hoursAms": 56.94
   },
   {
     "id": "mw-2864973",
@@ -3680,7 +3724,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "screen",
     "hours": 6,
-    "grams": 84,
+    "grams": 75,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf08f0ffd97aad5/design/62aefbffd7d690ad.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -3703,7 +3747,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf08f0ffd97aad5/design/07c84039fc0bf1a2.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf08f0ffd97aad5/design/1d7c98eebd279497.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf08f0ffd97aad5/design/cab3475c706ad678.jpg"
-    ]
+    ],
+    "gramsAms": 84,
+    "hoursAms": 6
   },
   {
     "id": "mw-942697",
@@ -3817,7 +3863,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "screen",
     "hours": 27.65,
-    "grams": 481,
+    "grams": 354,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc348d320c5ba5c/design/2024-10-19_d7070464b7a378.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -3840,7 +3886,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc348d320c5ba5c/design/2024-10-19_0131f5c5b79048.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc348d320c5ba5c/design/2024-10-19_191ac99cf88cd8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc348d320c5ba5c/design/2024-10-19_8dc94fd0b17c7.jpg"
-    ]
+    ],
+    "gramsAms": 481,
+    "hoursAms": 27.65
   },
   {
     "id": "mw-1806217",
@@ -3848,7 +3896,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 5.4,
-    "grams": 62,
+    "grams": 55,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_9ab5ab3e48155.png?x-oss-process=image/resize,w_400/format,webp",
@@ -3869,7 +3917,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_9af84dd34602f8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_c113c7640ada38.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_ff8eef48ca907.jpg"
-    ]
+    ],
+    "gramsAms": 62,
+    "hoursAms": 5.4
   },
   {
     "id": "mw-2868512",
@@ -3877,7 +3927,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 7.6,
-    "grams": 215,
+    "grams": 192,
     "size": "~160mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7e9f5f355aa673/design/42cf272e75a41e32.png?x-oss-process=image/resize,w_400/format,webp",
@@ -3898,7 +3948,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7e9f5f355aa673/design/f6d841d2e1559ddc.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7e9f5f355aa673/design/91d002ecb099a27f.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7e9f5f355aa673/design/29c9702a25f2d9a1.jpg"
-    ]
+    ],
+    "gramsAms": 215,
+    "hoursAms": 7.6
   },
   {
     "id": "mw-805546",
@@ -4363,7 +4415,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.22,
-    "grams": 48,
+    "grams": 43,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6cbd709c8c1361/design/2025-07-20_3052c75e8c0be8.gif?x-oss-process=image/resize,w_400/format,jpeg",
@@ -4382,7 +4434,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "colorHex": "#FFFFFF",
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US6cbd709c8c1361/design/2025-07-20_3052c75e8c0be8.gif"
-    ]
+    ],
+    "gramsAms": 48,
+    "hoursAms": 2.22
   },
   {
     "id": "mw-490385",
@@ -4560,7 +4614,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר לחיה, מודפס ב-PETG שעמיד במים ובשמש.",
     "shelf": "pets",
     "hours": 0.79,
-    "grams": 10,
+    "grams": 9,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US40cc488e392c10/design/2023-10-18_26d473ec46c2e.png",
@@ -4579,7 +4633,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US40cc488e392c10/design/2023-10-18_26d473ec46c2e.png",
       "https://makerworld.bblmw.com/makerworld/model/US40cc488e392c10/design/2023-10-18_4424d0c9d5bb9.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US40cc488e392c10/design/2023-10-18_11dcfaa7c4cbd.jpeg"
-    ]
+    ],
+    "gramsAms": 10,
+    "hoursAms": 0.79
   },
   {
     "id": "mw-59619",
@@ -4751,7 +4807,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 17.4,
-    "grams": 264,
+    "grams": 236,
     "size": "~160mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US2b5895de2cf322/design/2023-08-14_77ed0625c0313.png",
@@ -4769,7 +4825,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US2b5895de2cf322/design/2023-08-14_77ed0625c0313.png",
       "https://makerworld.bblmw.com/makerworld/model/US2b5895de2cf322/design/2023-08-14_4fe2cb953ef7f.webp"
-    ]
+    ],
+    "gramsAms": 264,
+    "hoursAms": 17.4
   },
   {
     "id": "mw-18687",
@@ -4777,7 +4835,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 18.97,
-    "grams": 697,
+    "grams": 622,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US230df8842ce285/design/4c19f7a8233eb5e7.png",
@@ -4798,7 +4856,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US230df8842ce285/design/c00006892d88df33.png",
       "https://makerworld.bblmw.com/makerworld/model/US230df8842ce285/design/defb39ad60c22eab.png",
       "https://makerworld.bblmw.com/makerworld/model/US230df8842ce285/design/2023-09-24_f6c9ebd69a16f.webp"
-    ]
+    ],
+    "gramsAms": 697,
+    "hoursAms": 18.97
   },
   {
     "id": "mw-13127",
@@ -4905,7 +4965,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מתנה ממותגת. אפשר עם הלוגו שלכם, מ-10 יחידות ומעלה.",
     "shelf": "b2b",
     "hours": 1.73,
-    "grams": 85,
+    "grams": 76,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US30f7d3c4ff3dec/design/2023-09-23_c3f4aec92bb29.jpg",
@@ -4925,7 +4985,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US30f7d3c4ff3dec/design/2023-09-23_da7413d6b3886.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US30f7d3c4ff3dec/design/2023-09-23_203d27e81374d.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US30f7d3c4ff3dec/design/2023-09-23_a400fcfeafb87.jpg"
-    ]
+    ],
+    "gramsAms": 85,
+    "hoursAms": 1.73
   },
   {
     "id": "mw-29407",
@@ -4963,7 +5025,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מתנה ממותגת. אפשר עם הלוגו שלכם, מ-10 יחידות ומעלה.",
     "shelf": "b2b",
     "hours": 4.1,
-    "grams": 88,
+    "grams": 65,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US37ff3007e0082e/design/2023-09-24_746dd2ae9d86c.jpeg",
@@ -4986,7 +5048,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US37ff3007e0082e/design/2023-09-24_aa5e52c1535d88.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US37ff3007e0082e/design/2023-09-24_97e9d30296cff8.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US37ff3007e0082e/design/2023-09-24_8de56967f4f758.jpeg"
-    ]
+    ],
+    "gramsAms": 88,
+    "hoursAms": 4.1
   },
   {
     "id": "mw-2868647",
@@ -4994,7 +5058,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר לחיה, מודפס ב-PETG שעמיד במים ובשמש.",
     "shelf": "pets",
     "hours": 0.29,
-    "grams": 5,
+    "grams": 4,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd14a7847edf2a5/design/4f520e2c202837f5.png",
@@ -5017,7 +5081,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd14a7847edf2a5/design/7e426bafb9a7bf67.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USd14a7847edf2a5/design/07eb0e83ee10172e.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USd14a7847edf2a5/design/53b47e411b3c8d68.jpeg"
-    ]
+    ],
+    "gramsAms": 5,
+    "hoursAms": 0.29
   },
   {
     "id": "mw-30796",
@@ -5081,7 +5147,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.86,
-    "grams": 53,
+    "grams": 47,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb5a65b3b77d66b/design/2023-10-15_f2debe4ef2ed.jpg",
@@ -5102,7 +5168,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb5a65b3b77d66b/design/2023-10-15_09c1ced766cdf.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb5a65b3b77d66b/design/2023-10-15_2d0761927a42e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb5a65b3b77d66b/design/2023-10-15_4f6c67af7b6f7.jpg"
-    ]
+    ],
+    "gramsAms": 53,
+    "hoursAms": 1.86
   },
   {
     "id": "mw-40121",
@@ -5110,7 +5178,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 0.99,
-    "grams": 24,
+    "grams": 21,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf3add452e9c84c/design/2023-10-13_9f6bc93f05c9e8.jpeg",
@@ -5127,7 +5195,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "colorHex": "#000000",
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/USf3add452e9c84c/design/2023-10-13_9f6bc93f05c9e8.jpeg"
-    ]
+    ],
+    "gramsAms": 24,
+    "hoursAms": 0.99
   },
   {
     "id": "mw-18734",
@@ -5350,7 +5420,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מתנה ממותגת. אפשר עם הלוגו שלכם, מ-10 יחידות ומעלה.",
     "shelf": "b2b",
     "hours": 1.12,
-    "grams": 18,
+    "grams": 16,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US540a018c581904/design/2023-10-15_74c2f61855afe.jpg",
@@ -5368,7 +5438,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US540a018c581904/design/2023-10-15_74c2f61855afe.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US540a018c581904/design/2023-10-15_210baf8b4fa33.jpg"
-    ]
+    ],
+    "gramsAms": 18,
+    "hoursAms": 1.12
   },
   {
     "id": "mw-18624",
@@ -5430,7 +5502,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 0.76,
-    "grams": 10,
+    "grams": 9,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USeb6a82b339d970/design/2023-10-24_6efa15141e9bb.jpg",
@@ -5448,7 +5520,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/USeb6a82b339d970/design/2023-10-24_6efa15141e9bb.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USeb6a82b339d970/design/2023-10-23_d329c0ceaca72.png"
-    ]
+    ],
+    "gramsAms": 10,
+    "hoursAms": 0.76
   },
   {
     "id": "mw-42910",
@@ -5763,7 +5837,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "שלוש גרסאות בסגנון יפנדי מינימליסטי. מתייבש מהר, קל לניקוי.",
     "shelf": "home",
     "hours": 8.28,
-    "grams": 152,
+    "grams": 136,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USba3bba8f377b03/design/3050b83d07e89cc9.png?x-oss-process=image/resize,w_400/format,webp",
@@ -5800,7 +5874,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USba3bba8f377b03/design/faa9aa5dd1d2a433.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USba3bba8f377b03/design/3605517601f86a90.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USba3bba8f377b03/design/98d99554467ac75e.jpg"
-    ]
+    ],
+    "gramsAms": 152,
+    "hoursAms": 8.28
   },
   {
     "id": "mw-3174552",
@@ -5899,7 +5975,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מחזיק לסכין גילוח למקלחת. עיצוב מרובע נקי, מתייבש בלי להחליד.",
     "shelf": "home",
     "hours": 1.74,
-    "grams": 25,
+    "grams": 22,
     "size": "~60mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbb856fe77e8928/design/0680002f0522fee6.png?x-oss-process=image/resize,w_400/format,webp",
@@ -5928,7 +6004,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbb856fe77e8928/design/78d9445d7301bbe7.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USbb856fe77e8928/design/91aa3201b70ee7b8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USbb856fe77e8928/design/0fd9afd36077abb4.jpg"
-    ]
+    ],
+    "gramsAms": 25,
+    "hoursAms": 1.74
   },
   {
     "id": "mw-3249292",
@@ -5936,7 +6014,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "סט תחתיות בצורת כפתור עם מעמד תואם. יושב יפה על שולחן סלון.",
     "shelf": "home",
     "hours": 1.96,
-    "grams": 104,
+    "grams": 76,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US35b3c9cf524eef/design/38d8563f9227860b.png?x-oss-process=image/resize,w_400/format,webp",
@@ -5957,7 +6035,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US35b3c9cf524eef/design/5765fd1f69dfee95.png",
       "https://makerworld.bblmw.com/makerworld/model/US35b3c9cf524eef/design/60a9f19b75ec3b19.png",
       "https://makerworld.bblmw.com/makerworld/model/US35b3c9cf524eef/design/6cacea94dad3acb2.png"
-    ]
+    ],
+    "gramsAms": 104,
+    "hoursAms": 1.96
   },
   {
     "id": "mw-3242523",
@@ -6106,7 +6186,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מכסה נשלף בהחלקה, בשני צבעים.",
     "shelf": "smoke",
     "hours": 3.36,
-    "grams": 63,
+    "grams": 56,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa8d31d15b5231a/design/2024-08-30_d985d88beea57.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -6130,7 +6210,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa8d31d15b5231a/design/2024-08-30_d88bc99d9b8e9.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa8d31d15b5231a/design/2024-08-30_2b0aadf1a8cae.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa8d31d15b5231a/design/2024-08-30_bb4f7905491dd.jpg"
-    ]
+    ],
+    "gramsAms": 63,
+    "hoursAms": 3.36
   },
   {
     "id": "mw-1338377",
@@ -6255,7 +6337,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "נסגרת הרמטית — לרכב, לתיק ולנסיעות.",
     "shelf": "smoke",
     "hours": 2.73,
-    "grams": 42,
+    "grams": 34,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4e30f2e3f357a2/design/2025-01-26_76e854b63a9c8.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -6278,7 +6360,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4e30f2e3f357a2/design/2025-01-26_38529684819a7.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US4e30f2e3f357a2/design/2025-01-26_50f7af6fa0ec28.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US4e30f2e3f357a2/design/2025-01-26_d2bcb5d82f5b58.jpeg"
-    ]
+    ],
+    "gramsAms": 42,
+    "hoursAms": 2.73
   },
   {
     "id": "mw-1227919",
@@ -6286,7 +6370,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צנצנת עם מכסה חרוטי שסוגר את הריח.",
     "shelf": "smoke",
     "hours": 8.85,
-    "grams": 277,
+    "grams": 247,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USdc16c2c20010cc/design/2025-03-19_96bc2e80e2753.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -6307,7 +6391,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USdc16c2c20010cc/design/2025-03-19_9144dc9d88c95.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USdc16c2c20010cc/design/2025-03-22_d1476f0a4cb15.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USdc16c2c20010cc/design/2025-03-22_7008b0dcdbcce.jpeg"
-    ]
+    ],
+    "gramsAms": 277,
+    "hoursAms": 8.85
   },
   {
     "id": "mw-1379807",
@@ -6438,7 +6524,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "ארבעה חלקים עם תא איסוף תחתון.",
     "shelf": "smoke",
     "hours": 5.56,
-    "grams": 160,
+    "grams": 143,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US99f85f56a4dd16/design/2025-10-18_a4cbbb959babc.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -6459,7 +6545,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US99f85f56a4dd16/design/2025-10-18_c6e06ded06eec.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US99f85f56a4dd16/design/2025-10-18_47e87f25c12848.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US99f85f56a4dd16/design/2025-10-18_976383053d7478.jpg"
-    ]
+    ],
+    "gramsAms": 160,
+    "hoursAms": 5.56
   },
   {
     "id": "mw-2019559",
@@ -6529,7 +6617,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "דיסקית בסגנון צבאי, עם שרשרת כדורים.",
     "shelf": "trendy",
     "hours": 1.04,
-    "grams": 16,
+    "grams": 14,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US8492f81f189a60/design/529d28210ba14f8c.png?x-oss-process=image/resize,w_400/format,webp",
@@ -6549,7 +6637,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US8492f81f189a60/design/8f07dce34ce748fe.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US8492f81f189a60/design/f669e44ed539b57f.png",
       "https://makerworld.bblmw.com/makerworld/model/US8492f81f189a60/design/228ba66cb9650fed.png"
-    ]
+    ],
+    "gramsAms": 16,
+    "hoursAms": 1.04
   },
   {
     "id": "mw-2530037",
@@ -6618,7 +6708,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "תג לתיק או למזוודה, עם שם וקוד סריקה.",
     "shelf": "office",
     "hours": 0.63,
-    "grams": 14,
+    "grams": 12,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc7eb59bdce5c4b/design/2024-10-17_4706bf9541546.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -6636,7 +6726,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/USc7eb59bdce5c4b/design/2024-10-17_4706bf9541546.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc7eb59bdce5c4b/design/2024-10-17_6e2de6ddb58ca.jpg"
-    ]
+    ],
+    "gramsAms": 14,
+    "hoursAms": 0.63
   },
   {
     "id": "mw-1298742",
@@ -7125,7 +7217,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 2.92,
-    "grams": 31,
+    "grams": 28,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4496be8d5eb7bc/design/2024-09-09_e6fac794a0dd3.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -7164,7 +7256,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4496be8d5eb7bc/design/2024-09-09_7c2267728dc91.png",
       "https://makerworld.bblmw.com/makerworld/model/US4496be8d5eb7bc/design/2024-09-10_b519c5f9900d58.png",
       "https://makerworld.bblmw.com/makerworld/model/US4496be8d5eb7bc/design/2024-09-09_df0841638aa9c.png"
-    ]
+    ],
+    "gramsAms": 31,
+    "hoursAms": 2.92
   },
   {
     "id": "mw-679352",
@@ -7450,7 +7544,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 1.05,
-    "grams": 13,
+    "grams": 10,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USea5cf9cb2d0057/design/2025-01-23_9d59945f3212d8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -7472,7 +7566,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USea5cf9cb2d0057/design/2025-01-23_cb6ff604fa2cb.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USea5cf9cb2d0057/design/2025-01-23_e095220ee0cce.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USea5cf9cb2d0057/design/2025-01-23_5206e6c2cba2.jpeg"
-    ]
+    ],
+    "gramsAms": 13,
+    "hoursAms": 1.05
   },
   {
     "id": "mw-1037541",
@@ -7514,7 +7610,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 9.06,
-    "grams": 122,
+    "grams": 98,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USda323a231d2319/design/2025-02-09_5dab6dd8028c.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -7539,7 +7635,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USda323a231d2319/design/2025-02-09_38aa5e3b56ccd.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USda323a231d2319/design/2025-02-09_710dc4a2fb272.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USda323a231d2319/design/2025-02-09_13a7e6b400b1c.jpg"
-    ]
+    ],
+    "gramsAms": 122,
+    "hoursAms": 9.06
   },
   {
     "id": "mw-1099461",
@@ -7927,7 +8025,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 10.34,
-    "grams": 327,
+    "grams": 292,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb8463859c6980/design/952117eee704bf31.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -7945,7 +8043,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/USb8463859c6980/design/952117eee704bf31.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb8463859c6980/design/fc59be0952585114.png"
-    ]
+    ],
+    "gramsAms": 327,
+    "hoursAms": 10.34
   },
   {
     "id": "mw-3239344",
@@ -8020,7 +8120,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 6.4,
-    "grams": 184,
+    "grams": 148,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US2ce03c62a6dc6f/design/952ee5cf7effbea1.png?x-oss-process=image/resize,w_400/format,webp",
@@ -8042,7 +8142,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US2ce03c62a6dc6f/design/952ee5cf7effbea1.png",
       "https://makerworld.bblmw.com/makerworld/model/US2ce03c62a6dc6f/design/63d9a86f71c87de9.png",
       "https://makerworld.bblmw.com/makerworld/model/US2ce03c62a6dc6f/design/df5ca7f2cd7a8ab5.png"
-    ]
+    ],
+    "gramsAms": 184,
+    "hoursAms": 6.4
   },
   {
     "id": "mw-3245583",
@@ -8117,7 +8219,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 4.29,
-    "grams": 64,
+    "grams": 47,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US163f1a31c2c152/design/8cf7f16092dbc1e5.png?x-oss-process=image/resize,w_400/format,webp",
@@ -8141,7 +8243,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US163f1a31c2c152/design/22acb65b6d5dd144.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US163f1a31c2c152/design/4b6084e11aad71fa.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US163f1a31c2c152/design/2a37a80b404655a7.jpg"
-    ]
+    ],
+    "gramsAms": 64,
+    "hoursAms": 4.29
   },
   {
     "id": "mw-3243295",
@@ -8149,7 +8253,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.31,
-    "grams": 23,
+    "grams": 19,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US627c3ec15f2804/design/e5a9f3c9f46846e1.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -8169,7 +8273,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US627c3ec15f2804/design/9e7a97905797ecab.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US627c3ec15f2804/design/0ee4bb5dd9b51f0e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US627c3ec15f2804/design/195bcc1c7d5ec2a1.png"
-    ]
+    ],
+    "gramsAms": 23,
+    "hoursAms": 3.31
   },
   {
     "id": "mw-3246572",
@@ -8251,7 +8357,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.61,
-    "grams": 63,
+    "grams": 56,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USdaf983135e09a4/design/0ede0e2472b455f6.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -8270,7 +8376,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USdaf983135e09a4/design/0ede0e2472b455f6.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USdaf983135e09a4/design/a3867cfde1dbb9e3.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USdaf983135e09a4/design/bb808fc1962c299b.jpg"
-    ]
+    ],
+    "gramsAms": 63,
+    "hoursAms": 4.61
   },
   {
     "id": "mw-3248460",
@@ -8278,7 +8386,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 39.23,
-    "grams": 999,
+    "grams": 892,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa10a239e2ee0f3/design/dcfaa5e4f8fd495e.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -8298,7 +8406,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "colorHex": "#FFFFFF",
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/USa10a239e2ee0f3/design/dcfaa5e4f8fd495e.jpeg"
-    ]
+    ],
+    "gramsAms": 999,
+    "hoursAms": 39.23
   },
   {
     "id": "mw-3252367",
@@ -8306,7 +8416,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 2.73,
-    "grams": 39,
+    "grams": 29,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb589b2c52ba4a6/design/ac70278fe0fac1db.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -8328,7 +8438,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb589b2c52ba4a6/design/ac70278fe0fac1db.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USb589b2c52ba4a6/design/c72bd4cfb15315dc.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USb589b2c52ba4a6/design/12d547dddd6b1bbb.jpeg"
-    ]
+    ],
+    "gramsAms": 39,
+    "hoursAms": 2.73
   },
   {
     "id": "mw-3253910",
@@ -8336,7 +8448,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 7.17,
-    "grams": 172,
+    "grams": 126,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7651f2d70de07f/design/6400e15be67ef463.png?x-oss-process=image/resize,w_400/format,webp",
@@ -8358,7 +8470,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7651f2d70de07f/design/5d88904d88d44bf9.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7651f2d70de07f/design/d097cfa082c01ed2.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7651f2d70de07f/design/7f99e0a58ac8c8df.jpg"
-    ]
+    ],
+    "gramsAms": 172,
+    "hoursAms": 7.17
   },
   {
     "id": "mw-3258291",
@@ -8396,7 +8510,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 3.49,
-    "grams": 75,
+    "grams": 67,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7b7166f543332d/design/f1cda20e3269d6c4.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -8426,7 +8540,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7b7166f543332d/design/f2363c986aab27d2.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7b7166f543332d/design/369945538b2cfb91.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7b7166f543332d/design/dee222b56753f481.jpg"
-    ]
+    ],
+    "gramsAms": 75,
+    "hoursAms": 3.49
   },
   {
     "id": "mw-3262485",
@@ -8434,7 +8550,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 5.55,
-    "grams": 175,
+    "grams": 156,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd1b483e6569076/design/64299e1c0844b8df.png?x-oss-process=image/resize,w_400/format,webp",
@@ -8461,7 +8577,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd1b483e6569076/design/bbea206d002e99f0.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USd1b483e6569076/design/9e3e3820daaa28e2.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USd1b483e6569076/design/1f722d4f1d131de8.jpg"
-    ]
+    ],
+    "gramsAms": 175,
+    "hoursAms": 5.55
   },
   {
     "id": "mw-3267283",
@@ -8469,7 +8587,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 2.71,
-    "grams": 43,
+    "grams": 35,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US368fc87862aad2/design/33d216696c193198.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -8492,7 +8610,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US368fc87862aad2/design/33d216696c193198.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US368fc87862aad2/design/70c1830cc8867738.jpg"
-    ]
+    ],
+    "gramsAms": 43,
+    "hoursAms": 2.71
   },
   {
     "id": "mw-3268920",
@@ -8527,7 +8647,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 29.88,
-    "grams": 780,
+    "grams": 696,
     "size": "~250mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US90c53f86b5ac2/design/2024-11-26_7e3a48e2e84598.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -8551,7 +8671,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US90c53f86b5ac2/design/2024-11-26_2e2baa5485ced.gif",
       "https://makerworld.bblmw.com/makerworld/model/US90c53f86b5ac2/design/2024-11-26_7ea21348f8853.gif",
       "https://makerworld.bblmw.com/makerworld/model/US90c53f86b5ac2/design/2024-11-26_f40b07137b966.jpg"
-    ]
+    ],
+    "gramsAms": 780,
+    "hoursAms": 29.88
   },
   {
     "id": "mw-844154",
@@ -8631,7 +8753,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 18.89,
-    "grams": 568,
+    "grams": 507,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US1f1c7b7bde3192/design/2025-01-07_7ebd52132579.png?x-oss-process=image/resize,w_400/format,webp",
@@ -8651,7 +8773,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US1f1c7b7bde3192/design/2025-01-07_250e44ebd578d.png",
       "https://makerworld.bblmw.com/makerworld/model/US1f1c7b7bde3192/design/2025-01-07_c08c72240d129.png",
       "https://makerworld.bblmw.com/makerworld/model/US1f1c7b7bde3192/design/2025-01-07_e983e3305d617.jpg"
-    ]
+    ],
+    "gramsAms": 568,
+    "hoursAms": 18.89
   },
   {
     "id": "mw-1087329",
@@ -8981,7 +9105,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 1.54,
-    "grams": 22,
+    "grams": 20,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USfb4c41c92cd9b8/design/d1d161d4a0dafaa7.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -9011,7 +9135,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 131,
         "h": 3.96
       }
-    ]
+    ],
+    "gramsAms": 22,
+    "hoursAms": 1.54
   },
   {
     "id": "mw-2765603",
@@ -9447,7 +9573,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 1.43,
-    "grams": 23,
+    "grams": 17,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USfbf89b9e0249b1/design/b3ee30e9696b775d.png?x-oss-process=image/resize,w_400/format,webp",
@@ -9478,7 +9604,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USfbf89b9e0249b1/design/c59d32df1be07ff2.webp"
     ],
     "material": "pla",
-    "colorHex": "#D1D3D5"
+    "colorHex": "#D1D3D5",
+    "gramsAms": 23,
+    "hoursAms": 1.43
   },
   {
     "id": "mw-477964",
@@ -9739,7 +9867,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 1.38,
-    "grams": 19,
+    "grams": 17,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US1b14fea9f460d0/design/00eee79c-d03c-4438-aad7-3268cf2f95e6.webp?x-oss-process=image/resize,w_400/format,webp",
@@ -9761,7 +9889,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US1b14fea9f460d0/design/3d508533-7b5e-4166-948b-ebf61712ead2.gif"
     ],
     "material": "pla",
-    "colorHex": "#D6D6D6"
+    "colorHex": "#D6D6D6",
+    "gramsAms": 19,
+    "hoursAms": 1.38
   },
   {
     "id": "mw-714302",
@@ -9887,7 +10017,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 11.44,
-    "grams": 160,
+    "grams": 129,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US22f056e7304689/design/2024-11-09_73ecad2cde60f.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -9910,7 +10040,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US22f056e7304689/design/0d1480f8628cefdc.jpg"
     ],
     "material": "pla",
-    "colorHex": "#F4EE2A"
+    "colorHex": "#F4EE2A",
+    "gramsAms": 160,
+    "hoursAms": 11.44
   },
   {
     "id": "mw-881223",
@@ -10074,7 +10206,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
     "shelf": "smoke",
     "hours": 8.01,
-    "grams": 234,
+    "grams": 209,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6a75ed08c578db/design/2024-12-31_5c4c1d6c0455a.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -10095,7 +10227,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6a75ed08c578db/design/2024-12-31_1afb9ed7dc2b2.png"
     ],
     "material": "pla",
-    "colorHex": "#161616"
+    "colorHex": "#161616",
+    "gramsAms": 234,
+    "hoursAms": 8.01
   },
   {
     "id": "mw-1003010",
@@ -10103,7 +10237,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 9.61,
-    "grams": 190,
+    "grams": 140,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USfbe9d6ce4fdc74/design/2025-01-17_a927803fa679b.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -10135,7 +10269,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USfbe9d6ce4fdc74/design/2025-01-17_b1af75e4ac4a5.jpg"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 190,
+    "hoursAms": 9.61
   },
   {
     "id": "mw-1047815",
@@ -10143,7 +10279,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.34,
-    "grams": 22,
+    "grams": 20,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4acca970c0e114/design/2025-01-28_76eb9bbb14d5d.png?x-oss-process=image/resize,w_400/format,webp",
@@ -10165,7 +10301,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4acca970c0e114/design/2025-01-28_7d9fcfba6a0b5.png"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 22,
+    "hoursAms": 1.34
   },
   {
     "id": "mw-1122798",
@@ -10263,7 +10401,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 6.59,
-    "grams": 128,
+    "grams": 114,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USafac0c1f5f09c2/design/2025-03-11_62f5068214bc6.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -10284,7 +10422,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USafac0c1f5f09c2/design/2025-03-11_08c736647cb19.jpg"
     ],
     "material": "pla",
-    "colorHex": "#0000FF"
+    "colorHex": "#0000FF",
+    "gramsAms": 128,
+    "hoursAms": 6.59
   },
   {
     "id": "mw-1212943",
@@ -10292,7 +10432,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.98,
-    "grams": 74,
+    "grams": 66,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US47b79b8753f4f1/design/2025-03-15_7f2433f71f31b.png?x-oss-process=image/resize,w_400/format,webp",
@@ -10314,7 +10454,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US47b79b8753f4f1/design/2025-03-15_a595f36f6f2a2.jpeg"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 74,
+    "hoursAms": 3.98
   },
   {
     "id": "mw-1261408",
@@ -10445,7 +10587,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.59,
-    "grams": 82,
+    "grams": 73,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd9cdaf3e41277f/design/2025-05-14_3f2e34e8817558.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -10468,7 +10610,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd9cdaf3e41277f/design/2025-05-14_a8c89d85380d18.jpg"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 82,
+    "hoursAms": 2.59
   },
   {
     "id": "mw-1487479",
@@ -10502,7 +10646,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 3.08,
-    "grams": 52,
+    "grams": 46,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USdf8ae9787c77d6/design/2025-06-20_cde94d5b53c7f.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -10521,7 +10665,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USdf8ae9787c77d6/design/2025-06-20_e5945e67e57c1.png"
     ],
     "material": "pla",
-    "colorHex": "#DCF478"
+    "colorHex": "#DCF478",
+    "gramsAms": 52,
+    "hoursAms": 3.08
   },
   {
     "id": "mw-1553865",
@@ -10635,7 +10781,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 4.88,
-    "grams": 105,
+    "grams": 94,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US218149fd0f3dc0/design/2025-08-12_1cc54077aaa6e.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -10662,7 +10808,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US218149fd0f3dc0/design/2025-08-12_85c61dda1e975.jpg"
     ],
     "material": "pla",
-    "colorHex": "#606060"
+    "colorHex": "#606060",
+    "gramsAms": 105,
+    "hoursAms": 4.88
   },
   {
     "id": "mw-1823071",
@@ -10869,7 +11017,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.8,
-    "grams": 79,
+    "grams": 71,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf70e8ea92f5ad3/design/2025-12-19_02ce0f082574d.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -10892,7 +11040,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf70e8ea92f5ad3/design/2025-12-19_1bcc2aa8f8893.jpg"
     ],
     "material": "pla",
-    "colorHex": "#0085D5"
+    "colorHex": "#0085D5",
+    "gramsAms": 79,
+    "hoursAms": 2.8
   },
   {
     "id": "mw-2142966",
@@ -11190,7 +11340,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 4.53,
-    "grams": 48,
+    "grams": 35,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US3d327a3d6a074d/design/eaee7fe78f55dbff.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -11213,7 +11363,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US3d327a3d6a074d/design/9329312ad28d8326.gif"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 48,
+    "hoursAms": 4.53
   },
   {
     "id": "mw-2403804",
@@ -11298,7 +11450,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
     "shelf": "smoke",
     "hours": 4.51,
-    "grams": 114,
+    "grams": 84,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USfca7db32a84d70/design/9e1d9a811e0085f9.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -11318,7 +11470,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USfca7db32a84d70/design/6410fbf198fc4078.jpg"
     ],
     "material": "petg",
-    "colorHex": "#161616"
+    "colorHex": "#161616",
+    "gramsAms": 114,
+    "hoursAms": 4.51
   },
   {
     "id": "mw-2469109",
@@ -11390,7 +11544,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 26.01,
-    "grams": 275,
+    "grams": 202,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US95a7be472498bc/design/4790dbb396edaaff.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -11418,7 +11572,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US95a7be472498bc/design/edd3ecf6df13c181.gif"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 275,
+    "hoursAms": 26.01
   },
   {
     "id": "mw-2513782",
@@ -11426,7 +11582,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 0.56,
-    "grams": 8,
+    "grams": 6,
     "size": "~60mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US38f6c638c2f614/design/7ce0342cc48a6207.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -11446,7 +11602,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US38f6c638c2f614/design/7ce0342cc48a6207.jpeg"
     ],
     "material": "pla",
-    "colorHex": "#0085D5"
+    "colorHex": "#0085D5",
+    "gramsAms": 8,
+    "hoursAms": 0.56
   },
   {
     "id": "mw-2531853",
@@ -11555,7 +11713,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 5.6,
-    "grams": 144,
+    "grams": 129,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US746ea5a6039c36/design/a87d61d06fd2789e.png?x-oss-process=image/resize,w_400/format,webp",
@@ -11584,7 +11742,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US746ea5a6039c36/design/f9e1022f017fed15.jpeg"
     ],
     "material": "pla",
-    "colorHex": "#FFFF00"
+    "colorHex": "#FFFF00",
+    "gramsAms": 144,
+    "hoursAms": 5.6
   },
   {
     "id": "mw-2619092",
@@ -11715,7 +11875,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 2.06,
-    "grams": 42,
+    "grams": 34,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US38a5256f06098e/design/e111f94398e301c2.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -11739,7 +11899,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US38a5256f06098e/design/67f54735cf4a61f8.jpg"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 42,
+    "hoursAms": 2.06
   },
   {
     "id": "mw-2693476",
@@ -11862,7 +12024,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.23,
-    "grams": 166,
+    "grams": 148,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USaf3c364371261e/design/1bff183468cc33f6.jfif?x-oss-process=image/resize,w_400/format,webp",
@@ -11879,7 +12041,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "office"
     ],
     "material": "pla",
-    "colorHex": "#9D2235"
+    "colorHex": "#9D2235",
+    "gramsAms": 166,
+    "hoursAms": 5.23
   },
   {
     "id": "mw-2748570",
@@ -11945,7 +12109,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 0.6,
-    "grams": 14,
+    "grams": 12,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbf7e459124f035/design/6cf845c4529173ee.png?x-oss-process=image/resize,w_400/format,webp",
@@ -11968,7 +12132,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbf7e459124f035/design/537ffa545baca11b.gif"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 14,
+    "hoursAms": 0.6
   },
   {
     "id": "mw-2815953",
@@ -12005,7 +12171,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 21.58,
-    "grams": 343,
+    "grams": 252,
     "size": "~250mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US2f3bc5f7375bf9/design/45340ad6da5fd9eb.png?x-oss-process=image/resize,w_400/format,webp",
@@ -12030,7 +12196,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US2f3bc5f7375bf9/design/b16f7d03207664d0.jpg"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 343,
+    "hoursAms": 21.58
   },
   {
     "id": "mw-2835386",
@@ -12067,7 +12235,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 1.54,
-    "grams": 25,
+    "grams": 22,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa2b91558a8412e/design/f08944412e2e6760.png?x-oss-process=image/resize,w_400/format,webp",
@@ -12101,7 +12269,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa2b91558a8412e/design/0ccc8285e60de751.webp"
     ],
     "material": "pla",
-    "colorHex": "#3A66BF"
+    "colorHex": "#3A66BF",
+    "gramsAms": 25,
+    "hoursAms": 1.54
   },
   {
     "id": "mw-2991458",
@@ -12191,7 +12361,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 0.43,
-    "grams": 6,
+    "grams": 5,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USaccbd2e1507fa4/design/91d32d031d30e990.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -12211,7 +12381,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USaccbd2e1507fa4/design/91d32d031d30e990.jpeg"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 6,
+    "hoursAms": 0.43
   },
   {
     "id": "mw-3258601",
@@ -12401,7 +12573,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.86,
-    "grams": 121,
+    "grams": 108,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6558e2d85e0224/design/1ca147a049193931.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -12425,7 +12597,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6558e2d85e0224/design/3ca036eec4a797af.jpg"
     ],
     "material": "pla",
-    "colorHex": "#161616"
+    "colorHex": "#161616",
+    "gramsAms": 121,
+    "hoursAms": 4.86
   },
   {
     "id": "mw-3271500",
@@ -12433,7 +12607,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 4.84,
-    "grams": 92,
+    "grams": 68,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf8959a345c99b0/design/704e23a568f8ca82.png?x-oss-process=image/resize,w_400/format,webp",
@@ -12460,7 +12634,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf8959a345c99b0/design/3d31e217c5d0ec86.jpg"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 92,
+    "hoursAms": 4.84
   },
   {
     "id": "mw-3271827",
@@ -12498,7 +12674,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 17.95,
-    "grams": 396,
+    "grams": 291,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US43f45be471cb9a/design/3a34dc14f5238e1f.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -12524,7 +12700,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US43f45be471cb9a/design/a19f32e22e27fc58.jpg"
     ],
     "material": "pla",
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 396,
+    "hoursAms": 17.95
   },
   {
     "id": "mw-3275194",
@@ -12532,7 +12710,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 2.72,
-    "grams": 45,
+    "grams": 40,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd16640e4d0f3a3/design/0456ead752f10ad3.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -12558,7 +12736,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd16640e4d0f3a3/design/0606fba528104ffa.jpeg"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 45,
+    "hoursAms": 2.72
   },
   {
     "id": "mw-38255",
@@ -12601,7 +12781,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 6.89,
-    "grams": 100,
+    "grams": 68,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US74bc2fe4f032d4/design/2024-09-28_fcc3e902f19ea.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -12638,7 +12818,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US74bc2fe4f032d4/design/2023-10-27_ec06e88ef946.jpg"
     ],
     "material": "pla",
-    "colorHex": "#AE96D4"
+    "colorHex": "#AE96D4",
+    "gramsAms": 100,
+    "hoursAms": 6.89
   },
   {
     "id": "mw-129872",
@@ -12690,7 +12872,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.48,
-    "grams": 46,
+    "grams": 41,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US3fc31dc9b20299/design/2024-02-04_70a87d8fcc52d.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -12722,7 +12904,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US3fc31dc9b20299/design/2024-04-13_e963dd55adfa6.jpg"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 46,
+    "hoursAms": 1.48
   },
   {
     "id": "mw-198362",
@@ -12911,7 +13095,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 0.32,
-    "grams": 8,
+    "grams": 7,
     "size": "~60mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7fc25c68cb473f/design/2024-10-16_65fc0515f8bf2.png?x-oss-process=image/resize,w_400/format,webp",
@@ -12928,7 +13112,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7fc25c68cb473f/design/2024-10-16_65fc0515f8bf2.png"
     ],
     "material": "pla",
-    "colorHex": "#9B9EA0"
+    "colorHex": "#9B9EA0",
+    "gramsAms": 8,
+    "hoursAms": 0.32
   },
   {
     "id": "mw-819327",
@@ -13286,7 +13472,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 17.37,
-    "grams": 295,
+    "grams": 238,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7e691af03593cd/design/2025-08-15_d0b4c8cd4e4d98.png?x-oss-process=image/resize,w_400/format,webp",
@@ -13315,7 +13501,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7e691af03593cd/design/2025-08-15_3c62b18fc1196.jpg"
     ],
     "material": "pla",
-    "colorHex": "#545454"
+    "colorHex": "#545454",
+    "gramsAms": 295,
+    "hoursAms": 17.37
   },
   {
     "id": "mw-1772809",
@@ -13596,7 +13784,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 8.2,
-    "grams": 148,
+    "grams": 119,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US874e5862e33b26/design/8b0270202f113fe3.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -13614,7 +13802,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US874e5862e33b26/design/0fe8dd5758ce551b.jpg"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 148,
+    "hoursAms": 8.2
   },
   {
     "id": "mw-3273571",
@@ -13695,7 +13885,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 9.96,
-    "grams": 310,
+    "grams": 277,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6449d6df5f55a1/design/2380a491c4fccc2a.png?x-oss-process=image/resize,w_400/format,webp",
@@ -13718,7 +13908,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6449d6df5f55a1/design/cda1f9f850fbec62.png"
     ],
     "material": "pla",
-    "colorHex": "#BB3D43"
+    "colorHex": "#BB3D43",
+    "gramsAms": 310,
+    "hoursAms": 9.96
   },
   {
     "id": "mw-3279889",
@@ -13829,7 +14021,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 6.94,
-    "grams": 143,
+    "grams": 128,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4b580b4e44994b/design/c87696cdfbd93953.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -13856,7 +14048,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4b580b4e44994b/design/65aeef672aa316dd.gif"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 143,
+    "hoursAms": 6.94
   },
   {
     "id": "mw-2786539",
@@ -14132,7 +14326,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 3.79,
-    "grams": 46,
+    "grams": 41,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US69738034695b29/design/2025-12-18_be260074dd53c8.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -14151,7 +14345,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US69738034695b29/design/2025-12-18_c4085955397a18.gif"
     ],
     "material": "pla",
-    "colorHex": "#A4DAE6"
+    "colorHex": "#A4DAE6",
+    "gramsAms": 46,
+    "hoursAms": 3.79
   },
   {
     "id": "mw-2257373",
@@ -14474,7 +14670,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 3.33,
-    "grams": 111,
+    "grams": 99,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7071723e779e99/design/5f1052ea94032e18.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -14500,7 +14696,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7071723e779e99/design/1fe790c08d60f5d0.jpeg"
     ],
     "material": "pla",
-    "colorHex": "#161616"
+    "colorHex": "#161616",
+    "gramsAms": 111,
+    "hoursAms": 3.33
   },
   {
     "id": "mw-2802730",
@@ -14798,7 +14996,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 1.58,
-    "grams": 32,
+    "grams": 29,
     "size": "~60mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US785faab004ff9/design/323328f22f7f360e.png?x-oss-process=image/resize,w_400/format,webp",
@@ -14820,7 +15018,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US785faab004ff9/design/90f36353661f1fa7.png"
     ],
     "material": "petg",
-    "colorHex": "#4D5054"
+    "colorHex": "#4D5054",
+    "gramsAms": 32,
+    "hoursAms": 1.58
   },
   {
     "id": "mw-3286307",
@@ -14828,7 +15028,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.19,
-    "grams": 44,
+    "grams": 39,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbd1e21e6bfa5fc/design/382213fe41d4c7e4.png?x-oss-process=image/resize,w_400/format,webp",
@@ -14859,7 +15059,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbd1e21e6bfa5fc/design/fe102efa9ca3c688.png"
     ],
     "material": "pla",
-    "colorHex": "#D5B6A4"
+    "colorHex": "#D5B6A4",
+    "gramsAms": 44,
+    "hoursAms": 3.19
   },
   {
     "id": "mw-3286365",
@@ -15342,7 +15544,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 4.79,
-    "grams": 121,
+    "grams": 108,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa200707c23c36b/design/d91e75b6e2b5d3f7.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -15368,7 +15570,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa200707c23c36b/design/1638b5b658bac26f.jpg"
     ],
     "material": "pla",
-    "colorHex": "#804003"
+    "colorHex": "#804003",
+    "gramsAms": 121,
+    "hoursAms": 4.79
   },
   {
     "id": "mw-2701014",
@@ -16777,7 +16981,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 5.96,
-    "grams": 221,
+    "grams": 197,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe10932459c3d68/design/4dc568f1be90112b.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -16812,7 +17016,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe10932459c3d68/design/ab4c1af2e82ef03d.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USe10932459c3d68/design/fc7e995c088b3158.jpg"
     ],
-    "colorHex": "#7C4B00"
+    "colorHex": "#7C4B00",
+    "gramsAms": 221,
+    "hoursAms": 5.96
   },
   {
     "id": "mw-2665242",
@@ -17240,7 +17446,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 9.68,
-    "grams": 157,
+    "grams": 140,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US633fbe80a5e4f8/design/6c9150064fb9c741.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -17258,7 +17464,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US633fbe80a5e4f8/design/6c9150064fb9c741.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US633fbe80a5e4f8/design/27010a3ab4c9699c.jpeg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 157,
+    "hoursAms": 9.68
   },
   {
     "id": "mw-3113716",
@@ -17450,7 +17658,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 1.25,
-    "grams": 26,
+    "grams": 19,
     "size": "~60mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd71edc52422da7/design/a9d2ccd008c8b5be.png?x-oss-process=image/resize,w_400/format,webp",
@@ -17481,7 +17689,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd71edc52422da7/design/249d012031c91211.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USd71edc52422da7/design/6bba1a40f08d04df.gif"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 26,
+    "hoursAms": 1.25
   },
   {
     "id": "mw-151111",
@@ -17797,7 +18007,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.75,
-    "grams": 178,
+    "grams": 159,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd29ba638970ebf/design/36ea79fb7d41adcd.png?x-oss-process=image/resize,w_400/format,webp",
@@ -17819,7 +18029,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd29ba638970ebf/design/544fcf3e586c1436.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USd29ba638970ebf/design/fb2d7ccd15e14404.jpg"
     ],
-    "colorHex": "#757575"
+    "colorHex": "#757575",
+    "gramsAms": 178,
+    "hoursAms": 3.75
   },
   {
     "id": "mw-2872552",
@@ -17827,7 +18039,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 6.4,
-    "grams": 114,
+    "grams": 102,
     "size": "~100mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6c42b7578ae619/design/88384bc1c4ffd28b.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -17850,7 +18062,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6c42b7578ae619/design/7972845e89a6d5c4.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US6c42b7578ae619/design/13b39c5a2190d45d.jpeg"
     ],
-    "colorHex": "#E8DBB7"
+    "colorHex": "#E8DBB7",
+    "gramsAms": 114,
+    "hoursAms": 6.4
   },
   {
     "id": "mw-2926008",
@@ -17887,7 +18101,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 7,
-    "grams": 105,
+    "grams": 94,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US211cebd3143967/design/e4f07f62566ec04c.png?x-oss-process=image/resize,w_400/format,webp",
@@ -17907,7 +18121,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US211cebd3143967/design/35c8716937bc75ca.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US211cebd3143967/design/6a37c87e754e49e6.jpeg"
     ],
-    "colorHex": "#E8DBB7"
+    "colorHex": "#E8DBB7",
+    "gramsAms": 105,
+    "hoursAms": 7
   },
   {
     "id": "mw-2999228",
@@ -18376,7 +18592,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 2.32,
-    "grams": 71,
+    "grams": 63,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb8e7004f4e14c9/design/2025-06-19_437b2d90b4d54.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -18397,7 +18613,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb8e7004f4e14c9/design/723f749fbd2899df.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb8e7004f4e14c9/design/c7eacc3ea958f824.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb8e7004f4e14c9/design/6d149c986caefd87.jpg"
-    ]
+    ],
+    "gramsAms": 71,
+    "hoursAms": 2.32
   },
   {
     "id": "mw-1782937",
@@ -18611,7 +18829,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 3.12,
-    "grams": 65,
+    "grams": 52,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US64f76860fb5859/design/045de43079b46aeb.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -18631,7 +18849,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US64f76860fb5859/design/897134e657745a0e.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US64f76860fb5859/design/6753d78455d47586.jpeg"
     ],
-    "colorHex": "#7C4B00"
+    "colorHex": "#7C4B00",
+    "gramsAms": 65,
+    "hoursAms": 3.12
   },
   {
     "id": "mw-2656863",
@@ -19032,7 +19252,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 4.37,
-    "grams": 86,
+    "grams": 69,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc3ee3ac8738781/design/cc1bc713ece87120.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -19054,7 +19274,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc3ee3ac8738781/design/98592dc2d13dd417.webp",
       "https://makerworld.bblmw.com/makerworld/model/USc3ee3ac8738781/design/cfcc18b9e3c342ba.webp"
     ],
-    "colorHex": "#018814"
+    "colorHex": "#018814",
+    "gramsAms": 86,
+    "hoursAms": 4.37
   },
   {
     "id": "mw-2934729",
@@ -19106,7 +19328,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 1.51,
-    "grams": 26,
+    "grams": 23,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US98aa0e56f97ee2/design/c817ad06460de46c.png?x-oss-process=image/resize,w_400/format,webp",
@@ -19126,7 +19348,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US98aa0e56f97ee2/design/0999a921a18c57b7.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US98aa0e56f97ee2/design/4a7c6bcdc06a3353.jpeg"
     ],
-    "colorHex": "#76D9F4"
+    "colorHex": "#76D9F4",
+    "gramsAms": 26,
+    "hoursAms": 1.51
   },
   {
     "id": "mw-737254",
@@ -19228,7 +19452,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
     "shelf": "screen",
     "hours": 8.89,
-    "grams": 273,
+    "grams": 148,
     "size": "~160mm",
     "colors": 8,
     "image": "https://makerworld.bblmw.com/makerworld/model/US61049f02d1890d/design/654f3e3f4df67d75.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -19253,7 +19477,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US61049f02d1890d/design/b64d70591e6d86c9.png"
     ],
     "material": "pla",
-    "colorHex": "#C12E1F"
+    "colorHex": "#C12E1F",
+    "gramsAms": 273,
+    "hoursAms": 8.89
   },
   {
     "id": "mw-69865",
@@ -19330,7 +19556,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.47,
-    "grams": 229,
+    "grams": 204,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USee51bac0dc5ea2/design/2025-10-18_efd4d96cc3b428.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -19352,7 +19578,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USee51bac0dc5ea2/design/8e84364f9628e87c.png"
     ],
     "material": "pla",
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 229,
+    "hoursAms": 5.47
   },
   {
     "id": "mw-2060058",
@@ -19503,7 +19731,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.44,
-    "grams": 42,
+    "grams": 37,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USeaaaaa6d543a8b/design/2025-01-09_147b0a77bbf1.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -19524,7 +19752,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USeaaaaa6d543a8b/design/2025-01-09_1d9c9bf677daa.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USeaaaaa6d543a8b/design/2025-01-09_210fdcaf17b3b.jpg"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 42,
+    "hoursAms": 2.44
   },
   {
     "id": "mw-1490865",
@@ -19585,7 +19815,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר לחיה, מודפס ב-PETG שעמיד במים ובשמש.",
     "shelf": "pets",
     "hours": 1.9,
-    "grams": 56,
+    "grams": 50,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USfa0e44b70dfced/design/5fc77e0b57ca626f.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -19608,7 +19838,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USfa0e44b70dfced/design/37ac2fa1c19da753.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USfa0e44b70dfced/design/4df146fed5e6a5c8.jpeg"
     ],
-    "colorHex": "#CC9966"
+    "colorHex": "#CC9966",
+    "gramsAms": 56,
+    "hoursAms": 1.9
   },
   {
     "id": "mw-2830492",
@@ -19616,7 +19848,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר לחיה, מודפס ב-PETG שעמיד במים ובשמש.",
     "shelf": "pets",
     "hours": 7.74,
-    "grams": 255,
+    "grams": 228,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe56379bd74fec5/design/75610df72f26b14e.png?x-oss-process=image/resize,w_400/format,webp",
@@ -19637,7 +19869,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe56379bd74fec5/design/75610df72f26b14e.png",
       "https://makerworld.bblmw.com/makerworld/model/USe56379bd74fec5/design/0bcca6913c6725c6.png"
     ],
-    "colorHex": "#EC008C"
+    "colorHex": "#EC008C",
+    "gramsAms": 255,
+    "hoursAms": 7.74
   },
   {
     "id": "mw-3207428",
@@ -19676,7 +19910,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר לחיה, מודפס ב-PETG שעמיד במים ובשמש.",
     "shelf": "pets",
     "hours": 14.03,
-    "grams": 421,
+    "grams": 340,
     "size": "~250mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USae6df2806d0020/design/ca0c8e345174b007.png?x-oss-process=image/resize,w_400/format,webp",
@@ -19699,7 +19933,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USae6df2806d0020/design/28cb0fac86dd33ff.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USae6df2806d0020/design/d3235f90688a8310.jpeg"
     ],
-    "colorHex": "#AE835B"
+    "colorHex": "#AE835B",
+    "gramsAms": 421,
+    "hoursAms": 14.03
   },
   {
     "id": "mw-3442709",
@@ -19778,7 +20014,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 14.03,
-    "grams": 312,
+    "grams": 279,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US92bf62c197dc9c/design/2024-04-04_3aa37ac6eca7c.png?x-oss-process=image/resize,w_400/format,webp",
@@ -19800,7 +20036,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US92bf62c197dc9c/design/2024-04-04_725a3fe246214.png",
       "https://makerworld.bblmw.com/makerworld/model/US92bf62c197dc9c/design/2024-04-04_b3e97d6f4c7ae.jpeg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 312,
+    "hoursAms": 14.03
   },
   {
     "id": "mw-432476",
@@ -19878,7 +20116,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.2,
-    "grams": 54,
+    "grams": 48,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/DSM00000001024945/design/58ceaece-3cff-4b77-9d32-44a0505a8242.webp?x-oss-process=image/resize,w_400/format,webp",
@@ -19896,7 +20134,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/DSM00000001024945/design/58ceaece-3cff-4b77-9d32-44a0505a8242.webp",
       "https://makerworld.bblmw.com/makerworld/model/DSM00000001024945/design/74b73ab7-3d9d-45d5-8f3f-43c3fe9340d5.webp"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 54,
+    "hoursAms": 3.2
   },
   {
     "id": "mw-1235407",
@@ -19904,7 +20144,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 0.78,
-    "grams": 18,
+    "grams": 16,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US3a8963ffa958a/design/2025-03-22_ee35425cf74b38.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -19924,7 +20164,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US3a8963ffa958a/design/2025-03-22_6a6bb6e7a2335.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US3a8963ffa958a/design/2025-03-22_5c1e8629229ee8.jpg"
     ],
-    "colorHex": "#7D6556"
+    "colorHex": "#7D6556",
+    "gramsAms": 18,
+    "hoursAms": 0.78
   },
   {
     "id": "mw-1373588",
@@ -19932,7 +20174,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 8.46,
-    "grams": 126,
+    "grams": 112,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd7293c1e797358/design/30ffdb25e5586105.png?x-oss-process=image/resize,w_400/format,webp",
@@ -19962,7 +20204,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd7293c1e797358/design/2025-06-10_ec48513c3458a8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USd7293c1e797358/design/2025-06-10_438dde7907ad.jpg"
     ],
-    "colorHex": "#F73CA0"
+    "colorHex": "#F73CA0",
+    "gramsAms": 126,
+    "hoursAms": 8.46
   },
   {
     "id": "mw-1522307",
@@ -20027,7 +20271,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 1.13,
-    "grams": 17,
+    "grams": 15,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US905d0281210671/design/2026-01-11_8f295f4402bac8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -20049,7 +20293,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US905d0281210671/design/2026-01-11_e3b5cb82a75ea.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US905d0281210671/design/2026-01-11_c487b2ce416468.jpg"
     ],
-    "colorHex": "#00AE42"
+    "colorHex": "#00AE42",
+    "gramsAms": 17,
+    "hoursAms": 1.13
   },
   {
     "id": "mw-2294582",
@@ -20152,7 +20398,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 1.04,
-    "grams": 26,
+    "grams": 23,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf937536157c2e/design/5717efb62b718e73.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -20177,7 +20423,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf937536157c2e/design/68619294ffc81405.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf937536157c2e/design/4fbb8b214b6ffb36.jpg"
     ],
-    "colorHex": "#E8AFCF"
+    "colorHex": "#E8AFCF",
+    "gramsAms": 26,
+    "hoursAms": 1.04
   },
   {
     "id": "mw-2817353",
@@ -20214,7 +20462,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 1.69,
-    "grams": 26,
+    "grams": 18,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/UScd9763a56b87b1/design/f5c6c114fd198576.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -20235,7 +20483,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/UScd9763a56b87b1/design/cdeb7d609ea78aac.jpg",
       "https://makerworld.bblmw.com/makerworld/model/UScd9763a56b87b1/design/4fc2160a1795782a.jpg"
     ],
-    "colorHex": "#FCECD6"
+    "colorHex": "#FCECD6",
+    "gramsAms": 26,
+    "hoursAms": 1.69
   },
   {
     "id": "mw-2862015",
@@ -20850,7 +21100,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 1.89,
-    "grams": 55,
+    "grams": 49,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4e26fadbae8547/design/4b7b6d8c0d3532af.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -20870,7 +21120,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4e26fadbae8547/design/c3206f0965b63f37.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US4e26fadbae8547/design/a0aa9b4261bca2f1.jpg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 55,
+    "hoursAms": 1.89
   },
   {
     "id": "mw-2702442",
@@ -21472,7 +21724,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 2.04,
-    "grams": 29,
+    "grams": 23,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USd487362ae24e59/design/b0ccfd1e780fd8e1.png?x-oss-process=image/resize,w_400/format,webp",
@@ -21497,7 +21749,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USd487362ae24e59/design/36610c0d40447c64.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USd487362ae24e59/design/139d628b3c2c05bc.jpg"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 29,
+    "hoursAms": 2.04
   },
   {
     "id": "mw-3561864",
@@ -21608,7 +21862,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 0.86,
-    "grams": 13,
+    "grams": 12,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US14d2059dbdd65a/design/77a297906dbb4762.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -21634,7 +21888,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US14d2059dbdd65a/design/ab50681f5ebe9045.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US14d2059dbdd65a/design/46d29ded56bb341d.jpg"
     ],
-    "colorHex": "#BB7924"
+    "colorHex": "#BB7924",
+    "gramsAms": 13,
+    "hoursAms": 0.86
   },
   {
     "id": "mw-3567384",
@@ -21711,7 +21967,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 2.71,
-    "grams": 87,
+    "grams": 64,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US49ec297ae49d10/design/5c51237d7109ec44.png?x-oss-process=image/resize,w_400/format,webp",
@@ -21733,7 +21989,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US49ec297ae49d10/design/5a8a23446b0fa798.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US49ec297ae49d10/design/26e00610f918daa4.jpg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 87,
+    "hoursAms": 2.71
   },
   {
     "id": "mw-1167542",
@@ -21776,7 +22034,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 42.34,
-    "grams": 565,
+    "grams": 328,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US57133f4695901/design/56c00e3663987f13.png?x-oss-process=image/resize,w_400/format,webp",
@@ -21796,7 +22054,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US57133f4695901/design/0162c5f66fb59aa4.png",
       "https://makerworld.bblmw.com/makerworld/model/US57133f4695901/design/40e5230cca01529e.png"
     ],
-    "colorHex": "#D6ECFC"
+    "colorHex": "#D6ECFC",
+    "gramsAms": 565,
+    "hoursAms": 42.34
   },
   {
     "id": "mw-1402663",
@@ -22235,7 +22495,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 2.41,
-    "grams": 86,
+    "grams": 77,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US43e5e19eb2fcf9/design/b9ac5305ef3c2b8a.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22255,7 +22515,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US43e5e19eb2fcf9/design/b9ac5305ef3c2b8a.png",
       "https://makerworld.bblmw.com/makerworld/model/US43e5e19eb2fcf9/design/b3c28fc9a941ba02.png"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 86,
+    "hoursAms": 2.41
   },
   {
     "id": "mw-3340792",
@@ -22263,7 +22525,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 0.52,
-    "grams": 11,
+    "grams": 9,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US8ce879eeaa8abb/design/459663c70d0c0119.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22287,7 +22549,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US8ce879eeaa8abb/design/865f413610d491c9.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US8ce879eeaa8abb/design/cb08b086e3c86e05.jpeg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 11,
+    "hoursAms": 0.52
   },
   {
     "id": "mw-3382219",
@@ -22386,7 +22650,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 57.65,
-    "grams": 1149,
+    "grams": 845,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US928a422343479a/design/50c18d5b27618afc.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22409,7 +22673,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US928a422343479a/design/db8dd3da7413c386.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US928a422343479a/design/d7da95e26fc49f34.jpg"
     ],
-    "colorHex": "#1A1A1A"
+    "colorHex": "#1A1A1A",
+    "gramsAms": 1149,
+    "hoursAms": 57.65
   },
   {
     "id": "mw-3471374",
@@ -22519,7 +22785,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
     "shelf": "smoke",
     "hours": 0.85,
-    "grams": 18,
+    "grams": 16,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USae0b598839f6f1/design/caf905d2977f40ac.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -22540,7 +22806,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USae0b598839f6f1/design/8ee40dc65de312ce.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USae0b598839f6f1/design/faa30ab7e2979fb9.png"
     ],
-    "colorHex": "#61C680"
+    "colorHex": "#61C680",
+    "gramsAms": 18,
+    "hoursAms": 0.85
   },
   {
     "id": "mw-3557918",
@@ -22580,7 +22848,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 3.15,
-    "grams": 35,
+    "grams": 20,
     "size": "~60mm",
     "colors": 7,
     "image": "https://makerworld.bblmw.com/makerworld/model/USca8b29f91a6600/design/10d0fd74daf206a0.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22600,7 +22868,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USca8b29f91a6600/design/c1f6abddb415b3b7.png",
       "https://makerworld.bblmw.com/makerworld/model/USca8b29f91a6600/design/06a3dc7570551515.png"
     ],
-    "colorHex": "#FAF5FB"
+    "colorHex": "#FAF5FB",
+    "gramsAms": 35,
+    "hoursAms": 3.15
   },
   {
     "id": "mw-3584021",
@@ -22642,7 +22912,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 4.32,
-    "grams": 117,
+    "grams": 86,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US8cd6097978ec8d/design/e6111bd7f22c75da.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -22667,7 +22937,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US8cd6097978ec8d/design/a411f478e7fa507a.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US8cd6097978ec8d/design/04c2b43c24040164.jpg"
     ],
-    "colorHex": "#5E43B7"
+    "colorHex": "#5E43B7",
+    "gramsAms": 117,
+    "hoursAms": 4.32
   },
   {
     "id": "mw-3666044",
@@ -22675,7 +22947,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 0.9,
-    "grams": 26,
+    "grams": 23,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US33cff22584302b/design/fcf9342f003a7716.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -22695,7 +22967,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US33cff22584302b/design/055764ebdc8e7a89.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US33cff22584302b/design/01b56f453a00aa71.jpeg"
     ],
-    "colorHex": "#161616"
+    "colorHex": "#161616",
+    "gramsAms": 26,
+    "hoursAms": 0.9
   },
   {
     "id": "mw-3666206",
@@ -22703,7 +22977,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 7.83,
-    "grams": 293,
+    "grams": 198,
     "size": "~160mm",
     "colors": 5,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6baf796342e479/design/642f19a9a6d3439a.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22729,7 +23003,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6baf796342e479/design/ee0c0369d4dac47a.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US6baf796342e479/design/bfd6874cb3650244.jpeg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 293,
+    "hoursAms": 7.83
   },
   {
     "id": "mw-3666810",
@@ -22771,7 +23047,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 28.17,
-    "grams": 1012,
+    "grams": 684,
     "size": "~250mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf57acfcd961a52/design/efc33a2e61f2c3fb.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -22804,7 +23080,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf57acfcd961a52/design/939e90336d969507.png",
       "https://makerworld.bblmw.com/makerworld/model/USf57acfcd961a52/design/823927cc8765ee52.png"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 1012,
+    "hoursAms": 28.17
   },
   {
     "id": "mw-3666905",
@@ -22846,7 +23124,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 10.73,
-    "grams": 434,
+    "grams": 252,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US2d4b344dd4e0db/design/19cd74b4afdcde87.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22866,7 +23144,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US2d4b344dd4e0db/design/8900b6e69c61d927.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US2d4b344dd4e0db/design/8b8c1401b559eec8.jpeg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 434,
+    "hoursAms": 10.73
   },
   {
     "id": "mw-3670209",
@@ -22913,7 +23193,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 1.92,
-    "grams": 67,
+    "grams": 49,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US9e426419fd40a9/design/bfdc3dcf80efcb47.png?x-oss-process=image/resize,w_400/format,webp",
@@ -22933,7 +23213,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US9e426419fd40a9/design/3f96323f25b4ffc9.png",
       "https://makerworld.bblmw.com/makerworld/model/US9e426419fd40a9/design/7747861049df0d72.png"
     ],
-    "colorHex": "#F4F4EF"
+    "colorHex": "#F4F4EF",
+    "gramsAms": 67,
+    "hoursAms": 1.92
   },
   {
     "id": "mw-3673350",
@@ -22941,7 +23223,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 17.31,
-    "grams": 598,
+    "grams": 440,
     "size": "~250mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US448b4634f2d5b2/design/49de9ecc8251f515.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -22969,7 +23251,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US448b4634f2d5b2/design/980670e3aa6178c6.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US448b4634f2d5b2/design/7819bf0048be69f2.jpg"
     ],
-    "colorHex": "#68724D"
+    "colorHex": "#68724D",
+    "gramsAms": 598,
+    "hoursAms": 17.31
   },
   {
     "id": "mw-3682330",
@@ -23005,7 +23289,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.06,
-    "grams": 78,
+    "grams": 57,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USde4fb77b1551c9/design/5f5263163f246bed.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23034,7 +23318,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USde4fb77b1551c9/design/b6dae6f55b3bfafb.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USde4fb77b1551c9/design/3f11e7ac438c4982.jpg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 78,
+    "hoursAms": 3.06
   },
   {
     "id": "mw-3683887",
@@ -23042,7 +23328,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 1.85,
-    "grams": 33,
+    "grams": 29,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USab6d50277f8956/design/ba53565f19a662fc.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23065,7 +23351,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USab6d50277f8956/design/5699818b302cc513.png",
       "https://makerworld.bblmw.com/makerworld/model/USab6d50277f8956/design/56adb95cc5685cf0.png"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 33,
+    "hoursAms": 1.85
   },
   {
     "id": "mw-2073992",
@@ -23103,7 +23391,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 9.88,
-    "grams": 174,
+    "grams": 155,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa33243d6db3305/design/2024-12-01_217c605fcb50d.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23123,7 +23411,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa33243d6db3305/design/2024-12-01_acadb0c739a71.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa33243d6db3305/design/2024-12-01_fe102b3b29ce7.jpg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 174,
+    "hoursAms": 9.88
   },
   {
     "id": "mw-82891",
@@ -23131,7 +23421,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 2.95,
-    "grams": 44,
+    "grams": 39,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa5ea22b3d6389/design/2023-12-03_7432ae0d54a94.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23149,7 +23439,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa5ea22b3d6389/design/2023-12-03_7432ae0d54a94.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa5ea22b3d6389/design/2023-12-03_f6244583f6e83.jpg"
     ],
-    "colorHex": "#A03CF7"
+    "colorHex": "#A03CF7",
+    "gramsAms": 44,
+    "hoursAms": 2.95
   },
   {
     "id": "mw-3371309",
@@ -23157,7 +23449,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 4.12,
-    "grams": 85,
+    "grams": 76,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbed92f607b951c/design/481dbaecca6e5f87.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23183,7 +23475,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbed92f607b951c/design/9b6eb4cc13c069b3.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USbed92f607b951c/design/aeb7b34e4c0f6fe0.jpeg"
     ],
-    "colorHex": "#0080FF"
+    "colorHex": "#0080FF",
+    "gramsAms": 85,
+    "hoursAms": 4.12
   },
   {
     "id": "mw-3468642",
@@ -23279,7 +23573,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.34,
-    "grams": 108,
+    "grams": 87,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe688209f8a1eac/design/228644042f823426.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23311,7 +23605,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe688209f8a1eac/design/9f0616469b28eb87.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USe688209f8a1eac/design/bfa534c0f5e1d1b3.jpeg"
     ],
-    "colorHex": "#0080FF"
+    "colorHex": "#0080FF",
+    "gramsAms": 108,
+    "hoursAms": 4.34
   },
   {
     "id": "mw-3454057",
@@ -23364,7 +23660,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 4.33,
-    "grams": 71,
+    "grams": 63,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US304a65e69a89bc/design/2024-11-27_f3bc1b133d581.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -23383,7 +23679,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US304a65e69a89bc/design/2024-11-27_8dffb0d7a9859.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US304a65e69a89bc/design/2024-11-27_71136b904b511.jpeg"
     ],
-    "colorHex": "#0078BF"
+    "colorHex": "#0078BF",
+    "gramsAms": 71,
+    "hoursAms": 4.33
   },
   {
     "id": "mw-1600653",
@@ -23391,7 +23689,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 4.01,
-    "grams": 82,
+    "grams": 66,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US50220abbe7a8a3/design/2025-07-12_2bedb3c9d812c.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -23408,7 +23706,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "colorHex": "#FFFFFF",
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US50220abbe7a8a3/design/2025-07-12_2bedb3c9d812c.jpeg"
-    ]
+    ],
+    "gramsAms": 82,
+    "hoursAms": 4.01
   },
   {
     "id": "mw-892160",
@@ -23559,7 +23859,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.26,
-    "grams": 23,
+    "grams": 17,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US348cbd57d37b41/design/53c4087a0b48947c.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23584,7 +23884,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US348cbd57d37b41/design/92246037420bd4c6.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US348cbd57d37b41/design/72fc598339ede9c4.jpg"
     ],
-    "colorHex": "#B5865B"
+    "colorHex": "#B5865B",
+    "gramsAms": 23,
+    "hoursAms": 3.26
   },
   {
     "id": "mw-1984520",
@@ -23592,7 +23894,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.45,
-    "grams": 28,
+    "grams": 21,
     "size": "~60mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc4a59b1ad325a4/design/2026-01-07_be94d1ede31bf.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23612,7 +23914,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc4a59b1ad325a4/design/2026-01-07_d7df1db6ea2ad.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc4a59b1ad325a4/design/2025-12-31_c8b807eeaed3e.jpg"
     ],
-    "colorHex": "#6F5034"
+    "colorHex": "#6F5034",
+    "gramsAms": 28,
+    "hoursAms": 3.45
   },
   {
     "id": "mw-3176140",
@@ -23647,7 +23951,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 8.8,
-    "grams": 96,
+    "grams": 86,
     "size": "~100mm",
     "colors": 1,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb811a8f846c088/design/783c5450daf345dc.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23675,7 +23979,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb811a8f846c088/design/65c335f704082c6e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb811a8f846c088/design/a10729cc97017527.jpg"
     ],
-    "colorHex": "#D3B7A7"
+    "colorHex": "#D3B7A7",
+    "gramsAms": 96,
+    "hoursAms": 8.8
   },
   {
     "id": "mw-1932060",
@@ -23752,7 +24058,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.83,
-    "grams": 63,
+    "grams": 51,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa1ba4a33679723/design/2025-11-27_7899ead25e3c98.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23770,7 +24076,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa1ba4a33679723/design/2025-11-27_7899ead25e3c98.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa1ba4a33679723/design/2025-11-27_607c93ca3303c8.png"
     ],
-    "colorHex": "#045024"
+    "colorHex": "#045024",
+    "gramsAms": 63,
+    "hoursAms": 3.83
   },
   {
     "id": "mw-817434",
@@ -23818,7 +24126,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.36,
-    "grams": 28,
+    "grams": 21,
     "size": "~60mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa0cb396809e894/design/423d55fc2dfb9c4f.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23845,7 +24153,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa0cb396809e894/design/2024-11-14_a3b3f5172e34.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa0cb396809e894/design/2024-11-12_d6d0b4eb112a.jpg"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 28,
+    "hoursAms": 1.36
   },
   {
     "id": "mw-3354693",
@@ -23853,7 +24163,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 8.96,
-    "grams": 116,
+    "grams": 104,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa05f8326077301/design/8f2beb7c6a09b9ac.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23877,7 +24187,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa05f8326077301/design/939fbac94be9a1ed.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa05f8326077301/design/06743ecd8230fa98.jpg"
     ],
-    "colorHex": "#368CF9"
+    "colorHex": "#368CF9",
+    "gramsAms": 116,
+    "hoursAms": 8.96
   },
   {
     "id": "mw-840028",
@@ -23917,7 +24229,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.75,
-    "grams": 88,
+    "grams": 65,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe578603acaed1e/design/2024-12-02_75cedf99642b1.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23937,7 +24249,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe578603acaed1e/design/2024-12-01_0e9f6b8466227.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USe578603acaed1e/design/2024-12-01_e51c1124097a7.jpg"
     ],
-    "colorHex": "#FF0000"
+    "colorHex": "#FF0000",
+    "gramsAms": 88,
+    "hoursAms": 4.75
   },
   {
     "id": "mw-2082318",
@@ -23945,7 +24259,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.54,
-    "grams": 57,
+    "grams": 51,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US3c8960eec175a4/design/2025-12-06_182444b3644098.png?x-oss-process=image/resize,w_400/format,webp",
@@ -23967,7 +24281,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US3c8960eec175a4/design/2025-12-06_0c0516032039b8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US3c8960eec175a4/design/2025-12-06_b865b0998e173.jpg"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 57,
+    "hoursAms": 2.54
   },
   {
     "id": "mw-2097031",
@@ -23975,7 +24291,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.97,
-    "grams": 51,
+    "grams": 46,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf7d556832d2fe7/design/2025-12-09_b11d6ba24b6b08.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -23999,7 +24315,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf7d556832d2fe7/design/2ea4f167f5ea226c.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf7d556832d2fe7/design/4eec5e2286ac06a1.jpg"
     ],
-    "colorHex": "#BB3D43"
+    "colorHex": "#BB3D43",
+    "gramsAms": 51,
+    "hoursAms": 1.97
   },
   {
     "id": "mw-2081246",
@@ -24042,7 +24360,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.17,
-    "grams": 35,
+    "grams": 26,
     "size": "~60mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/design/b9bd688881594935.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -24062,7 +24380,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/design/9edc49426e27a405.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/design/9ec86fa9a2ea997b.jpg"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 35,
+    "hoursAms": 4.17
   },
   {
     "id": "mw-2003920",
@@ -24109,7 +24429,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 8.85,
-    "grams": 137,
+    "grams": 101,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US8c7ac3d7eb1e49/design/2024-11-19_c80c34fb76001.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -24127,7 +24447,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US8c7ac3d7eb1e49/design/2024-11-19_c80c34fb76001.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US8c7ac3d7eb1e49/design/2024-11-19_fa9cd28582338.jpg"
     ],
-    "colorHex": "#FFFFFF"
+    "colorHex": "#FFFFFF",
+    "gramsAms": 137,
+    "hoursAms": 8.85
   },
   {
     "id": "mw-1999190",
@@ -24135,7 +24457,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 2.79,
-    "grams": 18,
+    "grams": 15,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa8a6d0ff2204c/design/2026-01-07_32530f086428d.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -24155,7 +24477,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa8a6d0ff2204c/design/2026-01-07_4eecfa2111add.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa8a6d0ff2204c/design/2025-12-31_9d2e15c0796148.png"
     ],
-    "colorHex": "#6F5034"
+    "colorHex": "#6F5034",
+    "gramsAms": 18,
+    "hoursAms": 2.79
   },
   {
     "id": "mw-2462393",
@@ -24231,7 +24555,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 6.27,
-    "grams": 156,
+    "grams": 139,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USac97b4cbb9e429/design/2024-05-25_be43bb98bf5c6.png?x-oss-process=image/resize,w_400/format,webp",
@@ -24253,7 +24577,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USac97b4cbb9e429/design/2024-05-25_65f0f51c440b9.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USac97b4cbb9e429/design/2024-05-25_f4da5ebbd1589.jpeg"
     ],
-    "colorHex": "#000000"
+    "colorHex": "#000000",
+    "gramsAms": 156,
+    "hoursAms": 6.27
   },
   {
     "id": "mw-428498",
@@ -24309,7 +24635,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.4,
-    "grams": 226,
+    "grams": 202,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6d1c65e34a1bd3/design/2024-07-28_986c5b6e9edc3.png?x-oss-process=image/resize,w_400/format,webp",
@@ -24329,7 +24655,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6d1c65e34a1bd3/design/2024-07-28_89546448383ab.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US6d1c65e34a1bd3/design/2024-07-28_db16667bd5e19.jpeg"
     ],
-    "colorHex": "#A03CF7"
+    "colorHex": "#A03CF7",
+    "gramsAms": 226,
+    "hoursAms": 5.4
   },
   {
     "id": "mw-570607",
@@ -24989,7 +25317,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 1.78,
-    "grams": 17,
+    "grams": 15,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US759c639b0ca0b3/design/2025-05-26_1360695ebb1a48.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -25006,7 +25334,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "colorHex": "#C0C0C0",
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US759c639b0ca0b3/design/2025-05-26_1360695ebb1a48.jpg"
-    ]
+    ],
+    "gramsAms": 17,
+    "hoursAms": 1.78
   },
   {
     "id": "mw-973668",
@@ -25014,7 +25344,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 2.86,
-    "grams": 35,
+    "grams": 31,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US77d30ca29b5b09/design/2025-01-09_e7d4deff97f23.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -25046,7 +25376,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US77d30ca29b5b09/design/2025-01-13_66598799aa5b98.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US77d30ca29b5b09/design/2025-01-19_cf32e7f8579848.jpeg"
     ],
-    "colorHex": "#68724D"
+    "colorHex": "#68724D",
+    "gramsAms": 35,
+    "hoursAms": 2.86
   },
   {
     "id": "mw-136793",
@@ -25491,7 +25823,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 9.72,
-    "grams": 103,
+    "grams": 76,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USab26debcf84abe/design/2025-12-30_86637daf9f3948.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -25512,7 +25844,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USab26debcf84abe/design/b94266735fb583b7.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USab26debcf84abe/design/2025-12-30_35807b3066379.jpg"
     ],
-    "colorHex": "#AE96D4"
+    "colorHex": "#AE96D4",
+    "gramsAms": 103,
+    "hoursAms": 9.72
   },
   {
     "id": "mw-1877116",
@@ -25520,7 +25854,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.47,
-    "grams": 106,
+    "grams": 95,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe8f9d5bdcb7bb8/design/7bd92c45cfe3a4aa.png?x-oss-process=image/resize,w_400/format,webp",
@@ -25553,7 +25887,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "h": 9.07
       }
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 106,
+    "hoursAms": 4.47
   },
   {
     "id": "mw-2702211",
@@ -25593,7 +25929,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
     "shelf": "smoke",
     "hours": 2.37,
-    "grams": 114,
+    "grams": 102,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US59b457b4a2d417/design/c76f3b898c45cd23.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -25618,7 +25954,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US59b457b4a2d417/design/c8300bd29a17fda7.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US59b457b4a2d417/design/71ced546be0da313.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 114,
+    "hoursAms": 2.37
   },
   {
     "id": "mw-3291422",
@@ -25626,7 +25964,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 1.92,
-    "grams": 55,
+    "grams": 44,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb9a0668ff9beee/design/287a1cbf9e24d402.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -25651,7 +25989,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb9a0668ff9beee/design/16dc9224c8d3f635.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb9a0668ff9beee/design/7c9badea48055569.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 55,
+    "hoursAms": 1.92
   },
   {
     "id": "mw-3388903",
@@ -25771,7 +26111,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 15.71,
-    "grams": 414,
+    "grams": 334,
     "size": "~250mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US1434a7989a3c85/design/7dd1627f78a5bc13.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -25789,7 +26129,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US1434a7989a3c85/design/db06a64ae4bf51ec.png",
       "https://makerworld.bblmw.com/makerworld/model/US1434a7989a3c85/design/fb3c5a436240e3d1.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 414,
+    "hoursAms": 15.71
   },
   {
     "id": "mw-3704083",
@@ -25946,7 +26288,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.46,
-    "grams": 38,
+    "grams": 34,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbd7c3c362cabb8/design/2024-10-27_e81fece6f69e38.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -25967,7 +26309,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbd7c3c362cabb8/design/2024-10-27_683c7fda948cd.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USbd7c3c362cabb8/design/2024-10-27_0134bb4bade3f.gif"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 38,
+    "hoursAms": 5.46
   },
   {
     "id": "mw-1023430",
@@ -26441,7 +26785,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.46,
-    "grams": 38,
+    "grams": 34,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USbd7c3c362cabb8/design/2024-10-27_e81fece6f69e38.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -26462,7 +26806,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USbd7c3c362cabb8/design/2024-10-27_683c7fda948cd.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USbd7c3c362cabb8/design/2024-10-27_0134bb4bade3f.gif"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 38,
+    "hoursAms": 5.46
   },
   {
     "id": "mw-1023430",
@@ -26622,7 +26968,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 16.57,
-    "grams": 162,
+    "grams": 131,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc7bca57b147d75/design/2025-12-01_caf2960dc480f8.png?x-oss-process=image/resize,w_400/format,webp",
@@ -26653,7 +26999,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc7bca57b147d75/design/2025-12-01_e09307873069f.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USc7bca57b147d75/design/2025-12-01_484847158ced58.jpg"
     ],
-    "material": "petg"
+    "material": "petg",
+    "gramsAms": 162,
+    "hoursAms": 16.57
   },
   {
     "id": "mw-1984986",
@@ -26661,7 +27009,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 3.19,
-    "grams": 92,
+    "grams": 68,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc70f828b43d9d9/design/2025-11-11_41f0dce0a6c178.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -26683,7 +27031,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc70f828b43d9d9/design/2025-11-11_1d0faadcc5e5b.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USc70f828b43d9d9/design/2025-11-11_62d12e2d6f296.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 92,
+    "hoursAms": 3.19
   },
   {
     "id": "mw-3546757",
@@ -26691,7 +27041,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 6.52,
-    "grams": 80,
+    "grams": 54,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US78cbd4c4b660ff/design/e82004d8082a1346.png?x-oss-process=image/resize,w_400/format,webp",
@@ -26711,7 +27061,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US78cbd4c4b660ff/design/35477df8f24ca48e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US78cbd4c4b660ff/design/4258a96542cdccc3.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 80,
+    "hoursAms": 6.52
   },
   {
     "id": "mw-972047",
@@ -26798,7 +27150,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 3.57,
-    "grams": 111,
+    "grams": 90,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb4b47967c4d3a6/design/2025-07-11_111b58810cef5.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -26821,7 +27173,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb4b47967c4d3a6/design/2025-07-21_20e21ca09b95e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb4b47967c4d3a6/design/2025-07-21_ffa53ef026849.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 111,
+    "hoursAms": 3.57
   },
   {
     "id": "mw-1085626",
@@ -27052,7 +27406,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.21,
-    "grams": 22,
+    "grams": 18,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US90c825c7505b2e/design/76f501e5581b1ebe.png?x-oss-process=image/resize,w_400/format,webp",
@@ -27071,7 +27425,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US90c825c7505b2e/design/077c2299138704a2.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US90c825c7505b2e/design/2f5f1f0233d93f37.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 22,
+    "hoursAms": 1.21
   },
   {
     "id": "mw-662896",
@@ -27079,7 +27435,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.25,
-    "grams": 78,
+    "grams": 63,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USab51112e72ab9f/design/2024-09-24_546cdfb44bc5a.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -27097,7 +27453,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USab51112e72ab9f/design/2024-09-24_c8f174ead1934.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USab51112e72ab9f/design/2024-09-24_efd65799e30e9.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 78,
+    "hoursAms": 4.25
   },
   {
     "id": "mw-1017921",
@@ -27252,7 +27610,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 4.26,
-    "grams": 112,
+    "grams": 100,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USde36eee52884ba/design/2025-12-03_6957dcf5b73618.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -27272,7 +27630,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USde36eee52884ba/design/2025-12-03_a7c5c40f996208.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USde36eee52884ba/design/2025-12-03_c84b9ff8d4df7.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 112,
+    "hoursAms": 4.26
   },
   {
     "id": "mw-1645606",
@@ -27312,7 +27672,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 10.45,
-    "grams": 95,
+    "grams": 85,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US89c704ff18ff0b/design/015ca98ceca7b3f9.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -27329,7 +27689,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US89c704ff18ff0b/design/015ca98ceca7b3f9.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US89c704ff18ff0b/design/5ff3dfd412b103af.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 95,
+    "hoursAms": 10.45
   },
   {
     "id": "mw-473000",
@@ -27340,7 +27702,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "home"
     ],
     "hours": 0.32,
-    "grams": 5,
+    "grams": 4,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US191dda3d56bb67/design/669de6af7ec4c14e.png?x-oss-process=image/resize,w_400/format,webp",
@@ -27359,7 +27721,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US191dda3d56bb67/design/2024-06-10_9323bd60e1685.png",
       "https://makerworld.bblmw.com/makerworld/model/US191dda3d56bb67/design/2024-06-10_147ea4fdfb128.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 5,
+    "hoursAms": 0.32
   },
   {
     "id": "mw-3179023",
@@ -27367,7 +27731,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.36,
-    "grams": 26,
+    "grams": 23,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US1a67a6b9d46263/design/2adb520e15f7533e.png?x-oss-process=image/resize,w_400/format,webp",
@@ -27391,7 +27755,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US1a67a6b9d46263/design/05a5b504acd9678e.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US1a67a6b9d46263/design/2c53929ba48fffcd.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 26,
+    "hoursAms": 1.36
   },
   {
     "id": "mw-1627388",
@@ -27399,7 +27765,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 8.35,
-    "grams": 135,
+    "grams": 121,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USdde1a5121d53f8/design/2025-07-21_4e9d1fb3403488.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -27421,7 +27787,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USdde1a5121d53f8/design/2025-07-21_765afa484a75e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USdde1a5121d53f8/design/2025-07-21_d54d587884fc38.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 135,
+    "hoursAms": 8.35
   },
   {
     "id": "mw-138706",
@@ -27429,7 +27797,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 0.31,
-    "grams": 7,
+    "grams": 6,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe3d533610d8f68/design/2024-01-14_33ddfa109007f.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -27446,7 +27814,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe3d533610d8f68/design/2024-01-14_33ddfa109007f.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USe3d533610d8f68/design/2024-01-14_fc4d996608666.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 7,
+    "hoursAms": 0.31
   },
   {
     "id": "mw-663889",
@@ -27457,7 +27827,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "statues"
     ],
     "hours": 1.16,
-    "grams": 19,
+    "grams": 15,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US363aab2622c280/design/2024-09-26_01e340dbb3c08.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -27476,7 +27846,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US363aab2622c280/design/2024-09-25_e778f758b6f79.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US363aab2622c280/design/2024-09-25_ef5a893e1bff1.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 19,
+    "hoursAms": 1.16
   },
   {
     "id": "mw-2833249",
@@ -27539,7 +27911,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 0.54,
-    "grams": 18,
+    "grams": 16,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf8bb8480e8a56e/design/2025-10-03_981e728ae6ebc8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -27558,7 +27930,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf8bb8480e8a56e/design/2025-10-03_53d2e3c82f47d8.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf8bb8480e8a56e/design/2025-10-03_d9a2082f7b1f4.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 18,
+    "hoursAms": 0.54
   },
   {
     "id": "mw-1006333",
@@ -27624,7 +27998,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 15.77,
-    "grams": 478,
+    "grams": 427,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US761d96ce32171c/design/2025-04-02_ed766d2c3a39.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -27647,7 +28021,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US761d96ce32171c/design/2025-04-02_e33080d23dab4.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US761d96ce32171c/design/2025-04-02_3adf5d12f3572.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 478,
+    "hoursAms": 15.77
   },
   {
     "id": "mw-2102633",
@@ -27713,7 +28089,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "office"
     ],
     "hours": 9.72,
-    "grams": 138,
+    "grams": 93,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US27d4ffa27e1a47/design/2025-09-01_49d1209c9990b.png?x-oss-process=image/resize,w_400/format,webp",
@@ -27738,7 +28114,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US27d4ffa27e1a47/design/2025-09-14_93690951f3fd5.png",
       "https://makerworld.bblmw.com/makerworld/model/US27d4ffa27e1a47/design/2025-09-14_df5c1518d6ff.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 138,
+    "hoursAms": 9.72
   },
   {
     "id": "mw-2598827",
@@ -27900,7 +28278,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 1.27,
-    "grams": 33,
+    "grams": 29,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US55232ee5966d66/design/2023-11-07_9b21cb0c2e05a.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -27917,7 +28295,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US55232ee5966d66/design/2023-11-07_9b21cb0c2e05a.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US55232ee5966d66/design/2023-11-07_8d11f1521fccc.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 33,
+    "hoursAms": 1.27
   },
   {
     "id": "mw-1511333",
@@ -27941,7 +28321,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US3a59c174e382c7/design/2025-06-12_e2e31c7e569c5.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 4,
+    "hoursAms": 0.4
   },
   {
     "id": "mw-2478456",
@@ -28120,7 +28502,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.01,
-    "grams": 159,
+    "grams": 128,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US6a743ec004d285/design/456755172d595c08.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28145,7 +28527,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US6a743ec004d285/design/a051f5aff321362a.png",
       "https://makerworld.bblmw.com/makerworld/model/US6a743ec004d285/design/d395f060c5c4afc4.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 159,
+    "hoursAms": 5.01
   },
   {
     "id": "mw-3258720",
@@ -28208,7 +28592,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 0.61,
-    "grams": 11,
+    "grams": 10,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf8d594e94ec2d3/design/2025-09-19_2da8a79abbe1c8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28227,7 +28611,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf8d594e94ec2d3/design/2025-09-19_6c722c04086648.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf8d594e94ec2d3/design/2025-09-19_e47f346f3d3a08.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 11,
+    "hoursAms": 0.61
   },
   {
     "id": "mw-3170797",
@@ -28235,7 +28621,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.67,
-    "grams": 153,
+    "grams": 137,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US25715ab3ae08e6/design/3e1feb4a557e66d6.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28257,7 +28643,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US25715ab3ae08e6/design/82c47edd057a25f9.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US25715ab3ae08e6/design/685acff9a8abd6be.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 153,
+    "hoursAms": 3.67
   },
   {
     "id": "mw-3256984",
@@ -28324,7 +28712,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 0.35,
-    "grams": 6,
+    "grams": 5,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf53abf13053e17/design/e040fb2bcaed1387.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28343,7 +28731,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf53abf13053e17/design/4c3aa31f220c1c5c.png",
       "https://makerworld.bblmw.com/makerworld/model/USf53abf13053e17/design/e0a7bc1cb5eac61a.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 6,
+    "hoursAms": 0.35
   },
   {
     "id": "mw-3258606",
@@ -28437,7 +28827,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.5,
-    "grams": 57,
+    "grams": 51,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4e4f7b9e43213b/design/22357cfca830ccd3.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28456,7 +28846,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4e4f7b9e43213b/design/5330605fcef9f50d.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US4e4f7b9e43213b/design/139489ddb0a7d4b6.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 57,
+    "hoursAms": 1.5
   },
   {
     "id": "mw-3226850",
@@ -28502,7 +28894,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.68,
-    "grams": 56,
+    "grams": 41,
     "size": "~100mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/US9d97512a681d07/design/1d7982ea186a2f6a.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28519,7 +28911,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US9d97512a681d07/design/1d7982ea186a2f6a.png",
       "https://makerworld.bblmw.com/makerworld/model/US9d97512a681d07/design/b607e129e0c86645.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 56,
+    "hoursAms": 3.68
   },
   {
     "id": "mw-1370099",
@@ -28527,7 +28921,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 2.44,
-    "grams": 44,
+    "grams": 35,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US38a805dd35e421/design/2025-04-30_f1fd9b0f01b328.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28551,7 +28945,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US38a805dd35e421/design/2025-04-30_5d5ca807fc4b9.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US38a805dd35e421/design/2025-04-30_8ec864a91f7d18.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 44,
+    "hoursAms": 2.44
   },
   {
     "id": "mw-3701698",
@@ -28559,7 +28955,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 0.36,
-    "grams": 7,
+    "grams": 6,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US65192fe2f949bf/design/745b711f6d2ebec7.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28578,7 +28974,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US65192fe2f949bf/design/0dd1c276e8693831.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US65192fe2f949bf/design/edbfe41ee84e9f03.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 7,
+    "hoursAms": 0.36
   },
   {
     "id": "mw-3724109",
@@ -28620,7 +29018,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 9.83,
-    "grams": 138,
+    "grams": 86,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb2f076a1d2d980/design/0ff84391f47cc9e4.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28642,7 +29040,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb2f076a1d2d980/design/4420b4bf08c8714d.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USb2f076a1d2d980/design/1dbb55ffe19e4b27.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 138,
+    "hoursAms": 9.83
   },
   {
     "id": "mw-3694852",
@@ -28650,7 +29050,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 5.15,
-    "grams": 171,
+    "grams": 153,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US904c22532d229e/design/16d841abebcab413.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28670,7 +29070,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US904c22532d229e/design/889bcd3d033e4f36.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US904c22532d229e/design/dca13a80c62402c6.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 171,
+    "hoursAms": 5.15
   },
   {
     "id": "mw-3705991",
@@ -28678,7 +29080,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
     "shelf": "trendy",
     "hours": 2.46,
-    "grams": 39,
+    "grams": 29,
     "size": "~60mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USac045d962a68c3/design/c286f432e4a1957e.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28700,7 +29102,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USac045d962a68c3/design/043093c36f8e33f1.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USac045d962a68c3/design/8de9c65efa11d6c6.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 39,
+    "hoursAms": 2.46
   },
   {
     "id": "mw-3714143",
@@ -28740,7 +29144,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.93,
-    "grams": 50,
+    "grams": 45,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US8b94065ea6c452/design/682573cca49307d4.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28759,7 +29163,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US8b94065ea6c452/design/839e929481df317e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US8b94065ea6c452/design/849f433af5375574.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 50,
+    "hoursAms": 2.93
   },
   {
     "id": "mw-1027357",
@@ -28792,7 +29198,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 1.72,
-    "grams": 40,
+    "grams": 36,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7d569d8de355a4/design/905708fa54b1ee89.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28815,7 +29221,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7d569d8de355a4/design/8b7a5a1e17973fb7.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US7d569d8de355a4/design/9399a6770062e4ce.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 40,
+    "hoursAms": 1.72
   },
   {
     "id": "mw-165579",
@@ -28823,7 +29231,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.67,
-    "grams": 104,
+    "grams": 93,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US1d2e8adc760453/design/2024-01-31_78a3edf86cac.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -28841,7 +29249,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US1d2e8adc760453/design/2024-01-31_ccb0aa3666e39.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US1d2e8adc760453/design/2024-01-31_48255396cc674.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 104,
+    "hoursAms": 3.67
   },
   {
     "id": "mw-952087",
@@ -28929,7 +29339,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 2.75,
-    "grams": 55,
+    "grams": 44,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USc6eea6ba0566e2/design/2024-11-04_96e4cf07622a5.png?x-oss-process=image/resize,w_400/format,webp",
@@ -28946,7 +29356,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USc6eea6ba0566e2/design/2024-11-04_96e4cf07622a5.png",
       "https://makerworld.bblmw.com/makerworld/model/USc6eea6ba0566e2/design/2024-11-04_3d117cff7f492.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 55,
+    "hoursAms": 2.75
   },
   {
     "id": "mw-1963222",
@@ -28984,7 +29396,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 16.22,
-    "grams": 376,
+    "grams": 276,
     "size": "~250mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US2dbeaee2fd0165/design/e9481f8ff203fca1.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -29013,7 +29425,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US2dbeaee2fd0165/design/a097c4ab5868f02e.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US2dbeaee2fd0165/design/29214bbe5c895944.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 376,
+    "hoursAms": 16.22
   },
   {
     "id": "mw-3414427",
@@ -29081,7 +29495,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 6.12,
-    "grams": 139,
+    "grams": 112,
     "size": "~160mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/USdeebcc696bc927/design/4ea24f2f51da2b4b.png?x-oss-process=image/resize,w_400/format,webp",
@@ -29103,7 +29517,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USdeebcc696bc927/design/11d1b7945f20f3a6.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USdeebcc696bc927/design/43d940e7df4e52c7.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 139,
+    "hoursAms": 6.12
   },
   {
     "id": "mw-1647426",
@@ -29328,7 +29744,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 2.65,
-    "grams": 67,
+    "grams": 60,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4e2a5b035e523/design/2025-05-22_5d91fd673a81c8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -29346,7 +29762,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4e2a5b035e523/design/2025-05-22_0a408e464fa448.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US4e2a5b035e523/design/2025-05-22_4a241531a50d6.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 67,
+    "hoursAms": 2.65
   },
   {
     "id": "mw-1771851",
@@ -29790,7 +30208,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 2.69,
-    "grams": 42,
+    "grams": 37,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US50bbcd601c93b8/design/2025-10-18_a4c7bb5b6c4ab8.png?x-oss-process=image/resize,w_400/format,webp",
@@ -29813,7 +30231,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US50bbcd601c93b8/design/2025-10-18_b02e0865bf867.jpg",
       "https://makerworld.bblmw.com/makerworld/model/US50bbcd601c93b8/design/2025-10-18_0fed91f5353b8.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 42,
+    "hoursAms": 2.69
   },
   {
     "id": "mw-844169",
@@ -30196,7 +30616,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
     "shelf": "flexi",
     "hours": 1.54,
-    "grams": 28,
+    "grams": 25,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe9604eede368d7/design/2024-09-22_6afbe259c5b8.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -30215,7 +30635,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe9604eede368d7/design/2024-09-22_b1561395cf38e.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USe9604eede368d7/design/2024-09-22_ccc5e5c4256a6.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 28,
+    "hoursAms": 1.54
   },
   {
     "id": "mw-208309",
@@ -30330,7 +30752,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.09,
-    "grams": 92,
+    "grams": 82,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb97ee3b8ebcdad/design/2025-09-04_60c798354fc7b.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30350,7 +30772,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb97ee3b8ebcdad/design/2025-09-04_8bca9e3ddd2cc8.png",
       "https://makerworld.bblmw.com/makerworld/model/USb97ee3b8ebcdad/design/2025-09-04_a2dedd950d16a8.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 92,
+    "hoursAms": 4.09
   },
   {
     "id": "mw-700296",
@@ -30425,7 +30849,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 0.8,
-    "grams": 15,
+    "grams": 13,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US945c1d3206b829/design/2025-10-06_57df5fe2299b1.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30450,7 +30874,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US945c1d3206b829/design/2025-10-06_897378f6bc9898.png",
       "https://makerworld.bblmw.com/makerworld/model/US945c1d3206b829/design/2025-10-06_49f16ea101a23.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 15,
+    "hoursAms": 0.8
   },
   {
     "id": "mw-679857",
@@ -30458,7 +30884,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.37,
-    "grams": 32,
+    "grams": 29,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa839a1b409cbfa/design/2024-10-03_b5c66b12c74e6.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30475,7 +30901,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa839a1b409cbfa/design/2024-10-03_b5c66b12c74e6.png",
       "https://makerworld.bblmw.com/makerworld/model/USa839a1b409cbfa/design/2025-11-02_0145b891586ef8.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 32,
+    "hoursAms": 2.37
   },
   {
     "id": "mw-3366025",
@@ -30565,7 +30993,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 1.29,
-    "grams": 22,
+    "grams": 20,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US7ac0a0fe04cce0/design/2025-05-22_a24303005dd718.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30582,7 +31010,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US7ac0a0fe04cce0/design/2025-05-22_a24303005dd718.png",
       "https://makerworld.bblmw.com/makerworld/model/US7ac0a0fe04cce0/design/2025-05-22_2be3ad202097e8.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 22,
+    "hoursAms": 1.29
   },
   {
     "id": "mw-1713428",
@@ -30590,7 +31020,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
     "shelf": "statues",
     "hours": 0.43,
-    "grams": 7,
+    "grams": 6,
     "size": "~60mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US9dc063f019f40b/design/2025-08-19_84155cda8c1f78.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -30608,7 +31038,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US9dc063f019f40b/design/2025-08-19_70064630aa6528.gif",
       "https://makerworld.bblmw.com/makerworld/model/US9dc063f019f40b/design/2025-08-19_8604005ee934a.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 7,
+    "hoursAms": 0.43
   },
   {
     "id": "mw-1898403",
@@ -30655,7 +31087,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 3.64,
-    "grams": 120,
+    "grams": 107,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US58d3de688f4739/design/8d6ec09db62d147c.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30675,7 +31107,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US58d3de688f4739/design/3461825e634e84e8.png",
       "https://makerworld.bblmw.com/makerworld/model/US58d3de688f4739/design/995cecf3c93fd32d.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 120,
+    "hoursAms": 3.64
   },
   {
     "id": "mw-1864876",
@@ -30778,7 +31212,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 5.55,
-    "grams": 70,
+    "grams": 51,
     "size": "~100mm",
     "colors": 3,
     "image": "https://makerworld.bblmw.com/makerworld/model/US98d20fa8df928b/design/2025-09-12_e8bc9055d576a.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30798,7 +31232,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US98d20fa8df928b/design/5d0f989c5475437e.png",
       "https://makerworld.bblmw.com/makerworld/model/US98d20fa8df928b/design/2025-09-12_99713bd419ebd.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 70,
+    "hoursAms": 5.55
   },
   {
     "id": "mw-654460",
@@ -30896,7 +31332,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 4.74,
-    "grams": 168,
+    "grams": 150,
     "size": "~160mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US27c989cc4748ae/design/2023-12-12_54eeb0da01c43.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -30922,7 +31358,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US27c989cc4748ae/design/2023-11-29_2b30fe68a34f3.png",
       "https://makerworld.bblmw.com/makerworld/model/US27c989cc4748ae/design/2023-11-29_e1ec5d62d47888.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 168,
+    "hoursAms": 4.74
   },
   {
     "id": "mw-765975",
@@ -30930,7 +31368,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.49,
-    "grams": 65,
+    "grams": 58,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/US4029d87a149016/design/2024-11-07_f4269b8864176.png?x-oss-process=image/resize,w_400/format,webp",
@@ -30947,7 +31385,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US4029d87a149016/design/2024-11-07_f4269b8864176.png",
       "https://makerworld.bblmw.com/makerworld/model/US4029d87a149016/design/2024-11-07_ef80a3e2f6275.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 65,
+    "hoursAms": 2.49
   },
   {
     "id": "mw-895044",
@@ -30955,7 +31395,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
     "hours": 1.52,
-    "grams": 32,
+    "grams": 29,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa6668aa0d7cec7/design/2024-12-19_a3e40556d379f8.jpeg?x-oss-process=image/resize,w_400/format,webp",
@@ -30977,7 +31417,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa6668aa0d7cec7/design/2024-12-19_ec702e2125bd4.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/USa6668aa0d7cec7/design/2024-12-19_c0379e7f729de8.jpeg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 32,
+    "hoursAms": 1.52
   },
   {
     "id": "mw-857270",
@@ -30985,7 +31427,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 3.55,
-    "grams": 115,
+    "grams": 103,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa52c476a630159/design/2024-12-10_5f98a24d7e4b8.png?x-oss-process=image/resize,w_400/format,webp",
@@ -31006,7 +31448,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa52c476a630159/design/2024-12-07_d9ca92d55a2f3.png",
       "https://makerworld.bblmw.com/makerworld/model/USa52c476a630159/design/2024-12-07_5a8be76fe02dc.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 115,
+    "hoursAms": 3.55
   },
   {
     "id": "mw-1884855",
@@ -31014,7 +31458,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 1.78,
-    "grams": 34,
+    "grams": 30,
     "size": "~60mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USb5d5e5afaa2138/design/2025-10-12_8253b8510c054.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -31038,7 +31482,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USb5d5e5afaa2138/design/2025-10-13_39e30cf6bfd128.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USb5d5e5afaa2138/design/2025-10-13_0d98fa407ec82.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 34,
+    "hoursAms": 1.78
   },
   {
     "id": "mw-2775505",
@@ -31046,7 +31492,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 3.05,
-    "grams": 63,
+    "grams": 56,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USa4d96621a81c06/design/963a1c97b095ef87.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -31065,7 +31511,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USa4d96621a81c06/design/3e4cb8925be60d88.png",
       "https://makerworld.bblmw.com/makerworld/model/USa4d96621a81c06/design/905d8107b9c3ba8f.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 63,
+    "hoursAms": 3.05
   },
   {
     "id": "mw-893944",
@@ -31073,7 +31521,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 2.02,
-    "grams": 68,
+    "grams": 61,
     "size": "~100mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USf20a8dacaa1187/design/2024-12-19_aba20829b3b9e.jpg?x-oss-process=image/resize,w_400/format,webp",
@@ -31091,7 +31539,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USf20a8dacaa1187/design/2024-12-19_852d6dff13808.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USf20a8dacaa1187/design/2024-12-19_fbebafaac9ba3.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 68,
+    "hoursAms": 2.02
   },
   {
     "id": "mw-1844201",
@@ -31099,7 +31549,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
     "hours": 52.81,
-    "grams": 2265,
+    "grams": 2022,
     "size": "~250mm",
     "colors": 2,
     "image": "https://makerworld.bblmw.com/makerworld/model/USe71c7dc3df6cd/design/2025-09-30_b1d53f12e29848.png?x-oss-process=image/resize,w_400/format,webp",
@@ -31129,7 +31579,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USe71c7dc3df6cd/design/2025-09-30_254ccbb927293.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USe71c7dc3df6cd/design/2025-09-30_9f552fe34ccc4.png"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 2265,
+    "hoursAms": 52.81
   },
   {
     "id": "mw-1245872",
@@ -31177,7 +31629,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
     "shelf": "fidget",
     "hours": 9.84,
-    "grams": 154,
+    "grams": 113,
     "size": "~160mm",
     "colors": 4,
     "image": "https://makerworld.bblmw.com/makerworld/model/USeb5f999aed48a4/design/2025-02-27_d5938aa4f9edb.gif?x-oss-process=image/resize,w_400/format,webp",
@@ -31207,7 +31659,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/USeb5f999aed48a4/design/2025-02-27_d5a0b0abfb89a.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USeb5f999aed48a4/design/2025-02-27_799692a0003b8.jpg"
     ],
-    "material": "pla"
+    "material": "pla",
+    "gramsAms": 154,
+    "hoursAms": 9.84
   },
   {
     "id": "mw-1571798",

@@ -16,6 +16,8 @@ type Props = {
   material: MaterialId;
   /** Colours on the part (1 = single colour). Drives the AMS purge waste. */
   colors: number;
+  /** Grams are a slicer multi-colour figure (purge included). */
+  purged?: boolean;
   qty: number;
   /** Customer-facing unit price, for margin and profit. */
   price: number;
@@ -32,14 +34,14 @@ type Props = {
  *
  * Only rendered when the admin session is unlocked — customers never see it.
  */
-export default function AdminCostPanel({ itemId, grams, hours, material, colors, qty, price }: Props) {
+export default function AdminCostPanel({ itemId, grams, hours, material, colors, purged, qty, price }: Props) {
   const settings = useAdminStore((s) => s.settings);
   const setOverride = useAdminStore((s) => s.setOverride);
   const clearOverride = useAdminStore((s) => s.clearOverride);
   const override = useAdminStore((s) => s.overrides[itemId]);
   const [openMaterials, setOpenMaterials] = useState(false);
 
-  const cost = estimateCost({ grams, hours, material, colors, qty, price }, settings);
+  const cost = estimateCost({ grams, hours, material, colors, purged, qty, price }, settings);
   const mat = MATERIAL_BY_ID[material];
   const marginTone = (m: number) =>
     m >= 0.6 ? "text-emerald-400" : m >= 0.4 ? "text-amber-300" : "text-red-400";
@@ -121,7 +123,7 @@ export default function AdminCostPanel({ itemId, grams, hours, material, colors,
             </thead>
             <tbody>
               {MATERIALS.map((m) => {
-                const c = estimateCost({ grams, hours, material: m.id, colors, qty, price }, settings);
+                const c = estimateCost({ grams, hours, material: m.id, colors, purged, qty, price }, settings);
                 const active = m.id === material;
                 return (
                   <tr
