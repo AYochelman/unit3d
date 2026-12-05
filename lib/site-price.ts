@@ -24,7 +24,7 @@ const settings: CostSettings = {
   spoolPrices: { ...DEFAULT_COST_SETTINGS.spoolPrices, ...f.settings?.spoolPrices },
 };
 // Same default as DEFAULT_PRICING in the (client-only) admin store.
-const pricing: PricingMode = { auto: false, round: 5, ...f.pricing };
+const pricing: PricingMode = { auto: false, round: 1, ...f.pricing };
 const overrides = f.overrides ?? {};
 
 export const sitePrice = (item: Priceable): number => resolvePrice(item, overrides, settings, pricing);

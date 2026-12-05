@@ -112,9 +112,9 @@ export default function Categories() {
             cheapest possible fix and the one a designer asked for first. */}
         <div className="mb-8">
           <SectionHead
-            eyebrow="THE SHELVES"
+            eyebrow="המדפים"
             title="מה יש בחנות."
-            sub="שמונה מדפים. כל אחד נפתח לרשימה מלאה עם מחיר, חומר וזמן הדפסה."
+            sub="כל מדף נפתח לרשימה מלאה עם מחיר, חומר וזמן הדפסה."
           />
         </div>
         {/* Ten categories in ONE column was 3,357px of phone — four screens of

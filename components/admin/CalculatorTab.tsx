@@ -20,7 +20,6 @@ const fmtILS = (n: number): string =>
 
 export default function CalculatorTab() {
   const settings = useAdminStore((s) => s.settings);
-  const pricing = useAdminStore((s) => s.pricing);
 
   const [grams, setGrams] = useState("50");
   const [material, setMaterial] = useState<MaterialId>("pla");
@@ -51,9 +50,8 @@ export default function CalculatorTab() {
   const profit = sale != null ? sale - unitCost : null;
   const margin = sale != null && sale > 0 ? (sale - unitCost) / sale : null;
 
-  const step = Math.max(1, Math.round(pricing.round) || 1);
   const target = Math.min(0.95, Math.max(0, settings.targetMargin));
-  const suggested = Math.ceil(Math.ceil(unitCost / (1 - target)) / step) * step;
+  const suggested = Math.ceil(unitCost / (1 - target));
 
   const rows: [string, number][] = [
     [`חומר · ${r.gramsUsed} גרם${r.gramsUsed !== num(grams) ? " כולל פחת החלפת צבעים" : ""}`, r.materialCost],
@@ -135,7 +133,7 @@ export default function CalculatorTab() {
           <span>
             מחיר מומלץ
             <span className="block text-[11px] text-ink-500">
-              מרווח יעד <bdi>{Math.round(settings.targetMargin * 100)}%</bdi>, מעוגל ל-<bdi>{step}</bdi>
+              מרווח יעד <bdi>{Math.round(settings.targetMargin * 100)}%</bdi>, מעוגל לשקל שלם
             </span>
           </span>
           <bdi className="font-mono text-2xl font-black text-flame">{fmtILS(suggested)}</bdi>

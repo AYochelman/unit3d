@@ -1,4 +1,5 @@
 "use client";
+import { whenEngaged } from "@/lib/popup-gate";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -12,7 +13,6 @@ import type { ShopEvent } from "@/lib/events";
 const NO_AUTO = ["/admin", "/contact", "/event"];
 /** The popup waits until a day before the event starts (owner, 1.12); the strip shows earlier. */
 const POPUP_LEAD_MS = 24 * 60 * 60 * 1000;
-const AUTO_AFTER_MS = 6000;
 
 /**
  * The event popup: once, on the first visit of a browser session, a few
@@ -35,8 +35,7 @@ export default function EventPopup() {
   const id = due ? cur?.event.id : undefined;
   useEffect(() => {
     if (!id || (bf && bf !== "over") || seen(id) || NO_AUTO.some((p) => path.startsWith(p))) return;
-    const t = setTimeout(() => { markSeen(id); setOpen(true); }, AUTO_AFTER_MS);
-    return () => clearTimeout(t);
+    return whenEngaged(() => { markSeen(id); setOpen(true); });
   }, [id, bf, path]);
   if (!open || !cur) return null;
   return <Popup event={cur.event} live={cur.phase === "live"} onClose={() => setOpen(false)} />;

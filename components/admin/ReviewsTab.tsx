@@ -137,12 +137,12 @@ export default function ReviewsTab() {
 
       {loaded && !readErr && rows.length === 0 && (
         <div className="p-8 rounded-2xl border border-dashed border-ink-700 text-center text-sm text-ink-400">
-          עוד לא כתבו ביקורת דרך האתר. כשיכתבו — היא תהיה כאן ובאתר באותו רגע.
+          עוד לא כתבו ביקורת דרך האתר. כשיכתבו — היא תחכה כאן לאישור שלך לפני שתעלה לאתר.
         </div>
       )}
 
       <div className="space-y-3">
-        {rows.map((r) => (
+        {[...rows].sort((a, b) => Number(b.hidden) - Number(a.hidden)).map((r) => (
           <article
             key={r.id}
             className={cn(
@@ -160,7 +160,7 @@ export default function ReviewsTab() {
                     <Icon key={i} name="star" size={13} className="fill-current" />
                   ))}
                 </span>
-                {r.hidden && <Pill tone="flame">מוסתרת</Pill>}
+                {r.hidden && <Pill tone="flame">ממתינה / מוסתרת</Pill>}
               </div>
               <span className="text-[11px] text-ink-500 font-mono" dir="ltr">{when(r.created_at)}</span>
             </div>
@@ -168,8 +168,7 @@ export default function ReviewsTab() {
             {r.item && <div className="text-xs text-ink-400 mb-1">הזמינו: {r.item}</div>}
 
             {/* The picture they attached, at a size that is enough to judge it.
-                It is already on the site by the time it is here, so this is
-                for deciding whether it stays. */}
+                New reviews wait here hidden until approved. */}
             {r.photo && (
               <a href={r.photo} target="_blank" rel="noopener noreferrer" className="block mb-2">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -186,7 +185,7 @@ export default function ReviewsTab() {
 
             <div className="mt-3 flex items-center gap-2">
               <Btn size="sm" variant="ghost" disabled={working === r.id} onClick={() => void hide(r, !r.hidden)}>
-                {r.hidden ? "החזר לאתר" : "הורד מהאתר"}
+                {r.hidden ? "אשר ופרסם" : "הורד מהאתר"}
               </Btn>
               <button
                 type="button"

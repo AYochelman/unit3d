@@ -16,7 +16,7 @@ import Pill from "@/components/ui/Pill";
 import Emblem from "@/components/Emblem";
 import { MATERIAL_BY_ID } from "@/lib/materials";
 import { fidgetGrams } from "@/lib/products";
-import { estimateCost, parseHours } from "@/lib/costing";
+import { amsUnitPlate, estimateCost, parseHours } from "@/lib/costing";
 import AdminCostPanel from "@/components/AdminCostPanel";
 import EventPicker from "@/components/events/EventPicker";
 import EventLockNotice from "@/components/events/EventLockNotice";
@@ -41,6 +41,7 @@ import ColorSwatch from "@/components/ui/ColorSwatch";
 import OtherFinishColors from "@/components/OtherFinishColors";
 import { ColorModeCards, PhotoColorsBadge, SingleColorNote, photoAmsColors } from "@/components/ColorMode";
 import CheaperOptions from "@/components/CheaperOptions";
+import SafetyNote, { isSmallParts } from "@/components/SafetyNote";
 
 // ─── AMS multi-colour options ─────────────────────────────────────────────────
 const AMS_OPTIONS = [
@@ -126,8 +127,9 @@ export default function FidgetDetailClient({ id }: { id: string }) {
     const flat = AMS_OPTIONS.find((o) => o.colors === colors)?.surcharge ?? 0;
     if (!f?.hoursAms || !f?.gramsAms) return flat;
     const one = estimateCost({ grams: fidgetGrams(f), hours: parseHours(f.time), material, colors: 1 }, settings).recommendedPrice;
-    const many = estimateCost({ grams: f.gramsAms, hours: f.hoursAms, material, colors }, settings).recommendedPrice;
-    return Math.max(flat, Math.ceil((many - one) / 5) * 5);
+    const unit = amsUnitPlate(fidgetGrams(f), parseHours(f.time), f.gramsAms, f.hoursAms, colors, settings);
+    const many = estimateCost({ ...unit, material, colors }, settings).recommendedPrice;
+    return Math.max(flat, Math.ceil(many - one));
   };
   const displayTime   = variant?.time ?? f.time;
   const pickedG       = fidgetGrams(f);
@@ -172,8 +174,9 @@ export default function FidgetDetailClient({ id }: { id: string }) {
 
   // The AMS plate is its own print: heavier and much slower than the
   // single-colour one, so costing has to switch to it when AMS is on.
-  const weightG       = override?.grams ?? Math.round((amsOn && f.gramsAms ? f.gramsAms : pickedG) * scaleRatio);
-  const hours         = override?.hours ?? (amsOn && f.hoursAms ? f.hoursAms : pickedH) * scaleRatio;
+  const amsUnit       = amsOn && f.gramsAms && f.hoursAms ? amsUnitPlate(pickedG, pickedH, f.gramsAms, f.hoursAms, amsColors, settings) : null;
+  const weightG       = override?.grams ?? Math.round((amsUnit ? amsUnit.grams : pickedG) * scaleRatio);
+  const hours         = override?.hours ?? (amsUnit ? amsUnit.hours : pickedH) * scaleRatio;
 
   // ── handlers ─────────────────────────────────────────────────────────────
   const handleAddToCart = () => {
@@ -535,6 +538,8 @@ export default function FidgetDetailClient({ id }: { id: string }) {
 
           <CheaperOptions productName={f.name} />
 
+          <SafetyNote small={isSmallParts(f.name, pickedG, true)} />
+
           <ShippingEstimate grams={weightG} qty={qty} />
 
           {adminUnlocked && (
@@ -657,7 +662,7 @@ export default function FidgetDetailClient({ id }: { id: string }) {
       <section className="mt-12 max-w-2xl">
         <ProximityH2 className="text-xl font-extrabold tracking-tight mb-1">כבר הזמנת את זה?</ProximityH2>
         <p className="text-sm text-ink-400 mb-4">
-          דירוג וביקורת עוזרים ללקוח הבא להחליט, ולי לדעת מה לשפר.
+          דירוג וביקורת עוזרים ללקוח הבא להחליט, ולנו לדעת מה לשפר.
         </p>
         <ReviewForm itemName={f.name} compact />
       </section>

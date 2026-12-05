@@ -151,7 +151,8 @@ export function pickPackaging(size: QuoteInput["size"], fragile: boolean): Packa
   return pool.sort((a, b) => a.ils - b.ils)[0];
 }
 
-const round = (n: number) => Math.round(n * 100) / 100;
+// Whole shekels shown to customers (owner, 5.12: no agorot anywhere).
+const round = (n: number) => Math.ceil(n);
 
 export function quote(input: QuoteInput): QuoteOption[] {
   const pack = pickPackaging(input.size, input.fragile);

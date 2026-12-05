@@ -1,5 +1,6 @@
 import { importedFidgets } from "./imported";
 import { photoSrc } from "./assets";
+import { withWrittenDesc } from "./he-descs.written";
 export { FILAMENTS } from "./filaments";
 export { FAQS } from "./faqs";
 import type {
@@ -517,7 +518,10 @@ function localPhotos(f: Fidget): Fidget {
 }
 
 // The curated shelf plus whatever the MakerWorld import brought in.
-export const FIDGETS: Fidget[] = [...CURATED_FIDGETS.map(localPhotos), ...importedFidgets()];
+// Curated rows that are the very same model as an imported one (same model,
+// same name, no photo or price of their own) — the imported row stays.
+const SAME_AS_IMPORTED = new Set(["f3", "f5", "f8", "f10", "f12", "f14"]);
+export const FIDGETS: Fidget[] = [...CURATED_FIDGETS.filter((f) => !SAME_AS_IMPORTED.has(f.id)).map(localPhotos), ...importedFidgets()].map(withWrittenDesc);
 
 export const AUDIENCES: Audience[] = [
   { id: "private", label: "אני מזמין בשבילי", desc: "מתנה, פיגורה, חלק חילוף, פידג'ט, או כל רעיון שיש לך בראש.", iconKey: "sparkles" },

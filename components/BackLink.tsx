@@ -6,7 +6,7 @@ import Icon from "@/components/ui/Icon";
 import { previousPath } from "@/lib/nav-history";
 
 /** The shelves a product can be opened from, by their name in the menu. */
-const SHELVES: Record<string, string> = {
+export const SHELVES: Record<string, string> = {
   "/": "דף הבית",
   "/trendy": "טרנדי",
   "/catalog": "לחיילים",
@@ -24,7 +24,7 @@ const SHELVES: Record<string, string> = {
 
 const noop = () => () => {};
 
-const backLabel = (name: string) => (name.startsWith("ל") ? `חזרה ${name}` : `חזרה ל${name}`);
+export const backLabel = (name: string) => (name.startsWith("ל") ? `חזרה ${name}` : `חזרה ל${name}`);
 
 /**
  * "Back" that goes where the visitor actually came from.

@@ -176,7 +176,7 @@ export default function ReviewsRow() {
     return (
       <section className="py-12 md:py-16" aria-label="ביקורות לקוחות">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <SectionHead eyebrow="REVIEWS" title="כאן יהיו הביקורות." />
+          <SectionHead eyebrow="ביקורות" title="כאן יהיו הביקורות." />
           <div className="mt-6 p-8 md:p-10 rounded-2xl border border-dashed border-ink-700 bg-ink-900/40 text-center">
             <div className="inline-flex mb-4 text-ink-500" aria-hidden>
               <Stars n={0} />
@@ -217,7 +217,7 @@ export default function ReviewsRow() {
           <div className="text-center sm:text-right">
             <div className="font-mono text-5xl font-black text-flame leading-none" dir="ltr">{AVG}</div>
             <div className="mt-1.5 flex justify-center sm:justify-start"><Stars n={5} /></div>
-            <div className="text-[11px] text-ink-400 mt-1">{rated} דירוגים · {reviews.length} ביקורות</div>
+            <div className="text-[11px] text-ink-400 mt-1">ממוצע של <bdi>{rated}</bdi> דירוגים בכוכבים</div>
           </div>
 
           <div className="space-y-1">

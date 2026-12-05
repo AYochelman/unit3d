@@ -2,6 +2,7 @@ import { parseHours } from "./costing";
 import { retiredMaterial } from "./materials";
 import type { ConfigProduct, Product, ProductCategory, Shape, Size } from "./types";
 import { IMPORTED, importedProducts } from "./imported";
+import { withWrittenDesc } from "./he-descs.written";
 
 /**
  * A photograph for a designer option.
@@ -412,7 +413,7 @@ export const PRODUCTS: Product[] = [
   ...OFFICE_PRODUCTS,
   ...STATUE_PRODUCTS,
   ...importedProducts(),
-].filter((p) => !retiredMaterial(p.material));
+].filter((p) => !retiredMaterial(p.material)).map(withWrittenDesc);
 
 /**
  * Every product on one shelf that we can show a photograph of.
@@ -640,7 +641,7 @@ const CONFIG_PRODUCTS_ALL: ConfigProduct[] = [
 /** The same rule in the designer: no material, no product. */
 export const CONFIG_PRODUCTS: ConfigProduct[] = CONFIG_PRODUCTS_ALL.filter(
   (p) => !retiredMaterial(p.material),
-);
+).map(withWrittenDesc);
 
 export const CONFIG_PRODUCT_BY_ID = Object.fromEntries(CONFIG_PRODUCTS.map((p) => [p.id, p])) as Record<ConfigProduct["id"], ConfigProduct>;
 

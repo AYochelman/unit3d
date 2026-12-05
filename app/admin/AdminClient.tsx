@@ -233,7 +233,7 @@ function ProductsTab() {
     const list = baseRows().map((r) => {
       const o = overrides[r.id] ?? {};
       const cost = estimateCost(
-        { grams: o.grams ?? r.grams, hours: o.hours ?? r.hours, material: r.material, colors: r.colors, pieces: r.pieces, price: o.price ?? r.price },
+        { grams: o.grams ?? r.grams, hours: o.hours ?? r.hours, material: r.material, colors: r.colors, pieces: r.pieces, assemblyParts: o.assembly ?? 0, price: o.price ?? r.price },
         settings,
       );
       return { ...r, cost };
@@ -258,8 +258,9 @@ function ProductsTab() {
       const grams = o.grams ?? r.grams;
       const hours = o.hours ?? r.hours;
       const price = o.price ?? r.price;
-      const cost = estimateCost({ grams, hours, material: r.material, colors: r.colors, pieces: r.pieces, price }, settings);
-      return { ...r, grams, hours, price, cost, overridden: !!overrides[r.id] };
+      const assembly = o.assembly ?? 0;
+      const cost = estimateCost({ grams, hours, material: r.material, colors: r.colors, pieces: r.pieces, assemblyParts: assembly, price }, settings);
+      return { ...r, grams, hours, price, assembly, cost, overridden: !!overrides[r.id] };
     });
     const filtered = q.trim() ? list.filter((r) => r.name.includes(q.trim()) || r.kind.includes(q.trim())) : list;
     // Order is computed from the SAVED order key, so typing in a cell does not
@@ -279,7 +280,7 @@ function ProductsTab() {
         <Tile label="מוצרים" value={String(rows.length)} />
         <Tile label="מרווח ממוצע" value={`${(avgMargin * 100).toFixed(0)}%`} tone={avgMargin >= settings.targetMargin ? "good" : "warn"} />
         <Tile label={`מתחת ליעד (${(settings.targetMargin * 100).toFixed(0)}%)`} value={String(below)} tone={below ? "warn" : "good"} />
-        <Tile label="עלות עבודה ליחידה" value={fmtILS(settings.laborPerItem)} />
+        <Tile label="הכנה ליחידה" value={fmtILS((settings.prepMinutes * settings.laborRatePerHour) / 60)} />
       </div>
 
       <div className="flex flex-wrap items-center gap-2 mb-3">
@@ -298,7 +299,7 @@ function ProductsTab() {
           <thead className="bg-ink-900 text-ink-400 text-[11px]">
             <tr>
               <Th>מוצר</Th><Th>סוג</Th><Th>רישיון</Th><Th>חומר</Th>
-              <Th>זמן (h)</Th><Th>גרם</Th>
+              <Th>זמן (h)</Th><Th>גרם</Th><Th>חלקים להרכבה</Th>
               <Th>חומר ₪</Th><Th>מכונה+חשמל ₪</Th><Th>עלות ₪</Th>
               <Th>מחיר ₪</Th><Th>רווח ₪</Th><Th>מרווח</Th><Th>מומלץ ₪</Th><Th></Th>
             </tr>
@@ -320,6 +321,7 @@ function ProductsTab() {
                 <td className="px-3 py-2 text-ink-300" dir="ltr">{MATERIAL_BY_ID[r.material].short}{r.colors > 1 ? ` ·${r.colors}C` : ""}</td>
                 <td className="px-2 py-1"><Cell value={r.hours} step={0.1} onChange={(v) => setOverride(r.id, { hours: v })} /></td>
                 <td className="px-2 py-1"><Cell value={r.grams} step={1} onChange={(v) => setOverride(r.id, { grams: v })} /></td>
+                <td className="px-2 py-1"><Cell value={r.assembly} step={1} onChange={(v) => setOverride(r.id, { assembly: Math.round(v) })} /></td>
                 <td className="px-3 py-2 text-ink-300">{num(r.cost.materialCost)}</td>
                 <td className="px-3 py-2 text-ink-300">{num(r.cost.machineCost + r.cost.electricityCost)}</td>
                 <td className="px-3 py-2 text-ink-100 font-bold">{num(r.cost.unitCost)}</td>
@@ -883,7 +885,9 @@ function ParamsTab() {
     { k: "machineRatePerHour", label: "עלות מכונה לשעה (₪)", hint: "פחת מדפסת, תחזוקה, נוזלים. 6 ₪ לשעה = מדפסת של 4,000 ₪ על ~1,300 שעות עבודה בשנה, פלוס תחזוקה.", step: 0.5 },
     { k: "printerWatts", label: "צריכת חשמל בהדפסה (W)", hint: "Bambu X1C ממוצע ~120W ב-PLA, ~180W ב-ABS עם תא סגור.", step: 5 },
     { k: "kwhPriceILS", label: "מחיר קוט\"ש (₪)", hint: "תעריף חברת החשמל הביתי.", step: 0.01 },
-    { k: "laborPerItem", label: "עבודה ליחידה (₪)", hint: "הורדה מהמשטח, ניקוי תמיכות, אריזה. גם אם זה אתה, הזמן שווה כסף.", step: 1 },
+    { k: "laborRatePerHour", label: "שכר עבודה לשעה (₪)", hint: "מה שעת עבודת ידיים שווה. ההכנה וההרכבה מתומחרות לפיו.", step: 5 },
+    { k: "prepMinutes", label: "זמן הכנה ליחידה (דקות)", hint: "סלייסינג, הכנת משטח, הורדה, ניקוי תמיכות ואריזה — לכל חלק מודפס.", step: 1 },
+    { k: "assemblyMinutesPerPart", label: "הרכבה לכל חלק (דקות)", hint: "נספר רק במוצרים שצריכים הרכבה. הדפסה בחתיכה אחת לא משלמת על זה.", step: 1 },
     { k: "amsWastePerColor", label: "פחת AMS לכל צבע נוסף", hint: "מגדל הניקוי והפיילים. 12% מהמשקל לכל צבע נוסף זה אומדן סביר לחלקים קטנים.", step: 0.01, pct: true },
     { k: "targetMargin", label: "יעד מרווח גולמי", hint: "משמש לעמודת \"מומלץ\" בטבלת המוצרים.", step: 0.05, pct: true },
   ];
@@ -912,21 +916,6 @@ function ParamsTab() {
             {pricing.auto ? "דולק" : "כבוי"}
           </button>
         </div>
-        {pricing.auto && (
-          <label className="mt-3 flex items-center gap-2 text-xs text-ink-400">
-            עיגול מחיר כלפי מעלה לכפולה של
-            <input
-              type="number"
-              min={1}
-              step={1}
-              value={pricing.round}
-              onChange={(e) => setPricing({ round: Math.max(1, Number(e.target.value)) })}
-              className="h-8 w-20 px-2 rounded-lg bg-ink-950 border border-ink-800 text-ink-100 font-mono text-center focus:border-flame outline-none"
-              dir="ltr"
-            />
-            ₪
-          </label>
-        )}
       </div>
 
       {fields.map((f) => (

@@ -1,4 +1,5 @@
 "use client";
+import { whenEngaged } from "@/lib/popup-gate";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -20,7 +21,6 @@ type View = "intro" | "pick" | "unlock" | "free" | "done";
 
 /** Where the popup never opens on its own: the owner's screens and the order form. */
 const NO_AUTO = ["/admin", "/contact"];
-const AUTO_AFTER_MS = 6000;
 
 const name = (p: BfPick) => heName(p.f.id, p.f.name);
 
@@ -43,11 +43,10 @@ export default function BlackFridayPopup() {
   const [view, setView] = useState<View>("intro");
   const [freeId, setFreeId] = useState<string | null>(null);
 
-  // Once per visit, a few seconds in, while the sale is coming or on.
+  // Once per visit, once the visitor is engaged (lib/popup-gate), while the sale is coming or on.
   useEffect(() => {
     if (seen || !phase || phase === "over" || NO_AUTO.some((p) => path.startsWith(p))) return;
-    const id = setTimeout(show, AUTO_AFTER_MS);
-    return () => clearTimeout(id);
+    return whenEngaged(show);
   }, [seen, phase, path, show]);
 
   const paidChoices = useMemo(() => (open ? bfPaidChoices(priceOf) : []), [open, priceOf]);

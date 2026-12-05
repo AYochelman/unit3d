@@ -30,6 +30,37 @@ const SEEN = path.join(ROOT, "data", "rejected-models.json");
 
 const log = (...a) => console.log(...a);
 
+const REQUEUED_FILE = path.join(ROOT, "lib", "requeued.ts");
+
+/**
+ * A shop product sent back for a new shelf (lib/requeued.ts) and approved:
+ * set its shelf on the existing row and drop it from the requeue list. A
+ * rejected one simply stays listed there, which keeps it off the shop.
+ */
+export function restoreRequeued(approved) {
+  if (!approved.length || !fs.existsSync(REQUEUED_FILE)) return;
+  let req = fs.readFileSync(REQUEUED_FILE, "utf8");
+  let gen = fs.readFileSync(OUT, "utf8");
+  for (const d of approved) {
+    const id = `mw-${d.id}`;
+    const line = new RegExp(`^\\s*"${id}":.*\\r?\\n`, "m");
+    if (!line.test(req)) continue;
+    req = req.replace(line, "");
+    const at = gen.indexOf(`"id": "${id}"`);
+    if (at < 0) continue;
+    const end = gen.indexOf("\n  }", at);
+    let block = gen.slice(at, end);
+    if (d.shelf) block = block.replace(/"shelf": "[^"]*"/, `"shelf": "${d.shelf}"`);
+    block = block.replace(/,\s*"also": \[[^\]]*\]/, "");
+    const also = (d.also ?? []).filter((s) => s !== d.shelf);
+    if (also.length) block = block.replace(/("shelf": "[^"]*")/, `$1,\n    "also": ${JSON.stringify(also)}`);
+    gen = gen.slice(0, at) + block + gen.slice(end);
+    log(c.g(`  ✓ ${id} חזר למדף ${[d.shelf, ...also].filter(Boolean).join(" + ")}`));
+  }
+  fs.writeFileSync(REQUEUED_FILE, req, "utf8");
+  fs.writeFileSync(OUT, gen, "utf8");
+}
+
 /** Ids that were said no to, so a sweep never offers them twice. */
 function loadRejected() {
   if (!fs.existsSync(SEEN)) return { version: 1, rejected: [] };
@@ -125,6 +156,7 @@ async function main() {
   const known = new Set([...fs.readFileSync(OUT, "utf8").matchAll(/"id": "mw-(\d+)"/g)].map((m) => m[1]));
   const approved = decisions.filter((d) => d.decision === "approved" && !known.has(String(d.id)));
   const rejected = decisions.filter((d) => d.decision === "rejected");
+  restoreRequeued(decisions.filter((d) => d.decision === "approved" && known.has(String(d.id))));
   log(c.b(`\n  ${approved.length} לאישור · ${rejected.length} נדחו\n`));
 
   const rows = [];

@@ -28,7 +28,9 @@ export default function ProductOfDay() {
   const unlocked = useAdminStore((s) => s.unlocked);
   const [picking, setPicking] = useState(false);
   const pick = now == null ? null : dailyPick(daily, now);
-  if (!pick) return null;
+  // Visitors already see it as the hero's first slide (owner, 5.12: once is
+  // enough). This section stays only as the admin's picker.
+  if (!pick || !unlocked) return null;
 
   return (
     <section className="py-10 md:py-14">

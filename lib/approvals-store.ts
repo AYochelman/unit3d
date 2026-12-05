@@ -52,11 +52,15 @@ export async function fetchRepoQueue(token?: string): Promise<{ queued: Set<stri
     return r.text();
   };
   try {
-    const [queueTs, decisionsJson] = await Promise.all([
+    const [queueTs, decisionsJson, requeuedTs] = await Promise.all([
       get("lib/candidates.generated.ts"),
       get("public/model-decisions.json"),
+      get("lib/requeued.ts").catch(() => ""),
     ]);
-    const queued = new Set([...queueTs.matchAll(/"id":\s*"(\d+)"/g)].map((m) => m[1]));
+    const queued = new Set([
+      ...[...queueTs.matchAll(/"id":\s*"(\d+)"/g)].map((m) => m[1]),
+      ...[...requeuedTs.matchAll(/"mw-(\d+)":/g)].map((m) => m[1]),
+    ]);
     const file = JSON.parse(decisionsJson) as { decisions?: ModelDecision[] };
     return { queued, pending: file.decisions ?? [] };
   } catch {
