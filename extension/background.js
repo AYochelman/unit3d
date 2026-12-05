@@ -173,14 +173,59 @@ async function sweep() {
 const SB = "https://cdofuziwdmerbfivivpl.supabase.co";
 const SB_KEY = "sb_publishable_cBFI-BB4t3ERdVGKbKx9BQ_zKDC1KSG";
 
+/**
+ * The extension's own Supabase user (the "collector").
+ *
+ * Writing with the publishable key alone let anyone who read the site's source
+ * replace the sweep (scan finding F11). Once the owner fills in the collector's
+ * email and password on the extension's options page, every write carries that
+ * user's token, and supabase/migrations/20261205_02_collector.sql can close the
+ * table to everyone else. With no login saved, it writes as before.
+ *
+ * Kept in chrome.storage.local, on the owner's own machine: this is an
+ * extension, not the site (the no-localStorage rule is about the site).
+ */
+async function collectorToken() {
+  const { collector = null, session = null } = await chrome.storage.local.get(["collector", "session"]);
+  if (!collector?.email || !collector?.password) return null;
+  if (session?.access && session.exp > Date.now() + 60_000) return session.access;
+  const grant = session?.refresh
+    ? { url: "refresh_token", body: { refresh_token: session.refresh } }
+    : { url: "password", body: { email: collector.email, password: collector.password } };
+  let res = await fetch(`${SB}/auth/v1/token?grant_type=${grant.url}`, {
+    method: "POST",
+    headers: { apikey: SB_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify(grant.body),
+  });
+  if (!res.ok && grant.url === "refresh_token") {
+    res = await fetch(`${SB}/auth/v1/token?grant_type=password`, {
+      method: "POST",
+      headers: { apikey: SB_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ email: collector.email, password: collector.password }),
+    });
+  }
+  if (!res.ok) throw new Error(`collector sign-in failed (${res.status})`);
+  const j = await res.json();
+  await chrome.storage.local.set({
+    session: { access: j.access_token, refresh: j.refresh_token, exp: Date.now() + (j.expires_in ?? 3600) * 1000 },
+  });
+  return j.access_token;
+}
+
+async function sbHeaders() {
+  const token = await collectorToken();
+  return {
+    apikey: SB_KEY,
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    "Content-Type": "application/json",
+    Prefer: "resolution=merge-duplicates,return=minimal",
+  };
+}
+
 async function save(doc) {
   const res = await fetch(`${SB}/rest/v1/collected_models?on_conflict=id`, {
     method: "POST",
-    headers: {
-      apikey: SB_KEY,
-      "Content-Type": "application/json",
-      Prefer: "resolution=merge-duplicates,return=minimal",
-    },
+    headers: await sbHeaders(),
     body: JSON.stringify({ id: 1, read_at: doc.readAt, doc }),
   });
   // Thrown, not swallowed: run() turns it into a red badge with the reason on
@@ -203,7 +248,7 @@ async function heartbeat(state, extra = {}) {
   try {
     await fetch(`${SB}/rest/v1/collected_models?on_conflict=id`, {
       method: "POST",
-      headers: { apikey: SB_KEY, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" },
+      headers: await sbHeaders(),
       body: JSON.stringify({
         id: 2,
         read_at: new Date().toISOString(),

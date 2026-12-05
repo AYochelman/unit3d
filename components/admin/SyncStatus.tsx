@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { isConfigured, shopConfig } from "@/lib/orders-remote";
+import { useSupabaseSession } from "@/lib/use-supabase-session";
 
 const BASE = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
 
@@ -36,12 +37,15 @@ const older = (a: string, b: string) => {
 type Beat = { state: "swept" | "idle" | "signed-out" | "error"; at: string; count?: number; error?: string; version?: string };
 
 /** The extension's own heartbeat, read live: row 2 of collected_models. */
-async function readBeat(): Promise<Beat | null> {
+async function readBeat(token: string | null): Promise<Beat | null> {
   const c = await shopConfig();
   if (!isConfigured(c)) return null;
   const legacy = c.supabaseAnonKey.startsWith("ey");
+  // The owner's own session when there is one: after 20261205_02 the table
+  // answers only the owner and the extension's collector user.
+  const bearer = token || (legacy ? c.supabaseAnonKey : null);
   const res = await fetch(`${c.supabaseUrl}/rest/v1/collected_models?select=doc&id=eq.2`, {
-    headers: { apikey: c.supabaseAnonKey, ...(legacy ? { Authorization: `Bearer ${c.supabaseAnonKey}` } : {}) },
+    headers: { apikey: c.supabaseAnonKey, ...(bearer ? { Authorization: `Bearer ${bearer}` } : {}) },
     cache: "no-store",
   }).catch(() => null);
   if (!res?.ok) return null;
@@ -88,9 +92,10 @@ function toStatus(v: unknown): Status | null {
 export default function SyncStatus() {
   const [s, setS] = useState<Status | null>(null);
   const [beat, setBeat] = useState<Beat | null | undefined>(undefined);
+  const { token } = useSupabaseSession();
   useEffect(() => {
-    void readBeat().then(setBeat).catch(() => setBeat(null));
-  }, []);
+    void readBeat(token).then(setBeat).catch(() => setBeat(null));
+  }, [token]);
   useEffect(() => {
     fetch(`${BASE}/sync-status.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Unit 3D · חיבור התוסף למסד</title>
+<style>
+  body { font-family: system-ui, "Segoe UI", Arial, sans-serif; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+  label { display: block; margin-top: 1rem; font-weight: 600; }
+  input { width: 100%; box-sizing: border-box; padding: .5rem; margin-top: .25rem; font: inherit; direction: ltr; text-align: left; }
+  button { margin-top: 1.25rem; padding: .5rem 1.25rem; font: inherit; cursor: pointer; }
+  #status { margin-top: 1rem; min-height: 1.5rem; }
+  .muted { color: #666; font-size: .9rem; }
+</style>
+</head>
+<body>
+  <h1>חיבור התוסף למסד</h1>
+  <p class="muted">המייל והסיסמה של משתמש האיסוף שיצרת ב-Supabase. זה לא החשבון שלך באדמין. הפרטים נשמרים רק בכרום שבמחשב הזה.</p>
+  <label for="email">מייל</label>
+  <input id="email" type="email" autocomplete="off">
+  <label for="password">סיסמה</label>
+  <input id="password" type="password" autocomplete="new-password">
+  <button id="save">שמירה ובדיקה</button>
+  <button id="clear">ניתוק</button>
+  <div id="status" role="status"></div>
+  <script src="options.js"></script>
+</body>
+</html>

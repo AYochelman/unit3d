@@ -66,10 +66,26 @@ async function fromDatabase() {
   const url = String(shop?.supabaseUrl || "").replace(/\/$/, "");
   const key = shop?.supabaseAnonKey;
   if (!url || !key) return null;
+  // Once 20261205_02_collector.sql is applied the table answers only the
+  // collector (or the owner). COLLECTOR_EMAIL / COLLECTOR_PASSWORD come from a
+  // GitHub secret in CI and from the environment on the owner's machine.
+  let auth = {};
+  const email = process.env.COLLECTOR_EMAIL, password = process.env.COLLECTOR_PASSWORD;
+  if (email && password) {
+    try {
+      const r = await fetch(`${url}/auth/v1/token?grant_type=password`, {
+        method: "POST",
+        headers: { apikey: key, "Content-Type": "application/json" },
+        body: JSON.stringify({ email, password }),
+      });
+      if (r.ok) auth = { Authorization: `Bearer ${(await r.json()).access_token}` };
+      else console.log(c.y(`  הכניסה של משתמש האיסוף נכשלה (${r.status}) — ממשיך עם המפתח הציבורי.`));
+    } catch { /* falls through to the public key */ }
+  }
   let res;
   try {
     res = await fetch(`${url}/rest/v1/collected_models?select=read_at,doc&id=eq.1`, {
-      headers: { apikey: key, accept: "application/json" },
+      headers: { apikey: key, accept: "application/json", ...auth },
       cache: "no-store",
     });
   } catch (e) {

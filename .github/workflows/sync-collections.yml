@@ -57,10 +57,14 @@ jobs:
       #
       # The extension in his own Chrome is never challenged. It upserts the
       # sweep to `collected_models` in the shop's database, and this reads it
-      # back. No secret: the url and the publishable key are in
-      # public/shop.json, which the site already ships.
+      # back as the extension's own Supabase user (secrets COLLECTOR_EMAIL /
+      # COLLECTOR_PASSWORD); without them it falls back to the publishable key
+      # in public/shop.json, which stops working once 20261205_02 is applied.
       - name: Take what the extension collected
         run: npm run ingest:collected
+        env:
+          COLLECTOR_EMAIL: ${{ secrets.COLLECTOR_EMAIL }}
+          COLLECTOR_PASSWORD: ${{ secrets.COLLECTOR_PASSWORD }}
         continue-on-error: true
 
       # Optional. Without it the job reads only the public collections, and

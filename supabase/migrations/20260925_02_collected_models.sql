@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════════════════════
---  NOT APPLIED.
+--  SUPERSEDED by 20261205_02_collector.sql — do not run this file.
 --
 --  Finding B: collected_models carries INSERT and UPDATE for `anon` with
 --  `WITH CHECK (true)`. The publishable key that satisfies that is public by
