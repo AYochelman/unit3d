@@ -77,7 +77,7 @@ export default function ReviewsTab() {
       <div>
         <div className="font-bold">ביקורות מהאתר</div>
         <p className="text-[11px] text-ink-500 mt-0.5">
-          מתפרסמות לבד, מיד. כאן רק מורידים אחת שלא במקומה.
+          ביקורת חדשה מחכה כאן לאישור שלך לפני שהיא עולה (אחרי שמריצים את עדכון מסד הנתונים 20261205_03). עד אז היא עולה מיד.
         </p>
       </div>
       {token && (

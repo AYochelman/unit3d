@@ -131,14 +131,14 @@ export default function FidgetDetailClient({ id, variants: profiles }: { id: str
     const flat = AMS_OPTIONS.find((o) => o.colors === colors)?.surcharge ?? 0;
     if (!f?.hoursAms || !f?.gramsAms) return flat;
     const one = estimateCost({ grams: fidgetGrams(f), hours: parseHours(f.time), material, colors: 1 }, settings).recommendedPrice;
-    const unit = amsUnitPlate(fidgetGrams(f), parseHours(f.time), f.gramsAms, f.hoursAms, colors, settings);
-    const many = estimateCost({ ...unit, material, colors }, settings).recommendedPrice;
+    const unit = amsUnitPlate(fidgetGrams(f), parseHours(f.time), f.gramsAms, f.hoursAms, f.colors ?? 1, settings);
+    const many = estimateCost({ ...unit, material, colors, purged: true }, settings).recommendedPrice;
     return Math.max(flat, Math.ceil(many - one));
   };
   // A published MakerWorld profile, when the model has several (VariantPicker).
   const profile       = profiles?.[profIdx];
   const profileMulti  = !!profile && profile.colors > 1;
-  const est = (g: number, h: number, c: number) => estimateCost({ grams: g, hours: h, material, colors: c }, settings).recommendedPrice;
+  const est = (g: number, h: number, c: number) => estimateCost({ grams: g, hours: h, material, colors: c, purged: true }, settings).recommendedPrice;
   const profileDelta  = (v: ModelVariant) => Math.ceil(est(v.g, v.h, v.colors) - est(profiles![0].g, profiles![0].h, profiles![0].colors));
   const profileExtra  = profile && profIdx > 0 ? profileDelta(profile) : 0;
   const displayTime   = profile ? fmtHours(profile.h) : variant?.time ?? f.time;
@@ -184,7 +184,7 @@ export default function FidgetDetailClient({ id, variants: profiles }: { id: str
 
   // The AMS plate is its own print: heavier and much slower than the
   // single-colour one, so costing has to switch to it when AMS is on.
-  const amsUnit       = amsOn && !profileMulti && profIdx === 0 && f.gramsAms && f.hoursAms ? amsUnitPlate(pickedG, pickedH, f.gramsAms, f.hoursAms, amsColors, settings) : null;
+  const amsUnit       = amsOn && !profileMulti && profIdx === 0 && f.gramsAms && f.hoursAms ? amsUnitPlate(pickedG, pickedH, f.gramsAms, f.hoursAms, f.colors ?? 1, settings) : null;
   const weightG       = override?.grams ?? Math.round((amsUnit ? amsUnit.grams : pickedG) * scaleRatio);
   const hours         = override?.hours ?? (amsUnit ? amsUnit.hours : pickedH) * scaleRatio;
 
@@ -575,6 +575,7 @@ export default function FidgetDetailClient({ id, variants: profiles }: { id: str
               hours={hours}
               material={material}
               colors={displayColors}
+              purged={!!amsUnit || profileMulti}
               qty={qty}
               price={unitPrice}
             />
