@@ -44,7 +44,7 @@ export default function Hero() {
           <HeroTitle />
           </div>
           <div className="hero-ctas mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
-            <Btn as="a" href="/trendy" size="lg" icon="sparkles">
+            <Btn as="a" href="/trendy" size="lg" icon="sparkles" magnetic>
               התחל להזמין
             </Btn>
             <Btn as="a" href="/livestream" size="lg" variant="outline" icon="play">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { ButtonHTMLAttributes, AnchorHTMLAttributes, ReactNode } from "react";
 import Icon, { type IconName } from "./Icon";
 import { cn } from "@/lib/cn";
+import { magnetic as magneticPull } from "@/lib/pointer-motion";
 
 type Variant = "primary" | "secondary" | "ghost" | "outline" | "cyan" | "danger";
 type Size = "sm" | "md" | "lg";
@@ -23,6 +24,8 @@ type CommonProps = {
   loading?: boolean;
   /** Done. Swaps the icon for a tick for a moment, without changing the label. */
   success?: boolean;
+  /** Drifts toward the mouse and snaps back. For the one main call to action on a screen. */
+  magnetic?: boolean;
 };
 
 type ButtonProps = CommonProps &
@@ -63,6 +66,7 @@ const Btn = forwardRef<HTMLButtonElement | HTMLAnchorElement, Props>(function Bt
   } = props;
 
   const { loading, success } = props;
+  const pull = props.magnetic ? magneticPull() : {};
 
   const cls = cn(
     // Every size here is a fixed height, so a label that wraps does not make the
@@ -101,32 +105,33 @@ const Btn = forwardRef<HTMLButtonElement | HTMLAnchorElement, Props>(function Bt
   );
 
   if (props.as === "a") {
-    const { as: _, variant: __, size: ___, icon: ____, iconRight: _____, className: ______, children: _______, loading: ________, success: _________, ...rest } = props;
+    const { as: _, variant: __, size: ___, icon: ____, iconRight: _____, className: ______, children: _______, loading: ________, success: _________, magnetic: __________, ...rest } = props;
     // An internal href MUST go through next/link: a plain <a> is a full document
     // navigation, which recreates the in-memory cart store empty (there is no
     // persistence by design). External links stay as real anchors.
     const internal = rest.href.startsWith("/") && !rest.target;
     if (internal) {
       return (
-        <Link ref={ref as React.Ref<HTMLAnchorElement>} className={cls} {...rest} href={rest.href}>
+        <Link ref={ref as React.Ref<HTMLAnchorElement>} className={cls} {...rest} {...pull} href={rest.href}>
           {content}
         </Link>
       );
     }
     return (
-      <a ref={ref as React.Ref<HTMLAnchorElement>} className={cls} {...rest}>
+      <a ref={ref as React.Ref<HTMLAnchorElement>} className={cls} {...rest} {...pull}>
         {content}
       </a>
     );
   }
 
-  const { as: _, variant: __, size: ___, icon: ____, iconRight: _____, className: ______, children: _______, loading: ________, success: _________, ...rest } = props as ButtonProps;
+  const { as: _, variant: __, size: ___, icon: ____, iconRight: _____, className: ______, children: _______, loading: ________, success: _________, magnetic: __________, ...rest } = props as ButtonProps;
   return (
     <button
       ref={ref as React.Ref<HTMLButtonElement>}
       className={cls}
       aria-busy={loading || undefined}
       {...rest}
+      {...pull}
       disabled={rest.disabled || loading}
     >
       {content}
