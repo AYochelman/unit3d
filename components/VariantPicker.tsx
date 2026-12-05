@@ -3,15 +3,12 @@ import { cn } from "@/lib/cn";
 import { fmtILS } from "@/lib/format";
 import type { ModelVariant } from "@/lib/variants.generated";
 
-const fmtH = (h: number) => {
-  const m = Math.round(h * 60);
-  return m < 60 ? `${m}m` : `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ""}`;
-};
+const label = (i: number) => (i === 0 ? "כמו בתמונה" : `אפשרות ${i + 1}`);
 
 /**
- * The print profiles the designer published, as MakerWorld shows them: each with
- * its own photo, name, weight and time. The first is the one the shelf price is
- * quoted on; the others show what they add (or save).
+ * The print profiles the designer published, in plain words: photo, colours and
+ * price. The first is the one the shelf price is quoted on; the others show what
+ * they add (or save). Profile names and grams stay in the order text for the shop.
  */
 export default function VariantPicker({
   variants, index, onPick, delta,
@@ -24,9 +21,9 @@ export default function VariantPicker({
   return (
     <div>
       <div className="text-xs font-bold text-ink-300 mb-2">
-        גרסה: <span className="text-ink-100 font-normal">{index === 0 ? "כמו בתמונה" : `גרסה ${index + 1}`}</span>
+        בחרו גרסה: <span className="text-ink-100 font-normal">{label(index)}</span>
       </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+      <div className="grid grid-cols-3 gap-2">
         {variants.map((v, i) => {
           const d = i === 0 ? 0 : delta(v);
           return (
@@ -50,22 +47,14 @@ export default function VariantPicker({
                 />
               ) : (
                 <div className="w-full aspect-square rounded-lg bg-ink-900 flex items-center justify-center text-[10px] text-ink-500">
-                  {i === 0 ? "כמו בתמונה" : `גרסה ${i + 1}`}
+                  {label(i)}
                 </div>
               )}
-              {v.name && (
-                <bdi dir="ltr" className="block text-[10px] leading-tight text-ink-300 line-clamp-2 text-left">{v.name}</bdi>
-              )}
-              <div className="text-[10px] text-ink-400">
-                {v.colors > 1 ? `${v.colors} צבעים` : "צבע אחד"}
-                {" · "}
-                <bdi dir="ltr" className="font-mono">{v.g}g · {fmtH(v.h)}</bdi>
+              <div className="text-xs font-semibold text-ink-100">{label(i)}</div>
+              <div className="text-[11px] text-ink-400">{v.colors > 1 ? `${v.colors} צבעים` : "צבע אחד"}</div>
+              <div className={cn("text-[11px] font-semibold", d > 0 ? "text-flame" : d < 0 ? "text-good" : "text-ink-400")}>
+                {d === 0 ? (i === 0 ? "מחיר בסיס" : "אותו מחיר") : <bdi dir="ltr" className="font-mono">{d > 0 ? `+${fmtILS(d)}` : `-${fmtILS(-d)}`}</bdi>}
               </div>
-              {d !== 0 && (
-                <div className={cn("text-[11px] font-mono font-semibold", d > 0 ? "text-flame" : "text-good")}>
-                  <bdi dir="ltr">{d > 0 ? `+${fmtILS(d)}` : `-${fmtILS(-d)}`}</bdi>
-                </div>
-              )}
             </button>
           );
         })}
