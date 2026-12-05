@@ -59,7 +59,7 @@ export default async function ProductPage({ params }: Props) {
           />
         </>
       )}
-      <ProductDetailClient id={id} variants={VARIANTS[id]} />
+      <ProductDetailClient id={id} variants={VARIANTS[id]?.slice(0, 3)} />
     </>
   );
 }

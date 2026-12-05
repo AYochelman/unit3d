@@ -58,7 +58,7 @@ export default async function FidgetDetailPage({ params }: Props) {
           />
         </>
       )}
-      <FidgetDetailClient id={id} variants={VARIANTS[id]} />
+      <FidgetDetailClient id={id} variants={VARIANTS[id]?.slice(0, 3)} />
     </>
   );
 }
