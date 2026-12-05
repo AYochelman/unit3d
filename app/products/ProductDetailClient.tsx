@@ -31,9 +31,10 @@ import { useAdminStore } from "@/lib/admin-store";
 import ModelDownload from "@/components/admin/ModelDownload";
 import ProductClip from "@/components/ProductClip";
 import ProductGallery from "@/components/ProductGallery";
-import BackLink from "@/components/BackLink";
+import SafetyNote, { isSmallParts } from "@/components/SafetyNote";
+import BackLink, { SHELVES, backLabel } from "@/components/BackLink";
 import { modelSourceById } from "@/lib/model-source";
-import { estimateCost } from "@/lib/costing";
+import { amsUnitPlate, estimateCost } from "@/lib/costing";
 import { suggestPrice } from "@/lib/imported";
 import { SCALE_LABEL, SCALE_STEPS, scaleExtra } from "@/lib/personalize";
 import { useLivePrice, useQuoteOnly } from "@/lib/live-price";
@@ -136,7 +137,8 @@ export default function ProductDetailClient({ id }: { id: string }) {
     grams: p?.grams ?? 0,
     hours: p?.hours ?? 0,
     material,
-    colors: amsOn ? amsColors : 1,
+    // Single-colour base; the AMS surcharge below carries the extra colours.
+    colors: 1,
     pieces: p?.pieces,
   };
   const basePrice = useLivePrice(priceable);
@@ -176,8 +178,9 @@ export default function ProductDetailClient({ id }: { id: string }) {
     const flat = AMS_OPTIONS.find((o) => o.colors === colors)!.surcharge;
     if (!p?.hoursAms || !p?.gramsAms) return flat;
     const one = estimateCost({ grams: p.grams, hours: p.hours, material, colors: 1 }, settings).recommendedPrice;
-    const many = estimateCost({ grams: p.gramsAms, hours: p.hoursAms, material, colors }, settings).recommendedPrice;
-    return Math.max(flat, Math.ceil((many - one) / 5) * 5);
+    const unit = amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, colors, settings);
+    const many = estimateCost({ ...unit, material, colors }, settings).recommendedPrice;
+    return Math.max(flat, Math.ceil(many - one));
   };
   const amsSurcharge = amsOn ? amsExtra(amsColors) : 0;
   // How many filaments the photographed print used (the designer's own slice).
@@ -194,10 +197,11 @@ export default function ProductDetailClient({ id }: { id: string }) {
   // An AMS print is a different plate: MakerWorld publishes its own weight and
   // time for it, and they are far higher than the single-colour ones. Costing
   // the AMS option off the plain figures is how a two-colour job gets underpriced.
-  const grams = override?.grams ?? Math.round((amsOn && p.gramsAms ? p.gramsAms : pickedG) * scaleRatio);
-  const hours = override?.hours ?? (amsOn && p.hoursAms ? p.hoursAms : pickedH) * scaleRatio;
+  const amsUnit = amsOn && p.gramsAms && p.hoursAms ? amsUnitPlate(p.grams, p.hours, p.gramsAms, p.hoursAms, amsColors, settings) : null;
+  const grams = override?.grams ?? Math.round((amsUnit ? amsUnit.grams : pickedG) * scaleRatio);
+  const hours = override?.hours ?? (amsUnit ? amsUnit.hours : pickedH) * scaleRatio;
   // Show the customer the time for the plate they actually chose.
-  const timeLabel = amsOn && p.hoursAms ? fmtHours(p.hoursAms) : plate ? fmtHours(plate.h) : p.time;
+  const timeLabel = amsUnit ? fmtHours(amsUnit.hours) : plate ? fmtHours(plate.h) : p.time;
 
   // Availability follows the filament we actually have on the shelf.
   const matInStock = isMaterialInStock(stock, material, filamentsFor(FILAMENTS, material));
@@ -253,7 +257,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
         </div>
       )}
 
-      <BackLink href={backHref} label={`חזרה ל${p.category === "pets" ? "תגים לחיות" : "בית ומשרד"}`} />
+      <BackLink href={backHref} label={backLabel(SHELVES[backHref] ?? "חנות")} />
 
       <div className="grid lg:grid-cols-[1fr_420px] gap-8 lg:gap-14 items-start">
         {/* The photograph, on a neutral ground — the chosen colour is named by
@@ -580,6 +584,8 @@ export default function ProductDetailClient({ id }: { id: string }) {
 
           <CheaperOptions productName={p.name} />
 
+          <SafetyNote adult={p.category === "smoke"} small={p.category !== "smoke" && isSmallParts(p.name, p.grams)} />
+
           <ShippingEstimate
             grams={grams}
             fragile={p.category === "statues"}
@@ -741,7 +747,7 @@ export default function ProductDetailClient({ id }: { id: string }) {
       <section className="mt-12 max-w-2xl lg:mb-0 mb-24">
         <ProximityH2 className="text-xl font-extrabold tracking-tight mb-1">כבר הזמנת את זה?</ProximityH2>
         <p className="text-sm text-ink-400 mb-4">
-          דירוג וביקורת עוזרים ללקוח הבא להחליט, ולי לדעת מה לשפר.
+          דירוג וביקורת עוזרים ללקוח הבא להחליט, ולנו לדעת מה לשפר.
         </p>
         <ReviewForm itemName={p.name} compact />
       </section>

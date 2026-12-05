@@ -13,9 +13,11 @@
     "machineRatePerHour": 1,
     "printerWatts": 150,
     "kwhPriceILS": 0.5,
-    "laborPerItem": 5,
     "amsWastePerColor": 0.1,
-    "targetMargin": 0.3
+    "targetMargin": 0.3,
+    "laborRatePerHour": 40,
+    "prepMinutes": 8,
+    "assemblyMinutesPerPart": 3
   },
   "overrides": {
     "cfg-name_keychain": {
@@ -27,7 +29,7 @@
   },
   "pricing": {
     "auto": true,
-    "round": 3
+    "round": 1
   },
   "stock": {
     "pla:orange": false,

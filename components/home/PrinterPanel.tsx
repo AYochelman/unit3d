@@ -12,9 +12,6 @@ import { useSteadyImage } from "@/lib/steady-image";
  * same pace, so the panel moves while you watch it. Nothing is simulated. When
  * the machine is off the panel says so rather than performing a print, because
  * a readout that is right only when it flatters us is worth nothing.
- *
- * When public/hero-loop.mp4 exists it plays as a dim underlay; until then the
- * panel simply stands on its own.
  */
 
 const LAYER_COUNT = 26; // bars drawn in the build-plate diagram
@@ -28,22 +25,12 @@ const STATE_HE: Record<PrinterState, string> = {
   offline: "כבויה כרגע",
 };
 
-const STATE_EN: Record<PrinterState, string> = {
-  printing: "PRINTING",
-  paused: "PAUSED",
-  idle: "IDLE",
-  finished: "FINISHED",
-  failed: "STOPPED",
-  offline: "OFFLINE",
-};
-
 const num = (v: number | null | undefined, suffix = "") =>
   v == null ? "—" : `${Math.round(v)}${suffix}`;
 
 export default function PrinterPanel() {
   // The home page is the busiest page; it gets the slowest refresh.
   const { live, camera, ready, online } = usePrinterLive(15_000, 30_000);
-  const [hasVideo, setHasVideo] = useState(false);
   // Same as the livestream page: a URL is not a picture. Remembering WHICH url
   // failed rather than a bare flag means the next poll is a fresh attempt, so
   // the still reappears by itself once the agent starts uploading again.
@@ -75,31 +62,19 @@ export default function PrinterPanel() {
   const headY = 43 - doneLayers * 1.35 - 9;
 
   const ROWS: { k: string; v: string; tone?: "hot" | "cool" }[] = [
-    { k: "NOZZLE", v: num(live?.nozzle_temp, "°C"), tone: "hot" },
-    { k: "BED", v: num(live?.bed_temp, "°C"), tone: "hot" },
+    { k: "פיה", v: num(live?.nozzle_temp, "°C"), tone: "hot" },
+    { k: "משטח", v: num(live?.bed_temp, "°C"), tone: "hot" },
     {
-      k: "LAYER",
+      k: "שכבה",
       v: live?.layer != null && live?.layers_total ? `${live.layer}/${live.layers_total}` : "—",
     },
-    { k: "REMAINING", v: fmtLeft(live?.minutes_left ?? null) },
-    { k: "FAN", v: live?.fan != null ? `${live.fan}` : "—", tone: "cool" },
-    { k: "FILAMENT", v: live?.filament || "—" },
+    { k: "נותר", v: fmtLeft(live?.minutes_left ?? null) },
+    { k: "מאוורר", v: live?.fan != null ? `${live.fan}` : "—", tone: "cool" },
+    { k: "פילמנט", v: live?.filament || "—" },
   ];
 
   return (
     <div className="hero-tinted relative isolate overflow-hidden rounded-2xl border border-ink-50/10 shadow-2xl">
-      {/* Optional video underlay — only visible once the file actually loads. */}
-      <video
-        className="hero-video absolute inset-0 w-full h-full object-cover opacity-25"
-        src="/hero-loop.mp4"
-        autoPlay
-        muted
-        loop
-        playsInline
-        aria-hidden="true"
-        onCanPlay={() => setHasVideo(true)}
-        style={{ display: hasVideo ? "block" : "none" }}
-      />
       <div className="absolute inset-0 printer-grid opacity-25" aria-hidden="true" />
       <div
         className="absolute inset-0"
@@ -123,7 +98,7 @@ export default function PrinterPanel() {
                   printing ? "bg-flame live-dot" : online ? "bg-good" : "bg-ink-600"
                 }`}
               />
-              {ready ? STATE_EN[state] : "CONNECTING"}
+              {ready ? STATE_HE[state] : "מתחבר…"}
             </div>
             <div className="font-bold text-sm md:text-base mt-1 truncate">
               {printing
@@ -135,7 +110,7 @@ export default function PrinterPanel() {
                     : "מתחבר למדפסת…"}
             </div>
             <div className="font-mono text-[11px] text-ink-400 mt-0.5" dir="ltr">
-              {printing ? `${fmtLeft(live?.minutes_left ?? null)} remaining` : STATE_HE[state]}
+              {printing ? `נותרו ${fmtLeft(live?.minutes_left ?? null)}` : STATE_HE[state]}
             </div>
           </div>
         </div>
@@ -143,7 +118,7 @@ export default function PrinterPanel() {
         {/* ── The chamber, or a diagram of the real layer count ───────── */}
         <div className="relative rounded-xl border border-ink-50/10 bg-ink-950/50 p-3 overflow-hidden">
           <div className="flex items-center justify-between font-mono text-[9px] tracking-widest text-ink-500 uppercase mb-2" dir="ltr">
-            <span>{online && hasShot ? "CHAMBER · LIVE" : "BUILD PLATE"}</span>
+            <span>{online && hasShot ? "תא ההדפסה · שידור חי" : "משטח ההדפסה"}</span>
             <span className="text-ink-400 truncate max-w-[55%]">{live?.filament || live?.model || "BAMBU LAB P2S"}</span>
           </div>
 

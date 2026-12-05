@@ -4,6 +4,7 @@ import { IMPORTED_GENERATED, IMPORTED_AT } from "./imported.generated";
 import { photoSrc } from "./assets";
 import { applyShelf } from "./shelves";
 import { REMOVED_BY_OWNER, SHELF_MOVES } from "./shop-overrides";
+import { REQUEUED } from "./requeued";
 import { retiredMaterial } from "./materials";
 import { HE_DESCS } from "./he-descs";
 import { HE_DESCS_AUTO } from "./he-descs.auto.generated";
@@ -187,7 +188,10 @@ const applyOwnerShelf = (m: ImportedModel): ImportedModel => {
   return { ...m, shelf: home, ...(also.length ? { also } : { also: undefined }) };
 };
 
-export const IMPORTED: ImportedModel[] = IMPORTED_GENERATED.map((m) =>
+// The same model imported twice (two collections) showed twice on a shelf;
+// the first row wins.
+const seenIds = new Set<string>();
+export const IMPORTED: ImportedModel[] = IMPORTED_GENERATED.filter((m) => !seenIds.has(m.id) && !!seenIds.add(m.id)).map((m) =>
   applyOwnerShelf(
     applyShelf(
       m.image || m.images?.length
@@ -201,7 +205,7 @@ export const IMPORTED_DATE = IMPORTED_AT;
 const ownerRemoved = new Set(REMOVED_BY_OWNER);
 
 const sellable = (m: ImportedModel) =>
-  !REMOVED_IDS.has(m.id) && !ownerRemoved.has(m.id) &&
+  !REMOVED_IDS.has(m.id) && !ownerRemoved.has(m.id) && !(m.id in REQUEUED) &&
   // A model that needs a filament we no longer print cannot be made, so it is
   // not offered — and a re-import cannot quietly bring it back either.
   !retiredMaterial(m.material) &&
@@ -227,7 +231,7 @@ export function suggestPrice(
   material: MaterialId = "pla_plus",
 ): number {
   const c = estimateCost({ grams, hours, material, colors }, DEFAULT_COST_SETTINGS);
-  return Math.max(25, Math.ceil(c.recommendedPrice / 5) * 5);
+  return Math.max(25, Math.ceil(c.recommendedPrice));
 }
 
 export const SHELF_TO_CATEGORY: Record<Exclude<ImportedShelf, "flexi" | "fidget">, ProductCategory> = {

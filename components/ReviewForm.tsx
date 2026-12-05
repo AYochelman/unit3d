@@ -61,7 +61,7 @@ export default function ReviewForm({ itemName, compact }: Props) {
   const [photo, setPhoto] = useState<File | null>(null);
   const [preview, setPreview] = useState("");
   const [photoErr, setPhotoErr] = useState("");
-  const [sent, setSent] = useState<null | "published" | "no-photo" | "whatsapp">(null);
+  const [sent, setSent] = useState<null | "published" | "no-photo" | "queued" | "whatsapp">(null);
   // What they wrote, kept on screen when the table would not take it.
   const [draft, setDraft] = useState("");
   const [copied, setCopied] = useState(false);
@@ -159,7 +159,7 @@ export default function ReviewForm({ itemName, compact }: Props) {
     // A filled honeypot, or a review written in under four seconds, is not a
     // person. Nothing is said about it — a bot that is told it failed retries.
     if (hp || clockNow() - opened.current < 4000) {
-      setSent("published");
+      setSent("queued");
       return;
     }
     // The picture goes up first. If it does not, the review still does — losing
@@ -172,6 +172,11 @@ export default function ReviewForm({ itemName, compact }: Props) {
     setBusy("send");
     const r = await submitReview({ name, tag, seg, stars, txt: text, item, photo: url });
     setBusy("");
+    if (r === "queued" || r === "queued-no-photo") {
+      setSent(r === "queued-no-photo" || (photo && !url) ? "no-photo" : "queued");
+      reset();
+      return;
+    }
     if (r === "published" || r === "published-no-photo") {
       // "published-no-photo" comes back when the table took the review but not
       // the picture. Either way the words are up and the picture is not.
@@ -211,10 +216,12 @@ export default function ReviewForm({ itemName, compact }: Props) {
         </div>
         <div className="font-bold mb-1">{failed ? "הביקורת לא נשמרה" : "תודה!"}</div>
         <p className="text-ink-300 text-sm leading-relaxed">
-          {sent === "published"
+          {sent === "queued"
+            ? "קיבלנו. הביקורת תעלה לאתר אחרי שנעבור עליה, בדרך כלל תוך יום."
+            : sent === "published"
             ? "הביקורת שלך פורסמה באתר. רענן את הדף כדי לראות אותה בין השאר."
             : sent === "no-photo"
-              ? "הביקורת שלך פורסמה באתר, אבל התמונה לא עלתה. אפשר לשלוח לנו אותה בוואטסאפ ונצרף אותה."
+              ? "קיבלנו את הביקורת, אבל התמונה לא עלתה. אפשר לשלוח לנו אותה בוואטסאפ ונצרף אותה."
               : "משהו אצלנו לא עבד, וזה לא בגללך. הטקסט שכתבת שמור כאן למטה — שלח לנו אותו ונעלה אותו ידנית."}
         </p>
 

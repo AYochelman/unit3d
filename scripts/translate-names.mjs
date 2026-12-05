@@ -49,9 +49,22 @@ for (const p of [...PRODUCTS, ...FIDGETS]) if (!seen.has(p.id)) seen.set(p.id, p
 const MAX_TITLE = 120;
 const sanitizeTitle = (s) =>
   String(s ?? "").replace(/[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/gu, " ").replace(/\s+/g, " ").trim().slice(0, MAX_TITLE);
+// A name with Hebrew in it can still be half English ("מחזיק Voronoi", "איש
+// שלג No AMS") — the owner asked (5.12) that the daily run catch those too.
+// Short tech/brand tokens a Hebrew shopper reads as-is are allowed.
+const KEEP_LATIN = /^(PLA|PETG|TPU|ABS|LED|USB|AMS|NFC|DIY|iPhone|iPad|AirPods|AirTag|MagSafe|PS5|PS4|Xbox|BIC|GTA|Lego)$/i;
+const needsName = (n) =>
+  !HEB.test(n) || /no ams|ללא AMS|\(\d+\)/i.test(n) || (n.match(/[A-Za-z]{3,}/g) ?? []).some((w) => !KEEP_LATIN.test(w));
+const { HE_NAME_OVERRIDES } = jiti(path.join(ROOT, "lib", "he-names.overrides.ts"));
+const handNamed = (id) => Object.hasOwn(HE_NAMES, id) || Object.hasOwn(HE_NAME_OVERRIDES, id);
+// A hand-written or owner-typed name outranks the machine file, so translating
+// it would change nothing: report it instead, for a person to fix in "שמות".
+for (const p of seen.values())
+  if (HEB.test(p.name) && needsName(p.name) && handNamed(p.id))
+    console.log(`::warning::mixed name (fix in /admin → שמות): ${p.id} "${sanitizeTitle(p.name)}"`);
 const todo = [...seen.values()]
-  .filter((p) => !HEB.test(p.name))
-  .map((p) => ({ id: p.id, en: sanitizeTitle(p.name) }))
+  .filter((p) => needsName(p.name) && (!HEB.test(p.name) || !handNamed(p.id)))
+  .map((p) => ({ id: p.id, en: sanitizeTitle(p.nameEn || p.name) }))
   .filter((t) => t.en);
 
 // A manual run with TEST_TITLE translates that one title and writes nothing —

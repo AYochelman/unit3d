@@ -26,5 +26,9 @@ export function useReviews(): { reviews: Review[]; loading: boolean } {
     };
   }, []);
 
-  return { reviews: remote ? [...remote, ...REVIEWS] : REVIEWS, loading: remote === null };
+  // Reviews with words first (stable sort keeps newest-first within each group):
+  // a wall of "דירוג ללא פירוט" tells a buyer nothing.
+  const all = remote ? [...remote, ...REVIEWS] : REVIEWS;
+  const reviews = [...all].sort((a, b) => Number(!!b.txt?.trim()) - Number(!!a.txt?.trim()));
+  return { reviews, loading: remote === null };
 }

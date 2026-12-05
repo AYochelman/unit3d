@@ -11,8 +11,12 @@ export type CostSettings = {
   printerWatts: number;
   /** Electricity tariff, ILS per kWh. */
   kwhPriceILS: number;
-  /** Hands-on time per item (removal, cleanup, packing), ILS. */
-  laborPerItem: number;
+  /** What an hour of hands-on work is worth, ILS. Prep and assembly are priced off it. */
+  laborRatePerHour: number;
+  /** Hands-on minutes per printed piece: slicing, plate prep, removal, cleanup, packing. */
+  prepMinutes: number;
+  /** Minutes to assemble ONE part, charged only on products that need assembly. */
+  assemblyMinutesPerPart: number;
   /** Extra filament wasted per additional AMS colour (purge/prime tower), as a fraction of the part weight. */
   amsWastePerColor: number;
   /** Target gross margin used for the "recommended price" column. */
@@ -24,7 +28,9 @@ export const DEFAULT_COST_SETTINGS: CostSettings = {
   machineRatePerHour: 6,
   printerWatts: 120,
   kwhPriceILS: 0.64,
-  laborPerItem: 8,
+  laborRatePerHour: 40,
+  prepMinutes: 8,
+  assemblyMinutesPerPart: 3,
   amsWastePerColor: 0.12,
   targetMargin: 0.6,
 };
@@ -38,13 +44,15 @@ export type CostInput = {
   /**
    * How many separate printed pieces the product is.
    *
-   * `laborPerItem` is the hands-on time for ONE piece — taking it off the
+   * `prepMinutes` is the hands-on time for ONE piece — taking it off the
    * plate, cleaning it, checking it, packing it. A product that is five
    * different models in a box costs five of those, and pricing it as if it
    * were one print is how the mystery box came to be cheaper than the items
    * inside it. Defaults to 1, so nothing that is a single print changes.
    */
   pieces?: number;
+  /** Parts the piece is glued/snapped together from. 0 = print-in-place, no assembly charge. */
+  assemblyParts?: number;
   qty?: number;
   /** Customer price per unit, to compute margin. */
   price?: number;
@@ -75,7 +83,10 @@ export function estimateCost(input: CostInput, s: CostSettings): CostBreakdown {
   const materialCost = (gramsUsed / 1000) * spool;
   const machineCost = input.hours * s.machineRatePerHour;
   const electricityCost = input.hours * (s.printerWatts / 1000) * s.kwhPriceILS;
-  const laborCost = s.laborPerItem * Math.max(1, Math.round(input.pieces ?? 1));
+  const rate = (s.laborRatePerHour ?? 0) / 60;
+  const prep = (s.prepMinutes ?? 0) * rate * Math.max(1, Math.round(input.pieces ?? 1));
+  const assembly = (s.assemblyMinutesPerPart ?? 0) * rate * Math.max(0, Math.round(input.assemblyParts ?? 0));
+  const laborCost = prep + assembly;
   const unitCost = materialCost + machineCost + electricityCost + laborCost;
 
   const profit = input.price != null ? input.price - unitCost : null;
@@ -95,6 +106,21 @@ export function estimateCost(input: CostInput, s: CostSettings): CostBreakdown {
     margin,
     recommendedPrice,
   };
+}
+
+/**
+ * MakerWorld publishes the AMS plate's weight and time for the whole plate, and
+ * that plate often carries several copies (mw-2989492: 120g alone, 1018g on a
+ * 7-up AMS plate). Pricing one unit off the whole plate quoted ₪187 for a ₪30
+ * item. When the AMS plate is more than twice one purged copy, divide it back
+ * to one unit.
+ */
+export function amsUnitPlate(
+  grams: number, hours: number, gramsAms: number, hoursAms: number, colors: number, s: CostSettings,
+): { grams: number; hours: number } {
+  const unitG = grams * (1 + s.amsWastePerColor * (Math.max(1, colors) - 1));
+  const copies = unitG > 0 && gramsAms > unitG * 2 ? Math.round(gramsAms / unitG) : 1;
+  return { grams: gramsAms / copies, hours: hoursAms / copies };
 }
 
 /** "2.5h" / "45min" / "1h 20min" → hours. */

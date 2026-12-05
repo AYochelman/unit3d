@@ -37,6 +37,8 @@ export type ItemOverride = {
   grams?: number;
   hours?: number;
   price?: number;
+  /** Parts the owner glues/snaps together for this product. 0 / unset = none. */
+  assembly?: number;
 };
 
 /** How the shop prices things when there is no hand-set price. */
@@ -47,7 +49,7 @@ export type PricingMode = {
   round: number;
 };
 
-export const DEFAULT_PRICING: PricingMode = { auto: false, round: 5 };
+export const DEFAULT_PRICING: PricingMode = { auto: false, round: 1 };
 
 export type AdminExport = {
   version: 1;

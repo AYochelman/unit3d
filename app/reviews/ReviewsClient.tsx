@@ -55,7 +55,7 @@ export default function ReviewsClient() {
               <span className="text-ink-500">/</span>
               <span className="font-mono text-ink-300" dir="ltr">5.0</span>
               <span className="text-ink-500">·</span>
-              <span className="text-sm">{reviews.filter((r) => r.stars).length} דירוגים · {reviews.length} ביקורות</span>
+              <span className="text-sm">{reviews.length} ביקורות, מהן <bdi>{reviews.filter((r) => r.stars).length}</bdi> עם כוכבים</span>
             </div>
           )}
         </div>

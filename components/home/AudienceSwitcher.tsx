@@ -17,7 +17,7 @@ type Card = {
 
 const CARDS: Card[] = [
   {
-    lane: "LANE 01 · PRIVATE",
+    lane: "מסלול 01 · פרטי",
     iconKey: "sparkles",
     title: "אני מזמין בשבילי",
     desc: "מתנה, פיגורה, חלק חילוף, פידג'ט, או כל רעיון שיש לך בראש.",
@@ -26,7 +26,7 @@ const CARDS: Card[] = [
     href: "/trendy",
   },
   {
-    lane: "LANE 02 · SOLDIER",
+    lane: "מסלול 02 · חיילים",
     iconKey: "shieldMini",
     title: "אני חייל/ת",
     desc: "סמל היחידה שלך כמחזיק מפתחות, פסל, או מתנה לטקס.",
@@ -36,11 +36,11 @@ const CARDS: Card[] = [
     highlight: true,
   },
   {
-    lane: "LANE 03 · BUSINESS",
+    lane: "מסלול 03 · עסקים",
     iconKey: "building",
     title: "אני מזמין לחברה",
     desc: "מתנות לעובדים, פרסים פנימיים, ערכות קליטה. מ-10 יחידות ומעלה.",
-    tags: ["Welcome Kits", "פרסים", "מחירון מדורג", "חשבונית מס"],
+    tags: ["ערכות קליטה", "פרסים", "מחירון מדורג", "חשבונית מס"],
     cta: "קבל הצעת מחיר",
     href: "/b2b",
   },
@@ -51,7 +51,7 @@ export default function AudienceSwitcher() {
     <section className="py-12 md:py-16">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <SectionHead
-          eyebrow="FOR YOU · FOR YOUR UNIT · FOR YOUR COMPANY"
+          eyebrow="בשבילך · בשביל היחידה · בשביל החברה"
           title="מי שולח את הבקשה?"
         />
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">

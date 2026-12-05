@@ -14,13 +14,33 @@ import rejectedFile from "../../data/rejected-models.json";
  * lock, because one stale sweep re-offered eleven rejected models on 22.10.
  */
 const REJECTED = new Set(((rejectedFile as { rejected?: (string | number)[] }).rejected ?? []).map((id) => String(id).replace(/^mw-/, "")));
-const CANDIDATES = QUEUED.filter((c) => !REJECTED.has(String(c.id).replace(/^mw-/, "")));
+// Shop products sent back for a new shelf (lib/requeued.ts), shown like any candidate.
+const REQUEUED_CANDIDATES: Candidate[] = IMPORTED.filter((m) => m.id in REQUEUED).map((m) => ({
+  id: m.id.replace(/^mw-/, ""),
+  title: m.name,
+  slug: "",
+  license: m.license ?? "",
+  creator: m.creator ?? "",
+  image: m.image ?? "",
+  downloads: m.downloads ?? 0,
+  likes: 0,
+  grams: m.grams,
+  hours: m.hours,
+  colors: m.colors,
+  suggested: m.shelf,
+  warnings: ["הוחזר לאישור: " + REQUEUED[m.id]],
+  via: "requeued",
+  tags: "",
+}));
+const CANDIDATES = [...REQUEUED_CANDIDATES, ...QUEUED].filter((c) => !REJECTED.has(String(c.id).replace(/^mw-/, "")));
 import SyncStatus from "./SyncStatus";
 import RowBoundary from "./RowBoundary";
 import { SHELF_LABEL, SHELVES, type Decision, type DecisionsFile, type ModelDecision } from "@/lib/candidates";
 import { fetchRepoQueue, useApprovalsStore } from "@/lib/approvals-store";
 import { useAdminStore } from "@/lib/admin-store";
-import { suggestPrice, type ImportedShelf } from "@/lib/imported";
+import { IMPORTED, suggestPrice, type ImportedShelf } from "@/lib/imported";
+import { REQUEUED } from "@/lib/requeued";
+import type { Candidate } from "@/lib/candidates";
 import { photoSrc } from "@/lib/assets";
 import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";

@@ -9,6 +9,7 @@ import { useEffect, useState } from "react";
  * The page is already rendered underneath, so search engines and slow phones
  * lose nothing; it only covers it.
  */
+// Shortened 5.12 (owner): 0.6s draw, was 1.5s and read as 4-5s on phones.
 let played = false;
 export default function PrintLoader() {
   // Rendered into the static HTML so it covers the very first paint; a
@@ -21,10 +22,10 @@ export default function PrintLoader() {
     const t0 = performance.now();
     let raf = 0;
     const tick = (t: number) => {
-      const p = Math.min(1, (t - t0) / 1500);
+      const p = Math.min(1, (t - t0) / 600);
       setPct(Math.round(p * 100));
       if (p < 1) raf = requestAnimationFrame(tick);
-      else setTimeout(() => setGone(true), 350);
+      else setTimeout(() => setGone(true), 100);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
@@ -32,9 +33,9 @@ export default function PrintLoader() {
   if (gone) return null;
   return (
     <div
-      // u3d-loader: a CSS fade at 1.9s whatever the script does, so a blocked
+      // u3d-loader: a CSS fade at 0.8s whatever the script does, so a blocked
       // or failed script can never leave the page covered.
-      className="u3d-loader fixed inset-0 z-[90] grid place-items-center bg-ink-950 transition-opacity duration-300"
+      className="u3d-loader fixed inset-0 z-[90] grid place-items-center bg-ink-950 transition-opacity duration-150"
       style={{ opacity: pct >= 100 ? 0 : 1 }}
       aria-hidden
     >

@@ -43,7 +43,7 @@ export default function HomePage() {
         before a scroll happens, and fading in what someone is already looking
         at is a stutter, not an entrance.
       */}
-      {/* "מוצר היום" — the owner picks it in place when /admin is open. */}
+      {/* "מוצר היום" picker — renders only while /admin is open; visitors see the pick in the hero. */}
       <Reveal><ProductOfDay /></Reveal>
       <Reveal><NameKeychainPrint /></Reveal>
       <Reveal><AudienceSwitcher /></Reveal>

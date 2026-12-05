@@ -655,5 +655,5 @@ input[type="date"]::-webkit-date-and-time-value {
    removes it at 1.85s; this hides it regardless, and never shows it to anyone
    who asked for less motion. */
 @keyframes u3d-loader-out { to { opacity: 0; visibility: hidden; } }
-.u3d-loader { animation: u3d-loader-out 0.3s ease-out 1.9s forwards; }
+.u3d-loader { animation: u3d-loader-out 0.15s ease-out 0.8s forwards; }
 @media (prefers-reduced-motion: reduce) { .u3d-loader { display: none; } }

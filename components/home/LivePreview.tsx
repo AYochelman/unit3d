@@ -50,7 +50,7 @@ export default function LivePreview() {
         <div className="grid md:grid-cols-5 gap-10 items-center">
           <div className="md:col-span-2">
             <SectionHead
-              eyebrow="FROM THE BUILD PLATE"
+              eyebrow="ישר מהמשטח"
               title={
                 <>
                   רוצים לראות אותנו <span className="text-flame">בפעולה?</span>

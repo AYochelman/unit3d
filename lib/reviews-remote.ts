@@ -143,7 +143,7 @@ export function toReview(r: RemoteReview): Review {
   };
 }
 
-export type SubmitResult = "published" | "published-no-photo" | "not-configured" | "failed";
+export type SubmitResult = "queued" | "queued-no-photo" | "published" | "published-no-photo" | "not-configured" | "failed";
 
 /** The row, as PostgREST wants it. */
 type Row = Record<string, string | number | boolean | null>;
@@ -156,7 +156,8 @@ const rowOf = (r: NewReview): Row => ({
   txt: r.txt.trim().slice(0, 1200),
   item: (r.item || "").trim().slice(0, 80) || null,
   photo: (r.photo || "").trim().slice(0, 400) || null,
-  hidden: false,
+  // New reviews wait for the owner (5.12): hidden until approved in /admin.
+  hidden: true,
 });
 
 async function insert(c: ShopConfig, row: Row): Promise<Response> {
@@ -188,7 +189,11 @@ export async function submitReview(r: NewReview): Promise<SubmitResult> {
   try {
     const row = rowOf(r);
     const res = await insert(c, row);
-    if (res.ok) return "published";
+    if (res.ok) return "queued";
+    // Until 20261205_03_reviews_queue.sql runs, the old insert policy only takes
+    // hidden=false. Falling back keeps the words from being lost.
+    const live = { ...row, hidden: false };
+    if ((await insert(c, live)).ok) return "published";
 
     // Loud on purpose: this is the one failure a customer cannot see and Erez
     // cannot reproduce. `hidden` stays in — without it the insert policy fails.
@@ -196,7 +201,8 @@ export async function submitReview(r: NewReview): Promise<SubmitResult> {
     console.warn("[reviews] insert failed", res.status, why);
 
     const { photo, ...withoutPhoto } = row;
-    if (!(await insert(c, withoutPhoto)).ok) return "failed";
+    if ((await insert(c, withoutPhoto)).ok) return photo === null ? "queued" : "queued-no-photo";
+    if (!(await insert(c, { ...withoutPhoto, hidden: false })).ok) return "failed";
     // A picture was meant to go with it only if there was one to begin with.
     return photo === null ? "published" : "published-no-photo";
   } catch {

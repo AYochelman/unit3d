@@ -19,6 +19,8 @@ export type Priceable = {
   colors?: number;
   /** Separate printed pieces in one product — see CostInput.pieces. */
   pieces?: number;
+  /** Parts to assemble — see CostInput.assemblyParts. */
+  assemblyParts?: number;
 };
 
 export function resolvePrice(
@@ -38,9 +40,10 @@ export function resolvePrice(
       material: item.material ?? DEFAULT_MATERIAL,
       colors: item.colors ?? 1,
       pieces: item.pieces ?? 1,
+      assemblyParts: o?.assembly ?? item.assemblyParts ?? 0,
     },
     settings,
   );
-  const step = Math.max(1, Math.round(pricing.round) || 1);
-  return Math.ceil(recommendedPrice / step) * step;
+  // Whole shekels only (owner, 5.12): no agorot, and no step of 3 or 5 on top.
+  return Math.ceil(recommendedPrice);
 }
