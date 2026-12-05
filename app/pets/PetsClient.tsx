@@ -24,7 +24,7 @@ export default function PetsClient() {
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl">
           תגים קלים (4-8 גרם) מודפסים ב-PETG שעמיד במים ובשמש. השם מלפנים, הטלפון מאחור,
-          טבעת נירוסטה כלולה. הדפסה ב-2 צבעים כדי שהשם יבלוט.
+          הדפסה ב-2 צבעים כדי שהשם יבלוט.
         </p>
       </header>
 

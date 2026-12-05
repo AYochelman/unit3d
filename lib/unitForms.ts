@@ -79,7 +79,7 @@ export const UNIT_FORMS: UnitForm[] = [
   {
     id: "keychain",
     label: "מחזיק מפתחות",
-    desc: "הסמל על מחזיק, עם טבעת נירוסטה.",
+    desc: "הסמל על מחזיק מפתחות.",
     dim: "47×40mm",
     grams: 12,
     hours: 1.5,
