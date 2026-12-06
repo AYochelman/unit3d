@@ -214,32 +214,32 @@
     {
       "id": "custom_ירוק_ליים",
       "name": "ירוק ליים",
-      "hex": "#A4D233",
+      "hex": "#B2E364",
       "kind": "solid",
       "materials": [
-        "pla"
+        "pla_plus"
       ],
-      "desc": "רגיל"
+      "desc": "PLA+"
     },
     {
       "id": "custom_תכלת",
       "name": "תכלת",
-      "hex": "#7EC8E3",
+      "hex": "#8BEBFE",
       "kind": "solid",
       "materials": [
-        "pla"
+        "pla_plus"
       ],
-      "desc": "רגיל"
+      "desc": "PLA+"
     },
     {
       "id": "custom_כסוף",
       "name": "כסוף",
-      "hex": "#A7A9AC",
+      "hex": "#BCBCBD",
       "kind": "solid",
       "materials": [
-        "pla"
+        "pla_plus"
       ],
-      "desc": "רגיל"
+      "desc": "PLA+"
     },
     {
       "id": "custom_שקוף",
