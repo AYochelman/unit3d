@@ -193,13 +193,13 @@
     },
     {
       "id": "custom_ירוק",
-      "name": "ירוק",
-      "hex": "#04dc16",
+      "name": "ירוק מנטה",
+      "hex": "#69C296",
       "kind": "solid",
       "materials": [
-        "pla"
+        "pla_matte"
       ],
-      "desc": "רגיל"
+      "desc": "מאט"
     }
   ],
   "daily": "product:mw-3583443"
