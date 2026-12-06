@@ -200,6 +200,56 @@
         "pla"
       ],
       "desc": "רגיל"
+    },
+    {
+      "id": "custom_ירוק_מנטה",
+      "name": "ירוק מנטה",
+      "hex": "#69C296",
+      "kind": "solid",
+      "materials": [
+        "pla_matte"
+      ],
+      "desc": "מאט"
+    },
+    {
+      "id": "custom_ירוק_ליים",
+      "name": "ירוק ליים",
+      "hex": "#B2E364",
+      "kind": "solid",
+      "materials": [
+        "pla_plus"
+      ],
+      "desc": "PLA+"
+    },
+    {
+      "id": "custom_תכלת",
+      "name": "תכלת",
+      "hex": "#8BEBFE",
+      "kind": "solid",
+      "materials": [
+        "pla_plus"
+      ],
+      "desc": "PLA+"
+    },
+    {
+      "id": "custom_כסוף",
+      "name": "כסוף",
+      "hex": "#BCBCBD",
+      "kind": "solid",
+      "materials": [
+        "pla_plus"
+      ],
+      "desc": "PLA+"
+    },
+    {
+      "id": "custom_שקוף",
+      "name": "שקוף",
+      "hex": "#E8F0F2",
+      "kind": "clear",
+      "materials": [
+        "pla"
+      ],
+      "desc": "PLA שקוף"
     }
   ],
   "daily": "product:mw-3583443"
