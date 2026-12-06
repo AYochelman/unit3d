@@ -6,7 +6,7 @@
 
 ## Stack
 
-Next.js 16.2.6 (Turbopack) · React 19 · TypeScript strict · Tailwind CSS 3 · zustand 5
+Next.js 16.5 (Turbopack) · React 19 · TypeScript strict · Tailwind CSS 3 · zustand 5
 
 ```bash
 npm run dev      # http://localhost:3000
