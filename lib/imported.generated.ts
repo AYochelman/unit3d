@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 965
+// Items: 970
 
 import type { ImportedModel } from "./imported";
 
@@ -1555,6 +1555,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "Hanging Car Trash Bin",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
+    "also": ["home","trendy"],
     "hours": 5.92,
     "grams": 156,
     "size": "~160mm",
@@ -1650,7 +1651,8 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-1209712",
     "name": "Functional bag clip screw",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
-    "shelf": "office",
+    "shelf": "home",
+    "also": ["office"],
     "hours": 1.99,
     "grams": 52,
     "size": "~100mm",
@@ -2443,7 +2445,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-1842643",
     "name": "Death Whistle",
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
-    "shelf": "statues",
+    "shelf": "trendy",
     "hours": 3.08,
     "grams": 38,
     "size": "~60mm",
@@ -3080,6 +3082,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "Simple travel case Oral-B electric toothbrush head",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "office",
+    "also": ["home"],
     "hours": 0.47,
     "grams": 5,
     "size": "~60mm",
@@ -6735,6 +6738,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "כיס למברשות ולעפרונות",
     "desc": "נרתיק נייד למברשות איפור, למברשות צבע ולעפרונות.",
     "shelf": "office",
+    "also": ["b2b"],
     "hours": 4.19,
     "grams": 189,
     "size": "~160mm",
@@ -7230,9 +7234,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "status": "live",
     "holds": [],
     "licenseChecked": true,
-    "also": [
-      "trendy"
-    ],
     "material": "abs",
     "colorHex": "#FFFFFF",
     "images": [
@@ -14263,7 +14264,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-1259184",
     "name": "Dent finder for car",
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
-    "shelf": "home",
+    "shelf": "trendy",
     "hours": 3.47,
     "grams": 123,
     "size": "~160mm",
@@ -14278,9 +14279,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "status": "live",
     "holds": [],
     "licenseChecked": true,
-    "also": [
-      "office"
-    ],
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/USa31742e2cd0542/design/2025-03-28_f2954f698f24a.jpg",
       "https://makerworld.bblmw.com/makerworld/model/USa31742e2cd0542/design/2025-03-28_1fa4bf80e8e6b.gif"
@@ -15026,7 +15024,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-3286307",
     "name": ".50 CAL Kit Card",
     "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
-    "shelf": "statues",
+    "shelf": "trendy",
     "hours": 3.19,
     "grams": 39,
     "size": "~100mm",
@@ -16174,7 +16172,8 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-1176767",
     "name": "Collapsible backscratcher",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
-    "shelf": "office",
+    "shelf": "trendy",
+    "also": ["home"],
     "hours": 2.26,
     "grams": 34,
     "size": "~60mm",
@@ -16189,10 +16188,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "status": "live",
     "holds": [],
     "licenseChecked": true,
-    "also": [
-      "home",
-      "trendy"
-    ],
     "material": "pla",
     "images": [
       "https://makerworld.bblmw.com/makerworld/model/US8e8cc1256fcc36/design/2025-03-04_13a4493fae64d.jpeg",
@@ -17327,6 +17322,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "Car Headrest Hook & Phone Holder",
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
+    "also": ["office"],
     "hours": 2.11,
     "grams": 34,
     "size": "~60mm",
@@ -20212,7 +20208,8 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-1522307",
     "name": "Modern Asymmetrical Toothbrush & Toothpaste Holder",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
-    "shelf": "office",
+    "shelf": "home",
+    "also": ["office"],
     "hours": 2.94,
     "grams": 84,
     "size": "~100mm",
@@ -21277,7 +21274,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-2914435",
     "name": "Chrome Hearts Clipper Sleeve",
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
-    "shelf": "home",
+    "shelf": "smoke",
     "hours": 1.22,
     "grams": 6,
     "size": "~60mm",
@@ -27795,7 +27792,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-138706",
     "name": "Israel flag keychain heart, Blue and white, Star of David",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
-    "shelf": "office",
+    "shelf": "trendy",
     "hours": 0.31,
     "grams": 6,
     "size": "~60mm",
@@ -31694,6 +31691,119 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "gramsAms": 15,
     "hoursAms": 0.97,
     "material": "pla"
+  },
+  {
+    "id": "mw-3712366",
+    "name": "The best Infinity Cube Fidget Sensory Textures",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 1.71,
+    "grams": 29,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/UScaa65428146f60/design/c8556dfad0b6e49a.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Lucas Caribé",
+    "sourceUrl": "https://makerworld.com/en/models/3712366-the-best-infinity-cube-fidget-sensory-textures",
+    "license": "Standard Digital File License",
+    "downloads": 809,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3740151",
+    "name": "Bearista Carseat Cup Holder",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 7.5,
+    "grams": 227,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USb9e535e9224da9/design/b21f33edd4ef4212.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "StrawberryMom",
+    "sourceUrl": "https://makerworld.com/en/models/3740151-bearista-carseat-cup-holder",
+    "license": "BY-NC-SA",
+    "downloads": 371,
+    "hue": 145,
+    "art": "keychain",
+    "status": "hold",
+    "holds": [
+      "license-nc"
+    ],
+    "licenseChecked": true,
+    "also": [
+      "home"
+    ]
+  },
+  {
+    "id": "mw-3741721",
+    "name": "Backseat Meal Tray – Car Cup Holder Food Organizer",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 7.58,
+    "grams": 273,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US2fff44275e915a/design/633ed763885b3b2d.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "BradG",
+    "sourceUrl": "https://makerworld.com/en/models/3741721-backseat-meal-tray-car-cup-holder-food-organizer",
+    "license": "BY-SA",
+    "downloads": 152,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3748231",
+    "name": "Ken Masters (High Detail) / NO AMS",
+    "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
+    "shelf": "screen",
+    "hours": 30.86,
+    "grams": 569,
+    "size": "~250mm",
+    "colors": 5,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US60f9d38bd0205d/design/0bb1df30a4890523.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "model lover",
+    "sourceUrl": "https://makerworld.com/en/models/3748231-ken-masters-high-detail-no-ams",
+    "license": "Standard Digital File License",
+    "downloads": 106,
+    "hue": 340,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "statues"
+    ],
+    "hoursAms": 33.04,
+    "gramsAms": 515
+  },
+  {
+    "id": "mw-3748874",
+    "name": "Q版 毁灭博士 Doctor Doom Victor von Doom 分件打印 （无需AMS）",
+    "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
+    "shelf": "screen",
+    "hours": 5.27,
+    "grams": 150,
+    "size": "~160mm",
+    "colors": 5,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US993275105a3682/design/2d81921be16ee4b9.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Carson",
+    "sourceUrl": "https://makerworld.com/en/models/3748874-chibi-doctor-doom-victor-von-doom-separate-parts-p",
+    "license": "Standard Digital File License",
+    "downloads": 129,
+    "hue": 340,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "statues"
+    ]
   }
 ];
 
