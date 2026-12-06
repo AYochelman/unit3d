@@ -290,7 +290,7 @@ export default function OrdersTab() {
   return (
     <div className="space-y-4">
       <div>
-        <h2 className="text-lg font-black mb-1">הזמנות</h2>
+        <h2 className="text-lg font-semibold mb-1">הזמנות</h2>
         <p className="text-xs text-ink-500">
           כל הזמנה נכנסת לכאן לבד ברגע שהלקוח שולח אותה. פותחים לפי מספר הזמנה, רואים את כל
           הפירוט — ומאשרים, דוחים או מסמנים החזר, עם הערה.

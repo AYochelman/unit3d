@@ -22,7 +22,7 @@ export default function OfficeClient() {
     <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <header className="mb-8 md:mb-10">
         <Pill tone="cyan" className="mb-4">למשרד · OFFICE</Pill>
-        <ProximityH1 className="text-4xl md:text-6xl font-black tracking-tightest leading-heading mb-3">
+        <ProximityH1 className="text-4xl md:text-6xl font-semibold tracking-tightest leading-heading mb-3">
 השולחן שאתה יושב מולו כל יום.
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl">

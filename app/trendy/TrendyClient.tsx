@@ -24,7 +24,7 @@ export default function TrendyClient() {
           <span className="w-1.5 h-1.5 rounded-full bg-flame live-dot" />
           טרנדי כרגע · HOT RIGHT NOW
         </Pill>
-        <ProximityH1 className="text-4xl md:text-6xl font-black tracking-tightest leading-heading mb-3">
+        <ProximityH1 className="text-4xl md:text-6xl font-semibold tracking-tightest leading-heading mb-3">
           מה שכולם מזמינים השבוע.
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl">

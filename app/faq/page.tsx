@@ -19,7 +19,7 @@ export default function FAQPage() {
           result can never drift apart. */}
       <JsonLd data={faqJsonLd(FAQS)} />
       <header className="mb-10">
-        <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest leading-heading">
+        <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest leading-heading">
           שאלות. תשובות.
         </ProximityH1>
       </header>

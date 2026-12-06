@@ -67,7 +67,7 @@ export default function CalculatorTab() {
     <div className="grid gap-5 lg:grid-cols-2 max-w-5xl">
       <div className="p-5 rounded-2xl border border-ink-800 bg-ink-900 grid gap-4">
         <div>
-          <h2 className="font-black text-lg">מחשבון עלות</h2>
+          <h2 className="font-semibold text-lg">מחשבון עלות</h2>
           <p className="text-sm text-ink-400">ממלאים את הנתונים מהסלייסר ומקבלים עלות ומחיר מומלץ.</p>
         </div>
         <div className="grid grid-cols-2 gap-3">

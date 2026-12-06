@@ -86,7 +86,7 @@ export default function PersonalizeClient() {
   return (
     <div className="max-w-3xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <Pill tone="cyan" className="mb-4">טקסט אישי</Pill>
-      <ProximityH1 className="text-3xl md:text-5xl font-black tracking-tightest leading-heading mb-3">
+      <ProximityH1 className="text-3xl md:text-5xl font-semibold tracking-tightest leading-heading mb-3">
         מה לכתוב על זה?
       </ProximityH1>
       <p className="text-ink-300 mb-8">

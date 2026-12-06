@@ -172,7 +172,7 @@ export default function CatalogClient() {
         <Pill tone="flame" className="mb-4">
           לחיילים · קטלוג הסמלים
         </Pill>
-        <ProximityH1 className="text-4xl md:text-6xl font-black tracking-tightest leading-heading mb-3">
+        <ProximityH1 className="text-4xl md:text-6xl font-semibold tracking-tightest leading-heading mb-3">
           לחיילים. הסמל שלכם, מודפס בדיוק.
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl mb-4">
@@ -394,7 +394,7 @@ export default function CatalogClient() {
                     />
                   </span>
                   <div className="flex-1 min-w-0">
-                    <ProximityH2 className="text-2xl font-black tracking-tight truncate">
+                    <ProximityH2 className="text-2xl font-semibold tracking-tight truncate">
                       {branch.name}
                     </ProximityH2>
                     {branch.desc && (

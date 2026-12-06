@@ -22,7 +22,7 @@ export const LEGAL_PAGES = [
 export function Section({ n, title, children }: { n: string; title: string; children: ReactNode }) {
   return (
     <section className="mt-9 scroll-mt-24" id={`s${n}`}>
-      <ProximityH2 className="text-lg md:text-xl font-bold mb-3 flex items-baseline gap-2.5">
+      <ProximityH2 className="text-lg md:text-xl font-semibold mb-3 flex items-baseline gap-2.5">
         <span className="font-mono text-flame-300 text-sm shrink-0">{n}.</span>
         <span>{title}</span>
       </ProximityH2>
@@ -55,7 +55,7 @@ export default function LegalPage({
   return (
     <div className="max-w-3xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <header className="mb-8">
-        <ProximityH1 className="text-3xl md:text-4xl font-black tracking-tightest leading-tight mb-3">{title}</ProximityH1>
+        <ProximityH1 className="text-3xl md:text-4xl font-semibold tracking-tightest leading-tight mb-3">{title}</ProximityH1>
         <p className="text-ink-300 leading-relaxed">{lead}</p>
         <p className="mt-4 text-sm text-ink-400">
           עודכן לאחרונה: <time dateTime={BUSINESS.legalUpdated}>{BUSINESS.legalUpdated.split("-").reverse().join(".")}</time>

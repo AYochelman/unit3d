@@ -17,11 +17,11 @@ import { create } from "zustand";
  * those need real component work if a direction is chosen.
  */
 
-export type DesignId = "qclay-a" | "qclay-b" | "qclay-c" | "island-a" | "island-b" | "island-c" | "ovia-a" | "ovia-b" | "ovia-c" | "zajno-a" | "zajno-b" | "zajno-c";
+export type DesignId = "unslop-accent" | "qclay-a" | "qclay-b" | "qclay-c" | "island-a" | "island-b" | "island-c" | "ovia-a" | "ovia-b" | "ovia-c" | "zajno-a" | "zajno-b" | "zajno-c";
 
 export type DesignTheme = {
   id: DesignId;
-  brief: "QClay" | "Island" | "Ovia" | "Zajno";
+  brief: "Unslop" | "QClay" | "Island" | "Ovia" | "Zajno";
   label: string;
   note: string;
   /** Page background and text, for html/body. */
@@ -35,6 +35,9 @@ export type DesignTheme = {
   /** Radii for the site's rounded-lg / xl / 2xl / 3xl, and for buttons. */
   radius: { lg: string; xl: string; xxl: string; xxxl: string; button: string };
   swatch: string[];
+  /** Leave the site as it is and add only `extraCss` (scoped to the preview). */
+  only?: boolean;
+  extraCss?: string;
 };
 
 // The site's palette as tailwind.config.ts defines it (QClay ג + Island ג since 4.10). `flame` and `brand`
@@ -57,6 +60,23 @@ const SQUARE = { lg: "0px", xl: "0px", xxl: "0px", xxxl: "0px", button: "0px" };
 const CALM = { lg: "8px", xl: "8px", xxl: "16px", xxxl: "20px", button: "8px" };
 
 export const DESIGNS: DesignTheme[] = [
+  {
+    // unslop (heydamir) colour pass, held back by the no-colour-changes rule:
+    // the green stays only on the main action and live status; eyebrows, chips,
+    // outlines and secondary buttons go neutral.
+    id: "unslop-accent", brief: "Unslop", label: "ירוק רק על הפעולה הראשית",
+    note: "הירוק נשאר על הכפתור הראשי ועל נקודת השידור החי. כותרות-על, תגיות, מסגרות וכפתורים משניים עוברים לאפור-ירקרק שקט, כך שהעין הולכת ישר לפעולה.",
+    bg: "#04110b", fg: BODY_FG, map: {},
+    font: "", headingWeight: 600, headingTracking: "0", radius: CALM,
+    swatch: ["#04110b", "#0d2117", "#c9d6ce", "#089a47"],
+    only: true,
+    extraCss: `
+:is(.text-flame, .text-brand, .text-flame-300, .text-brand-300) { color: #c9d6ce !important; }
+:is(.border-flame, .border-brand) { border-color: rgb(238 244 240 / 0.14) !important; }
+:is([class*="border-flame/"], [class*="border-brand/"]) { border-color: rgb(238 244 240 / 0.1) !important; }
+:is([class*="bg-flame/"], [class*="bg-brand/"]) { background-color: rgb(238 244 240 / 0.06) !important; }
+.h-px:is(.bg-flame, .bg-brand) { background-color: rgb(238 244 240 / 0.24) !important; }`,
+  },
   {
     id: "qclay-a", brief: "QClay", label: "א · שחור מונוכרום",
     note: "שחור מלא, לבנדר במקום הירוק, כפתורי גלולה ופינות של 40-50px.",
@@ -291,6 +311,7 @@ export function makeRecolor(theme: DesignTheme): (text: string) => string | null
  */
 const INLINE_ATTRS = ["style", "fill", "stroke", "stop-color"] as const;
 export function recolorInline(theme: DesignTheme, root: ParentNode = document.body): void {
+  if (theme.only) return;
   const recolor = makeRecolor(theme);
   const sel = INLINE_ATTRS.map((a) => `[${a}]`).join(",");
   for (const el of Array.from(root.querySelectorAll<HTMLElement>(sel))) {
@@ -318,6 +339,9 @@ export function restoreInline(root: ParentNode = document.body): void {
 export function buildPreviewCss(theme: DesignTheme): string {
   const map = theme.map;
   const scope = `html[data-design="${theme.id}"]`;
+  if (theme.only) {
+    return (theme.extraCss ?? "").split("\n").filter((l) => l.trim()).map((l) => `${scope} ${l.trim()}`).join("\n");
+  }
   const recolor = makeRecolor(theme);
 
   const walk = (rules: CSSRuleList): string => {

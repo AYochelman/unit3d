@@ -38,7 +38,7 @@ export default function StackSpreadDemo() {
   const [mode, setMode] = useState<"videos" | "photos">("videos");
   return (
     <section className="grid gap-3">
-      <h2 className="font-black text-lg">רכיב: ערימה שמתפזרת</h2>
+      <h2 className="font-semibold text-lg">רכיב: ערימה שמתפזרת</h2>
       <p className="text-sm text-ink-400 leading-relaxed">
         שמונה כרטיסים בערימה אחת. כשגוללים הם מתפזרים על כל המסך, והכותרת מופיעה במרכז. אחרי הפיזור הם זזים קצת עם העכבר.
         בגרסת הסרטונים: בערימה רואים תמונת פתיחה, והסרטונים מתחילים לנגן כשהכרטיסים מתפזרים (בטלפון: נגיעה בכרטיס). עדיין לא מופיע לגולשים.

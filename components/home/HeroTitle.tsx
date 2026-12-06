@@ -6,7 +6,7 @@ import { ProximityH1 } from "@/components/ui/variable-font-cursor-proximity";
  */
 export default function HeroTitle() {
   return (
-    <ProximityH1 radius={150} className="hero-title text-[56px] md:text-[124px] leading-none font-bold text-ink-50">
+    <ProximityH1 radius={150} className="hero-title text-[56px] md:text-[124px] leading-none font-semibold text-ink-50">
       כל רעיון.
       <br />
       מודפס.

@@ -29,7 +29,7 @@ export default function EventClient({ id }: { id: EventId }) {
     <div>
       <section className="border-b" style={{ background: e.colors.bg, color: e.colors.fg, borderColor: `${e.colors.accent}55` }}>
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
-          <h1 className="text-5xl md:text-7xl font-black" style={{ color: e.colors.accent }}>{e.name}</h1>
+          <h1 className="text-5xl md:text-7xl font-semibold" style={{ color: e.colors.accent }}>{e.name}</h1>
           <p className="mt-3 text-lg md:text-xl max-w-2xl opacity-90">{e.lead}</p>
           <div className="mt-4 text-sm opacity-80">
             {!open

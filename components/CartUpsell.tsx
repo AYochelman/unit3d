@@ -79,7 +79,7 @@ export default function CartUpsell({ picks, onContinue, onClose }: { picks: Upse
         <div className="mx-auto h-1.5 w-12 rounded-full bg-ink-700 sm:hidden" />
         <div className="text-center">
           <div className="text-xs font-bold text-flame">רגע לפני שמסיימים</div>
-          <h2 id="upsell-title" className="text-2xl font-extrabold mt-1">להוסיף משהו קטן?</h2>
+          <h2 id="upsell-title" className="text-2xl font-semibold mt-1">להוסיף משהו קטן?</h2>
           <p className="text-sm text-ink-300 mt-1">נשלח באותה חבילה, <b className="text-good">בלי משלוח נוסף</b>.</p>
         </div>
 

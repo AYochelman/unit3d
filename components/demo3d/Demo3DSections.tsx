@@ -56,7 +56,7 @@ export default function Demo3DSections() {
         <StyledKeychain3D style={style} text={text} textColor={ink} baseColor={base} />
         <div className="space-y-4">
           <div className="font-mono text-[11px] tracking-widest text-flame">1 · במעצב האישי</div>
-          <h2 className="text-2xl font-extrabold">תלת-מימד אמיתי, בכל סטייל</h2>
+          <h2 className="text-2xl font-semibold">תלת-מימד אמיתי, בכל סטייל</h2>
           <p className="text-sm text-ink-300 leading-relaxed">
             הדגם נבנה בדפדפן מהטקסט שהלקוח מקליד, בסטייל שהוא בוחר. כל סטייל משחזר מראה מאחד הקבצים ששלחת, אבל נבנה מאפס
             סביב הטקסט, ולכן בכולם אפשר לערוך את הכיתוב. אין כאן קובץ של אף מעצב, אז אין בעיית רישיון.
@@ -87,7 +87,7 @@ export default function Demo3DSections() {
         <SpinViewer frames={FRAMES} />
         <div className="space-y-4">
           <div className="font-mono text-[11px] tracking-widest text-flame">2 · במוצרים המיובאים</div>
-          <h2 className="text-2xl font-extrabold">סיבוב 360° מתמונות</h2>
+          <h2 className="text-2xl font-semibold">סיבוב 360° מתמונות</h2>
           <p className="text-sm text-ink-300 leading-relaxed">
             72 תמונות של הדגם מסביב, וגרירה בוחרת איזו מוצגת. מרגיש כמו תלת-מימד, אבל לדפדפן מגיעות רק תמונות, ולא קובץ
             שאפשר להוריד ולהדפיס. ככה מתאים למוצרים שהרישיון שלהם מתיר למכור הדפסות אבל לא להפיץ את הקובץ.

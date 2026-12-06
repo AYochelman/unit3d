@@ -21,7 +21,7 @@ const OPTIONS: { file: string; label: string; source: string; range: string }[] 
 export default function HeroVideoOptions() {
   return (
     <section className="grid gap-3">
-      <h2 className="font-black text-lg">סרטונים לרקע של דף הבית</h2>
+      <h2 className="font-semibold text-lg">סרטונים לרקע של דף הבית</h2>
       <p className="text-sm text-ink-400 leading-relaxed">
         אפשרויות להוסיף לסרטון שמאחורי הכותרת. תגיד אילו, והם ירוצו ברצף. של Bambu Lab חתוכים רק במקומות בלי כיתוב על המסך.
       </p>

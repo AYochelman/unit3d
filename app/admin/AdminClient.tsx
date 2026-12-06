@@ -139,7 +139,7 @@ export default function AdminClient() {
     return (
       <div className="max-w-md mx-auto px-6 py-24">
         <Pill tone="neutral" className="mb-4 font-mono">ADMIN</Pill>
-        <h1 className="text-3xl font-black tracking-tightest mb-2">אזור ניהול</h1>
+        <h1 className="text-3xl font-semibold tracking-tightest mb-2">אזור ניהול</h1>
         <p className="text-ink-400 text-sm mb-6">
           עלויות ייצור, מחירי גלילים ומרווחים.
         </p>
@@ -171,7 +171,7 @@ export default function AdminClient() {
       <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <Pill tone="neutral" className="mb-3 font-mono">ADMIN · COSTING</Pill>
-          <h1 className="text-3xl md:text-4xl font-black tracking-tightest">ניהול עלויות</h1>
+          <h1 className="text-3xl md:text-4xl font-semibold tracking-tightest">ניהול עלויות</h1>
           <p className="text-ink-400 text-sm mt-1">הנתונים חיים לסשן הנוכחי. לשונית &quot;גיבוי&quot; ← &quot;שמירה&quot; מורידה קובץ שמעדכן את המחירים והמלאי לכל מי שנכנס לאתר.</p>
         </div>
         <Btn variant="ghost" size="sm" icon="x" onClick={lock}>נעילה</Btn>
@@ -758,7 +758,7 @@ function StockTab() {
 
       {/* ── what to buy next ───────────────────────────────────────────── */}
       <div>
-        <h2 className="text-lg font-black mb-1">מה כדאי לקנות עכשיו</h2>
+        <h2 className="text-lg font-semibold mb-1">מה כדאי לקנות עכשיו</h2>
         <p className="text-xs text-ink-500 mb-3">
           מדורג לפי כמה אנשים מחכים לחומר וכמה מוצרים הוא פותח. לקוח שהשאיר מייל שווה יותר ממוצר
           שאף אחד לא ביקש.
@@ -817,7 +817,7 @@ function StockTab() {
       <div>
         <div className="flex items-end justify-between gap-3 mb-3">
           <div>
-            <h2 className="text-lg font-black mb-1">מי מחכה ({interest.length})</h2>
+            <h2 className="text-lg font-semibold mb-1">מי מחכה ({interest.length})</h2>
             <p className="text-xs text-ink-500">
               לקוחות שהשאירו מייל על מוצר שנגמר. הרשימה נשמרת לסשן — ייצוא בלשונית &quot;גיבוי&quot;.
             </p>
@@ -1097,7 +1097,7 @@ function BackupTab() {
 
       {/* ── save by hand: download, drop into public/, push ─────────────── */}
       <div className="p-4 rounded-2xl border border-ink-800 bg-ink-900">
-        <h2 className="font-black text-lg mb-1">שמירה ידנית (מהמחשב)</h2>
+        <h2 className="font-semibold text-lg mb-1">שמירה ידנית (מהמחשב)</h2>
         <p className="text-sm text-ink-300 leading-relaxed mb-3">
           לחיצה על &quot;שמירה&quot; מורידה קובץ בשם <span className="font-mono text-ink-100" dir="ltr">admin-settings.json</span>.
           שים אותו בתיקייה <span className="font-mono text-ink-100" dir="ltr">public/</span> של הפרויקט ודחוף ל-GitHub.

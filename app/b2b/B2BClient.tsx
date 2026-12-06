@@ -96,7 +96,7 @@ export default function B2BClient() {
           }}
         />
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
-          <ProximityH1 className="text-4xl md:text-6xl font-black tracking-tightest leading-heading mb-4">
+          <ProximityH1 className="text-4xl md:text-6xl font-semibold tracking-tightest leading-heading mb-4">
             הדפסות בכמויות.
             <br />
             <span className="text-flame">עבור החברה שלך.</span>
@@ -117,7 +117,7 @@ export default function B2BClient() {
       <section className="py-16 border-t border-ink-800">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="mb-8">
-            <ProximityH2 className="text-3xl md:text-4xl font-black tracking-tightest mb-2">
+            <ProximityH2 className="text-3xl md:text-4xl font-semibold tracking-tightest mb-2">
               מוצרים שאפשר למתג.
             </ProximityH2>
             <p className="text-ink-300 max-w-2xl">
@@ -151,7 +151,7 @@ export default function B2BClient() {
       {/* Use cases */}
       <section className="py-16 md:py-20 bg-ink-900/40 border-y border-ink-800/60">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <ProximityH2 className="text-3xl md:text-4xl font-extrabold tracking-tightest leading-heading mb-10">
+          <ProximityH2 className="text-3xl md:text-4xl font-semibold tracking-tightest leading-heading mb-10">
             למה חברות מזמינות אצלנו.
           </ProximityH2>
           <div className="grid md:grid-cols-3 gap-5">
@@ -178,7 +178,7 @@ export default function B2BClient() {
       <section className="py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center mb-10">
-            <ProximityH2 className="text-3xl md:text-4xl font-extrabold tracking-tightest">
+            <ProximityH2 className="text-3xl md:text-4xl font-semibold tracking-tightest">
               ככל שיותר, יותר זול.
             </ProximityH2>
           </div>
@@ -229,7 +229,7 @@ export default function B2BClient() {
           <div className="font-mono text-[11px] tracking-widest uppercase text-flame mb-3">
             WHAT&apos;S INCLUDED
           </div>
-          <ProximityH2 className="text-3xl md:text-4xl font-extrabold tracking-tightest leading-heading mb-10">
+          <ProximityH2 className="text-3xl md:text-4xl font-semibold tracking-tightest leading-heading mb-10">
             הכל כלול. אין סודות.
           </ProximityH2>
           <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">
@@ -253,7 +253,7 @@ export default function B2BClient() {
       <section id="b2b-form" className="py-16 md:py-20">
         <div className="max-w-3xl mx-auto px-6 md:px-10">
           <div className="text-center mb-8">
-            <ProximityH2 className="text-3xl md:text-4xl font-extrabold tracking-tightest">
+            <ProximityH2 className="text-3xl md:text-4xl font-semibold tracking-tightest">
               קבל הצעת מחיר תוך 24 שעות.
             </ProximityH2>
           </div>

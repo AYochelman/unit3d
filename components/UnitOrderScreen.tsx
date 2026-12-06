@@ -194,7 +194,7 @@ export default function UnitOrderScreen({
             </div>
             <div className="min-w-0 lg:p-5 lg:border-t lg:border-ink-800">
               <Pill tone="flame" className="mb-2">הגדוד שבחרת</Pill>
-              <ProximityH2 className="text-lg lg:text-2xl font-black tracking-tight leading-tight truncate lg:whitespace-normal">{unit.title}</ProximityH2>
+              <ProximityH2 className="text-lg lg:text-2xl font-semibold tracking-tight leading-tight truncate lg:whitespace-normal">{unit.title}</ProximityH2>
               <dl className="mt-2 lg:mt-3 space-y-1 text-xs lg:text-sm">
                 <div className="flex gap-2"><dt className="text-ink-500 w-12 lg:w-14 shrink-0">חטיבה</dt><dd className="text-ink-200 truncate">{unit.brigade}</dd></div>
                 <div className="hidden sm:flex gap-2"><dt className="text-ink-500 w-12 lg:w-14 shrink-0">חיל</dt><dd className="text-ink-200 truncate">{unit.corps}</dd></div>
@@ -239,7 +239,7 @@ export default function UnitOrderScreen({
         {/* The choices */}
         <div className="lg:col-span-3 space-y-8">
           <header>
-            <ProximityH1 className="text-2xl md:text-4xl font-black tracking-tightest leading-tight">
+            <ProximityH1 className="text-2xl md:text-4xl font-semibold tracking-tightest leading-tight">
               אין בעיה. איפה אתה רוצה את הגדוד שלך?
             </ProximityH1>
             <p className="text-ink-400 mt-2">

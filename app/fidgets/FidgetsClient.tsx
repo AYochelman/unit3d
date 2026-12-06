@@ -278,7 +278,7 @@ export default function FidgetsClient() {
   return (
     <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <header className="mb-8 md:mb-10">
-        <ProximityH1 className="text-4xl md:text-6xl font-black tracking-tightest leading-heading mb-3">
+        <ProximityH1 className="text-4xl md:text-6xl font-semibold tracking-tightest leading-heading mb-3">
           שני מדפים. אותה מדפסת.
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl">
@@ -359,7 +359,7 @@ export default function FidgetsClient() {
 
       {/* Why fidgets */}
       <section className="mt-16 p-6 md:p-8 rounded-2xl bg-ink-900 border border-ink-800">
-        <ProximityH2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-5">
+        <ProximityH2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-5">
           למה זה עובד.
         </ProximityH2>
         <div className="grid md:grid-cols-3 gap-5">

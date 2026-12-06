@@ -66,7 +66,7 @@ export default function PrinterTab() {
 
   const header = (
     <div>
-      <h2 className="text-lg font-black mb-1">מדפסת</h2>
+      <h2 className="text-lg font-semibold mb-1">מדפסת</h2>
       <p className="text-xs text-ink-500">מה הסוכן רואה עכשיו, ומקום להדביק קוד גישה חדש של המדפסת כשהוא מתחלף.</p>
     </div>
   );

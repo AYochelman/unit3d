@@ -120,7 +120,7 @@ export default function EventApprovalsTab() {
   return (
     <div className="grid gap-5">
       <div>
-        <h2 className="font-black text-lg">אישור מודלים לחגים</h2>
+        <h2 className="font-semibold text-lg">אישור מודלים לחגים</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           נפרד מ&quot;מודלים לאישור&quot; הרגיל. לכל חג מגיעים 30 מודלים, ועוד מתווספים עד שמאשרים לפחות {ENOUGH}.
           מודל שמאשרים כאן נכנס לחנות <b>רק לחג שלו</b>: בעמוד החג, לא במדפים הרגילים, ואפשר להזמין אותו רק בזמן החג.

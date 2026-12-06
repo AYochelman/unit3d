@@ -39,7 +39,7 @@ export default function TimelapsesClient() {
         חזרה למדפסת בלייב
       </Link>
 
-      <ProximityH1 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-2">כל ההדפסות שצולמו.</ProximityH1>
+      <ProximityH1 className="text-3xl md:text-4xl font-semibold tracking-tight mb-2">כל ההדפסות שצולמו.</ProximityH1>
       <p className="text-sm text-ink-400 mb-8">
         כל סרטון הוא הדפסה אחת, מהשכבה הראשונה עד האחרונה. מהחדשה לישנה.
       </p>

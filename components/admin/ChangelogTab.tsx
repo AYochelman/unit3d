@@ -45,7 +45,7 @@ export default function ChangelogTab() {
   return (
     <div className="space-y-5">
       <div>
-        <h2 className="text-xl font-extrabold tracking-tight">היסטוריית עדכונים</h2>
+        <h2 className="text-xl font-semibold tracking-tight">היסטוריית עדכונים</h2>
         <p className="text-sm text-ink-400 mt-1">
           {total} שינויים על פני {CHANGELOG.length} ימי עבודה
           {first && `, מאז ${dayLabel(first)}`}. הכי חדש למעלה.

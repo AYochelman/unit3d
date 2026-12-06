@@ -178,7 +178,7 @@ export default function AdminSaveToSite({
 
   return (
     <div className="p-4 rounded-2xl border border-flame/40 bg-flame/5">
-      <h2 className="font-black text-lg mb-1">{title}</h2>
+      <h2 className="font-semibold text-lg mb-1">{title}</h2>
       <p className="text-sm text-ink-300 leading-relaxed mb-3">
         {token
           ? <>לחיצה אחת. האתר נבנה מחדש לבד, ותוך כדקה {what} באוויר.</>

@@ -115,7 +115,7 @@ export default function CouponsTab() {
   return (
     <div className="space-y-4">
       <div>
-        <h2 className="text-lg font-black mb-1">קודי הנחה</h2>
+        <h2 className="text-lg font-semibold mb-1">קודי הנחה</h2>
         <p className="text-xs text-ink-500">
           קוד שנוצר כאן עובד מיד בעמוד ההזמנה: הלקוח מקליד אותו, ההנחה יורדת מהסכום, והיא מופיעה
           בהודעה שמגיעה אליך ובמייל האישור. &quot;סיים ועדכן&quot; שומר את הרשימה לאתר.

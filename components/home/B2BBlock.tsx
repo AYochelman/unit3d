@@ -41,7 +41,7 @@ export default function B2BBlock() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <ProximityH2 className="text-3xl md:text-5xl font-extrabold tracking-tightest leading-heading">
+            <ProximityH2 className="text-3xl md:text-5xl font-semibold tracking-tightest leading-heading">
               מזמינים לחברה?
               <br />
               <span className="text-flame">קבלו דיל אחר.</span>

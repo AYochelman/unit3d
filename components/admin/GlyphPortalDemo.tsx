@@ -40,7 +40,7 @@ export default function GlyphPortalDemo() {
 
   return (
     <section className="grid gap-3">
-      <h2 className="font-black text-lg">רכיב: כניסה דרך האות</h2>
+      <h2 className="font-semibold text-lg">רכיב: כניסה דרך האות</h2>
       <p className="text-sm text-ink-400 leading-relaxed">
         מגללים, והמצלמה צוללת לתוך אחת האותיות עד שהירוק שבתוכה ממלא את המסך, ושם נפתח התוכן הבא. אפשר לבחור לפני הגלילה
         דרך איזו אות להיכנס (מעבר עכבר או לחיצה). כאן הוא נגלל בתוך המסגרת. עדיין לא מופיע לגולשים.
