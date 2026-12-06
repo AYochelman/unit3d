@@ -214,7 +214,7 @@
     {
       "id": "custom_ירוק_ליים",
       "name": "ירוק ליים",
-      "hex": "#B2E364",
+      "hex": "#BDEC73",
       "kind": "solid",
       "materials": [
         "pla_plus"
@@ -224,7 +224,7 @@
     {
       "id": "custom_תכלת",
       "name": "תכלת",
-      "hex": "#8BEBFE",
+      "hex": "#2A7FCC",
       "kind": "solid",
       "materials": [
         "pla_plus"
@@ -234,7 +234,7 @@
     {
       "id": "custom_כסוף",
       "name": "כסוף",
-      "hex": "#BCBCBD",
+      "hex": "#8A8D91",
       "kind": "solid",
       "materials": [
         "pla_plus"
