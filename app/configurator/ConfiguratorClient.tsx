@@ -327,7 +327,7 @@ export default function ConfiguratorClient({
   return (
     <div className="max-w-7xl mx-auto px-6 md:px-10 py-8 md:py-12">
       <header className="mb-6 md:mb-10">
-        <ProximityH1 className="text-3xl md:text-5xl font-extrabold tracking-tightest mb-2">מעצב אישי</ProximityH1>
+        <ProximityH1 className="text-3xl md:text-5xl font-semibold tracking-tightest mb-2">מעצב אישי</ProximityH1>
         <p className="text-ink-300">
           בוחרים מוצר, כותבים טקסט או מציירים עיצוב חופשי, בוחרים צבע. הכל מתעדכן בזמן אמת ונוסע איתך לטופס.
         </p>

@@ -18,7 +18,7 @@ export default function NewInShop() {
   return (
     <section className="py-12 md:py-16">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
-        <ProximityH2 className="text-3xl md:text-5xl font-extrabold tracking-tightest leading-heading">
+        <ProximityH2 className="text-3xl md:text-5xl font-semibold tracking-tightest leading-heading">
           מה נכנס לחנות <span className="text-flame">עכשיו</span>.
         </ProximityH2>
         <p className="text-ink-400 mt-3 max-w-2xl">
@@ -38,7 +38,7 @@ export default function NewInShop() {
                   alt={p.name}
                   fill
                   sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-[1.04]"
+                  className="object-cover"
                   unoptimized
                 />
               </div>

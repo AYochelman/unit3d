@@ -114,7 +114,7 @@ export default function BlackFridayPopup() {
         {/* Header: the sale and its clock, on every step. */}
         <div className="bf-head relative px-5 sm:px-7 pt-6 pb-4 shrink-0">
           <div className="text-xs font-bold text-[#ff3d5a]">{live ? "עכשיו באתר" : "מגיע בקרוב"}</div>
-          <h2 id="bf-title" className="text-3xl sm:text-4xl font-black leading-none mt-1">בלאק פריידי</h2>
+          <h2 id="bf-title" className="text-3xl sm:text-4xl font-semibold leading-none mt-1">בלאק פריידי</h2>
           <div className="mt-2 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-sm">
             <span className="h-2 w-2 rounded-full bg-[#ff3d5a] live-dot" />
             {live ? "נגמר בעוד" : "נפתח בעוד"} <LiveCountdown to={live ? BF.end : BF.start} className="font-bold" />

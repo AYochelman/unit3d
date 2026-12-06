@@ -70,7 +70,7 @@ export default function UploadClient() {
   return (
     <div className="max-w-5xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <header className="mb-8 md:mb-10">
-        <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest leading-heading mb-3">
+        <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest leading-heading mb-3">
           יש קובץ. תעלה.
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl">

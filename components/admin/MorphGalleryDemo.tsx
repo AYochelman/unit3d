@@ -17,7 +17,7 @@ const ITEMS: MorphItem[] = photoMix(["statues", "flexi", "fidget", "home", "pets
 export default function MorphGalleryDemo() {
   return (
     <section className="grid gap-3">
-      <h2 className="font-black text-lg">רכיב: גלריה שמתמוססת</h2>
+      <h2 className="font-semibold text-lg">רכיב: גלריה שמתמוססת</h2>
       <p className="text-sm text-ink-400 leading-relaxed">
         גלריית תמונות שבה כל תמונה מתפוררת לתוך הבאה דרך רעש, במקום להחליף או לדעוך. כאן על תמונות אמיתיות מהחנות,
         מתחלפת לבד כל 4.5 שניות ועוצרת כשהעכבר עליה. חיצים, החלקה, מקלדת ותמונות קטנות למטה. עדיין לא מופיעה לגולשים.

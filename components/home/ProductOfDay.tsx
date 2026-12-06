@@ -42,7 +42,7 @@ export default function ProductOfDay() {
             <span className="text-ink-200">
               {pick.picked ? "בחרת את המוצר הזה." : "האתר בחר אוטומטית לפי התאריך."}
             </span>
-            <button type="button" onClick={() => setPicking(true)} className="ms-auto rounded-lg bg-flame px-3 py-1.5 font-bold text-white hover:bg-flame-600">
+            <button type="button" onClick={() => setPicking(true)} className="ms-auto rounded-lg bg-flame px-3 py-1.5 font-semibold text-white hover:bg-flame-600 transition-colors">
               בחירת מוצר היום
             </button>
           </div>
@@ -62,18 +62,18 @@ function DailyCard({ item }: { item: DailyItem }) {
     >
       {/* Concentric corners: the outer radius (24px) minus the padding. */}
       <div className="relative aspect-square md:aspect-[4/3] overflow-hidden rounded-[8px] md:rounded-[12px] bg-ink-950">
-        <Image src={item.image} alt={item.name} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" unoptimized />
+        <Image src={item.image} alt={item.name} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" unoptimized />
       </div>
       <div className="px-1 md:px-0 pb-2 md:pb-0">
-        <div className="inline-flex items-center gap-1.5 rounded-full bg-flame/15 px-3 py-1 text-xs font-bold text-flame">
+        <div className="inline-flex items-center gap-1.5 rounded-full bg-flame/15 px-3 py-1 text-xs font-semibold text-flame">
           <Icon name="sparkles" size={13} />
           מוצר היום
         </div>
-        <h2 className="mt-3 text-3xl md:text-5xl font-extrabold tracking-tightest leading-heading">{item.name}</h2>
+        <h2 className="mt-3 text-3xl md:text-5xl font-semibold tracking-tightest leading-heading">{item.name}</h2>
         {item.desc && <p className="mt-3 text-ink-300 max-w-xl line-clamp-3">{item.desc}</p>}
         <div className="mt-5 flex items-center gap-4">
-          {price > 0 && <span className="font-mono text-2xl font-bold"><bdi>{fmtILS(price)}</bdi></span>}
-          <span className="inline-flex items-center gap-1.5 rounded-xl bg-flame px-4 py-2.5 font-bold text-white group-hover:bg-flame-600 transition-colors">
+          {price > 0 && <span className="font-mono text-2xl font-semibold tabular-nums"><bdi>{fmtILS(price)}</bdi></span>}
+          <span className="inline-flex items-center gap-1.5 rounded-xl bg-flame px-4 py-2.5 font-semibold text-white group-hover:bg-flame-600 transition-colors">
             לפרטים
             <Icon name="arrowLeft" size={16} strokeWidth={2.25} />
           </span>
@@ -106,7 +106,7 @@ function DailyPicker({ current, onClose }: { current: string | null; onClose: ()
       <div className="m-sheet m-sm-pop surface-raised relative w-full sm:max-w-3xl max-h-[92dvh] flex flex-col rounded-t-3xl sm:rounded-3xl border border-ink-700">
         <div className="p-5 pb-3 space-y-3">
           <div className="flex items-center gap-3">
-            <h2 id="daily-title" className="text-xl font-extrabold">בחירת מוצר היום</h2>
+            <h2 id="daily-title" className="text-xl font-semibold">בחירת מוצר היום</h2>
             <span className="text-xs text-ink-500">{all.length} מוצרים</span>
             <button type="button" onClick={() => close(onClose)} aria-label="סגור" className="ms-auto h-9 w-9 inline-flex items-center justify-center rounded-full hover:bg-ink-800">
               <Icon name="x" size={18} />
@@ -135,7 +135,7 @@ function DailyPicker({ current, onClose }: { current: string | null; onClose: ()
                 >
                   <div className="relative aspect-square">
                     <Image src={x.image} alt="" fill sizes="(max-width: 640px) 45vw, 180px" className="object-cover" unoptimized />
-                    {on && <span className="absolute top-2 left-2 rounded-full bg-flame px-2 py-0.5 text-[11px] font-bold text-white">נבחר</span>}
+                    {on && <span className="absolute top-2 end-2 rounded-full bg-flame px-2 py-0.5 text-[11px] font-semibold text-white">נבחר</span>}
                   </div>
                   <div className="p-2">
                     <div className="text-[13px] font-semibold leading-snug line-clamp-2 min-h-[2.5em]">{x.name}</div>

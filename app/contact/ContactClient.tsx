@@ -315,7 +315,7 @@ export default function ContactClient() {
               <Icon name="check" size={40} strokeWidth={2.5} />
             </div>
           </div>
-          <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest mb-4">
+          <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest mb-4">
             {bought ? "תודה על הקנייה!" : "תודה! קיבלנו את הפנייה."}
           </ProximityH1>
           <p className="text-ink-300 text-body md:text-lg md:leading-[1.6] max-w-xl mx-auto mb-8">
@@ -383,7 +383,7 @@ export default function ContactClient() {
 
         {bought && similar.length > 0 && (
           <section className="mb-10">
-            <ProximityH2 className="text-xl md:text-2xl font-black tracking-tightest mb-1">
+            <ProximityH2 className="text-xl md:text-2xl font-semibold tracking-tightest mb-1">
               דומים למה שבחרת
             </ProximityH2>
             <p className="text-sm text-ink-400 mb-5">
@@ -435,7 +435,7 @@ export default function ContactClient() {
   return (
     <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <header className="mb-8">
-        <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest leading-heading">
+        <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest leading-heading">
           ספר לנו מה אתה צריך.
         </ProximityH1>
         <p className="mt-3 text-ink-300 max-w-2xl">
@@ -469,7 +469,7 @@ export default function ContactClient() {
           <div className="m-backdrop absolute inset-0 bg-black/70 backdrop-blur-sm" onClick={() => reviewExit.close(() => setReview(false))} />
           <div className="m-sheet m-sm-pop relative w-full sm:max-w-lg max-h-[92dvh] overflow-y-auto rounded-t-2xl sm:rounded-2xl surface-raised border border-ink-700 p-5 sm:p-6 space-y-5">
             <div>
-              <h2 id="review-title" className="text-xl font-extrabold">סיכום הזמנה</h2>
+              <h2 id="review-title" className="text-xl font-semibold">סיכום הזמנה</h2>
               <p className="text-sm text-ink-300 mt-1">
                 מה שכתוב כאן הוא בדיוק מה שנדפיס. כדאי לעבור על השם, האיות, הצבעים והכמות לפני השליחה.
               </p>

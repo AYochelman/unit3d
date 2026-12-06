@@ -73,7 +73,7 @@ export default function SoldierKitClient() {
       <Link href="/catalog" className="text-sm text-ink-400 hover:text-flame inline-flex items-center gap-1">
         <Icon name="arrowRight" size={14} /> לחיילים
       </Link>
-      <ProximityH1 className="mt-3 text-4xl md:text-6xl font-black tracking-tightest leading-heading">ערכה לחייל</ProximityH1>
+      <ProximityH1 className="mt-3 text-4xl md:text-6xl font-semibold tracking-tightest leading-heading">ערכה לחייל</ProximityH1>
       <p className="mt-3 text-ink-300 md:text-lg max-w-2xl">
         הסמל שלכם על שלושה מוצרים, במחיר מיוחד לחיילים. לכל המחלקה או רק לכם — ועל כל ₪{GIFT.threshold} בהזמנה, מתנה מאיתנו.
       </p>
@@ -82,7 +82,7 @@ export default function SoldierKitClient() {
         <div className="space-y-8">
           {/* 1. emblem / photo + description — both optional */}
           <section className="rounded-2xl border border-ink-800 bg-ink-900/60 p-5 space-y-4">
-            <h2 className="font-black text-lg"><span className="text-flame">1.</span> הסמל או התמונה</h2>
+            <h2 className="font-semibold text-lg"><span className="text-flame">1.</span> הסמל או התמונה</h2>
             <div className="flex flex-wrap items-center gap-4">
               <label className="cursor-pointer inline-flex items-center gap-2 h-11 px-4 rounded-xl border border-ink-700 hover:border-flame text-sm font-semibold">
                 <Icon name="upload" size={16} />
@@ -116,7 +116,7 @@ export default function SoldierKitClient() {
           {/* 2. three products */}
           <section className="space-y-4">
             <div className="flex items-baseline justify-between gap-3">
-              <h2 className="font-black text-lg"><span className="text-flame">2.</span> בחרו {KIT_PICK} מוצרים</h2>
+              <h2 className="font-semibold text-lg"><span className="text-flame">2.</span> בחרו {KIT_PICK} מוצרים</h2>
               <span className={cn("text-sm font-bold", full ? "text-good" : "text-ink-400")}>נבחרו {picked.length}/{KIT_PICK}</span>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -163,7 +163,7 @@ export default function SoldierKitClient() {
         {/* 3. people + summary */}
         <aside className="lg:sticky lg:top-24 rounded-2xl border border-ink-800 bg-ink-900 p-5 space-y-5">
           <div>
-            <h2 className="font-black text-lg"><span className="text-flame">3.</span> לכמה אנשים?</h2>
+            <h2 className="font-semibold text-lg"><span className="text-flame">3.</span> לכמה אנשים?</h2>
             <div className="mt-3 flex items-center gap-3" dir="ltr">
               <button type="button" aria-label="פחות" onClick={() => { setAdded(false); setPeople((n) => Math.max(1, n - 1)); }} className="h-11 w-11 rounded-xl border border-ink-700 grid place-items-center hover:border-ink-500"><Icon name="minus" size={16} /></button>
               <input

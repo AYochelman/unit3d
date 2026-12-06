@@ -57,7 +57,7 @@ export default function DesignLabTab() {
       </div>
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">רכיב: תצוגת תלת-מימד</h2>
+        <h2 className="font-semibold text-lg">רכיב: תצוגת תלת-מימד</h2>
         <p className="text-sm text-ink-400">
           שתי דרכים להראות מוצר מכל הכיוונים. 1: המחזיק נבנה בתלת-מימד מהטקסט שמקלידים — למעצב האישי.
           2: סיבוב 360° מתמונות — למוצרים המיובאים, בלי לחשוף את קובץ הדגם.
@@ -67,9 +67,9 @@ export default function DesignLabTab() {
         </div>
       </section>
 
-      {(["QClay", "Island", "Ovia", "Zajno"] as const).map((brief) => (
+      {(["Unslop", "QClay", "Island", "Ovia", "Zajno"] as const).map((brief) => (
         <section key={brief} className="grid gap-3">
-          <h2 className="font-black text-lg">{brief}</h2>
+          <h2 className="font-semibold text-lg">{brief}</h2>
           <div className="grid gap-3 md:grid-cols-3">
             {DESIGNS.filter((d) => d.brief === brief).map((d) => (
               <div
@@ -120,7 +120,7 @@ export default function DesignLabTab() {
       <HeroVideoOptions />
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">עמוד מוצר · Gift Shop</h2>
+        <h2 className="font-semibold text-lg">עמוד מוצר · Gift Shop</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           מבוסס על &quot;Product Page - Gift Shop&quot; (Adrian Kuleszo): אריח תמונה רך, צ&apos;יפים עגולים לבחירה, מחיר גדול עם הערה,
           כפתור הוספה מלא ושלוש עובדות אמיתיות עם אייקונים. בלי ה&quot;ג&apos;נט קנתה עכשיו&quot; וה&quot;13 אנשים קנו היום&quot; מהעיצוב, כי אין לנו נתונים כאלה.
@@ -153,7 +153,7 @@ export default function DesignLabTab() {
       <GlyphPortalDemo />
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">החותם שלך בתחתית האתר</h2>
+        <h2 className="font-semibold text-lg">החותם שלך בתחתית האתר</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           ארבע דרכים לחתום על האתר. כל אחת מוצגת כאן כמו בפס התחתון של האתר. &quot;לראות באתר&quot; מחליף את החותם בתחתית של כל העמודים, רק בדפדפן הזה.
         </p>
@@ -185,7 +185,7 @@ export default function DesignLabTab() {
       <MorphGalleryDemo />
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">רכיב: כותרת שמגיבה לעכבר</h2>
+        <h2 className="font-semibold text-lg">רכיב: כותרת שמגיבה לעכבר</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           כל אות מתעבה כשהעכבר מתקרב אליה, ונרגעת כשהוא מתרחק. עובד רק עם עכבר. בטלפון ולמי שביקש פחות תנועה הכותרת נשארת כרגיל. עדיין לא מופיע לגולשים.
         </p>
@@ -195,7 +195,7 @@ export default function DesignLabTab() {
       </section>
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">רכיב: כפתור מבריק</h2>
+        <h2 className="font-semibold text-lg">רכיב: כפתור מבריק</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           שלוש גרסאות לכפתור &quot;התחל להזמין&quot;, בהשראת Shiny Button. עדיין לא מופיעות לגולשים.
         </p>
@@ -217,7 +217,7 @@ export default function DesignLabTab() {
       </section>
 
       <section className="grid gap-3">
-        <h2 className="font-black text-lg">רכיב: כדור חשיבה</h2>
+        <h2 className="font-semibold text-lg">רכיב: כדור חשיבה</h2>
         <p className="text-sm text-ink-400 leading-relaxed">
           שדה שאלה שהופך לכדור חושב ונפתח לכרטיס תשובה. התשובות מגיעות מהבוט של האתר, כך שהוא עונה רק על מה שכבר כתוב באתר.
           עדיין לא מופיע לגולשים.

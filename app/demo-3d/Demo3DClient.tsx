@@ -6,7 +6,7 @@ export default function Demo3DClient() {
     <main className="max-w-5xl mx-auto px-4 md:px-10 py-10 space-y-14">
       <header>
         <div className="text-xs font-semibold text-ink-500 mb-2">DEMO · לא מופיע באתר</div>
-        <h1 className="text-3xl md:text-4xl font-black tracking-tight">שתי דרכים להראות מוצר מכל הכיוונים</h1>
+        <h1 className="text-3xl md:text-4xl font-semibold tracking-tight">שתי דרכים להראות מוצר מכל הכיוונים</h1>
       </header>
       <Demo3DSections />
     </main>

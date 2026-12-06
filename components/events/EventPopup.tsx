@@ -60,7 +60,7 @@ function Popup({ event: e, live, onClose }: { event: ShopEvent; live: boolean; o
           <Icon name="x" size={18} />
         </button>
         <div className="text-xs font-bold opacity-80">{live ? "עכשיו באתר" : "מגיע בקרוב"}</div>
-        <h2 id="ev-title" className="mt-1 text-4xl font-black" style={{ color: e.colors.accent }}>{e.name}</h2>
+        <h2 id="ev-title" className="mt-1 text-4xl font-semibold" style={{ color: e.colors.accent }}>{e.name}</h2>
         <p className="mt-2 text-base opacity-90">{e.lead}</p>
         {shots.length > 0 && (
           <div className="mt-4 grid grid-cols-3 gap-2">

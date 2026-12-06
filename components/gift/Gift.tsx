@@ -169,7 +169,7 @@ export function GiftPicker({ onDone, onCancel }: { onDone: () => void; onCancel:
       <div className="m-sheet m-sm-pop relative w-full sm:max-w-xl max-h-[92dvh] flex flex-col rounded-t-3xl sm:rounded-3xl border border-[#3b82f6]/40 bg-ink-950 overflow-hidden">
         <div className="px-5 sm:px-6 pt-6 pb-3 text-center shrink-0" style={{ background: "radial-gradient(120% 140% at 50% 0%, rgba(59,130,246,.28), transparent 60%)" }}>
           <span className="gift-wait mx-auto mb-2 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#3b82f6] text-white"><Icon name="gift" size={24} /></span>
-          <h2 id="gift-pick-title" className="text-2xl font-black">בחרו את המתנה שלכם</h2>
+          <h2 id="gift-pick-title" className="text-2xl font-semibold">בחרו את המתנה שלכם</h2>
           <p className="text-sm text-ink-300 mt-1">{choices.length} פידג&apos;טים, עלינו. נשלח עם ההזמנה.</p>
         </div>
         <div className="flex-1 overflow-y-auto px-5 sm:px-6 pb-4">

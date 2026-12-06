@@ -164,7 +164,7 @@ export default function ApprovalsTab() {
     return (
       <div className="space-y-4">
         <div className="max-w-3xl p-6 rounded-2xl border border-ink-800 bg-ink-900 text-center">
-          <h2 className="font-black text-lg mb-1">
+          <h2 className="font-semibold text-lg mb-1">
             {CANDIDATES.length ? `כל ${CANDIDATES.length} המודלים הוכרעו ונשמרו` : "אין מודלים שממתינים"}
           </h2>
           <p className="text-sm text-ink-400">
@@ -183,7 +183,7 @@ export default function ApprovalsTab() {
     <div className="grid gap-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 className="font-black text-lg">
+          <h2 className="font-semibold text-lg">
             {open.length} מודלים ממתינים
             {decided > 0 && <span className="text-flame"> · {decided} הוכרעו</span>}
           </h2>

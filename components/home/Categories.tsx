@@ -126,7 +126,7 @@ export default function Categories() {
             <Link
               key={c.index}
               href={c.href}
-              className="group relative flex flex-col p-4 sm:p-6 bg-ink-900 border border-ink-800 rounded-2xl hover:border-ink-700 sm:hover:-translate-y-1 transition-all duration-300 ease-smooth"
+              className="group relative flex flex-col p-4 sm:p-6 bg-ink-900 border border-ink-800 rounded-2xl hover:border-ink-700 hover:bg-ink-800/60 transition-colors duration-200 ease-smooth"
             >
               <div className="flex items-start justify-between mb-2">
                 <span className="font-mono text-[11px] tracking-widest text-ink-500">
@@ -142,7 +142,7 @@ export default function Categories() {
                   art={c.art}
                   hue={c.hue}
                   size={120}
-                  className="h-20 w-20 sm:h-[120px] sm:w-[120px] transition-transform duration-500 group-hover:scale-105"
+                  className="h-20 w-20 sm:h-[120px] sm:w-[120px]"
                 />
               </div>
               <h3 className="text-sm sm:text-base md:text-lg font-extrabold tracking-tight mb-1.5">

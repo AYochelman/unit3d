@@ -249,7 +249,7 @@ export default function LivestreamClient() {
           {online && <span className={`w-1.5 h-1.5 rounded-full ${printing ? "bg-bad live-dot" : "bg-good"}`} />}
           {online ? (printing ? "LIVE NOW" : "ONLINE") : "OFFLINE"}
         </Pill>
-        <ProximityH1 className="text-3xl md:text-5xl font-extrabold tracking-tightest mb-2">
+        <ProximityH1 className="text-3xl md:text-5xl font-semibold tracking-tightest mb-2">
           {printing ? "המדפסת רצה עכשיו." : online ? "המדפסת דלוקה." : "המדפסת כבויה כרגע."}
         </ProximityH1>
         <p className="text-ink-300">
@@ -400,7 +400,7 @@ export default function LivestreamClient() {
                 <div className="bg-gradient-to-t from-ink-950 via-ink-950/85 to-transparent p-4 pt-14">
                   <div className="flex flex-wrap items-end justify-between gap-3">
                     <div className="min-w-0">
-                      <ProximityH2 className="font-extrabold text-lg md:text-xl mt-0.5">
+                      <ProximityH2 className="font-semibold text-lg md:text-xl mt-0.5">
                         הפלטה פנויה — מחכים רק <span className="text-flame">להזמנה שלך</span>.
                       </ProximityH2>
                     </div>
@@ -416,7 +416,7 @@ export default function LivestreamClient() {
               <div className="absolute inset-x-0 bottom-0 z-10">
                 <div className="bg-gradient-to-t from-ink-950 via-ink-950/80 to-transparent p-4 pt-12">
                   <div className="flex items-end justify-between gap-3">
-                    <ProximityH2 className="font-bold text-lg truncate">{live?.job_name || "הדפסה"}</ProximityH2>
+                    <ProximityH2 className="font-semibold text-lg truncate">{live?.job_name || "הדפסה"}</ProximityH2>
                     <div className="font-mono text-3xl font-extrabold text-flame tabular-nums" dir="ltr">
                       {Math.round(progress)}%
                     </div>
@@ -476,7 +476,7 @@ export default function LivestreamClient() {
       {/* The numbers, openly */}
       {jobs.length > 0 && (
         <section className="mt-12">
-          <ProximityH2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-5">מה יצא מהמדפסת הזאת.</ProximityH2>
+          <ProximityH2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-5">מה יצא מהמדפסת הזאת.</ProximityH2>
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { label: "הדפסות שהסתיימו", value: String(stats.ok) },
@@ -499,7 +499,7 @@ export default function LivestreamClient() {
       {clips.length > 0 && (
         <section className="mt-12">
           <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
-            <ProximityH2 className="text-2xl md:text-3xl font-extrabold tracking-tight">שעות בתוך חצי דקה.</ProximityH2>
+            <ProximityH2 className="text-2xl md:text-3xl font-semibold tracking-tight">שעות בתוך חצי דקה.</ProximityH2>
             <Link
               href="/timelapses"
               className="inline-flex items-center gap-1 text-[13px] font-semibold text-flame hover:text-flame-400 shrink-0"
@@ -525,7 +525,7 @@ export default function LivestreamClient() {
       {/* Last prints */}
       {jobs.length > 0 && (
         <section className="mt-12">
-          <ProximityH2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-5">מה רץ כאן לאחרונה.</ProximityH2>
+          <ProximityH2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-5">מה רץ כאן לאחרונה.</ProximityH2>
           <div className="space-y-2">
             {jobs.slice(0, 8).map((j) => (
               <div key={j.key} className="flex flex-wrap items-center gap-3 px-4 py-3 rounded-xl bg-ink-900 border border-ink-800">

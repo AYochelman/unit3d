@@ -117,7 +117,7 @@ export default function NamesTab() {
   return (
     <div className="space-y-4">
       <div>
-        <h2 className="text-lg font-black mb-1">מוצרים · שם, קטגוריה, הורדה</h2>
+        <h2 className="text-lg font-semibold mb-1">מוצרים · שם, קטגוריה, הורדה</h2>
         <p className="text-xs text-ink-500">
           שם בעברית, לחיצה על הקטגוריה כדי להעביר, ו-<b>✕</b> כדי להוריד מהחנות. הכל משתנה
           מיד אצלך — ונכנס ללקוחות רק אחרי שמירה למטה. השם המקורי נשאר בעמוד המוצר לצד קרדיט המעצב.

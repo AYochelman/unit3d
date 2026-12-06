@@ -182,7 +182,7 @@ export default function NameKeychainPrint() {
       <div className="grid md:grid-cols-2 items-center gap-6 md:gap-10 rounded-3xl border border-ink-800 bg-[radial-gradient(circle_at_30%_40%,#123a26,#06150e_70%)] p-6 md:p-10">
         <div className="order-2 md:order-1">
           <div className="text-xs font-semibold text-flame mb-3">מחזיק עם שם · תלת-מימד</div>
-          <h2 className="text-3xl md:text-5xl font-black tracking-tightest leading-heading mb-3">
+          <h2 className="text-3xl md:text-5xl font-semibold tracking-tightest leading-heading mb-3">
             כותבים שם.
             <br />
             <span className="text-flame">רואים אותו מודפס.</span>
@@ -201,13 +201,13 @@ export default function NameKeychainPrint() {
               aria-label="השם על המחזיק"
               className="flex-1 min-w-0 h-12 px-4 rounded-xl bg-ink-900 border border-ink-700 text-ink-50 placeholder:text-ink-500 focus:border-flame outline-none"
             />
-            <button type="submit" disabled={!name.trim() || !ready} className="h-12 px-5 rounded-xl border border-flame text-flame font-bold hover:bg-flame/10 disabled:opacity-40 whitespace-nowrap">
+            <button type="submit" disabled={!name.trim() || !ready} className="h-12 px-5 rounded-xl border border-flame text-flame font-semibold hover:bg-flame/10 transition-colors disabled:opacity-40 whitespace-nowrap">
               הדפיסו לי
             </button>
           </form>
           <Link
             href={orderHref}
-            className="mt-3 inline-flex items-center gap-2 h-12 px-6 rounded-xl bg-flame-600 text-white font-bold hover:bg-flame transition-colors"
+            className="mt-3 inline-flex items-center gap-2 h-12 px-6 rounded-xl bg-flame-600 text-white font-semibold hover:bg-flame transition-colors"
           >
             {price > 0 ? <>להזמין את &quot;{printed}&quot; · <bdi dir="ltr">{fmtILS(price)}</bdi></> : "לעצב עם השם שלך"}
             <Icon name="arrowLeft" size={16} />
@@ -221,8 +221,8 @@ export default function NameKeychainPrint() {
           )}
           <div ref={host} className={ready && !failed ? "absolute inset-0" : "absolute inset-0 opacity-0"} aria-hidden />
           {ready && !failed && (
-            <div className="absolute bottom-1 inset-x-0 text-center font-mono text-xs text-ink-300" dir="ltr">
-              {done ? "✓ printed" : `layer ${layer.at}/${layer.of}`} · {(layer.at * LAYER_MM).toFixed(1)}mm
+            <div className="absolute bottom-1 inset-x-0 text-center font-mono text-xs text-ink-300 tabular-nums">
+              {done ? "הודפס" : <>שכבה <bdi dir="ltr">{layer.at}/{layer.of}</bdi></>} · <bdi dir="ltr">{(layer.at * LAYER_MM).toFixed(1)}mm</bdi>
             </div>
           )}
         </div>

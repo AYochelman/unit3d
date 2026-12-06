@@ -15,12 +15,12 @@ export default function SectionHead({
   return (
     <div className={cn("max-w-3xl", align === "center" && "mx-auto text-center")}>
       {eyebrow && (
-        <div className="flex items-center gap-2 text-flame text-xs font-semibold tracking-widest uppercase mb-3">
+        <div className="flex items-center gap-2 text-flame text-xs font-semibold mb-3">
           <span className="w-6 h-px bg-flame" />
           <span className="font-mono">{eyebrow}</span>
         </div>
       )}
-      <ProximityH2 className="text-3xl md:text-5xl font-bold leading-heading text-balance">
+      <ProximityH2 className="text-3xl md:text-5xl font-semibold leading-heading text-balance">
         {title}
       </ProximityH2>
       {sub && (

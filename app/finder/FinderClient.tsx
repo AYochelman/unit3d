@@ -58,7 +58,7 @@ export default function FinderClient() {
         <div className="font-mono text-[11px] tracking-widest uppercase text-flame mb-3">
           {done ? "RESULT" : `שאלה ${step + 1} מתוך ${QUESTIONS.length}`}
         </div>
-        <ProximityH1 className="text-3xl md:text-5xl font-black tracking-tightest leading-heading">
+        <ProximityH1 className="text-3xl md:text-5xl font-semibold tracking-tightest leading-heading">
           {done ? "זה מה שמתאים לך." : "יש לנו מבחר גדול, אנחנו יודעים."}
         </ProximityH1>
         {!done && (
@@ -75,7 +75,7 @@ export default function FinderClient() {
 
       {!done && q && (
         <section aria-labelledby="finder-q">
-          <ProximityH2 id="finder-q" className="text-xl font-bold mb-1">{q.title}</ProximityH2>
+          <ProximityH2 id="finder-q" className="text-xl font-semibold mb-1">{q.title}</ProximityH2>
           {q.hint && <p className="text-ink-400 text-sm mb-4">{q.hint}</p>}
           <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
             {q.options.map((o) => {

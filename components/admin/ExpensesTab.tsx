@@ -179,7 +179,7 @@ export default function ExpensesTab() {
 
   const header = (
     <div>
-      <h2 className="text-lg font-black mb-1">הוצאות והכנסות</h2>
+      <h2 className="text-lg font-semibold mb-1">הוצאות והכנסות</h2>
       <p className="text-xs text-ink-500">
         כל מה שהחנות משלמת וכל מה שנכנס. הזמנות מאושרות מהאתר נספרות כהכנסה לבד;
         כאן מוסיפים רק מה שנכנס בדרך אחרת — וואטסאפ, יריד, מזומן. למטה: רווח או הפסד לכל חודש, ומאז ההתחלה.

@@ -81,7 +81,7 @@ export default function TodoTab() {
 
   const header = (
     <div>
-      <h2 className="text-lg font-black mb-1">משימות</h2>
+      <h2 className="text-lg font-semibold mb-1">משימות</h2>
       <p className="text-xs text-ink-500">
         מה להדפיס, לקנות, לענות, לתקן. נשמר מיד ובאותה רשימה במחשב ובטלפון.
       </p>

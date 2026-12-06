@@ -22,7 +22,7 @@ export default function TrackingClient() {
   return (
     <div className="max-w-3xl mx-auto px-6 md:px-10 py-12 md:py-16">
       <header className="mb-10 text-center">
-        <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest leading-heading mb-3">
+        <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest leading-heading mb-3">
           איפה ההזמנה שלי?
         </ProximityH1>
         <p className="text-ink-300">הזן את מספר ההזמנה — דוגמה: <span className="num text-flame">#4781</span></p>

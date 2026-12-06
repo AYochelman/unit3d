@@ -37,7 +37,7 @@ export default function ReviewsClient() {
           <div className="font-mono text-[11px] tracking-widest uppercase text-flame mb-3">
             REVIEWS{reviews.length ? ` · ${reviews.length}` : ""}
           </div>
-          <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest leading-heading">
+          <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest leading-heading">
             לקוחות שדיברו.
           </ProximityH1>
           {/* The average is computed from what is actually here. The page used

@@ -279,7 +279,7 @@ export default function FidgetDetailClient({ id, variants: profiles }: { id: str
 
           {/* Heading */}
           <div>
-            <ProximityH1 className="text-2xl md:text-3xl font-black tracking-tightest leading-tight">
+            <ProximityH1 className="text-2xl md:text-3xl font-semibold tracking-tightest leading-tight">
               {f.name}
             </ProximityH1>
             <p className="mt-2 text-ink-300 text-body">{f.desc}</p>
@@ -676,7 +676,7 @@ export default function FidgetDetailClient({ id, variants: profiles }: { id: str
 
       {/* ── Rate what you bought ─────────────────────────────────────── */}
       <section className="mt-12 max-w-2xl">
-        <ProximityH2 className="text-xl font-extrabold tracking-tight mb-1">כבר הזמנת את זה?</ProximityH2>
+        <ProximityH2 className="text-xl font-semibold tracking-tight mb-1">כבר הזמנת את זה?</ProximityH2>
         <p className="text-sm text-ink-400 mb-4">
           דירוג וביקורת עוזרים ללקוח הבא להחליט, ולנו לדעת מה לשפר.
         </p>

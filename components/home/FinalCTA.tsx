@@ -5,7 +5,7 @@ export default function FinalCTA() {
   return (
     <section className="py-16 md:py-24 text-center">
       <div className="max-w-3xl mx-auto px-6 md:px-10">
-        <ProximityH2 className="text-4xl md:text-6xl font-black tracking-tightest leading-heading">
+        <ProximityH2 className="text-4xl md:text-6xl font-semibold tracking-tightest leading-heading">
           יש לכם רעיון?
           <br />
           <span className="text-flame">אנחנו מוכנים להפוך אותו למציאות.</span>

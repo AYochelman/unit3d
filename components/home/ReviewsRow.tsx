@@ -86,7 +86,7 @@ function ReviewCard({ r }: { r: Review }) {
           ) : (
             <ProductArt art={r.art!} hue={r.hue ?? 145} size={92} />
           )}
-          <span className="absolute top-2 right-2">{seg}</span>
+          <span className="absolute top-2 start-2">{seg}</span>
         </div>
       )}
 
@@ -117,7 +117,7 @@ function ReviewCard({ r }: { r: Review }) {
 
         <div className="mt-4 pt-3 border-t border-ink-800 flex items-center gap-3">
           <div
-            className="h-9 w-9 rounded-full text-ink-50 font-bold inline-flex items-center justify-center text-sm shrink-0"
+            className="h-9 w-9 rounded-full text-ink-50 font-semibold inline-flex items-center justify-center text-sm shrink-0"
             style={{ background: `linear-gradient(135deg, hsl(${r.hue ?? 145}, 60%, 26%), hsl(${r.hue ?? 145}, 65%, 42%))` }}
           >
             {r.name ? r.name.charAt(0) : "\u05dc"}
@@ -181,7 +181,7 @@ export default function ReviewsRow() {
             <div className="inline-flex mb-4 text-ink-500" aria-hidden>
               <Stars n={0} />
             </div>
-            <p className="text-ink-100 font-bold text-lg mb-2">
+            <p className="text-ink-100 font-semibold text-lg mb-2">
               עוד לא קיבלנו ביקורת אחת.
             </p>
             <p className="text-ink-300 max-w-lg mx-auto leading-relaxed mb-6">
@@ -231,7 +231,7 @@ export default function ReviewsRow() {
                   <span className="flex-1 h-1.5 rounded-full bg-ink-800 overflow-hidden">
                     <span className="block h-full bg-flame" style={{ width: `${pct}%` }} />
                   </span>
-                  <span className="w-7 text-left text-ink-500 font-mono" dir="ltr">{count}</span>
+                  <span className="w-7 text-end text-ink-500 font-mono tabular-nums" dir="ltr">{count}</span>
                 </div>
               );
             })}

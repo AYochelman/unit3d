@@ -317,7 +317,7 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
           <div>
             <div className="pd-eyebrow text-xs font-semibold tracking-wider text-ink-400 mb-1.5">{CATEGORY_LABEL[p.category]}</div>
             {p.id === "mystery-box" && <MysteryBfBadge />}
-            <ProximityH1 className="pd-title text-2xl md:text-3xl font-black tracking-tightest leading-tight">{p.name}</ProximityH1>
+            <ProximityH1 className="pd-title text-2xl md:text-3xl font-semibold tracking-tightest leading-tight">{p.name}</ProximityH1>
             <p className="mt-2 text-ink-300 text-body">{p.desc}</p>
             {(() => {
               const src = IMPORTED.find((m) => m.id === p.id);
@@ -760,7 +760,7 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
 
       {/* ── Rate what you bought ─────────────────────────────────────── */}
       <section className="mt-12 max-w-2xl lg:mb-0 mb-24">
-        <ProximityH2 className="text-xl font-extrabold tracking-tight mb-1">כבר הזמנת את זה?</ProximityH2>
+        <ProximityH2 className="text-xl font-semibold tracking-tight mb-1">כבר הזמנת את זה?</ProximityH2>
         <p className="text-sm text-ink-400 mb-4">
           דירוג וביקורת עוזרים ללקוח הבא להחליט, ולנו לדעת מה לשפר.
         </p>

@@ -60,7 +60,7 @@ export default function AudienceSwitcher() {
               key={c.lane}
               href={c.href}
               className={cn(
-                "group relative flex flex-col gap-4 p-7 rounded-2xl border transition-all duration-300 ease-smooth hover:-translate-y-1",
+                "group relative flex flex-col gap-4 p-7 rounded-2xl border transition-colors duration-200 ease-smooth",
                 c.highlight
                   ? "bg-gradient-to-bl from-flame/10 via-ink-900 to-ink-900 border-flame/30 hover:shadow-glow"
                   : "bg-ink-900 border-ink-800 hover:border-ink-700 hover:shadow-soft",

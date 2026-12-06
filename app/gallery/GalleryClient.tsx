@@ -51,7 +51,7 @@ export default function GalleryClient() {
         <div className="font-mono text-[11px] tracking-widest uppercase text-flame mb-3">
           GALLERY · {GALLERY.length} ITEMS
         </div>
-        <ProximityH1 className="text-4xl md:text-5xl font-black tracking-tightest leading-heading">
+        <ProximityH1 className="text-4xl md:text-5xl font-semibold tracking-tightest leading-heading">
           ככה זה נראה.
         </ProximityH1>
         <p className="mt-3 text-ink-300 max-w-xl">
@@ -150,7 +150,7 @@ export default function GalleryClient() {
                   <Pill tone="flame" className="mb-3">
                     {GALLERY_CATS.find((c) => c.id === active.cat)?.label}
                   </Pill>
-                  <ProximityH2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-1.5">
+                  <ProximityH2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-1.5">
                     {active.title}
                   </ProximityH2>
                   <div className="font-mono text-xs text-ink-400 mb-5" dir="ltr">

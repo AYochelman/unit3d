@@ -88,7 +88,7 @@ export default function PrinterPanel() {
           <ProgressRing pct={progress} live={printing} />
           <div className="min-w-0">
             <div
-              className={`flex items-center gap-1.5 font-mono text-[10px] tracking-widest uppercase ${
+              className={`flex items-center gap-1.5 font-mono text-[11px] ${
                 printing ? "text-flame" : online ? "text-good" : "text-ink-500"
               }`}
               dir="ltr"
@@ -100,7 +100,7 @@ export default function PrinterPanel() {
               />
               {ready ? STATE_HE[state] : "מתחבר…"}
             </div>
-            <div className="font-bold text-sm md:text-base mt-1 truncate">
+            <div className="font-semibold text-sm md:text-base mt-1 truncate">
               {printing
                 ? live?.job_name || "הדפסה"
                 : online
@@ -117,9 +117,9 @@ export default function PrinterPanel() {
 
         {/* ── The chamber, or a diagram of the real layer count ───────── */}
         <div className="relative rounded-xl border border-ink-50/10 bg-ink-950/50 p-3 overflow-hidden">
-          <div className="flex items-center justify-between font-mono text-[9px] tracking-widest text-ink-500 uppercase mb-2" dir="ltr">
+          <div className="flex items-center justify-between font-mono text-[11px] text-ink-500 mb-2">
             <span>{online && hasShot ? "תא ההדפסה · שידור חי" : "משטח ההדפסה"}</span>
-            <span className="text-ink-400 truncate max-w-[55%]">{live?.filament || live?.model || "BAMBU LAB P2S"}</span>
+            <bdi className="text-ink-400 truncate max-w-[55%]">{live?.filament || live?.model || "Bambu Lab P2S"}</bdi>
           </div>
 
           {online && hasShot ? (
@@ -172,7 +172,7 @@ export default function PrinterPanel() {
 
         {/* ── Telemetry ──────────────────────────────────────────────── */}
         <div className="rounded-xl border border-ink-50/10 bg-ink-950/50 p-3" dir="ltr">
-          <div className="font-mono text-[9px] tracking-widest text-ink-500 uppercase mb-2">TELEMETRY</div>
+          <div className="text-[11px] text-ink-500 mb-2" dir="rtl">נתוני המדפסת</div>
           <dl className="grid grid-cols-2 gap-x-4 gap-y-1.5 font-mono text-[11px]">
             {ROWS.map((r) => (
               <div key={r.k} className="contents">
@@ -193,7 +193,7 @@ export default function PrinterPanel() {
               </div>
             ))}
           </dl>
-          <div className="mt-3 pt-2 border-t border-ink-800 flex items-center gap-1.5 text-[10px] text-ink-400">
+          <div className="mt-3 pt-2 border-t border-ink-800 flex items-center gap-1.5 text-[11px] text-ink-400">
             <Icon name={online ? "check" : "clock"} size={11} className={online ? "text-flame" : "text-ink-600"} />
             <span className="font-sans">
               {online ? `${STATE_HE[state]} · גבעתיים` : "המדפסת כבויה · גבעתיים"}
