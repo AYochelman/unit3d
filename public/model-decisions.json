@@ -1,4 +1,134 @@
 {
   "version": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "id": "138706",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "638587",
+      "decision": "approved",
+      "shelf": "statues",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "844346",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "1176767",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "1209712",
+      "decision": "approved",
+      "shelf": "home",
+      "also": [
+        "office"
+      ],
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "1259184",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "1298742",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "1522307",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "1842643",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "2633270",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "2914435",
+      "decision": "approved",
+      "shelf": "smoke",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "2927689",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "2944469",
+      "decision": "approved",
+      "shelf": "statues",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3286307",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3683343",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3694852",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3737054",
+      "decision": "approved",
+      "shelf": "trendy",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3745704",
+      "decision": "rejected",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3746677",
+      "decision": "approved",
+      "shelf": "flexi",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3747806",
+      "decision": "rejected",
+      "at": "2026-12-07T17:15:51.229Z"
+    },
+    {
+      "id": "3754710",
+      "decision": "rejected",
+      "at": "2026-12-07T17:15:51.229Z"
+    }
+  ]
 }
