@@ -1,4 +1,4 @@
-import { CONFIG_PRODUCT_BY_ID } from "./products";
+import { CONFIG_PRODUCT_BY_ID, PRODUCT_BY_ID } from "./products";
 import type { MaterialId, ProductArtId } from "./types";
 
 /**
@@ -25,7 +25,8 @@ export type UnitFormId =
   | "ashtray"
   | "grinder"
   | "phonecase"
-  | "airpods";
+  | "airpods"
+  | "opener";
 
 /** The two questions are different: is this the emblem, or a thing wearing it. */
 export type UnitFormGroup = "emblem" | "everyday";
@@ -278,6 +279,21 @@ export const UNIT_FORMS: UnitForm[] = [
     group: "everyday",
     art: "headphones",
     price: 60,
+  },
+  {
+    // The soldier kit's opener (mw-2968430), offered on its own too (owner, 7.12):
+    // 11 g and 0.8 h are its plate figures, the photo is its shelf picture.
+    id: "opener",
+    label: "פותחן בקבוקים למחזיק",
+    desc: "פותחן לבקבוקים ולפחיות שנתלה על המפתחות, הסמל בחזית.",
+    dim: "~60mm",
+    grams: 11,
+    hours: 0.8,
+    material: "pla",
+    group: "everyday",
+    art: "keychain",
+    photo: PRODUCT_BY_ID["mw-2968430"]?.image,
+    price: PRODUCT_BY_ID["mw-2968430"]?.price ?? 25,
   },
 ];
 
