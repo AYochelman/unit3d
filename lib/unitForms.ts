@@ -282,7 +282,8 @@ export const UNIT_FORMS: UnitForm[] = [
   },
   {
     // The soldier kit's opener (mw-2968430), offered on its own too (owner, 7.12):
-    // 11 g and 0.8 h are its plate figures, the photo is its shelf picture.
+    // 11 g and 0.8 h are its plate figures. The photo is the owner's render
+    // of it with a unit emblem on top (7.12), title cropped, padded to 4:3.
     id: "opener",
     label: "פותחן בקבוקים למחזיק",
     desc: "פותחן לבקבוקים ולפחיות שנתלה על המפתחות, הסמל בחזית.",
@@ -292,7 +293,7 @@ export const UNIT_FORMS: UnitForm[] = [
     material: "pla",
     group: "everyday",
     art: "keychain",
-    photo: PRODUCT_BY_ID["mw-2968430"]?.image,
+    photo: "/studio/opener-emblem.webp",
     price: PRODUCT_BY_ID["mw-2968430"]?.price ?? 25,
   },
 ];
