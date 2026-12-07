@@ -82,7 +82,7 @@ jobs:
           for p in lib/event-candidates.generated.ts lib/event-items.generated.ts \
                    lib/imported.generated.ts data/makerworld-raw.json \
                    data/event-approved.json data/event-rejected.json public/event-decisions.json \
-                   public/model-decisions.json data/rejected-models.json public/sync-status.json \
+                   public/model-decisions.json data/rejected-models.json public/sync-status.json lib/requeued.ts \
                    lib/localImages.generated.ts lib/he-names.overrides.ts \
                    lib/he-names.auto.generated.ts lib/he-descs.auto.generated.ts \
                    public/img/catalog; do
