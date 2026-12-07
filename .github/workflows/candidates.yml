@@ -1,7 +1,8 @@
 # Fills, and empties, the approval queue.
 #
 # Two halves of one loop:
-#   · a weekly sweep of what is trending on MakerWorld, into /admin →
+#   · a daily pick of the 10 most popular new models on MakerWorld (the week's,
+#     or the day's once the owner answered this week), into /admin →
 #     "מודלים לאישור" — nothing reaches the shop from it on its own;
 #   · applying the owner's answers the moment he saves them from that tab,
 #     which writes public/model-decisions.json to this repository.
@@ -16,8 +17,8 @@ on:
     paths:
       - "public/model-decisions.json"
   schedule:
-    # Sunday 04:20 UTC — a fresh queue waiting at the start of the week.
-    - cron: "20 4 * * 0"
+    # Daily 04:20 UTC: the popular ten are replaced each morning (owner, 7.12).
+    - cron: "20 4 * * *"
   workflow_dispatch:
     inputs:
       collect:
@@ -76,8 +77,10 @@ jobs:
           ADD: ${{ inputs.add }}
         run: npm run add:candidates -- $ADD
 
-      - name: Collect what is trending
-        if: github.event_name != 'workflow_dispatch' || inputs.collect
+      # Not on a push of his answers: that would swap the ten while he is still
+      # going through them. The daily run and a manual run pick them.
+      - name: Collect the popular ten
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect)
         run: npm run collect:candidates
 
       - name: Fetch any new photos

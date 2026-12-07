@@ -1,6 +1,13 @@
 #!/usr/bin/env node
 /**
- * Find what is hot on MakerWorld right now, and queue it for approval.
+ * Queue the ten most popular new models on MakerWorld for approval.
+ *
+ * The owner's rule (7.12): the queue is what he saves (collections, likes and
+ * links he sends: sync-collections / ingest-collected / add-candidates, kept
+ * as they are) plus the TOP 10 most downloaded models published this week. If
+ * he already answered the queue this week, the ten are from the last day
+ * instead, so a daily run brings ten fresh ones rather than the same week.
+ * It used to add up to 140 a week, which buried what he saved.
  *
  *   npm run collect:candidates
  *
@@ -20,6 +27,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { ROOT, c, sleep, getJson, fetchDetails, classify, platesFrom, readableTitle, closeBrowser, isWeapon, isRealWeapon } from "./lib/makerworld.mjs";
 import { withoutRejected } from "./lib/answered.mjs";
 
@@ -38,9 +46,37 @@ const SEARCH = (sort, offset) =>
 // only finished. Models published this week are the one source that cannot
 // run out. An orderBy this site does not accept simply contributes nothing —
 // the per-sort line below says which ones actually brought anything back.
-const SORTS = ["trending", "new", "createTime", "downloadCount", "likeCount", "collectionCount"];
-const PAGES = [0, 20, 40, 60, 80];
-const LIMIT = Number(process.env.CANDIDATE_LIMIT || 140);
+// Only "trending": the API answers any orderBy it does not know (new,
+// createTime, latest...) with the trending list too (checked 7.12), and the
+// all-time sorts are filtered out by the window anyway.
+const SORTS = ["trending"];
+const PAGES = [0, 20, 40, 60, 80, 100, 120, 140, 160, 180];
+const TOP = Number(process.env.CANDIDATE_LIMIT || 10);
+const STATUS = path.join(ROOT, "public", "sync-status.json");
+const DAY = 24 * 3600 * 1000;
+// Queue entries the owner brought himself. They stay; only the popular ten are replaced.
+const SAVED_VIA = new Set(["collection", "like", "נשלח על ידך"]);
+
+/** A week, or a day when he already answered the queue this week. */
+export function windowMs(appliedAt, now = Date.now()) {
+  const t = appliedAt ? Date.parse(appliedAt) : NaN;
+  return Number.isFinite(t) && now - t < 7 * DAY ? DAY : 7 * DAY;
+}
+
+/** The TOP most downloaded hits created inside the window, best first. */
+/**
+ * The week: most downloaded among models published in the last 7 days.
+ * The day: the top of MakerWorld's trending list as it stands today (hits keep
+ * its order). Few models are a day old, so "the day's ten" is today's ranking.
+ */
+export function topNew(hits, windowLength, handled, n = TOP, now = Date.now()) {
+  const open = hits.filter((h) => !handled.has(String(h.id)));
+  if (windowLength <= DAY) return open.slice(0, n);
+  return open
+    .filter((h) => now - Date.parse(h.createTime) <= windowLength)
+    .sort((a, b) => (b.downloadCount ?? 0) - (a.downloadCount ?? 0) || (b.likeCount ?? 0) - (a.likeCount ?? 0))
+    .slice(0, n);
+}
 
 const BRAND =
   /(kaws|bearbrick|smiski|hello kitty|spider[- ]?man|marvel|batman|superman|disney|pokemon|pikachu|mario|zelda|nintendo|star wars|mandalorian|jujutsu|demon slayer|one piece|naruto|dragon ball|warhammer|lego|ferrari|nike|adidas|panda by bambu)/i;
@@ -69,7 +105,10 @@ function alreadyHandled() {
 
 async function main() {
   const handled = alreadyHandled();
-  log(c.b(`\n  סורק מה חם עכשיו במייקרוורלד\n`));
+  let appliedAt;
+  try { appliedAt = JSON.parse(fs.readFileSync(STATUS, "utf8"))?.decisions?.appliedAt; } catch { /* never answered */ }
+  const win = windowMs(appliedAt);
+  log(c.b(`\n  ${TOP} הכי פופולריים ${win === DAY ? "מהיום האחרון (כבר אישרת השבוע)" : "מהשבוע"}\n`));
 
   const found = new Map();
   for (const sort of SORTS) {
@@ -79,7 +118,7 @@ async function main() {
       const hits = res.ok ? res.body.hits ?? [] : [];
       for (const h of hits) {
         const id = String(h.id);
-        if (!found.has(id)) found.set(id, sort);
+        if (!found.has(id)) found.set(id, { ...h, via: sort });
       }
       await sleep(200);
     }
@@ -88,14 +127,13 @@ async function main() {
     log(`  ${sort}: +${found.size - before} (${found.size} עד כה)`);
   }
 
-  const all = [...found.entries()];
-  const fresh = all.filter(([id]) => !handled.has(id)).slice(0, LIMIT);
-  log(c.b(`\n  ${found.size} נמצאו · ${all.length - fresh.length} כבר טופלו · ${fresh.length} חדשים\n`));
-  // The difference between "the sweep is broken" and "the sweep is finished"
-  // is the whole question when the queue comes up empty, and it used to take a
-  // reading of the code to tell them apart.
+  // Ranked first, details after: three spares cover a model that turns out to
+  // be a weapon or that the API does not answer for.
+  const ranked = topNew([...found.values()], win, handled, TOP + 3);
+  const fresh = ranked.map((h) => [String(h.id), h.via]);
+  log(c.b(`\n  ${found.size} נמצאו · ${ranked.length} חדשים בחלון\n`));
   if (!found.size) log(c.b("  מייקרוורלד לא החזיר כלום - כנראה ה-API השתנה.\n"));
-  else if (!fresh.length) log(c.b(`  הכל כבר טופל (${handled.size} מודלים בחנות או שנדחו). אין חדש להציע.\n`));
+  else if (!fresh.length) log(c.b("  אין מודל חדש בחלון שעוד לא טופל.\n"));
 
   const rows = [];
   let dropped = 0;
@@ -139,9 +177,19 @@ async function main() {
     });
   }
 
+  rows.splice(TOP);
   rows.sort((a, b) => b.downloads - a.downloads);
+
+  // What he saved stays in the queue; the popular ten from the last run go.
+  let saved = [];
+  try {
+    const m = fs.readFileSync(OUT, "utf8").match(/export const CANDIDATES: Candidate\[\] = (\[[\s\S]*\]);/);
+    if (m) saved = JSON.parse(m[1]).filter((r) => SAVED_VIA.has(r.via) && !handled.has(String(r.id)));
+  } catch { /* an unreadable queue is an empty one */ }
+  const ids = new Set(saved.map((r) => String(r.id)));
+  const queue = [...saved, ...rows.filter((r) => !ids.has(String(r.id)))];
   const byShelf = rows.reduce((a, r) => ((a[r.suggested] = (a[r.suggested] ?? 0) + 1), a), {});
-  log(`  ${c.g(`${rows.length} ממתינים לאישור`)}${dropped ? c.y(`, ${dropped} נופו (נשק / NC)`) : ""}`);
+  log(`  ${c.g(`${saved.length} ששמרת + ${rows.length} פופולריים ממתינים לאישור`)}${dropped ? c.y(`, ${dropped} נופו (נשק / NC)`) : ""}`);
   for (const [k, v] of Object.entries(byShelf)) log(c.d(`    ${k.padEnd(9)} ${v}`));
 
   fs.writeFileSync(
@@ -149,15 +197,15 @@ async function main() {
     `// Auto-generated by scripts/collect-candidates.mjs — DO NOT EDIT BY HAND.\n` +
       `//\n// Models waiting for approval in /admin → "מודלים לאישור". Nothing here is\n` +
       `// on the shop; the owner decides, one by one, in that tab.\n` +
-      `// Items: ${rows.length}\n// Collected: ${new Date().toISOString()}\n\n` +
+      `// Items: ${queue.length}\n// Collected: ${new Date().toISOString()}\n\n` +
       `import type { Candidate } from "./candidates";\n\n` +
-      `export const CANDIDATES: Candidate[] = ${JSON.stringify(withoutRejected(rows), null, 2)};\n`,
+      `export const CANDIDATES: Candidate[] = ${JSON.stringify(withoutRejected(queue), null, 2)};\n`,
     "utf8",
   );
   log(c.g(`\n  נכתב lib/candidates.generated.ts\n`));
 }
 
-main()
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) main()
   .catch((e) => {
     console.error(c.r(`\n  שגיאה: ${e.message}\n`));
     process.exitCode = 1;
