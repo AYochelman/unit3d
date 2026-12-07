@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 970
+// Items: 972
 
 import type { ImportedModel } from "./imported";
 
@@ -1554,8 +1554,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-2633270",
     "name": "Hanging Car Trash Bin",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
-    "shelf": "office",
-    "also": ["home","trendy"],
+    "shelf": "home",
     "hours": 5.92,
     "grams": 156,
     "size": "~160mm",
@@ -3081,8 +3080,7 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "id": "mw-844346",
     "name": "Simple travel case Oral-B electric toothbrush head",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
-    "shelf": "office",
-    "also": ["home"],
+    "shelf": "home",
     "hours": 0.47,
     "grams": 5,
     "size": "~60mm",
@@ -6738,7 +6736,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "כיס למברשות ולעפרונות",
     "desc": "נרתיק נייד למברשות איפור, למברשות צבע ולעפרונות.",
     "shelf": "office",
-    "also": ["b2b"],
     "hours": 4.19,
     "grams": 189,
     "size": "~160mm",
@@ -16173,7 +16170,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "Collapsible backscratcher",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "trendy",
-    "also": ["home"],
     "hours": 2.26,
     "grams": 34,
     "size": "~60mm",
@@ -17322,7 +17318,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "Car Headrest Hook & Phone Holder",
     "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
     "shelf": "home",
-    "also": ["office"],
     "hours": 2.11,
     "grams": 34,
     "size": "~60mm",
@@ -20209,7 +20204,6 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "name": "Modern Asymmetrical Toothbrush & Toothpaste Holder",
     "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
     "shelf": "home",
-    "also": ["office"],
     "hours": 2.94,
     "grams": 84,
     "size": "~100mm",
@@ -31804,6 +31798,53 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "also": [
       "statues"
     ]
+  },
+  {
+    "id": "mw-3737054",
+    "name": "Support Manette et casque GTA Vice city",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 0.2,
+    "grams": 2,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/UScec7b7882a63ae/design/da43ee23f35ff936.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "sydge",
+    "sourceUrl": "https://makerworld.com/en/models/3737054-controller-and-headset-stand-gta-vice-city",
+    "license": "Standard Digital File License",
+    "downloads": 383,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "home"
+    ],
+    "hoursAms": 14.92,
+    "gramsAms": 519
+  },
+  {
+    "id": "mw-3746677",
+    "name": "Flexi Sphynx Cat – Miso | Articulated Cat",
+    "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
+    "shelf": "flexi",
+    "hours": 6.4,
+    "grams": 123,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US749edcbed8aab3/design/cb554eab03782fb9.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "OverdoseCreative",
+    "sourceUrl": "https://makerworld.com/en/models/3746677-flexi-sphynx-cat-miso-articulated-cat",
+    "license": "Standard Digital File License",
+    "downloads": 219,
+    "hue": 90,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 23.22,
+    "gramsAms": 337
   }
 ];
 
