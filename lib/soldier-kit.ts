@@ -35,12 +35,12 @@ const FORM_KIT_PRICE: Record<UnitFormId, number> = {
   phonecase: 40,
   desk: 40,
   wall: 120,
+  opener: 12,
 };
 
 /** The kit's extras that are not on the soldiers' page. */
 const EXTRAS: KitItem[] = [
   { id: "clipper", productId: "mw-1141565", kitPrice: 10, name: "קייס לקליפר" },
-  { id: "opener", productId: "mw-2968430", kitPrice: 12, name: "פותחן בקבוקים למחזיק" },
   { id: "coaster", productId: "mw-40121", kitPrice: 10, name: "תחתית לכוס עם הסמל" },
 ];
 
