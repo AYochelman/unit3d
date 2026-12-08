@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 10
-// Collected: 2026-12-07T18:49:50.483Z
+// Collected: 2026-12-08T15:34:03.758Z
 
 import type { Candidate } from "./candidates";
 
@@ -15,8 +15,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "O.HA 3D",
     "image": "https://makerworld.bblmw.com/makerworld/model/USe2f95acc8e5035/design/c95f57afb05d3caf.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 992,
-    "likes": 445,
+    "downloads": 1397,
+    "likes": 635,
     "grams": 693,
     "hours": 21.34,
     "colors": 5,
@@ -28,50 +28,14 @@ export const CANDIDATES: Candidate[] = [
     "tags": "rudolph · rudolphine · oha3d · oha · xxl · rentierbaby"
   },
   {
-    "id": "3721484",
-    "title": "Snowflake Spinner Quick Print Fidget",
-    "slug": "snowflake-spinner-quick-print-fidget",
-    "license": "Standard Digital File License",
-    "creator": "PrintiPop",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US6c5f2a24144353/design/50a6fead74705fdd.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 678,
-    "likes": 163,
-    "grams": 8,
-    "hours": 0.33,
-    "colors": 1,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "trending",
-    "tags": "cute · gift · toy · Christmas"
-  },
-  {
-    "id": "3739790",
-    "title": "Support une manette et casque GTA VI",
-    "slug": "controller-and-headset-holder-gta-vi",
-    "license": "Standard Digital File License",
-    "creator": "L’univers des créations",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USd53f22d8284d7d/design/c3088f5b27869a4b.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 276,
-    "likes": 86,
-    "grams": 618,
-    "hours": 22.39,
-    "colors": 10,
-    "suggested": "home",
-    "warnings": [
-      "הדפסה ארוכה"
-    ],
-    "via": "trending",
-    "tags": "support · GTA VI · manette · casque · console"
-  },
-  {
     "id": "3765181",
     "title": "Fire Gnome",
     "slug": "fire-gnome",
     "license": "Standard Digital File License",
     "creator": "Bastelstuebchen123",
     "image": "https://makerworld.bblmw.com/makerworld/model/1133661458/USa6b55b9e92484d/g066fktdf2/design/794acf0750e884c7.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 231,
-    "likes": 140,
+    "downloads": 428,
+    "likes": 192,
     "grams": 986,
     "hours": 45.46,
     "colors": 8,
@@ -83,14 +47,48 @@ export const CANDIDATES: Candidate[] = [
     "tags": "gnome · christmas · wichtel · firefighter · feuerwehr · thw"
   },
   {
+    "id": "3765591",
+    "title": "Knitted Nutcracker - Christmas",
+    "slug": "knitted-nutcracker-christmas",
+    "license": "Standard Digital File License",
+    "creator": "Smoggy3D",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US929d83d3a24483/design/ef94cb1d70a47f04.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 378,
+    "likes": 155,
+    "grams": 35,
+    "hours": 4.46,
+    "colors": 5,
+    "suggested": "home",
+    "warnings": [],
+    "via": "trending",
+    "tags": "knitted · crochet · nutcracker · nutcrackers · christmas · xmas"
+  },
+  {
+    "id": "3746693",
+    "title": "Japandi Fold Star – Christmas Tree Topper",
+    "slug": "japandi-fold-star-christmas-tree-topper",
+    "license": "Standard Digital File License",
+    "creator": "Mel",
+    "image": "https://makerworld.bblmw.com/makerworld/model/2968487055/USf286d5acc135b9/td2liqc6wh/design/c9ebf4e885635c87.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 364,
+    "likes": 122,
+    "grams": 53,
+    "hours": 2.5,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [],
+    "via": "trending",
+    "tags": "christmas · tree · topper · star · xmas · decoration"
+  },
+  {
     "id": "3738357",
     "title": "Ribbed Bathroom Organizer",
     "slug": "ribbed-bathroom-organizer",
     "license": "CC0",
     "creator": "MaksVirs",
     "image": "https://makerworld.bblmw.com/makerworld/model/US1a7cdbc0ccb115/design/ebf6e98e0d37ed4b.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 190,
-    "likes": 128,
+    "downloads": 297,
+    "likes": 194,
     "grams": 205,
     "hours": 8.06,
     "colors": 2,
@@ -100,21 +98,21 @@ export const CANDIDATES: Candidate[] = [
     "tags": "organizer"
   },
   {
-    "id": "3745089",
-    "title": "Mini Stubby Screwdriver for 1/4-Inch Hex Bits",
-    "slug": "mini-stubby-screwdriver-for-1-4-inch-hex-bits",
+    "id": "3751817",
+    "title": "Grinch Natalizio a Maglia NO AMS",
+    "slug": "knitted-christmas-grinch-no-ams",
     "license": "Standard Digital File License",
-    "creator": "TinyOrbit3D",
-    "image": "https://makerworld.bblmw.com/makerworld/model/3943163800/US553e455772b94f/hxhsf0f1tg/design/7544dd2cff557304.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 188,
-    "likes": 76,
-    "grams": 3,
-    "hours": 0.34,
-    "colors": 1,
-    "suggested": "office",
+    "creator": "Clean Studio",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US63a132bcbb562b/design/2fc4d8e4081ca949.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 285,
+    "likes": 167,
+    "grams": 66,
+    "hours": 6.19,
+    "colors": 4,
+    "suggested": "statues",
     "warnings": [],
     "via": "trending",
-    "tags": "screwdriver · bit holder · hex bit · micro screwdriver · quarter inch · stubby screwdriver"
+    "tags": "grinch · christmas · christmasdecor · natale · christmasfigure · holidaydecor"
   },
   {
     "id": "3752168",
@@ -123,8 +121,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Chizey",
     "image": "https://makerworld.bblmw.com/makerworld/model/US39e4d6d64143e7/design/d241eb384e6ff344.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 159,
-    "likes": 126,
+    "downloads": 215,
+    "likes": 172,
     "grams": 506,
     "hours": 23.22,
     "colors": 4,
@@ -137,14 +135,50 @@ export const CANDIDATES: Candidate[] = [
     "tags": "figurine · Figurine · ONE PIECE · One Piece · one piece · Monkey D. Luffy"
   },
   {
+    "id": "3750491",
+    "title": "Painter's Pyramids | Stackable | Voronoi & Closed",
+    "slug": "painter-s-pyramids-stackable-voronoi-closed",
+    "license": "Standard Digital File License",
+    "creator": "NozzleNerd",
+    "image": "https://makerworld.bblmw.com/makerworld/model/1612437247/US65c1817224dfc/zg0yy2aqo0/design/87922338cc94ae10.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 194,
+    "likes": 236,
+    "grams": 87,
+    "hours": 3.29,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "trending",
+    "tags": "painters pyramids · painting pyramids · paint stand · spray painting · woodworking · wood finishing"
+  },
+  {
+    "id": "3762778",
+    "title": "THE SIMPSONS / NO AMS",
+    "slug": "the-simpsons-no-ams",
+    "license": "Standard Digital File License",
+    "creator": "model lover",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US70bf1163cd2d87/design/726442ae91ae3fb1.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 191,
+    "likes": 219,
+    "grams": 258,
+    "hours": 8.39,
+    "colors": 6,
+    "suggested": "statues",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "trending",
+    "tags": "the simpsons · homer · bart · simpson · simpsons · simpsons art"
+  },
+  {
     "id": "3748649",
     "title": "Baré Baby | Customizable Birth Announcement Frame",
     "slug": "bare-baby-customizable-birth-announcement-frame",
     "license": "BY-NC",
     "creator": "Baré Forge | Modelador",
     "image": "https://makerworld.bblmw.com/makerworld/model/US20935207d2c986/design/56b22733871b868d.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 110,
-    "likes": 189,
+    "downloads": 164,
+    "likes": 296,
     "grams": 227,
     "hours": 9.06,
     "colors": 4,
@@ -154,41 +188,5 @@ export const CANDIDATES: Candidate[] = [
     ],
     "via": "trending",
     "tags": "Baby · newborn · parametric · customizable · birth frame · baby name"
-  },
-  {
-    "id": "3750491",
-    "title": "Painter's Pyramids | Stackable | Voronoi",
-    "slug": "painter-s-pyramids-stackable-voronoi",
-    "license": "Standard Digital File License",
-    "creator": "NozzleNerd",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US65c1817224dfc/design/87922338cc94ae10.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 103,
-    "likes": 116,
-    "grams": 87,
-    "hours": 3.29,
-    "colors": 1,
-    "suggested": "office",
-    "warnings": [],
-    "via": "trending",
-    "tags": "painters pyramids · painting pyramids · paint support · paint stand · paint riser · painting stand"
-  },
-  {
-    "id": "3736482",
-    "title": "Flex-Arc: Adjustable Radius & Curve Transfer Jig",
-    "slug": "flex-arc-adjustable-radius-curve-transfer-jig",
-    "license": "MakerWorld Exclusive License",
-    "creator": "Bunk.Wire",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USc5bf19c112a2de/design/717e1c39932531c4.webp?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 103,
-    "likes": 157,
-    "grams": 93,
-    "hours": 3.04,
-    "colors": 2,
-    "suggested": "office",
-    "warnings": [
-      "רישיון בלעדי"
-    ],
-    "via": "trending",
-    "tags": "radius · radius gauge · arc · woodworking · measuring · measuring tool"
   }
 ];
