@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 12
-// Collected: 2026-12-09T18:54:47.312Z
+// Collected: 2026-12-09T20:09:53.997Z
 
 import type { Candidate } from "./candidates";
 
@@ -15,8 +15,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "ewt",
     "image": "https://makerworld.bblmw.com/makerworld/model/US97116991d738d3/design/2025-08-01_618525a1847ab.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 5947,
-    "likes": 4056,
+    "downloads": 5949,
+    "likes": 4057,
     "grams": 3,
     "hours": 0.26,
     "colors": 1,
@@ -32,7 +32,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "JH",
     "image": "https://makerworld.bblmw.com/makerworld/model/USc731640066d50d/design/b0d53645f4e6d47f.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 258,
+    "downloads": 259,
     "likes": 177,
     "grams": 9,
     "hours": 0.58,
