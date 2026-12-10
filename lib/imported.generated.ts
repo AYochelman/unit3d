@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 982
+// Items: 984
 
 import type { ImportedModel } from "./imported";
 
@@ -32076,6 +32076,48 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "downloads": 442,
     "hue": 260,
     "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1660269",
+    "name": "Customizable Spotify Keychain / Tag",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 0.26,
+    "grams": 3,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US97116991d738d3/design/2025-08-01_618525a1847ab.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ewt",
+    "sourceUrl": "https://makerworld.com/en/models/1660269-customizable-spotify-keychain-tag",
+    "license": "Standard Digital File License",
+    "downloads": 5967,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 0.53,
+    "gramsAms": 11
+  },
+  {
+    "id": "mw-3749214",
+    "name": "Shake Hammer - Animals Series",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 2.57,
+    "grams": 70,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US2979eba2cb1f92/design/ffd30aa7f053357f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Layer100",
+    "sourceUrl": "https://makerworld.com/en/models/3749214-shake-hammer-animals-series",
+    "license": "Standard Digital File License",
+    "downloads": 738,
+    "hue": 280,
+    "art": "keychain",
     "status": "live",
     "holds": [],
     "licenseChecked": true
