@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 972
+// Items: 984
 
 import type { ImportedModel } from "./imported";
 
@@ -31845,6 +31845,282 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "hoursAms": 23.22,
     "gramsAms": 337
+  },
+  {
+    "id": "mw-1658083",
+    "name": "Monstera leaf coaster set with holder",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 8.85,
+    "grams": 133,
+    "size": "~160mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US1a7373f5ac3cca/design/2025-07-31_7b4645071f1e3.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "dastoole",
+    "sourceUrl": "https://makerworld.com/en/models/1658083-monstera-leaf-coaster-set-with-holder",
+    "license": "Standard Digital File License",
+    "downloads": 13363,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "also": [
+      "office"
+    ],
+    "hoursAms": 10.35,
+    "gramsAms": 247
+  },
+  {
+    "id": "mw-1947068",
+    "name": "Cigarette Case V2 & V3 for 6, 12, 100s, Slim 100s",
+    "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
+    "shelf": "smoke",
+    "hours": 2.82,
+    "grams": 83,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USf9e3993f9b6643/design/27658c13c6f98f7e.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "zwegen",
+    "sourceUrl": "https://makerworld.com/en/models/1947068-cigarette-case-v2-v3-for-6-12-100s-slim-100s",
+    "license": "BY-NC",
+    "downloads": 3260,
+    "hue": 25,
+    "art": "penholder",
+    "status": "hold",
+    "holds": [
+      "license-nc"
+    ],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 83,
+        "h": 2.82
+      },
+      {
+        "g": 151,
+        "h": 4.9
+      }
+    ]
+  },
+  {
+    "id": "mw-2617226",
+    "name": "Bic Lighter Sleeve Bumpy",
+    "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
+    "shelf": "smoke",
+    "hours": 0.91,
+    "grams": 17,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US5a68af9c26efd8/design/64bb53ff4a165f6b.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "neilvfx",
+    "sourceUrl": "https://makerworld.com/en/models/2617226-bic-lighter-sleeve-bumpy",
+    "license": "Standard Digital File License",
+    "downloads": 720,
+    "hue": 25,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-2842526",
+    "name": "ZynCard (<30 min print)",
+    "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
+    "shelf": "smoke",
+    "hours": 0.77,
+    "grams": 14,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USec131e16b9e926/design/28ccefc26d6b04e2.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Tyron_Makes_Stuff",
+    "sourceUrl": "https://makerworld.com/en/models/2842526-zyncard-30-min-print",
+    "license": "Standard Digital File License",
+    "downloads": 3273,
+    "hue": 25,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 1.15,
+    "gramsAms": 28
+  },
+  {
+    "id": "mw-2863505",
+    "name": "Bic Lighter Keychain Case",
+    "desc": "אביזר עישון מודפס, לבגירים בלבד. למאפרות מומלץ PETG.",
+    "shelf": "smoke",
+    "hours": 0.85,
+    "grams": 12,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US26e3db0281f3e9/design/606383e95f406aa7.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "neilvfx",
+    "sourceUrl": "https://makerworld.com/en/models/2863505-bic-lighter-keychain-case",
+    "license": "Standard Digital File License",
+    "downloads": 2669,
+    "hue": 25,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3404781",
+    "name": "Bean Bag Gaming Controller Stand - Xbox/PS5, etc!",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 4.31,
+    "grams": 148,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US85329dd55e3095/design/a9961a31592192f6.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ShapeShift 3D Creations",
+    "sourceUrl": "https://makerworld.com/en/models/3404781-bean-bag-gaming-controller-stand-xbox-ps5-etc",
+    "license": "Standard Digital File License",
+    "downloads": 3827,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3565620",
+    "name": "Schrödinger's Umbreon – Dual Anatomy Sculpture",
+    "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
+    "shelf": "screen",
+    "hours": 12.48,
+    "grams": 201,
+    "size": "~160mm",
+    "colors": 3,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US3f78dd1144c1c3/design/8694f851d458ad12.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "N4sm",
+    "sourceUrl": "https://makerworld.com/en/models/3565620-schrodinger-s-umbreon-dual-anatomy-sculpture",
+    "license": "BY-NC-ND",
+    "downloads": 210,
+    "hue": 340,
+    "art": "lowpoly",
+    "status": "hold",
+    "holds": [
+      "brand",
+      "license-nc"
+    ],
+    "licenseChecked": true,
+    "also": [
+      "statues"
+    ],
+    "hoursAms": 13.78,
+    "gramsAms": 211
+  },
+  {
+    "id": "mw-3613203",
+    "name": "KAWS x Mr. Monopoly un solo color y AMS",
+    "desc": "פריט תצוגה מהמסך. הדפסה איטית בשכבות דקות.",
+    "shelf": "screen",
+    "hours": 6.04,
+    "grams": 90,
+    "size": "~100mm",
+    "colors": 3,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US12880b7bc13c1b/design/c2c25e15b43c883a.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "TADASHY",
+    "sourceUrl": "https://makerworld.com/en/models/3613203-kaws-x-mr-monopoly-un-solo-color-y-ams",
+    "license": "Standard Digital File License",
+    "downloads": 173,
+    "hue": 340,
+    "art": "lowpoly",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
+    "licenseChecked": true,
+    "also": [
+      "statues"
+    ]
+  },
+  {
+    "id": "mw-3634206",
+    "name": "Kaws x Johnny",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 1.47,
+    "grams": 28,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US96c572fa369320/design/ed15d07c7c88ed6d.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Tarzan 3D",
+    "sourceUrl": "https://makerworld.com/en/models/3634206-kaws-x-johnny",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 140,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3738357",
+    "name": "Ribbed Bathroom Organizer",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 8.06,
+    "grams": 205,
+    "size": "~160mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US1a7cdbc0ccb115/design/ebf6e98e0d37ed4b.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "MaksVirs",
+    "sourceUrl": "https://makerworld.com/en/models/3738357-ribbed-bathroom-organizer",
+    "license": "CC0",
+    "downloads": 442,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1660269",
+    "name": "Customizable Spotify Keychain / Tag",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 0.26,
+    "grams": 3,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US97116991d738d3/design/2025-08-01_618525a1847ab.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ewt",
+    "sourceUrl": "https://makerworld.com/en/models/1660269-customizable-spotify-keychain-tag",
+    "license": "Standard Digital File License",
+    "downloads": 5967,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 0.53,
+    "gramsAms": 11
+  },
+  {
+    "id": "mw-3749214",
+    "name": "Shake Hammer - Animals Series",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 2.57,
+    "grams": 70,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US2979eba2cb1f92/design/ffd30aa7f053357f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Layer100",
+    "sourceUrl": "https://makerworld.com/en/models/3749214-shake-hammer-animals-series",
+    "license": "Standard Digital File License",
+    "downloads": 738,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
   }
 ];
 
