@@ -44,18 +44,21 @@ async function readBeat(token: string | null): Promise<Beat | null> {
   // The owner's own session when there is one: after 20261205_02 the table
   // answers only the owner and the extension's collector user.
   const anon = legacy ? c.supabaseAnonKey : null;
-  const get = (bearer: string | null) =>
-    fetch(`${c.supabaseUrl}/rest/v1/collected_models?select=doc&id=eq.2`, {
+  const get = async (bearer: string | null): Promise<Beat | null> => {
+    const res = await fetch(`${c.supabaseUrl}/rest/v1/collected_models?select=doc&id=eq.2`, {
       headers: { apikey: c.supabaseAnonKey, ...(bearer ? { Authorization: `Bearer ${bearer}` } : {}) },
       cache: "no-store",
     }).catch(() => null);
-  let res = await get(token || anon);
-  // An expired session token is refused (401), and that read "never reported"
-  // on 7.12 while the extension had beaten 80 minutes earlier. Retry without it.
-  if (!res?.ok && token) res = await get(anon);
-  if (!res?.ok) return null;
-  const rows: unknown = await res.json().catch(() => null);
-  return Array.isArray(rows) && isObj(rows[0]) ? toBeat(rows[0].doc) : null;
+    if (!res?.ok) return null;
+    const rows: unknown = await res.json().catch(() => null);
+    return Array.isArray(rows) && isObj(rows[0]) ? toBeat(rows[0].doc) : null;
+  };
+  // Signed in, the read can come back empty rather than refused: until
+  // 20261205_02 runs, the select policy is for anon only, so the owner's own
+  // session gets 200 [] and the tab said "never reported" (7.12, 10.12) while
+  // the extension beat every hour. An expired token is a 401. Either way,
+  // ask again as a visitor.
+  return (await get(token || anon)) ?? (token ? await get(anon) : null);
 }
 
 // Row 2 (and the sweep row behind sync-status.json) can be written with the
