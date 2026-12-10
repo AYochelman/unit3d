@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 16
-// Collected: 2026-12-10T20:45:29.354Z
+// Collected: 2026-12-10T22:11:37.855Z
 
 import type { Candidate } from "./candidates";
 
@@ -34,7 +34,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Slevin",
     "image": "https://makerworld.bblmw.com/makerworld/model/US16b771ea007ed1/design/e956a725eccc2b44.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 561,
+    "downloads": 562,
     "likes": 635,
     "grams": 146,
     "hours": 6.08,
@@ -51,7 +51,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Tomik s Cuprou",
     "image": "https://makerworld.bblmw.com/makerworld/model/US6bec90c5a18d3c/design/2e8a037b322526d6.webp?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 862,
+    "downloads": 864,
     "likes": 349,
     "grams": 21,
     "hours": 0.83,
@@ -86,7 +86,7 @@ export const CANDIDATES: Candidate[] = [
     "creator": "LoopForm",
     "image": "https://makerworld.bblmw.com/makerworld/model/US9b28b0cba5842c/design/b6ddfdb30cb70d51.jpg?x-oss-process=image/resize,w_400/format,webp",
     "downloads": 106,
-    "likes": 135,
+    "likes": 136,
     "grams": 9,
     "hours": 0.45,
     "colors": 3,
