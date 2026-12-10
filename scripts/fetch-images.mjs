@@ -37,8 +37,9 @@ const REDO = process.argv.includes("--optimize");
 // 4000px originals, and 230 of those is 137MB of repository nobody reads.
 // 1400px: the product page shows a photo up to ~720 CSS px wide, and phones
 // and laptops draw at 2x. 900 looked soft there.
-const MAX_WIDTH = 1400;
-const QUALITY = 80;
+// 1200px q72 (10.12): at 1400px q80 the catalogue reached 1.5GB and Pages deploys timed out.
+const MAX_WIDTH = 1200;
+const QUALITY = 72;
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 const CONCURRENCY = 6;
@@ -87,8 +88,8 @@ async function optimise(buf, url) {
       return { data: still, ext: "webp" };
     }
     const anim = await sharp(buf, { animated: true, limitInputPixels: false })
-      .resize({ width: 720, withoutEnlargement: true })
-      .webp({ quality: 65, effort: 4 })
+      .resize({ width: 400, withoutEnlargement: true }) // 400px q45 (10.12): 251 animations were 378MB of a 1.5GB site
+      .webp({ quality: 45, effort: 4 })
       .toBuffer();
     // A long loop is still heavy at 720px; those go smaller rather than out.
     if (anim.length > 4e6) {
