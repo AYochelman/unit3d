@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 984
+// Items: 985
 
 import type { ImportedModel } from "./imported";
 
@@ -32120,6 +32120,28 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "keychain",
     "status": "live",
     "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3758988",
+    "name": "Spiral Hammer Fidget",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 2.56,
+    "grams": 55,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US4b8475deee19ab/design/c92c1669182203c8.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "gobotoru",
+    "sourceUrl": "https://makerworld.com/en/models/3758988-spiral-hammer-fidget",
+    "license": "Standard Digital File License",
+    "downloads": 1623,
+    "hue": 280,
+    "art": "keychain",
+    "status": "hold",
+    "holds": [
+      "brand"
+    ],
     "licenseChecked": true
   }
 ];
