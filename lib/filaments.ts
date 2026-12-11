@@ -15,15 +15,15 @@ import type { Filament } from "./types";
  */
 export const FILAMENTS: Filament[] = [
   { id: "black", name: "שחור", hex: "#1a1a1d", desc: "PLA Matte" },
-  { id: "white", name: "לבן", hex: "#EEEDE8", desc: "PLA Marble" },
-  { id: "orange", name: "כתום לוהט", hex: "#F76C1B", desc: "PLA+" },
-  { id: "red", name: "אדום דם", hex: "#B41C17", desc: "PLA+" },
-  { id: "blue", name: "כחול כהה", hex: "#2E3DAA", desc: "PLA" },
+  { id: "white", name: "לבן שלג", hex: "#EEEDE8", desc: "PLA Marble" },
+  { id: "orange", name: "כתום", hex: "#F76C1B", desc: "PLA+" },
+  { id: "red", name: "אדום פרארי", hex: "#B41C17", desc: "PLA+" },
+  { id: "blue", name: "כחול רויאל", hex: "#2E3DAA", desc: "PLA" },
   { id: "cyan", name: "טורקיז", hex: "#1E96CC", desc: "PLA Silk" },
   { id: "green", name: "ירוק זית", hex: "#586433", desc: "PLA Army" },
   { id: "gold", name: "זהב", hex: "#C9A227", desc: "PLA Silk" },
   { id: "silver", name: "כסף", hex: "#8A8D91", desc: "PLA Silk" },
   { id: "purple", name: "סגול חצות", hex: "#603BA0", desc: "PLA" },
-  { id: "pink", name: "ורוד פלמינגו", hex: "#FE5D80", desc: "PLA" },
+  { id: "pink", name: "ורוד בזוקה", hex: "#FE5D80", desc: "PLA" },
   { id: "glow", name: "זוהר בחושך", hex: "#7EE787", desc: "Glow PLA", kind: "glow" },
 ];
