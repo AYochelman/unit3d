@@ -33,6 +33,10 @@ import { BASE_KEYS, EXTRA_KEY_PRICE, KEYCAP_ICONS, MAX_LETTERS, keycapCount, key
 
 type Mode = "text" | "design";
 
+// The flat keychain stays reachable by link (product cards, soldier pages) but
+// is out of the picker: the 3D one and the keycap one cover it (owner, 11.12).
+const PICKER_PRODUCTS = CONFIG_PRODUCTS.filter((p) => p.id !== "keychain");
+
 type Config = {
   product: ConfigProductId;
   model: string;
@@ -154,8 +158,8 @@ export default function ConfiguratorClient({
   const adminUnlocked = useAdminStore((s) => s.unlocked);
   const settings = useAdminStore((s) => s.settings);
 
-  const startProduct = initialProduct && Object.hasOwn(CONFIG_PRODUCT_BY_ID, initialProduct) ? initialProduct : "keychain";
-  const [step, setStep] = useState(startProduct === "keychain" ? 0 : 1);
+  const startProduct = initialProduct && Object.hasOwn(CONFIG_PRODUCT_BY_ID, initialProduct) ? initialProduct : "name_keychain";
+  const [step, setStep] = useState(startProduct === initialProduct ? 1 : 0);
   const [config, setConfig] = useState<Config>({
     product: startProduct,
     model: CONFIG_PRODUCT_BY_ID[startProduct].models?.items[0]?.id ?? "",
@@ -451,7 +455,7 @@ export default function ConfiguratorClient({
                   <h3 className="text-xl font-extrabold mb-1">מה מעצבים?</h3>
                   <p className="text-sm text-ink-400 mb-5">בחר מוצר. המחיר הבסיסי כולל טקסט.</p>
                   <div className="grid grid-cols-2 gap-2">
-                    {CONFIG_PRODUCTS.map((p) => (
+                    {PICKER_PRODUCTS.map((p) => (
                       <button
                         key={p.id}
                         onClick={() => selectProduct(p.id)}
