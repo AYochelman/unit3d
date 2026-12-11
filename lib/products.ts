@@ -624,7 +624,7 @@ const CONFIG_PRODUCTS_ALL: ConfigProduct[] = [
     hasShape: false, hasSize: false, hasText: true, hasDesigner: true, face: [40, 140],
   },
   {
-    id: "bag_tag", label: "BAG TAG", desc: "תג לתיק אימון או לתיק גולף.",
+    id: "bag_tag", label: "תג לתיק", desc: "תג לתיק אימון או לתיק גולף.",
     art: "bagtag", image: shelfPhoto("mw-710726"), basePrice: 45, hours: 0.9, grams: 13, material: "pla_plus",
     hasShape: false, hasSize: false, hasText: true, hasDesigner: true, face: [55, 80],
   },
