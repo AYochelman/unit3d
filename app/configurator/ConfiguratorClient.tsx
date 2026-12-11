@@ -28,6 +28,8 @@ import { useOrderStore } from "@/lib/order-store";
 import type { ConfigProduct, ConfigProductId, Design, ShapeId, SizeId } from "@/lib/types";
 import StyledKeychain3D from "@/components/demo3d/StyledKeychain3D";
 import { STYLES, nearestFilament, type StyleId } from "@/components/demo3d/style-meta";
+import KeycapPreview from "@/components/KeycapPreview";
+import { BASE_KEYS, EXTRA_KEY_PRICE, KEYCAP_ICONS, MAX_LETTERS, keycapCount, keycapLetters, keycapSurcharge, type KeycapIconId } from "@/lib/keycaps";
 
 type Mode = "text" | "design";
 
@@ -46,6 +48,8 @@ type Config = {
   /** name_keychain: the 3D style, and the base colour when the style has two. */
   style: StyleId;
   color2: string;
+  /** keycap_keychain: the key after the name. */
+  icon: KeycapIconId;
 };
 
 type StepId = "product" | "model" | "style" | "shape" | "text" | "color" | "size" | "qty";
@@ -166,6 +170,7 @@ export default function ConfiguratorClient({
     design: emptyDesign(CONFIG_PRODUCT_BY_ID[startProduct].face[0], CONFIG_PRODUCT_BY_ID[startProduct].face[1]),
     style: "outline",
     color2: "black",
+    icon: "heart",
   });
 
   const update = <K extends keyof Config>(k: K, v: Config[K]) => setConfig((c) => ({ ...c, [k]: v }));
@@ -178,6 +183,8 @@ export default function ConfiguratorClient({
   const sizeObj = product.hasSize ? (sizes.find((s) => s.id === config.size) ?? sizes[0]) : null;
   const colorObj = FILAMENTS.find((f) => f.id === config.color)!;
   const is3d = config.product === "name_keychain";
+  const isKeycap = config.product === "keycap_keychain";
+  const keys = isKeycap ? keycapCount(config.text, config.icon) : 0;
   const styleObj = STYLES.find((s) => s.id === config.style) ?? STYLES[1];
   const color2Obj = FILAMENTS.find((f) => f.id === config.color2) ?? colorObj;
   // A second filament only when the style has two parts and they differ.
@@ -187,7 +194,8 @@ export default function ConfiguratorClient({
   const material = MATERIAL_BY_ID[materialId];
   const modelLabel = product.models?.items.find((m) => m.id === config.model)?.label;
 
-  const face: [number, number] = sizeObj ? parseFace(sizeObj.dim, product.face) : product.face;
+  // Keycap keychain: ~18mm per key plus the ends.
+  const face: [number, number] = isKeycap ? [Math.max(keys, 1) * 18 + 8, 18] : sizeObj ? parseFace(sizeObj.dim, product.face) : product.face;
   const design = rescaleDesign(config.design, face[0], face[1]);
   const hasDesign = config.mode === "design" && design.elements.length > 0;
   const designColors = hasDesign ? designColorCount(design) : 0;
@@ -196,6 +204,7 @@ export default function ConfiguratorClient({
     // The 3D name keychain: the style is the shape and the font, so it is
     // style → colours → name, and nothing else.
     if (product.id === "name_keychain") return ["product", "style", "color", "text", "qty"];
+    if (product.id === "keycap_keychain") return ["product", "color", "text", "qty"];
     const s: StepId[] = ["product"];
     if (product.models) s.push("model");
     if (product.hasShape) s.push("shape");
@@ -227,7 +236,8 @@ export default function ConfiguratorClient({
     matSurcharge +
     (product.hasShape && shape === "emblem" ? 10 : 0) +
     (hasDesign ? DESIGN_SURCHARGE + Math.max(0, designColors - 1) * DESIGN_EXTRA_COLOR : 0) +
-    (twoColour3d ? KEYCHAIN_3D_EXTRA_COLOR : 0);
+    (twoColour3d ? KEYCHAIN_3D_EXTRA_COLOR : 0) +
+    keycapSurcharge(keys);
   const discount = bulkDiscount(config.qty);
   const totalPrice = lineTotal(unitPrice, config.qty);
 
@@ -236,7 +246,8 @@ export default function ConfiguratorClient({
   const hours = sizeObj ? parseHours(sizeObj.time) : product.hours;
   // "Ø90mm ×4" is four printed pieces, not one — count them for the material cost.
   const pieces = Number(sizeObj?.dim.match(/×\s*(\d+)\s*$/)?.[1] ?? 1);
-  const grams = Math.round(product.grams * Math.max(0.4, areaRatio) * pieces);
+  // A keycap keychain grows by one key per letter; its face is fixed.
+  const grams = isKeycap ? Math.round((product.grams * Math.max(keys, 1)) / BASE_KEYS) : Math.round(product.grams * Math.max(0.4, areaRatio) * pieces);
   const cost = estimateCost(
     { grams, hours, material: materialId, colors: hasDesign ? designColors : twoColour3d ? 2 : 1, qty: config.qty, price: totalPrice / config.qty },
     settings,
@@ -275,12 +286,15 @@ export default function ConfiguratorClient({
         : `צבע: ${colorObj.name} · ${material.name}`);
       lines.push(`שם: "${config.text}"`);
     } else lines.push(`צבע: ${colorObj.name} · ${material.name}`);
-    if (product.hasText && !is3d) {
+    if (isKeycap) {
+      lines.push(`שם: "${keycapLetters(config.text).join("")}"`);
+      lines.push(`אייקון: ${KEYCAP_ICONS.find((i) => i.id === config.icon)?.label} · ${keys} מקשים עם מתגים`);
+    } else if (product.hasText && !is3d) {
       if (hasDesign) lines.push(...designSummary(design));
       else lines.push(`טקסט: "${config.text}${config.number ? " " + config.number : ""}" · ${fontObj.name}`);
     }
     if (sizeObj) lines.push(`גודל: ${sizeObj.label} (${sizeObj.dim})`);
-    else lines.push(`מידה: ${face[0]}×${face[1]}mm`);
+    else if (!isKeycap) lines.push(`מידה: ${face[0]}×${face[1]}mm`);
     lines.push(`כמות: ${config.qty}${discount ? ` · ${BULK_NOTE}` : ""}`);
 
     const { design: _design, ...rest } = config;
@@ -373,6 +387,8 @@ export default function ConfiguratorClient({
                         exportName={adminUnlocked ? `keychain-${config.style}-${config.text}` : undefined}
                       />
                     </div>
+                  ) : isKeycap ? (
+                    <KeycapPreview text={config.text} icon={config.icon} color={colorObj.hex} />
                   ) : <ProductPreview
                     product={product}
                     shape={shape}
@@ -574,7 +590,37 @@ export default function ConfiguratorClient({
                     )}
                   </div>
 
-                  {is3d ? (
+                  {isKeycap ? (
+                    <div>
+                      <p className="text-sm text-ink-400 mb-5">
+                        כל אות על מקש משלה. עד {MAX_LETTERS} אותיות. המחיר כולל עד {BASE_KEYS} מקשים, וכל מקש נוסף עוד {fmtILS(EXTRA_KEY_PRICE)}.
+                      </p>
+                      <Field label="שם">
+                        <Input value={config.text} onChange={(e) => update("text", keycapLetters(e.target.value).join(""))} placeholder="נועה" />
+                      </Field>
+                      <div className="text-sm font-semibold mt-5 mb-2">מקש אייקון בסוף</div>
+                      <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
+                        {KEYCAP_ICONS.map((i) => (
+                          <button
+                            key={i.id}
+                            type="button"
+                            onClick={() => update("icon", i.id)}
+                            aria-pressed={config.icon === i.id}
+                            className={cn(
+                              "h-14 rounded-xl border-2 flex flex-col items-center justify-center gap-1 text-[11px] transition-all",
+                              config.icon === i.id ? "border-flame bg-flame/5" : "border-ink-800 bg-ink-950 hover:border-ink-700",
+                            )}
+                          >
+                            {i.path ? (
+                              <svg viewBox="0 0 24 24" className="w-5 h-5" aria-hidden><path d={i.path} fill="currentColor" /></svg>
+                            ) : <span className="h-5 leading-5">—</span>}
+                            {i.label}
+                          </button>
+                        ))}
+                      </div>
+                      <div className="mt-4 font-mono text-[11px] text-ink-400" dir="ltr">keys: {keys}{keycapSurcharge(keys) ? ` · +${fmtILS(keycapSurcharge(keys))}` : ""}</div>
+                    </div>
+                  ) : is3d ? (
                     <div>
                       <p className="text-sm text-ink-400 mb-5">השם על המחזיק. הגופן נקבע לפי הסטייל, והמחזיק נבנה מחדש עם כל אות.</p>
                       <Field label="שם">

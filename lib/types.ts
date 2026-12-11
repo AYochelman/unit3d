@@ -415,6 +415,7 @@ export type Product = {
 export type ConfigProductId =
   | "keychain"
   | "name_keychain"
+  | "keycap_keychain"
   | "pet_tag"
   | "dog_tag"
   | "phone_case"

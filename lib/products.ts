@@ -545,6 +545,13 @@ const CONFIG_PRODUCTS_ALL: ConfigProduct[] = [
     hasShape: false, hasSize: false, hasText: true, hasDesigner: false, face: [70, 24],
   },
   {
+    // Owner, 11.12 (seen in an Instagram ad): a row of real keyboard keys, one
+    // letter each, on real switches that click. Price per key: lib/keycaps.ts.
+    id: "keycap_keychain", label: "מחזיק מקשים עם שם", desc: "כל אות על מקש נפרד, עם קליק אמיתי של מקלדת. עד 7 אותיות ואייקון.",
+    art: "keychain", basePrice: 39, hours: 1.4, grams: 14, material: "pla_plus",
+    hasShape: false, hasSize: false, hasText: true, hasDesigner: false, face: [80, 18],
+  },
+  {
     id: "keychain", label: "מחזיק מפתחות", desc: "שם, מספר אישי, סמל יחידה.",
     art: "keychain", image: shelfPhoto("mw-65972"), basePrice: 55, hours: 1.5, grams: 12, material: "pla_plus",
     hasShape: true, hasSize: true, hasText: true, hasDesigner: true, face: [50, 35],
