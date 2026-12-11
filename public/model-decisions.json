@@ -1,4 +1,97 @@
 {
   "version": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "id": "1227150",
+      "decision": "approved",
+      "shelf": "smoke",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "2479943",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "2865905",
+      "decision": "approved",
+      "shelf": "statues",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3426002",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3611483",
+      "decision": "approved",
+      "shelf": "statues",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3671729",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3740936",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3743009",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3743302",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3753961",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3755363",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3759705",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3763847",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3764662",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3768202",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    },
+    {
+      "id": "3775967",
+      "decision": "rejected",
+      "at": "2026-12-11T12:03:24.295Z"
+    }
+  ]
 }
