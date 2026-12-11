@@ -25,6 +25,9 @@
     },
     "home-door-sign-custom": {
       "price": 40
+    },
+    "cfg-keycap_keychain": {
+      "price": 39
     }
   },
   "pricing": {
