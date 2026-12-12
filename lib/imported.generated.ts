@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 994
+// Items: 996
 
 import type { ImportedModel } from "./imported";
 
@@ -32334,6 +32334,50 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "status": "live",
     "holds": [],
     "licenseChecked": true
+  },
+  {
+    "id": "mw-3751116",
+    "name": "Articulated Axolotl | Flexi Fidget | No AMS",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 0.73,
+    "grams": 9,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US4a1b96d9c87b37/design/78708d7d6e892f0e.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "HighIQ",
+    "sourceUrl": "https://makerworld.com/en/models/3751116-articulated-axolotl-flexi-fidget-no-ams",
+    "license": "Standard Digital File License",
+    "downloads": 1287,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 1.47,
+    "gramsAms": 22
+  },
+  {
+    "id": "mw-3768047",
+    "name": "Flint the Flexi Alligator - Articulated Reptile",
+    "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
+    "shelf": "flexi",
+    "hours": 5.32,
+    "grams": 96,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/1122700320/USb4c9a40f601d80/h5yjy68qq2/design/7b9f8219d7e940ec.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "OverdoseCreative",
+    "sourceUrl": "https://makerworld.com/en/models/3768047-flint-the-flexi-alligator-articulated-reptile",
+    "license": "Standard Digital File License",
+    "downloads": 764,
+    "hue": 90,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 23.36,
+    "gramsAms": 286
   }
 ];
 
