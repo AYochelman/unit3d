@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 996
+// Items: 1012
 
 import type { ImportedModel } from "./imported";
 
@@ -32378,6 +32378,448 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "hoursAms": 23.36,
     "gramsAms": 286
+  },
+  {
+    "id": "mw-3477680",
+    "name": "Under Monitor Phone Holder Mount",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 2.48,
+    "grams": 85,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8af1ed0a57a039/design/942e4720ee03abf2.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Somusgrove",
+    "sourceUrl": "https://makerworld.com/en/models/3477680-under-monitor-phone-holder-mount",
+    "license": "Standard Digital File License",
+    "downloads": 29005,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-2812978",
+    "name": "Custom Name Desk Organizer – The Perfect 3D Gift",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 4.28,
+    "grams": 153,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USef47e9ceedefe5/design/2abc1005cf097971.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Voy_Zoro",
+    "sourceUrl": "https://makerworld.com/en/models/2812978-custom-name-desk-organizer-the-perfect-3d-gift",
+    "license": "Standard Digital File License",
+    "downloads": 9703,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 153,
+        "h": 4.28
+      },
+      {
+        "g": 208,
+        "h": 5.68
+      }
+    ]
+  },
+  {
+    "id": "mw-1443252",
+    "name": "Stick Daddy – The Scrub Daddy's New Best Friend",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 2.56,
+    "grams": 72,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US5111cd8bc0cb59/design/2025-06-06_e918c9fd785ce.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "zhawa.tinkers",
+    "sourceUrl": "https://makerworld.com/en/models/1443252-stick-daddy-the-scrub-daddy-s-new-best-friend",
+    "license": "Standard Digital File License",
+    "downloads": 8330,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 3.55,
+    "gramsAms": 106
+  },
+  {
+    "id": "mw-144297",
+    "name": "Beer protector",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.55,
+    "grams": 14,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USa2079442f043ab/design/2024-01-17_0f3a046a72995.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "BENOengineering",
+    "sourceUrl": "https://makerworld.com/en/models/144297-beer-protector",
+    "license": "Standard Digital File License",
+    "downloads": 38031,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 0.79,
+    "gramsAms": 18,
+    "plates": [
+      {
+        "g": 14,
+        "h": 0.55
+      },
+      {
+        "g": 28,
+        "h": 0.94
+      },
+      {
+        "g": 108,
+        "h": 2.88
+      }
+    ]
+  },
+  {
+    "id": "mw-1209640",
+    "name": "Beer battery crate",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 2.98,
+    "grams": 71,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US593ff6b474fb36/design/2025-03-14_72cc6e1cddd47.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "JS Ball python",
+    "sourceUrl": "https://makerworld.com/en/models/1209640-beer-battery-crate",
+    "license": "CC0",
+    "downloads": 49376,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1456827",
+    "name": "PopTop Lite",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.26,
+    "grams": 35,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USaf985d7c738113/design/2025-07-11_12c8ebc9ae6818.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Runswithscssors",
+    "sourceUrl": "https://makerworld.com/en/models/1456827-poptop-lite",
+    "license": "Standard Digital File License",
+    "downloads": 29211,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 7.14,
+    "gramsAms": 114,
+    "plates": [
+      {
+        "g": 35,
+        "h": 1.26
+      },
+      {
+        "g": 69,
+        "h": 2.38
+      },
+      {
+        "g": 137,
+        "h": 4.55
+      }
+    ]
+  },
+  {
+    "id": "mw-2434946",
+    "name": "Beer Bottle Opener",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.65,
+    "grams": 17,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US6006bd08c30599/design/11f948c69f427174.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "DDDP",
+    "sourceUrl": "https://makerworld.com/en/models/2434946-beer-bottle-opener",
+    "license": "Standard Digital File License",
+    "downloads": 23137,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-958472",
+    "name": "Modern Circular Vase. Fur Style Texture vase.",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 4.7,
+    "grams": 104,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US17fd431c8045ef/design/2025-01-06_2e3e33cffe35.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Abstractia Design",
+    "sourceUrl": "https://makerworld.com/en/models/958472-modern-circular-vase-fur-style-texture-vase",
+    "license": "Standard Digital File License",
+    "downloads": 2601,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 104,
+        "h": 4.7
+      },
+      {
+        "g": 232,
+        "h": 4.99
+      }
+    ]
+  },
+  {
+    "id": "mw-1187372",
+    "name": "Tulip clicker",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 1.88,
+    "grams": 26,
+    "size": "~60mm",
+    "colors": 4,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USf2f985633eef3e/design/2025-03-08_5734876042627.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Csicsu",
+    "sourceUrl": "https://makerworld.com/en/models/1187372-tulip-clicker",
+    "license": "Standard Digital File License",
+    "downloads": 3253,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 1.14,
+    "gramsAms": 29
+  },
+  {
+    "id": "mw-1021047",
+    "name": "Rose decor",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 5.51,
+    "grams": 100,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USde717c712e7571/design/2025-01-21_5d9cb692a8245.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "29FLO",
+    "sourceUrl": "https://makerworld.com/en/models/1021047-rose-decor",
+    "license": "Standard Digital File License",
+    "downloads": 14928,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 4.05,
+    "gramsAms": 43
+  },
+  {
+    "id": "mw-2587858",
+    "name": "Heart Vase with Lid",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.94,
+    "grams": 52,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US96d38c51b6d795/design/bca527ef7c5ab32b.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "G.M. 3D",
+    "sourceUrl": "https://makerworld.com/en/models/2587858-heart-vase-with-lid",
+    "license": "Standard Digital File License",
+    "downloads": 8722,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 52,
+        "h": 1.94
+      },
+      {
+        "g": 109,
+        "h": 5.91
+      },
+      {
+        "g": 190,
+        "h": 10.85
+      }
+    ]
+  },
+  {
+    "id": "mw-114898",
+    "name": "Vase",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.52,
+    "grams": 35,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/UScc804ab30d42a3/design/2023-12-30_fd0b0b006c127.webp?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "mackie2109",
+    "sourceUrl": "https://makerworld.com/en/models/114898-vase",
+    "license": "Standard Digital File License",
+    "downloads": 29963,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 35,
+        "h": 1.52
+      },
+      {
+        "g": 83,
+        "h": 2.8
+      },
+      {
+        "g": 120,
+        "h": 5.8
+      },
+      {
+        "g": 209,
+        "h": 7.11
+      }
+    ]
+  },
+  {
+    "id": "mw-16357",
+    "name": "MCM Vase",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 5.51,
+    "grams": 211,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/UScdf9d2cb9d1f2c/design/2023-09-22_d65b322d08f15.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Lofted Goods",
+    "sourceUrl": "https://makerworld.com/en/models/16357-mcm-vase",
+    "license": "Standard Digital File License",
+    "downloads": 36198,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 5.36,
+    "gramsAms": 205
+  },
+  {
+    "id": "mw-862583",
+    "name": "Ring of Feline Longing",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.48,
+    "grams": 3,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8c5f7d2a94a012/design/2024-12-09_32b2106cb24d2.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "sduppleganger",
+    "sourceUrl": "https://makerworld.com/en/models/862583-ring-of-feline-longing",
+    "license": "Standard Digital File License",
+    "downloads": 21434,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 3,
+        "h": 0.48
+      },
+      {
+        "g": 36,
+        "h": 10.7
+      }
+    ]
+  },
+  {
+    "id": "mw-60457",
+    "name": "Ringosaurus Ring Holder",
+    "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
+    "shelf": "flexi",
+    "hours": 1.14,
+    "grams": 13,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US214c2defecdccd/design/2023-11-09_jod1zdrrtt36.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Asphalt3D",
+    "sourceUrl": "https://makerworld.com/en/models/60457-ringosaurus-ring-holder",
+    "license": "BY",
+    "downloads": 19189,
+    "hue": 90,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 13,
+        "h": 1.14
+      },
+      {
+        "g": 24,
+        "h": 1.94
+      }
+    ]
+  },
+  {
+    "id": "mw-2312272",
+    "name": "Bubbly Dish",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 2.34,
+    "grams": 72,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US5bb9f5c35fcc8f/design/5d2bf4a2234c73c6.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "BAUGR STUDIO",
+    "sourceUrl": "https://makerworld.com/en/models/2312272-bubbly-dish",
+    "license": "Standard Digital File License",
+    "downloads": 19366,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 72,
+        "h": 2.34
+      },
+      {
+        "g": 114,
+        "h": 4.3
+      }
+    ]
   }
 ];
 
