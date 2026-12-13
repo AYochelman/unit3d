@@ -1,17 +1,17 @@
 {
   "sweep": {
-    "readAt": "2026-12-12T13:09:07.676+00:00",
-    "checkedAt": "2026-12-12T21:31:07.423Z",
+    "readAt": "2026-12-13T09:18:06.556+00:00",
+    "checkedAt": "2026-12-13T20:52:40.409Z",
     "models": 271,
     "likes": 20,
-    "newToQueue": 0
+    "newToQueue": 3
   },
   "nightly": {
-    "ranAt": "2026-12-12T21:47:17.686Z",
+    "ranAt": "2026-12-13T21:08:11.400Z",
     "blockedCollections": 6,
     "collections": 8,
-    "newForApproval": 5,
-    "alreadyHandled": 445
+    "newForApproval": 7,
+    "alreadyHandled": 446
   },
   "decisions": {
     "appliedAt": "2026-12-12T15:28:15.706Z",
