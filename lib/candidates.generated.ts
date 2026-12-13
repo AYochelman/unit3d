@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 17
-// Collected: 2026-12-12T19:43:02.072Z
+// Collected: 2026-12-13T19:09:44.704Z
 
 import type { Candidate } from "./candidates";
 
@@ -133,33 +133,14 @@ export const CANDIDATES: Candidate[] = [
     "tags": "squishy · fidget · sensory · stress relief · tpu · flexible"
   },
   {
-    "id": "3764102",
-    "title": "Buckme Credit card holder",
-    "slug": "buckme-credit-card-holder",
-    "license": "MakerWorld Exclusive License",
-    "creator": "Filon_troop",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US6613debd7d24f9/design/a490819caffe8c54.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 664,
-    "likes": 305,
-    "grams": 7,
-    "hours": 0.45,
-    "colors": 2,
-    "suggested": "home",
-    "warnings": [
-      "רישיון בלעדי"
-    ],
-    "via": "trending",
-    "tags": "GTA · GTA VI · buckme"
-  },
-  {
     "id": "3764006",
     "title": "Wrapping Paper Roll Clip, Thin Springy Band",
     "slug": "wrapping-paper-roll-clip-thin-springy-band",
     "license": "BY-NC-SA",
     "creator": "Tifferzzz",
     "image": "https://makerworld.bblmw.com/makerworld/model/USe833a39f1dff08/design/f0cc7cf86ce35986.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 533,
-    "likes": 255,
+    "downloads": 1096,
+    "likes": 496,
     "grams": 6,
     "hours": 0.47,
     "colors": 1,
@@ -171,38 +152,21 @@ export const CANDIDATES: Candidate[] = [
     "tags": "wrapping paper · gift wrap · holiday · christmas · organization · storage"
   },
   {
-    "id": "3786348",
-    "title": "Clark Griswold",
-    "slug": "clark-griswold",
+    "id": "3796027",
+    "title": "Bubblegum PS5 Controller Stand",
+    "slug": "bubblegum-ps5-controller-stand",
     "license": "Standard Digital File License",
-    "creator": "novYTerra🌿",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US9c2685ad5c8d9c/design/cc03ea200649a6f2.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 458,
-    "likes": 249,
-    "grams": 119,
-    "hours": 8.49,
-    "colors": 8,
-    "suggested": "statues",
-    "warnings": [],
-    "via": "trending",
-    "tags": "grumpy · Christmas · Christmas 2026 · Christmas\\ · christmas · figure"
-  },
-  {
-    "id": "3775912",
-    "title": "Flexi Rabbit | Cute Articulated Bunny Fidget Toy",
-    "slug": "flexi-rabbit-cute-articulated-bunny-fidget-toy",
-    "license": "Standard Digital File License",
-    "creator": "Babazorras 3D",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USc4258473e5ad7f/design/a3dc9ca4f77b81dd.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 372,
-    "likes": 286,
-    "grams": 103,
-    "hours": 5.82,
+    "creator": "Mad power",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/031b2616d85e9256.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 900,
+    "likes": 512,
+    "grams": 73,
+    "hours": 2.79,
     "colors": 1,
-    "suggested": "fidget",
+    "suggested": "home",
     "warnings": [],
     "via": "trending",
-    "tags": "rabbit · bunny · articulated · flexi · fidget toy · flexi rabbit"
+    "tags": "controller · stand · holder · gamepad · ps5 · playstation"
   },
   {
     "id": "3785872",
@@ -211,8 +175,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "MakerWorld Exclusive License",
     "creator": "BLACK PUNK",
     "image": "https://makerworld.bblmw.com/makerworld/model/USbaba6a97781d99/design/28300d0fa8b97c68.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 360,
-    "likes": 214,
+    "downloads": 758,
+    "likes": 458,
     "grams": 177,
     "hours": 4.23,
     "colors": 1,
@@ -224,14 +188,48 @@ export const CANDIDATES: Candidate[] = [
     "tags": "storage box · organizer · customizable · print in place · parametric · custom dividers"
   },
   {
+    "id": "3775912",
+    "title": "Flexi Rabbit | Cute Articulated Bunny Fidget Toy",
+    "slug": "flexi-rabbit-cute-articulated-bunny-fidget-toy",
+    "license": "Standard Digital File License",
+    "creator": "Babazorras 3D",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USc4258473e5ad7f/design/a3dc9ca4f77b81dd.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 680,
+    "likes": 435,
+    "grams": 103,
+    "hours": 5.82,
+    "colors": 1,
+    "suggested": "fidget",
+    "warnings": [],
+    "via": "trending",
+    "tags": "rabbit · bunny · articulated · flexi · fidget toy · flexi rabbit"
+  },
+  {
+    "id": "3786348",
+    "title": "Clark Griswold",
+    "slug": "clark-griswold",
+    "license": "Standard Digital File License",
+    "creator": "novYTerra🌿",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US9c2685ad5c8d9c/design/cc03ea200649a6f2.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 639,
+    "likes": 332,
+    "grams": 119,
+    "hours": 8.48,
+    "colors": 8,
+    "suggested": "statues",
+    "warnings": [],
+    "via": "trending",
+    "tags": "grumpy · Christmas · Christmas 2026 · Christmas\\ · christmas · figure"
+  },
+  {
     "id": "3779801",
     "title": "Drawing toy No 28",
     "slug": "drawing-toy-no-28",
     "license": "BY-ND",
     "creator": "Valdis Torms",
     "image": "https://makerworld.bblmw.com/makerworld/model/US52b735a98a63e0/design/6f3c74e6047e626d.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 339,
-    "likes": 218,
+    "downloads": 636,
+    "likes": 323,
     "grams": 24,
     "hours": 1.68,
     "colors": 1,
@@ -247,8 +245,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "CoinCraft3D",
     "image": "https://makerworld.bblmw.com/makerworld/model/USf0de45c35de90b/design/a36bb3eb31d4066b.jpeg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 329,
-    "likes": 221,
+    "downloads": 602,
+    "likes": 423,
     "grams": 146,
     "hours": 7.61,
     "colors": 2,
@@ -258,14 +256,52 @@ export const CANDIDATES: Candidate[] = [
     "tags": "Christmas · Christmas 2026 · Christmas collection · Christmas\\ · christmas · lantern"
   },
   {
+    "id": "3778219",
+    "title": "Doctor Doom Popcorn Bowl | Avengers Doomsday",
+    "slug": "doctor-doom-popcorn-bowl-avengers-doomsday",
+    "license": "Standard Digital File License",
+    "creator": "GlimzoWatcher",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US25c1211cbcabb6/design/f0c44e2a44521d5c.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 556,
+    "likes": 405,
+    "grams": 593,
+    "hours": 15.03,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "trending",
+    "tags": "doctor doom · dr doom · avengers doomsday · avengers doomsday 2026 · doomsday · avengers"
+  },
+  {
+    "id": "3764732",
+    "title": "Altıgen IKEA Skadis Tablo",
+    "slug": "hexagon-ikea-skadis-plate",
+    "license": "Standard Digital File License",
+    "creator": "DabStudio",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US1823c0a15ebede/design/10af2c9204471037.jfif?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 500,
+    "likes": 521,
+    "grams": 279,
+    "hours": 9.15,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "trending",
+    "tags": "IKEA · SKADIS · 3D · Organizer"
+  },
+  {
     "id": "3786127",
     "title": "Japanese Oni Incense Waterfall",
     "slug": "japanese-oni-incense-waterfall",
     "license": "Standard Digital File License",
     "creator": "F2 Design",
     "image": "https://makerworld.bblmw.com/makerworld/model/971283577/US3be98c04871f53/c3yl57p7wi/design/061af862549f8c6f.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 196,
-    "likes": 273,
+    "downloads": 299,
+    "likes": 439,
     "grams": 127,
     "hours": 14.28,
     "colors": 1,
@@ -273,39 +309,5 @@ export const CANDIDATES: Candidate[] = [
     "warnings": [],
     "via": "trending",
     "tags": ""
-  },
-  {
-    "id": "3777083",
-    "title": "String Light Fireworks Village Windowsill Diorama",
-    "slug": "string-light-fireworks-village-windowsill-diorama",
-    "license": "Standard Digital File License",
-    "creator": "3D2K",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USd705342166d320/design/e0e5350c896e336d.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 109,
-    "likes": 257,
-    "grams": 230,
-    "hours": 7.54,
-    "colors": 1,
-    "suggested": "home",
-    "warnings": [],
-    "via": "trending",
-    "tags": "winter · Christmas · christmas · newyearseve · Light · windowsill"
-  },
-  {
-    "id": "3776143",
-    "title": "Goth Witchy Handmade Craft Work Tray DIY Organizer",
-    "slug": "goth-witchy-handmade-craft-work-tray-diy-organizer",
-    "license": "Standard Digital File License",
-    "creator": "o0 john titor 0o",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US12bf5f3f4fb1fb/design/b1f76a5b5d31bdf0.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 72,
-    "likes": 249,
-    "grams": 129,
-    "hours": 8.65,
-    "colors": 1,
-    "suggested": "office",
-    "warnings": [],
-    "via": "trending",
-    "tags": "goth craft tray handmade work tray diy organizer jewelry making tray witchy craft tray crafting · workstation bead organizer herbal preparation tray gothic work tray craft supplies organizer · witchcraft tray baroque organizer jewelry making organizer multipurpose tray hobby · organizer pentacle tray triple moon decor gothic desk accessories goth stl file 3d printable craft · goth handmade craft work tray with multiple compartments for jewelry making and diy projects · goth witchy multipurpose work tray with pentacle triple moon crystals and baroque decorations"
   }
 ];
