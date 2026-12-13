@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-12T20:40:18.332Z
+// Collected: 2026-12-13T19:55:58.247Z
 
 import type { Candidate } from "./candidates";
 
@@ -255,6 +255,23 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: jewelry",
       "tags": "elf · ear · elf ears · elf earrings · elf accessories · elf jewelry"
+    },
+    {
+      "id": "2318662",
+      "title": "Daisy (Marguerite) – No Supports, No AMS Required",
+      "slug": "daisy-marguerite-no-supports-no-ams-required",
+      "license": "Standard Digital File License",
+      "creator": "Bruce Wen Design",
+      "image": "https://makerworld.bblmw.com/makerworld/model/US1565b383695e39/design/d2d8dcc14f658e93.png?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 6546,
+      "likes": 3917,
+      "grams": 30,
+      "hours": 2.04,
+      "colors": 3,
+      "suggested": "home",
+      "warnings": [],
+      "via": "search: tulip",
+      "tags": "daisy · flower · cute · beautiful · colorful · rose"
     }
   ],
   "purim": [],
