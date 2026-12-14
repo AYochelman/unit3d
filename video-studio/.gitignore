@@ -1,0 +1,4 @@
+story/*.html
+story/three.module.min.js
+tools/node_modules/
+fx/

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@fontsource/heebo": "^5.3.0",
+    "node-unrar-js": "^2.0.2"
+  }
+}

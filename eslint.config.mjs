@@ -19,6 +19,8 @@ const eslintConfig = [
       "*.cjs",
       // Supabase Edge Functions run on Deno, not in the Next build.
       "supabase/functions/**",
+      // Video tooling scripts (Playwright/ffmpeg), not part of the site.
+      "video-studio/**",
     ],
   },
   ...coreWebVitals,

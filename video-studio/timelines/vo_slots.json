@@ -1,0 +1,8 @@
+[
+ {"src":"/home/user/unit3d/public/videos/hero-live.mp4","ss":11.5,"speed":1.4,"dur":3.55,"t0":0,"x":0,"y":0,"w":1080,"h":1920,"vf":"boxblur=40:3,eq=brightness=-0.28"},
+ {"src":"/home/user/unit3d/public/videos/hero-live.mp4","ss":11.5,"speed":1.4,"dur":3.55,"t0":0,"x":40,"y":560,"w":1000,"h":563},
+ {"src":"/home/user/unit3d/public/video/options/own-chamber.mp4","ss":0,"speed":1.9,"dur":4.75,"t0":5.65,"x":0,"y":0,"w":1080,"h":1920,"vf":"boxblur=40:3,eq=brightness=-0.28"},
+ {"src":"/home/user/unit3d/public/video/options/own-chamber.mp4","ss":0,"speed":1.9,"dur":4.75,"t0":5.65,"x":40,"y":560,"w":1000,"h":563},
+ {"src":"/home/user/unit3d/public/video/options/own-full-print.mp4","ss":0,"speed":2.9,"dur":3.4,"t0":13.1,"x":0,"y":0,"w":1080,"h":1920,"vf":"boxblur=40:3,eq=brightness=-0.28"},
+ {"src":"/home/user/unit3d/public/video/options/own-full-print.mp4","ss":0,"speed":2.9,"dur":3.4,"t0":13.1,"x":40,"y":560,"w":1000,"h":563}
+]
