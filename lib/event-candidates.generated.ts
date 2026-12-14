@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-13T19:55:58.247Z
+// Collected: 2026-12-14T22:22:34.761Z
 
 import type { Candidate } from "./candidates";
 
@@ -724,6 +724,23 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       ],
       "via": "search: victory day",
       "tags": "birthday · anniversary · medal · gift · celebration · trophy"
+    },
+    {
+      "id": "673371",
+      "title": "Lionel Messi 10 figurative statue",
+      "slug": "lionel-messi-10-figurative-statue",
+      "license": "Standard Digital File License",
+      "creator": "PrussiaGrenadier",
+      "image": "https://makerworld.bblmw.com/makerworld/model/US6e18f7a49ea27e/design/2024-10-01_999d50d55b33d.jpg?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 1547,
+      "likes": 311,
+      "grams": 55,
+      "hours": 3.38,
+      "colors": 1,
+      "suggested": "statues",
+      "warnings": [],
+      "via": "search: victory day",
+      "tags": "messi · star · soccer · football · desk · table"
     }
   ],
   "independence": [

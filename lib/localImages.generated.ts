@@ -2,7 +2,7 @@
 //
 // Remote photo URL → the copy of it stored in public/. Run
 // `npm run fetch:images` after adding models.
-// Images: 10475
+// Images: 10476
 
 export const LOCAL_IMAGES: Record<string, string> = {
   "https://dl2.myminifactory.com/object-assets/5992b909866ea/images/720X720-imgp5831.jpg": "img/catalog/f4da1d23d4d5c008.webp",
@@ -4146,6 +4146,7 @@ export const LOCAL_IMAGES: Record<string, string> = {
   "https://makerworld.bblmw.com/makerworld/model/US6e10e86c254cc/design/2024-11-18_e027bb6838ecf.png": "img/catalog/83f195df70b79d9b.webp",
   "https://makerworld.bblmw.com/makerworld/model/US6e10e86c254cc/design/2024-11-18_e027bb6838ecf.png?x-oss-process=image/resize,w_400/format,webp": "img/catalog/9bad5457d7e3452f.webp",
   "https://makerworld.bblmw.com/makerworld/model/US6e10e86c254cc/design/2024-11-19_eeaf6764cb9cc.jpg": "img/catalog/2dc21061c8e219ec.webp",
+  "https://makerworld.bblmw.com/makerworld/model/US6e18f7a49ea27e/design/2024-10-01_999d50d55b33d.jpg?x-oss-process=image/resize,w_400/format,webp": "img/catalog/b42f2904cfc108ae.webp",
   "https://makerworld.bblmw.com/makerworld/model/US6eadad275084b9/design/590622f1cfe675af.jpg": "img/catalog/4c6f9fcfb8c1df05.webp",
   "https://makerworld.bblmw.com/makerworld/model/US6eadad275084b9/design/590622f1cfe675af.jpg?x-oss-process=image/resize,w_400/format,webp": "img/catalog/2daf98bc41296076.webp",
   "https://makerworld.bblmw.com/makerworld/model/US6eadad275084b9/design/7a495f5a77f4b923.jpg": "img/catalog/67cd20972c4d8be4.webp",
