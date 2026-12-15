@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 23
-// Collected: 2026-12-14T22:10:59.172Z
+// Collected: 2026-12-15T00:41:09.117Z
 
 import type { Candidate } from "./candidates";
 
@@ -34,7 +34,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Slevin",
     "image": "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/c0e2dc14eefa5d25.jpeg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 5869,
+    "downloads": 5870,
     "likes": 4396,
     "grams": 85,
     "hours": 4.42,
@@ -51,7 +51,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "SwagZilla3D",
     "image": "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/3a86f2eb38db4c9e.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 125,
+    "downloads": 126,
     "likes": 31,
     "grams": 120,
     "hours": 4.24,
@@ -68,8 +68,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "🔵 MontoyaMaker",
     "image": "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/6065860e1835b986.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 938,
-    "likes": 395,
+    "downloads": 942,
+    "likes": 397,
     "grams": 12,
     "hours": 1.04,
     "colors": 1,
@@ -85,8 +85,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "BY-SA",
     "creator": "KAMILYATOR",
     "image": "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/8d82d240af4ff270.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1008,
-    "likes": 678,
+    "downloads": 1013,
+    "likes": 680,
     "grams": 32,
     "hours": 1.58,
     "colors": 1,
@@ -102,8 +102,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Fletch",
     "image": "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/52a665af270a112f.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 7423,
-    "likes": 2104,
+    "downloads": 7470,
+    "likes": 2114,
     "grams": 10,
     "hours": 0.73,
     "colors": 1,
