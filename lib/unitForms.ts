@@ -26,7 +26,8 @@ export type UnitFormId =
   | "grinder"
   | "phonecase"
   | "airpods"
-  | "opener";
+  | "opener"
+  | "toothbrush";
 
 /** The two questions are different: is this the emblem, or a thing wearing it. */
 export type UnitFormGroup = "emblem" | "everyday";
@@ -295,6 +296,21 @@ export const UNIT_FORMS: UnitForm[] = [
     art: "keychain",
     photo: "/studio/opener-emblem.webp",
     price: PRODUCT_BY_ID["mw-2968430"]?.price ?? 25,
+  },
+  {
+    // Owner's request (16.12): a travel toothbrush case for soldiers. 9 g and
+    // 0.5 h are the plate figures of MakerWorld 32077, which is in the approval
+    // queue for the home shelf. No photo yet, so the drawing stands in.
+    id: "toothbrush",
+    label: "קייס למברשת שיניים",
+    desc: "נרתיק סגור למברשת שיניים, לתיק או לשטח. הסמל על המכסה.",
+    dim: "~200×30mm",
+    grams: 9,
+    hours: 0.5,
+    material: "pla",
+    group: "everyday",
+    art: "brushcase",
+    price: 35,
   },
 ];
 

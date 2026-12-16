@@ -2,12 +2,63 @@
 //
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
-// Items: 47
-// Updated: 2026-12-16T07:34:41.578Z
+// Items: 50
+// Updated: 2026-12-16T08:52:29.039Z
 
 import type { Candidate } from "./candidates";
 
 export const CANDIDATES: Candidate[] = [
+  {
+    "id": "32077",
+    "title": "Toothbrush Travel Case",
+    "slug": "toothbrush-travel-case",
+    "license": "Standard Digital File License",
+    "creator": "angrelou",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8182c70d8b14f3/design/2023-10-02_4d5c42f4d41d.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 41505,
+    "likes": 10830,
+    "grams": 9,
+    "hours": 0.5,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "tooth · toothbrush · holder · case · brush · teeth"
+  },
+  {
+    "id": "698157",
+    "title": "Sliding case for toothbrushes (non-electric)",
+    "slug": "sliding-case-for-toothbrushes-non-electric",
+    "license": "Standard Digital File License",
+    "creator": "mgm86",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US55e43143d18866/design/5c51f347d68df77f.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 18082,
+    "likes": 5804,
+    "grams": 30,
+    "hours": 1.5,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "toothbrush · toothbrush accessory · toothbrush case · slider · slider box · zahnbuerste"
+  },
+  {
+    "id": "913492",
+    "title": "Simple toothbrush travel case",
+    "slug": "simple-toothbrush-travel-case",
+    "license": "Standard Digital File License",
+    "creator": "Otrebor",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US44161ddb1bece8/design/2024-12-25_b9d03564c311e.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 17932,
+    "likes": 3523,
+    "grams": 8,
+    "hours": 0.64,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "viaggio · viaggi · oralb · custodia · protezione · accessori"
+  },
   {
     "id": "620642",
     "title": "Ipad Tablet Stand by Pork3D.com",
