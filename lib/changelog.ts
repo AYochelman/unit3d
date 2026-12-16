@@ -34,6 +34,12 @@ export const KIND_HE: Record<ChangeKind, string> = {
 
 export const CHANGELOG: ChangeDay[] = [
   {
+    date: "2026-12-16",
+    items: [
+      { kind: "content", text: "22 מוצרים שעוד הופיעו בשם באנגלית (או חצי באנגלית) קיבלו שם בעברית. עכשיו כל 971 המוצרים בשם ובתיאור בעברית" },
+    ],
+  },
+  {
     date: "2026-12-11",
     items: [
       { kind: "content", text: "שמות הצבעים תואמים עכשיו לקטלוג של ProFilament שממנו קנינו: לבן שלג, כתום, אדום פרארי, כחול רויאל, ורוד בזוקה ותכלת שמיים. הגוונים והמחירים לא השתנו" },
