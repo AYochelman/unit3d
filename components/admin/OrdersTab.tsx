@@ -12,8 +12,8 @@ import { useAdminStore } from "@/lib/admin-store";
 import { missingForLine } from "@/lib/parts-orders";
 import { restockLine } from "@/lib/parts";
 import {
-  DELIVERY_BY_ID, deliveryPrice, decodeOrder, doneCount, fulfilment, lineDone, orderTotal, parseOrderMessage,
-  type Fulfilment, type OrderDecision, type PlacedOrder,
+  DELIVERY, DELIVERY_BY_ID, deliveryPrice, decodeOrder, doneCount, fulfilment, lineDone, orderTotal, parseOrderMessage,
+  type DeliveryId, type Fulfilment, type OrderDecision, type PlacedOrder,
 } from "@/lib/orders";
 import { adminDecide, adminOrders, adminProgress, isConfigured, markLiveEmailSent, markReadyEmailSent, saveShipment, sendLiveEmail, sendReadyEmail, sendTestEmail, shopConfig, type EmailResult, type ShopConfig } from "@/lib/orders-remote";
 import { COURIERS, COURIER_BY_ID, courierName, trackUrl, type CourierId, type Shipment } from "@/lib/couriers";
@@ -21,6 +21,15 @@ import { useSupabaseSession } from "@/lib/use-supabase-session";
 import RowBoundary from "./RowBoundary";
 import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";
+
+type SortId = "new" | "old" | "high" | "low" | "name";
+const SORT_HE: Record<SortId, string> = {
+  new: "מהחדש לישן",
+  old: "מהישן לחדש",
+  high: "סכום: גבוה לנמוך",
+  low: "סכום: נמוך לגבוה",
+  name: "לפי שם הלקוח",
+};
 
 const DECISION: { id: OrderDecision; label: string; tone: string }[] = [
   { id: "approved", label: "אישור", tone: "border-good text-good bg-good/10" },
@@ -86,6 +95,8 @@ export default function OrdersTab() {
   const [openRef, setOpenRef] = useState<string | null>(null);
   const [notes, setNotes] = useState<Record<string, string>>({});
   const [only, setOnly] = useState<Fulfilment | "all">("waiting");
+  const [deliveryShow, setDeliveryShow] = useState<DeliveryId | "all">("all");
+  const [sort, setSort] = useState<SortId>("new");
 
   // A way to prove the confirmation mail works without inventing an order.
   const [testTo, setTestTo] = useState("");
@@ -169,8 +180,22 @@ export default function OrdersTab() {
   const isRemote = useCallback((ref: string) => remote.some((o) => o.ref === ref), [remote]);
 
   const shown = useMemo(
-    () => (only === "all" ? orders : orders.filter((o) => fulfilment(o) === only)),
-    [orders, only],
+    () => {
+      // A quote-only order has no total; it sorts as 0 rather than vanishing.
+      const sum = (o: PlacedOrder) => orderTotal(o) ?? 0;
+      return orders
+        .filter((o) => (only === "all" || fulfilment(o) === only) && (deliveryShow === "all" || o.delivery === deliveryShow))
+        .sort((a, b) => {
+          switch (sort) {
+            case "old": return a.at.localeCompare(b.at);
+            case "high": return sum(b) - sum(a) || b.at.localeCompare(a.at);
+            case "low": return sum(a) - sum(b) || b.at.localeCompare(a.at);
+            case "name": return a.customer.name.localeCompare(b.customer.name, "he");
+            default: return b.at.localeCompare(a.at);
+          }
+        });
+    },
+    [orders, only, deliveryShow, sort],
   );
   const count = (f: Fulfilment) => orders.filter((o) => fulfilment(o) === f).length;
 
@@ -347,6 +372,23 @@ export default function OrdersTab() {
             {label}
           </button>
         ))}
+        <select
+          aria-label="סינון לפי משלוח"
+          value={deliveryShow}
+          onChange={(e) => setDeliveryShow(e.target.value as DeliveryId | "all")}
+          className="h-9 px-2 rounded-lg bg-ink-950 border border-ink-800 text-xs text-ink-200"
+        >
+          <option value="all">כל סוגי המשלוח</option>
+          {DELIVERY.map((d) => <option key={d.id} value={d.id}>{d.label}</option>)}
+        </select>
+        <select
+          aria-label="סידור"
+          value={sort}
+          onChange={(e) => setSort(e.target.value as SortId)}
+          className="h-9 px-2 rounded-lg bg-ink-950 border border-ink-800 text-xs text-ink-200"
+        >
+          {(Object.keys(SORT_HE) as SortId[]).map((k) => <option key={k} value={k}>{SORT_HE[k]}</option>)}
+        </select>
         <span className="flex-1" />
         {token && (
           <>
