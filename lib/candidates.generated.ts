@@ -2,12 +2,205 @@
 //
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
-// Items: 36
-// Updated: 2026-12-16T05:42:49.268Z
+// Items: 47
+// Updated: 2026-12-16T07:34:41.578Z
 
 import type { Candidate } from "./candidates";
 
 export const CANDIDATES: Candidate[] = [
+  {
+    "id": "620642",
+    "title": "Ipad Tablet Stand by Pork3D.com",
+    "slug": "ipad-tablet-stand-by-pork3d-com",
+    "license": "Standard Digital File License",
+    "creator": "Pork3D",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US7a9240b3feec19/design/2024-09-03_2f54a73dde887.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 18428,
+    "likes": 2190,
+    "grams": 106,
+    "hours": 2.2,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "tablet accessory · tablet · Ipad · tabletholder · ipadholder · tabletstand"
+  },
+  {
+    "id": "3057744",
+    "title": "Wave • Parametric Device Stand (1-4 Slots)",
+    "slug": "wave-parametric-device-stand-1-4-slots",
+    "license": "Standard Digital File License",
+    "creator": "jorm",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/bba41eb072d4d67d.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 14850,
+    "likes": 5541,
+    "grams": 1638,
+    "hours": 32.89,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "נשלח על ידך",
+    "tags": "laptop · stand · vertical · accessories · accesory · tablet"
+  },
+  {
+    "id": "2221799",
+    "title": "Adjustable Tablet  Holder",
+    "slug": "adjustable-tablet-holder",
+    "license": "Standard Digital File License",
+    "creator": "Dino",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/0277173c88b372c9.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 14366,
+    "likes": 2643,
+    "grams": 106,
+    "hours": 4.01,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "Stand · tablet · graphic tablet · drawing · drawingpad · Art"
+  },
+  {
+    "id": "2625242",
+    "title": "Tri-Angle Phone / Tablet Stand (New Version)",
+    "slug": "tri-angle-phone-tablet-stand-new-version",
+    "license": "Standard Digital File License",
+    "creator": "Kong 3D",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8a86ccba6aba13/design/3fa061ba5da9006f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 11543,
+    "likes": 6381,
+    "grams": 109,
+    "hours": 3.92,
+    "colors": 1,
+    "suggested": "home",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "phone · phone stand · phone holder · phone accessories · phone accesory · mobile phone"
+  },
+  {
+    "id": "991125",
+    "title": "iPad Studio Stand V2",
+    "slug": "ipad-studio-stand-v2",
+    "license": "Standard Digital File License",
+    "creator": "Mason Warner",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-19_dfdd6286304de8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 10678,
+    "likes": 2939,
+    "grams": 99,
+    "hours": 3.54,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "Apple · ipad stand · IPAD · iPad Pro · studio display"
+  },
+  {
+    "id": "944895",
+    "title": "BedEase 2+ Ergonomic tablet stand for lying in bed",
+    "slug": "bedease-2-ergonomic-tablet-stand-for-lying-in-bed",
+    "license": "Standard Digital File License",
+    "creator": "superGeometry",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USf247f1bb4c123e/design/2025-01-03_499f9890afa38.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 7982,
+    "likes": 2296,
+    "grams": 347,
+    "hours": 19.32,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "נשלח על ידך",
+    "tags": "tablet · kindle · stand · ergonomic · holder · tabletholder"
+  },
+  {
+    "id": "817476",
+    "title": "Elegant Tablet Stand",
+    "slug": "elegant-tablet-stand",
+    "license": "Standard Digital File License",
+    "creator": "derhein",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US5324b9b817148a/design/2024-11-24_e97698c0927c88.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 7622,
+    "likes": 1251,
+    "grams": 188,
+    "hours": 3.64,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "tablet · tablet stand · ipad"
+  },
+  {
+    "id": "659733",
+    "title": "Simple Tablet Stand",
+    "slug": "simple-tablet-stand",
+    "license": "Standard Digital File License",
+    "creator": "TSB 3D Printing",
+    "image": "https://makerworld.bblmw.com/makerworld/model/DSM00000000659733/design/2024-09-23_582efc11594ff8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 7635,
+    "likes": 851,
+    "grams": 65,
+    "hours": 2.53,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "tablet · tablet accessory · tabletstand · stand · holder · ipad"
+  },
+  {
+    "id": "1177790",
+    "title": "Floating Second Monitor / iPad / iPhone Stand",
+    "slug": "floating-second-monitor-ipad-iphone-stand",
+    "license": "Standard Digital File License",
+    "creator": "Leon Lab",
+    "image": "https://makerworld.bblmw.com/makerworld/model/UScb5deed9a1164a/design/2025-03-05_f37e5b034702.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 6204,
+    "likes": 4567,
+    "grams": 160,
+    "hours": 8.21,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "display accesories · display · display accessories · display stand · display holder · screen support"
+  },
+  {
+    "id": "811172",
+    "title": "iPad Stand (retro iMac inspired design)",
+    "slug": "ipad-stand-retro-imac-inspired-design",
+    "license": "Standard Digital File License",
+    "creator": "EBdesign",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USb7bd79dba41925/design/2024-11-22_902c4aa3fb2c08.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 3502,
+    "likes": 2036,
+    "grams": 292,
+    "hours": 15.81,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "נשלח על ידך",
+    "tags": "Ipad · ipad stand · g4imac · imac · Apple · DIY"
+  },
+  {
+    "id": "2677579",
+    "title": "Faltbarer Tabletständer – kompakt & verstellbar",
+    "slug": "foldable-tablet-stand-compact-adjustable",
+    "license": "Standard Digital File License",
+    "creator": "Sandman",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USc650dda05ff0ca/design/ebca6729ab71ffe4.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 3543,
+    "likes": 645,
+    "grams": 66,
+    "hours": 1.88,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "נשלח על ידך",
+    "tags": "tablet stand · tablet holder · foldable · folding stand · portable · adjustable"
+  },
   {
     "id": "2438331",
     "title": "Modern Desk Phone Stand",
