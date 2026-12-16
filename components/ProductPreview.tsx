@@ -9,6 +9,8 @@ type Props = {
   text: string;
   number: string;
   colorObj: Filament;
+  /** Second colour for the marks and text (poker chip). */
+  accentHex?: string;
   fontObj: FontOpt;
   /** Free design; when it has elements it replaces the quick text. */
   design: Design | null;
@@ -55,7 +57,7 @@ export function faceKindFor(product: ConfigProduct, shape?: ShapeId): FaceKind {
  * illustrated preview; everything else is drawn from the product face (mm)
  * so the proportions on screen match the print.
  */
-export default function ProductPreview({ product, shape, text, number, colorObj, fontObj, design, face, modelLabel }: Props) {
+export default function ProductPreview({ product, shape, text, number, colorObj, accentHex, fontObj, design, face, modelLabel }: Props) {
   const hasDesign = !!design && design.elements.length > 0;
 
   if (product.id === "keychain" && !hasDesign && KEYCHAIN_SHAPES.includes(shape)) {
@@ -80,7 +82,7 @@ export default function ProductPreview({ product, shape, text, number, colorObj,
   const oy = (H - fh * scale) / 2;
   const fg = colorObj.hex;
   const isLight = ["white", "silver", "gold", "glow"].includes(colorObj.id);
-  const textColor = isLight ? "#0A0A0B" : "#ffffff";
+  const textColor = accentHex ?? (isLight ? "#0A0A0B" : "#ffffff");
   const path = facePath(kind, fw, fh);
   const clipId = `pp-clip-${product.id}`;
 
@@ -139,7 +141,7 @@ export default function ProductPreview({ product, shape, text, number, colorObj,
             // What makes a disc read as a chip: rectangular edge spots in a
             // contrasting colour, a dashed ring, and a raised inner inlay.
             const cx = fw / 2, cy = fh / 2, R = fw / 2;
-            const mark = isLight ? "#1C1C1E" : "#F5F5F7";
+            const mark = accentHex ?? (isLight ? "#1C1C1E" : "#F5F5F7");
             const spots = 8;
             const sw = R * 0.34, sh = R * 0.2;
             return (
