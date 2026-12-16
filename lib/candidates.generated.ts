@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 23
-// Collected: 2026-12-16T01:08:53.261Z
+// Collected: 2026-12-16T02:08:30.138Z
 
 import type { Candidate } from "./candidates";
 
@@ -68,7 +68,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "🔵 MontoyaMaker",
     "image": "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/6065860e1835b986.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 984,
+    "downloads": 989,
     "likes": 403,
     "grams": 12,
     "hours": 1.04,
@@ -85,7 +85,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "BY-SA",
     "creator": "KAMILYATOR",
     "image": "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/8d82d240af4ff270.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1057,
+    "downloads": 1059,
     "likes": 701,
     "grams": 32,
     "hours": 1.58,
@@ -102,8 +102,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Fletch",
     "image": "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/52a665af270a112f.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 7723,
-    "likes": 2179,
+    "downloads": 7746,
+    "likes": 2182,
     "grams": 10,
     "hours": 0.73,
     "colors": 1,
