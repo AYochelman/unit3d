@@ -19,6 +19,15 @@ import { cn } from "@/lib/cn";
 
 const today = () => new Date().toISOString().slice(0, 10);
 
+type SortId = "new" | "old" | "high" | "low" | "name";
+const SORT_HE: Record<SortId, string> = {
+  new: "מהחדש לישן",
+  old: "מהישן לחדש",
+  high: "סכום: גבוה לנמוך",
+  low: "סכום: נמוך לגבוה",
+  name: "לפי שם",
+};
+
 /**
  * The money going out.
  *
@@ -53,6 +62,8 @@ export default function ExpensesTab() {
   const [orders, setOrders] = useState<PlacedOrder[]>([]);
   const [ordersNote, setOrdersNote] = useState("");
   const [show, setShow] = useState<"all" | Kind>("all");
+  const [cycleShow, setCycleShow] = useState<"all" | Cycle>("all");
+  const [sort, setSort] = useState<SortId>("new");
   const [kind, setKind] = useState<Kind>("expense");
 
   const [name, setName] = useState("");
@@ -173,8 +184,20 @@ export default function ExpensesTab() {
   };
 
   const ordered = useMemo(
-    () => expenses.filter((e) => show === "all" || e.kind === show).sort((a, b) => monthlyILS(b, usdRate) - monthlyILS(a, usdRate) || a.name.localeCompare(b.name, "he")),
-    [expenses, usdRate, show],
+    () =>
+      expenses
+        .filter((e) => (show === "all" || e.kind === show) && (cycleShow === "all" || e.cycle === cycleShow))
+        .sort((a, b) => {
+          const byName = a.name.localeCompare(b.name, "he");
+          switch (sort) {
+            case "old": return a.date.localeCompare(b.date) || byName;
+            case "high": return inILS(b, usdRate) - inILS(a, usdRate) || byName;
+            case "low": return inILS(a, usdRate) - inILS(b, usdRate) || byName;
+            case "name": return byName;
+            default: return b.date.localeCompare(a.date) || byName;
+          }
+        }),
+    [expenses, usdRate, show, cycleShow, sort],
   );
 
   const header = (
@@ -384,7 +407,7 @@ export default function ExpensesTab() {
         </div>
       </div>
 
-      <div className="flex gap-1.5">
+      <div className="flex flex-wrap items-center gap-1.5">
         {([["all", "הכל"], ["expense", "הוצאות"], ["income", "הכנסות"]] as const).map(([k, label]) => (
           <button
             key={k}
@@ -398,6 +421,16 @@ export default function ExpensesTab() {
             {label}
           </button>
         ))}
+        <span className="flex-1" />
+        <Select aria-label="סינון לפי תדירות" value={cycleShow} onChange={(e) => setCycleShow(e.target.value as "all" | Cycle)} className="w-32 h-8 text-[12px]">
+          <option value="all">כל התדירויות</option>
+          <option value="monthly">{CYCLE_HE.monthly}</option>
+          <option value="yearly">{CYCLE_HE.yearly}</option>
+          <option value="once">{CYCLE_HE.once}</option>
+        </Select>
+        <Select aria-label="סידור" value={sort} onChange={(e) => setSort(e.target.value as SortId)} className="w-36 h-8 text-[12px]">
+          {(Object.keys(SORT_HE) as SortId[]).map((k) => <option key={k} value={k}>{SORT_HE[k]}</option>)}
+        </Select>
       </div>
 
       {ordered.length === 0 ? (
@@ -427,7 +460,7 @@ export default function ExpensesTab() {
                   {perMonth > 0 && (
                     <span className="font-mono text-[11px] text-flame" dir="ltr">{fmtILS(Math.round(perMonth))} / חודש</span>
                   )}
-                  <button
+                  {(e.cycle !== "once" || !e.active) && <button
                     type="button"
                     onClick={() => { const next = { ...e, active: !e.active }; saveExpense(next); void write(next); }}
                     className={cn(
@@ -436,7 +469,7 @@ export default function ExpensesTab() {
                     )}
                   >
                     {e.active ? "השהיה" : "הפעלה"}
-                  </button>
+                  </button>}
                   <button type="button" onClick={() => edit(e)} title="עריכה" className="text-ink-500 hover:text-ink-200">
                     <Icon name="settings" size={14} />
                   </button>

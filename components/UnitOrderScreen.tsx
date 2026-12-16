@@ -93,6 +93,7 @@ export default function UnitOrderScreen({
   const [formId, setFormId] = useState<UnitFormId>("keychain");
   const [colorId, setColorId] = useState<string | null>(null);
   const [twoTone, setTwoTone] = useState(false);
+  const [color2Id, setColor2Id] = useState<string | null>(null);
   const [text, setText] = useState("");
   const [qty, setQty] = useState(1);
   const [company, setCompany] = useState<string | undefined>(unit?.company);
@@ -132,10 +133,14 @@ export default function UnitOrderScreen({
   const color = colorId ?? (inStock[0]?.id ?? startingColor(palette, stock, form.material));
   const filament = palette.find((c) => c.id === color);
   const colorName = filament?.name ?? "";
+  // A poker chip needs a second colour for its edge spots; the owner gives it free (16.12).
+  const freeSecond = form.id === "pokerchip";
+  const color2 = color2Id ?? (colors.find((c) => c.id !== color)?.id ?? color);
+  const color2Name = palette.find((c) => c.id === color2)?.name ?? "";
 
   const base = priceOf({ id: unitFormItemId(form.id), price: form.price, grams: form.grams, hours: form.hours, material: form.material });
   const quoteOnly = base >= MADE_TO_ORDER_FROM;
-  const extras = (twoTone ? EXTRA_COLOR_PRICE : 0) + (text.trim() ? PERSONALIZE_PRICE : 0);
+  const extras = (twoTone && !freeSecond ? EXTRA_COLOR_PRICE : 0) + (text.trim() ? PERSONALIZE_PRICE : 0);
   const unitPrice = base + extras;
   const total = quoteOnly ? null : lineTotal(unitPrice, qty);
 
@@ -150,7 +155,9 @@ export default function UnitOrderScreen({
       company?.trim() ? `${companyWord(unit.slug)}: ${company.trim()}` : null,
       `מוצר: ${form.label} · ${form.dim}`,
       `חומר: ${MATERIAL_BY_ID[form.material].name}`,
-      `צבע: ${colorName}${twoTone ? ` + יותר מצבע אחד (${fmtILS(EXTRA_COLOR_PRICE)})` : ""}`,
+      freeSecond
+        ? `צבע: ${colorName} · צבע משני: ${color2Name}`
+        : `צבע: ${colorName}${twoTone ? ` + יותר מצבע אחד (${fmtILS(EXTRA_COLOR_PRICE)})` : ""}`,
       text.trim() ? `כיתוב: ${text.trim()} (${fmtILS(PERSONALIZE_PRICE)})` : "ללא כיתוב",
       form.recommends ? `החומר המומלץ: ${MATERIAL_BY_ID[form.recommends.material].name} (${form.recommends.why}) - לא במלאי` : null,
       `זמן הדפסה: ${form.hours}h`,
@@ -374,6 +381,32 @@ export default function UnitOrderScreen({
               </div>
             </div>
 
+            {freeSecond ? (
+              <div>
+                <div className="text-sm font-bold text-ink-200 mb-1">
+                  צבע משני: <span className="text-ink-50 font-normal">{color2Name}</span>
+                </div>
+                <div className="text-[11px] text-ink-500 mb-2.5">לפסים בשפה ולסמל. בלי תוספת מחיר</div>
+                <div className="flex flex-wrap gap-2.5">
+                  {colors.map((c) => (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => setColor2Id(c.id)}
+                      title={c.name}
+                      aria-label={`צבע משני: ${c.name}`}
+                      aria-pressed={color2 === c.id}
+                      className={cn(
+                        "h-10 w-10 rounded-full border-2 transition-all hover:scale-110 active:scale-95",
+                        color2 === c.id ? "border-white scale-110 shadow-[0_0_0_3px_rgba(255,255,255,0.2)]" : "border-ink-700/50",
+                      )}
+                    >
+                      <ColorSwatch filament={c} fill />
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ) : (
             <label className="flex items-center gap-3 p-3 rounded-xl border border-ink-800 bg-ink-900 cursor-pointer hover:border-ink-700">
               <input
                 type="checkbox"
@@ -387,6 +420,7 @@ export default function UnitOrderScreen({
               </span>
               <span className="shrink-0 text-sm font-bold">+{fmtILS(EXTRA_COLOR_PRICE)}</span>
             </label>
+            )}
 
             <Field label="שורת טקסט (לא חובה)" hint={`שם, מספר אישי או תאריך. +${fmtILS(PERSONALIZE_PRICE)}`}>
               <Input
