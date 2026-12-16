@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 1012
+// Items: 1015
 
 import type { ImportedModel } from "./imported";
 
@@ -32820,6 +32820,78 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "h": 4.3
       }
     ]
+  },
+  {
+    "id": "mw-32077",
+    "name": "Toothbrush Travel Case",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.5,
+    "grams": 9,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8182c70d8b14f3/design/2023-10-02_4d5c42f4d41d.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "angrelou",
+    "sourceUrl": "https://makerworld.com/en/models/32077-toothbrush-travel-case",
+    "license": "Standard Digital File License",
+    "downloads": 41505,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 9,
+        "h": 0.5
+      },
+      {
+        "g": 27,
+        "h": 1.49
+      }
+    ]
+  },
+  {
+    "id": "mw-698157",
+    "name": "Sliding case for toothbrushes (non-electric)",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.5,
+    "grams": 30,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US55e43143d18866/design/5c51f347d68df77f.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "mgm86",
+    "sourceUrl": "https://makerworld.com/en/models/698157-sliding-case-for-toothbrushes-non-electric",
+    "license": "Standard Digital File License",
+    "downloads": 18082,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 1.81,
+    "gramsAms": 48
+  },
+  {
+    "id": "mw-913492",
+    "name": "Simple toothbrush travel case",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.64,
+    "grams": 8,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US44161ddb1bece8/design/2024-12-25_b9d03564c311e.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Otrebor",
+    "sourceUrl": "https://makerworld.com/en/models/913492-simple-toothbrush-travel-case",
+    "license": "Standard Digital File License",
+    "downloads": 17932,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
   }
 ];
 

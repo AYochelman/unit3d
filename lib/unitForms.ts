@@ -300,16 +300,19 @@ export const UNIT_FORMS: UnitForm[] = [
   {
     // Owner's request (16.12): a travel toothbrush case for soldiers. 9 g and
     // 0.5 h are the plate figures of MakerWorld 32077, which is in the approval
-    // queue for the home shelf. No photo yet, so the drawing stands in.
+    // queue for the home shelf. Approved for home (16.12); the photo is the
+    // designer's own until the owner prints one with an emblem.
     id: "toothbrush",
     label: "קייס למברשת שיניים",
-    desc: "נרתיק סגור למברשת שיניים, לתיק או לשטח. הסמל על המכסה.",
-    dim: "~200×30mm",
+    // Measured from the 3MF (16.12): two halves, 34×42mm, that close over the head.
+    desc: "כיסוי סגור לראש מברשת השיניים, לתיק או לשטח. הסמל על המכסה.",
+    dim: "34×42×25mm",
     grams: 9,
     hours: 0.5,
     material: "pla",
     group: "everyday",
     art: "brushcase",
+    photo: "/studio/toothbrush-case.webp",
     price: 35,
   },
 ];
