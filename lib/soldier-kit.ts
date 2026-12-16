@@ -36,6 +36,7 @@ const FORM_KIT_PRICE: Record<UnitFormId, number> = {
   desk: 40,
   wall: 120,
   opener: 12,
+  toothbrush: 10,
 };
 
 /** The kit's extras that are not on the soldiers' page. */
