@@ -193,6 +193,8 @@ export default function ConfiguratorClient({
   const color2Obj = FILAMENTS.find((f) => f.id === config.color2) ?? colorObj;
   // A second filament only when the style has two parts and they differ.
   const twoColour3d = is3d && styleObj.colours === 2 && color2Obj.id !== colorObj.id;
+  // A poker chip's edge spots and text need a second colour; the owner gives it free.
+  const freeSecond = product.id === "poker_chip";
   const fontObj = FONTS.find((f) => f.id === config.font)!;
   const materialId = product.material === "tpu" ? "tpu" : materialFromFilamentDesc(colorObj.desc);
   const material = MATERIAL_BY_ID[materialId];
@@ -253,7 +255,7 @@ export default function ConfiguratorClient({
   // A keycap keychain grows by one key per letter; its face is fixed.
   const grams = isKeycap ? Math.round((product.grams * Math.max(keys, 1)) / BASE_KEYS) : Math.round(product.grams * Math.max(0.4, areaRatio) * pieces);
   const cost = estimateCost(
-    { grams, hours, material: materialId, colors: hasDesign ? designColors : twoColour3d ? 2 : 1, qty: config.qty, price: totalPrice / config.qty },
+    { grams, hours, material: materialId, colors: hasDesign ? designColors : twoColour3d || (freeSecond && color2Obj.id !== colorObj.id) ? 2 : 1, qty: config.qty, price: totalPrice / config.qty },
     settings,
   );
   const timeLabel = sizeObj?.time ?? `${product.hours}h`;
@@ -289,7 +291,8 @@ export default function ConfiguratorClient({
         ? `צבע הכיתוב: ${colorObj.name} · צבע הבסיס: ${color2Obj.name} · ${material.name}`
         : `צבע: ${colorObj.name} · ${material.name}`);
       lines.push(`שם: "${config.text}"`);
-    } else lines.push(`צבע: ${colorObj.name} · ${material.name}`);
+    } else if (freeSecond) lines.push(`צבע: ${colorObj.name} · צבע משני: ${color2Obj.name} · ${material.name}`);
+    else lines.push(`צבע: ${colorObj.name} · ${material.name}`);
     if (isKeycap) {
       lines.push(`שם: "${keycapLetters(config.text).join("")}"`);
       lines.push(`אייקון: ${KEYCAP_ICONS.find((i) => i.id === config.icon)?.label} · ${keys} מקשים עם מתגים`);
@@ -399,6 +402,7 @@ export default function ConfiguratorClient({
                     text={config.text}
                     number={config.number}
                     colorObj={colorObj}
+                    accentHex={freeSecond ? color2Obj.hex : undefined}
                     fontObj={fontObj}
                     design={config.mode === "design" ? design : null}
                     face={face}
@@ -728,12 +732,14 @@ export default function ConfiguratorClient({
                       </button>
                     ))}
                   </div>
-                  {is3d && styleObj.colours === 2 && (
+                  {((is3d && styleObj.colours === 2) || freeSecond) && (
                     <div className="mt-6">
-                      <h3 className="text-xl font-extrabold mb-1">צבע הבסיס</h3>
+                      <h3 className="text-xl font-extrabold mb-1">{freeSecond ? "צבע משני" : "צבע הבסיס"}</h3>
                       <p className="text-sm text-ink-400 mb-3">
+                        {freeSecond ? "לפסים בשפה ולכיתוב. בלי תוספת מחיר" : <>
                         שני צבעים מודפסים יחד ב-AMS
                         {twoColour3d ? <span className="font-mono text-flame"> (+{fmtILS(KEYCHAIN_3D_EXTRA_COLOR)})</span> : " — אותו צבע בשניהם, בלי תוספת"}.
+                        </>}
                       </p>
                       <div className="flex flex-wrap gap-2">
                         {colorChoices.map((f) => (
