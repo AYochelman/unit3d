@@ -138,13 +138,14 @@ export const UNIT_FORMS: UnitForm[] = [
   {
     id: "desk",
     label: "סמל שולחני על מעמד",
-    desc: "הסמל על מעמד יציב — למדף, למשרד או לסלון.",
+    desc: "הסמל עומד על בסיס, ועל הבסיס שם וציטוט לבחירה. למדף, למשרד או כמתנת שחרור.",
     dim: "90×80mm",
     grams: 60,
     hours: 5,
     material: "pla",
     group: "emblem",
     art: "trophy",
+    photo: "/studio/desk-emblem.webp",
     price: 140,
   },
   {
