@@ -50,7 +50,8 @@ if exist "%LOCALAPPDATA%\Programs\Git\cmd\git.exe" set "GIT=%LOCALAPPDATA%\Progr
 
 echo [%date% %time%] sync starting >> "%LOG%"
 
-call "%GIT%" pull --rebase origin main  >> "%LOG%" 2>&1
+REM  --autostash: a file edited by hand (or by another chat) must not stop the whole sync.
+call "%GIT%" pull --rebase --autostash origin main  >> "%LOG%" 2>&1
 REM  No --publish. Every new model waits for him in /admin, including ones he
 REM  saved to his own collection - he said so in as many words on 18.9, and it
 REM  overrides the exception that used to live here. What comes in from a
