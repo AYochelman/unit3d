@@ -89,6 +89,12 @@ call npm run backfill:images  >> "%LOG%" 2>&1
 
 call npm run fetch:images  >> "%LOG%" 2>&1
 
+REM Keep the graphify code map fresh (local, no LLM, gitignored). Runs before
+REM the type check so a failed check does not leave the map stale.
+pushd "%~dp0.."
+if exist "%USERPROFILE%\.local\bin\graphify.exe" call "%USERPROFILE%\.local\bin\graphify.exe" update .  >> "%LOG%" 2>&1
+popd
+
 REM A row that does not compile must not reach the site.
 call npx tsc --noEmit  >> "%LOG%" 2>&1
 if errorlevel 1 (
