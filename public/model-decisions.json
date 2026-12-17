@@ -1,4 +1,306 @@
 {
   "version": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "id": "620642",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "659733",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "811172",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "817476",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "944895",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "991125",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1075820",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1156184",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1159739",
+      "decision": "approved",
+      "shelf": "screen",
+      "also": [
+        "statues"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1177790",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1222870",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1237709",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1367991",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1591163",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1636070",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1646203",
+      "decision": "approved",
+      "shelf": "home",
+      "also": [
+        "office",
+        "trendy"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "1942370",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2221799",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2296599",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2341251",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2349628",
+      "decision": "approved",
+      "shelf": "statues",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2383911",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2438331",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2560752",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2625242",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2677579",
+      "decision": "approved",
+      "shelf": "office",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "2830971",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3057744",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3151786",
+      "decision": "approved",
+      "shelf": "trendy",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3159323",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3379365",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3406728",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3449722",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3519394",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3611368",
+      "decision": "approved",
+      "shelf": "screen",
+      "also": [
+        "statues"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3640757",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3683500",
+      "decision": "approved",
+      "shelf": "fidget",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3775588",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3779641",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3783861",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3785872",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3786127",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3786771",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3788059",
+      "decision": "approved",
+      "shelf": "office",
+      "also": [
+        "home"
+      ],
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3790836",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3796027",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-17T18:32:30.820Z"
+    },
+    {
+      "id": "3806322",
+      "decision": "rejected",
+      "at": "2026-12-17T18:32:30.820Z"
+    }
+  ]
 }

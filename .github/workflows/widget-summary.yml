@@ -1,0 +1,38 @@
+# The owner's iPhone widget reads its numbers from one small file of totals
+# (no customer details) on the `widget-data` branch. See scripts/widget-summary.mjs.
+# Needs the repository secret SUPABASE_SERVICE_KEY (the one order-mail uses).
+# The branch holds a single commit, replaced each run, and deploys nothing.
+name: Widget summary
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: widget-summary
+  cancel-in-progress: true
+
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Work out the totals
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: node scripts/widget-summary.mjs "$RUNNER_TEMP/summary.json"
+      - name: Replace the widget-data branch
+        run: |
+          cd "$RUNNER_TEMP" && mkdir out && cp summary.json out/ && cd out
+          git init -q -b widget-data
+          git config user.name "widget-summary" && git config user.email "actions@users.noreply.github.com"
+          git add summary.json && git commit -qm "Widget totals"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" widget-data

@@ -34,6 +34,12 @@ export const KIND_HE: Record<ChangeKind, string> = {
 
 export const CHANGELOG: ChangeDay[] = [
   {
+    date: "2026-12-18",
+    items: [
+      { kind: "admin", text: "ווידג'ט לאייפון: הכנסות, הוצאות, הזמנות, מבקרים, מדפסת, מודלים לאישור ומוצר היום. הסכומים מתעדכנים כל חצי שעה, בלי פרטי לקוחות" },
+    ],
+  },
+  {
     date: "2026-12-17",
     items: [
       { kind: "admin", text: "תצוגת עיצוב: הדרקון שמסתובב בגלילה הוסר לבקשתך" },

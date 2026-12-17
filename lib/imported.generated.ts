@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 1015
+// Items: 1025
 
 import type { ImportedModel } from "./imported";
 
@@ -33336,6 +33336,234 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "https://makerworld.bblmw.com/makerworld/model/US44161ddb1bece8/design/2024-12-25_fe05c728b4287.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US44161ddb1bece8/design/2024-12-25_25d08e633a7fe.jpeg",
       "https://makerworld.bblmw.com/makerworld/model/US44161ddb1bece8/design/2024-12-25_815834b51a203.jpeg"
+    ]
+  },
+  {
+    "id": "mw-1815848",
+    "name": "stylish Catchall Tray / Jewelry Tray",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 3.88,
+    "grams": 97,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US12b677944ff348/design/2025-09-21_8dcf8cb663b11.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Emilio",
+    "sourceUrl": "https://makerworld.com/en/models/1815848-stylish-catchall-tray-jewelry-tray",
+    "license": "Standard Digital File License",
+    "downloads": 18012,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-2845870",
+    "name": "Floral Ring Holder Keychain",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.66,
+    "grams": 10,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US82aa03cc292a52/design/ceae66a8f66539fb.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Homedesign3D",
+    "sourceUrl": "https://makerworld.com/en/models/2845870-floral-ring-holder-keychain",
+    "license": "Standard Digital File License",
+    "downloads": 15913,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1577641",
+    "name": "Key / jewelry organizer tree",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 3.01,
+    "grams": 46,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US6a67694cefb375/design/2025-07-05_22c3d249d413f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "pozsar",
+    "sourceUrl": "https://makerworld.com/en/models/1577641-key-jewelry-organizer-tree",
+    "license": "Standard Digital File License",
+    "downloads": 13595,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 46,
+        "h": 3.01
+      },
+      {
+        "g": 90,
+        "h": 4.26
+      }
+    ]
+  },
+  {
+    "id": "mw-1639611",
+    "name": "Jewelry Tree Box",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 6.52,
+    "grams": 196,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US811437e12f7fb4/design/2025-07-25_a1bac746d6fed.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ChromeCraft",
+    "sourceUrl": "https://makerworld.com/en/models/1639611-jewelry-tree-box",
+    "license": "Standard Digital File License",
+    "downloads": 13728,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 5.41,
+    "gramsAms": 177
+  },
+  {
+    "id": "mw-1859351",
+    "name": "Coquette Bow Catchall Dish Cute Jewelry & Key Tray",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 4.47,
+    "grams": 87,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US20b70b61dd8c02/design/2025-10-05_f9df1f58a90e98.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "TheHexArtist",
+    "sourceUrl": "https://makerworld.com/en/models/1859351-coquette-bow-catchall-dish-cute-jewelry-key-tray",
+    "license": "Standard Digital File License",
+    "downloads": 13203,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-757412",
+    "name": "Jewelry Organizer - Necklace, Bracelet, Ring Stand",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 4.89,
+    "grams": 181,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USaab16041bf9082/design/2024-11-04_4a444f73a0a0f8.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Imps 3D",
+    "sourceUrl": "https://makerworld.com/en/models/757412-jewelry-organizer-necklace-bracelet-ring-stand",
+    "license": "Standard Digital File License",
+    "downloads": 13109,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-892356",
+    "name": "Cat jewelry box",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 6.74,
+    "grams": 79,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US87f587b0b0f54b/design/2024-12-18_b42f5a310932d.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Cozy Corner",
+    "sourceUrl": "https://makerworld.com/en/models/892356-cat-jewelry-box",
+    "license": "Standard Digital File License",
+    "downloads": 12187,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 13.99,
+    "gramsAms": 297
+  },
+  {
+    "id": "mw-907761",
+    "name": "3D Scanned Hand Jewelry Holder, No Supports!",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 3.54,
+    "grams": 122,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US475f4ca83e1fd4/design/2025-09-17_5fe8aba7b39248.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "dio765",
+    "sourceUrl": "https://makerworld.com/en/models/907761-3d-scanned-hand-jewelry-holder-no-supports",
+    "license": "Standard Digital File License",
+    "downloads": 12130,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1110937",
+    "name": "Mystic Mushroom Jewelry Holder",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 11.2,
+    "grams": 168,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US49450758296132/design/2025-02-15_42af1a8158751.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "black3dworks",
+    "sourceUrl": "https://makerworld.com/en/models/1110937-mystic-mushroom-jewelry-holder",
+    "license": "Standard Digital File License",
+    "downloads": 11652,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1650538",
+    "name": "Cat Jewelry Tray – Playful Animal Home Organizer",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 2.61,
+    "grams": 37,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USc68c63783ff321/design/2025-07-29_d017775caf95.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "black3dworks",
+    "sourceUrl": "https://makerworld.com/en/models/1650538-cat-jewelry-tray-playful-animal-home-organizer",
+    "license": "Standard Digital File License",
+    "downloads": 9415,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "plates": [
+      {
+        "g": 37,
+        "h": 2.61
+      },
+      {
+        "g": 53,
+        "h": 6.41
+      },
+      {
+        "g": 232,
+        "h": 14.48
+      }
     ]
   }
 ];
