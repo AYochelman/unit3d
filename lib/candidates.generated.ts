@@ -3,62 +3,11 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 47
-// Collected: 2026-12-17T11:39:14.706Z
+// Collected: 2026-12-17T12:35:57.387Z
 
 import type { Candidate } from "./candidates";
 
 export const CANDIDATES: Candidate[] = [
-  {
-    "id": "3683500",
-    "title": "Articulated Ghost Crab",
-    "slug": "articulated-ghost-crab",
-    "license": "Standard Digital File License",
-    "creator": "🔵 MontoyaMaker",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/6065860e1835b986.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1042,
-    "likes": 429,
-    "grams": 12,
-    "hours": 1.04,
-    "colors": 1,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "collection",
-    "tags": "ghost crab · crab · articulated · articulated animal · multicolor · ams"
-  },
-  {
-    "id": "3449722",
-    "title": "CroCADile – Flexible Simple CAD Crocodile",
-    "slug": "crocadile-flexible-simple-cad-crocodile",
-    "license": "BY-SA",
-    "creator": "KAMILYATOR",
-    "image": "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/8d82d240af4ff270.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1120,
-    "likes": 755,
-    "grams": 32,
-    "hours": 1.58,
-    "colors": 1,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "collection",
-    "tags": "flexible · crocodile · easy print · 3d printed toy · Toy · no supports"
-  },
-  {
-    "id": "3640757",
-    "title": "Roly Poly Flexi Fidget",
-    "slug": "roly-poly-flexi-fidget",
-    "license": "Standard Digital File License",
-    "creator": "Fletch",
-    "image": "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/52a665af270a112f.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 8113,
-    "likes": 2267,
-    "grams": 10,
-    "hours": 0.73,
-    "colors": 1,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "collection",
-    "tags": "fidget · flexi · bug · roly poly · roly · insect"
-  },
   {
     "id": "3611368",
     "title": "AstroBoy x KAWS",
@@ -85,7 +34,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Slevin",
     "image": "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/c0e2dc14eefa5d25.jpeg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 5889,
+    "downloads": 5890,
     "likes": 4402,
     "grams": 85,
     "hours": 4.42,
@@ -111,6 +60,57 @@ export const CANDIDATES: Candidate[] = [
     "warnings": [],
     "via": "like",
     "tags": "iphone · duo · iphone duo · apple watch · apple · charging"
+  },
+  {
+    "id": "3683500",
+    "title": "Articulated Ghost Crab",
+    "slug": "articulated-ghost-crab",
+    "license": "Standard Digital File License",
+    "creator": "🔵 MontoyaMaker",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/6065860e1835b986.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 1044,
+    "likes": 429,
+    "grams": 12,
+    "hours": 1.04,
+    "colors": 1,
+    "suggested": "fidget",
+    "warnings": [],
+    "via": "collection",
+    "tags": "ghost crab · crab · articulated · articulated animal · multicolor · ams"
+  },
+  {
+    "id": "3449722",
+    "title": "CroCADile – Flexible Simple CAD Crocodile",
+    "slug": "crocadile-flexible-simple-cad-crocodile",
+    "license": "BY-SA",
+    "creator": "KAMILYATOR",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/8d82d240af4ff270.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 1125,
+    "likes": 758,
+    "grams": 32,
+    "hours": 1.58,
+    "colors": 1,
+    "suggested": "fidget",
+    "warnings": [],
+    "via": "collection",
+    "tags": "flexible · crocodile · easy print · 3d printed toy · Toy · no supports"
+  },
+  {
+    "id": "3640757",
+    "title": "Roly Poly Flexi Fidget",
+    "slug": "roly-poly-flexi-fidget",
+    "license": "Standard Digital File License",
+    "creator": "Fletch",
+    "image": "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/52a665af270a112f.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 8118,
+    "likes": 2268,
+    "grams": 10,
+    "hours": 0.73,
+    "colors": 1,
+    "suggested": "fidget",
+    "warnings": [],
+    "via": "collection",
+    "tags": "fidget · flexi · bug · roly poly · roly · insect"
   },
   {
     "id": "620642",
