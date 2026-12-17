@@ -98,13 +98,13 @@ async function main() {
   const H = { apikey: KEY, Authorization: `Bearer ${KEY}` };
   const get = async (q) => {
     const r = await fetch(`${SB}/rest/v1/${q}`, { headers: H });
-    if (!r.ok) throw new Error(`${q.split("?")[0]}: HTTP ${r.status}`);
+    if (!r.ok) throw new Error(`${q.split("?")[0]}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
     return r.json();
   };
   const now = Date.now();
   const since = new Date(now - 8 * 86400000).toISOString();
   const [orders, expenses, rate, visits, printerRows] = await Promise.all([
-    get("orders?select=placed_at,created_at,decision,items_total"),
+    get("orders?select=placed_at,decision,items_total"),
     get("expenses?select=id,amount,currency,cycle,date,active"),
     get("shop_settings?key=eq.usd_rate&select=value"),
     get(`site_events?select=visit,created_at&created_at=gte.${since}&limit=50000`),
