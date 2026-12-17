@@ -9,6 +9,7 @@ import MorphGalleryDemo from "./MorphGalleryDemo";
 import GlyphPortalDemo from "./GlyphPortalDemo";
 import StackSpreadDemo from "./StackSpreadDemo";
 import Demo3DSections from "@/components/demo3d/Demo3DSections";
+import ScrollDragonDemo from "./ScrollDragonDemo";
 import { Signature } from "@/components/OwnerSignature";
 import VariableFontCursorProximityHero from "@/components/ui/m-variable-font-cursor-proximity-1";
 
@@ -55,6 +56,16 @@ export default function DesignLabTab() {
           התצוגה משנה צבעים, גופן, עובי כותרות ועיגול פינות. פריסה, טקסטים ומילה בגופן אחר דורשים עבודה בקוד אם תבחר כיוון.
         </span>
       </div>
+
+      <section className="grid gap-3">
+        <h2 className="font-semibold text-lg">חדש: מוצר אמיתי שזז בגלילה</h2>
+        <p className="text-sm text-ink-400">
+          דרקון הגביש מסתובב ועובר מצד לצד כשגוללים, בהשראת הסרטון. 72 הדמיות מקובץ ההדפסה האמיתי, בלי לחשוף את הקובץ. גללו לאט.
+        </p>
+        <div className="rounded-2xl border border-ink-800">
+          <ScrollDragonDemo />
+        </div>
+      </section>
 
       <section className="grid gap-3">
         <h2 className="font-semibold text-lg">רכיב: תצוגת תלת-מימד</h2>
