@@ -17,7 +17,7 @@ import { create } from "zustand";
  * those need real component work if a direction is chosen.
  */
 
-export type DesignId = "unslop-accent" | "qclay-a" | "qclay-b" | "qclay-c" | "island-a" | "island-b" | "island-c" | "ovia-a" | "ovia-b" | "ovia-c" | "zajno-a" | "zajno-b" | "zajno-c";
+export type DesignId = "unslop-accent" | "unslop-clean" | "qclay-a" | "qclay-b" | "qclay-c" | "island-a" | "island-b" | "island-c" | "ovia-a" | "ovia-b" | "ovia-c" | "zajno-a" | "zajno-b" | "zajno-c";
 
 export type DesignTheme = {
   id: DesignId;
@@ -60,6 +60,27 @@ const SQUARE = { lg: "0px", xl: "0px", xxl: "0px", xxxl: "0px", button: "0px" };
 const CALM = { lg: "8px", xl: "8px", xxl: "16px", xxxl: "20px", button: "8px" };
 
 export const DESIGNS: DesignTheme[] = [
+  {
+    // The "10 underrated tips to unslop your website" reel (owner sent it 17.12):
+    // the tells it names that this site has, switched off. Colours stay; every
+    // rule is one selector per line, because each line gets the preview scope
+    // prefixed and a comma would leak the rest onto the live site.
+    id: "unslop-clean", brief: "Unslop", label: "ניקוי סימני בינה מלאכותית",
+    note: "בלי נקודות מהבהבות, בלי זוהר סביב כרטיסים ולוגו, כותרות-על רגילות במקום אותיות מרווחות בגופן מכונה, מסגרות שקטות יותר ושורות מרווחות יותר בפסקאות. הצבעים לא משתנים.",
+    bg: "#04110b", fg: BODY_FG, map: {},
+    font: "", headingWeight: 600, headingTracking: "0", radius: CALM,
+    swatch: ["#04110b", "#0d2117", "#a8b8ae", "#089a47"],
+    only: true,
+    extraCss: `
+.tracking-widest { letter-spacing: 0.01em !important; text-transform: none !important; font-family: inherit !important; font-size: 13px !important; }
+.animate-ping { display: none !important; }
+.animate-pulse { animation: none !important; }
+[class*="shadow-glow"] { box-shadow: none !important; }
+:is(.blur-2xl, .blur-3xl).rounded-full { opacity: 0.35 !important; }
+[filter="url(#u3d-glow)"] { filter: none !important; }
+.border-ink-800 { border-color: rgb(238 244 240 / 0.07) !important; }
+p.leading-relaxed { line-height: 1.75 !important; }`,
+  },
   {
     // unslop (heydamir) colour pass, held back by the no-colour-changes rule:
     // the green stays only on the main action and live status; eyebrows, chips,
