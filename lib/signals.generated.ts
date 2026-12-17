@@ -24,11 +24,11 @@ export type ModelSignals = {
 
 export const SIGNALS: Record<string, ModelSignals> = {
   "13122": {
-    "downloads": 3244,
-    "likes": 1165,
-    "prints": 1825,
-    "saves": 2708,
-    "comments": 295,
+    "downloads": 3342,
+    "likes": 1204,
+    "prints": 1868,
+    "saves": 2861,
+    "comments": 299,
     "picked": false,
     "published": "2023-08-14",
     "tags": [
@@ -54,11 +54,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "13127": {
-    "downloads": 3824,
-    "likes": 2136,
-    "prints": 2629,
-    "saves": 5245,
-    "comments": 370,
+    "downloads": 3996,
+    "likes": 2222,
+    "prints": 2723,
+    "saves": 5653,
+    "comments": 382,
     "picked": true,
     "published": "2023-08-14",
     "tags": [
@@ -93,11 +93,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "13801": {
-    "downloads": 7861,
-    "likes": 2282,
-    "prints": 6513,
-    "saves": 4568,
-    "comments": 1096,
+    "downloads": 7983,
+    "likes": 2310,
+    "prints": 6588,
+    "saves": 4639,
+    "comments": 1099,
     "picked": true,
     "published": "2023-08-27",
     "tags": [
@@ -123,11 +123,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "13849": {
-    "downloads": 108548,
-    "likes": 24321,
-    "prints": 92068,
-    "saves": 72040,
-    "comments": 11068,
+    "downloads": 115539,
+    "likes": 25124,
+    "prints": 97030,
+    "saves": 76211,
+    "comments": 16475,
     "picked": true,
     "published": "2023-08-28",
     "tags": [
@@ -149,12 +149,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "13859": {
+    "downloads": 140515,
+    "likes": 20312,
+    "prints": 113296,
+    "saves": 50666,
+    "comments": 17677,
+    "picked": true,
+    "published": "2023-08-29",
+    "tags": [
+      "octopus",
+      "cute",
+      "articulated",
+      "flexible",
+      "thingiverse",
+      "cuteoctopus",
+      "tentacle",
+      "tentacles"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "14913": {
-    "downloads": 3403,
-    "likes": 758,
-    "prints": 2363,
-    "saves": 1707,
-    "comments": 315,
+    "downloads": 3548,
+    "likes": 787,
+    "prints": 2448,
+    "saves": 1823,
+    "comments": 326,
     "picked": false,
     "published": "2023-09-19",
     "tags": [],
@@ -164,11 +187,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "15083": {
-    "downloads": 8780,
-    "likes": 1559,
-    "prints": 7559,
-    "saves": 3825,
-    "comments": 1155,
+    "downloads": 9110,
+    "likes": 1606,
+    "prints": 7774,
+    "saves": 4067,
+    "comments": 1177,
     "picked": false,
     "published": "2023-09-20",
     "tags": [
@@ -195,12 +218,30 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "16357": {
+    "downloads": 36246,
+    "likes": 8466,
+    "prints": 20344,
+    "saves": 22417,
+    "comments": 2873,
+    "picked": true,
+    "published": "2023-09-22",
+    "tags": [
+      "vase",
+      "mid century modern",
+      "no supports"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "16632": {
-    "downloads": 3040,
-    "likes": 469,
-    "prints": 2493,
-    "saves": 1314,
-    "comments": 263,
+    "downloads": 3387,
+    "likes": 520,
+    "prints": 2718,
+    "saves": 1498,
+    "comments": 274,
     "picked": false,
     "published": "2023-09-22",
     "tags": [
@@ -214,11 +255,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "17927": {
-    "downloads": 909,
-    "likes": 122,
-    "prints": 716,
-    "saves": 359,
-    "comments": 57,
+    "downloads": 973,
+    "likes": 127,
+    "prints": 761,
+    "saves": 393,
+    "comments": 61,
     "picked": false,
     "published": "2023-09-23",
     "tags": [
@@ -235,11 +276,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "18145": {
-    "downloads": 2909,
-    "likes": 774,
-    "prints": 2263,
-    "saves": 1462,
-    "comments": 331,
+    "downloads": 3031,
+    "likes": 802,
+    "prints": 2344,
+    "saves": 1582,
+    "comments": 342,
     "picked": false,
     "published": "2023-09-23",
     "tags": [
@@ -254,11 +295,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "18356": {
-    "downloads": 915,
-    "likes": 210,
-    "prints": 458,
-    "saves": 511,
-    "comments": 46,
+    "downloads": 964,
+    "likes": 220,
+    "prints": 479,
+    "saves": 559,
+    "comments": 47,
     "picked": false,
     "published": "2023-09-24",
     "tags": [
@@ -272,11 +313,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "18624": {
-    "downloads": 16335,
-    "likes": 4650,
-    "prints": 10231,
-    "saves": 14450,
-    "comments": 1311,
+    "downloads": 16522,
+    "likes": 4666,
+    "prints": 10331,
+    "saves": 14545,
+    "comments": 1329,
     "picked": false,
     "published": "2023-09-24",
     "tags": [
@@ -293,11 +334,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "18687": {
-    "downloads": 3372,
-    "likes": 2376,
-    "prints": 1573,
-    "saves": 5358,
-    "comments": 161,
+    "downloads": 3421,
+    "likes": 2413,
+    "prints": 1589,
+    "saves": 5482,
+    "comments": 163,
     "picked": true,
     "published": "2023-09-24",
     "tags": [
@@ -315,11 +356,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "18734": {
-    "downloads": 1507,
-    "likes": 219,
-    "prints": 1188,
-    "saves": 477,
-    "comments": 197,
+    "downloads": 1554,
+    "likes": 224,
+    "prints": 1219,
+    "saves": 501,
+    "comments": 201,
     "picked": false,
     "published": "2023-09-24",
     "tags": [
@@ -334,11 +375,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "19006": {
-    "downloads": 740,
-    "likes": 257,
-    "prints": 110,
-    "saves": 358,
-    "comments": 40,
+    "downloads": 759,
+    "likes": 258,
+    "prints": 112,
+    "saves": 364,
+    "comments": 43,
     "picked": false,
     "published": "2023-09-24",
     "tags": [
@@ -373,10 +414,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "23274": {
-    "downloads": 238,
-    "likes": 98,
-    "prints": 174,
-    "saves": 187,
+    "downloads": 244,
+    "likes": 101,
+    "prints": 175,
+    "saves": 202,
     "comments": 49,
     "picked": false,
     "published": "2023-09-26",
@@ -394,11 +435,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "23508": {
-    "downloads": 760,
-    "likes": 314,
-    "prints": 442,
-    "saves": 800,
-    "comments": 48,
+    "downloads": 808,
+    "likes": 332,
+    "prints": 465,
+    "saves": 876,
+    "comments": 50,
     "picked": false,
     "published": "2023-09-26",
     "tags": [
@@ -420,11 +461,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "26009": {
-    "downloads": 2207,
-    "likes": 665,
-    "prints": 1922,
-    "saves": 1698,
-    "comments": 200,
+    "downloads": 2411,
+    "likes": 719,
+    "prints": 2079,
+    "saves": 1880,
+    "comments": 208,
     "picked": false,
     "published": "2023-09-27",
     "tags": [
@@ -437,11 +478,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "26130": {
-    "downloads": 2307,
-    "likes": 336,
-    "prints": 1763,
-    "saves": 1030,
-    "comments": 194,
+    "downloads": 2417,
+    "likes": 342,
+    "prints": 1835,
+    "saves": 1079,
+    "comments": 195,
     "picked": false,
     "published": "2023-09-27",
     "tags": [
@@ -456,11 +497,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "26806": {
-    "downloads": 1575,
-    "likes": 616,
-    "prints": 1170,
-    "saves": 1507,
-    "comments": 108,
+    "downloads": 1731,
+    "likes": 663,
+    "prints": 1281,
+    "saves": 1646,
+    "comments": 119,
     "picked": false,
     "published": "2023-09-28",
     "tags": [
@@ -477,10 +518,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "27048": {
-    "downloads": 315,
+    "downloads": 320,
     "likes": 53,
-    "prints": 222,
-    "saves": 97,
+    "prints": 223,
+    "saves": 101,
     "comments": 29,
     "picked": false,
     "published": "2023-09-28",
@@ -498,10 +539,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "29407": {
-    "downloads": 435,
-    "likes": 141,
-    "prints": 134,
-    "saves": 280,
+    "downloads": 445,
+    "likes": 143,
+    "prints": 142,
+    "saves": 291,
     "comments": 8,
     "picked": false,
     "published": "2023-09-30",
@@ -516,12 +557,77 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "30246": {
+    "downloads": 99216,
+    "likes": 14652,
+    "prints": 87558,
+    "saves": 48308,
+    "comments": 7385,
+    "picked": false,
+    "published": "2023-10-01",
+    "tags": [
+      "3d",
+      "tool",
+      "3dprinting",
+      "bathroom",
+      "brush",
+      "easy",
+      "hygiene",
+      "toothbrush",
+      "click",
+      "cleaning",
+      "teeth",
+      "tooth",
+      "tube",
+      "tools",
+      "toothpaste",
+      "oral",
+      "utility",
+      "clean",
+      "ratchet",
+      "squeezer",
+      "squeeze",
+      "paste",
+      "easyprint",
+      "easyassembly"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "30385": {
+    "downloads": 30898,
+    "likes": 7856,
+    "prints": 22302,
+    "saves": 21928,
+    "comments": 2365,
+    "picked": false,
+    "published": "2023-10-01",
+    "tags": [
+      "gift",
+      "giftbox",
+      "maze",
+      "puzzle",
+      "puzzle gift",
+      "toy",
+      "secretcontainer",
+      "puzzlemaze",
+      "puzzle 3d",
+      "puzzle accesories",
+      "maze adventure game"
+    ],
+    "cats": [
+      "Puzzles",
+      "Toys & Games"
+    ]
+  },
   "30796": {
-    "downloads": 13503,
-    "likes": 5229,
-    "prints": 7177,
-    "saves": 13802,
-    "comments": 723,
+    "downloads": 13825,
+    "likes": 5307,
+    "prints": 7319,
+    "saves": 14165,
+    "comments": 737,
     "picked": false,
     "published": "2023-10-01",
     "tags": [
@@ -546,11 +652,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "31430": {
-    "downloads": 4285,
-    "likes": 1496,
-    "prints": 2096,
-    "saves": 5240,
-    "comments": 144,
+    "downloads": 4775,
+    "likes": 1705,
+    "prints": 2335,
+    "saves": 6235,
+    "comments": 151,
     "picked": false,
     "published": "2023-10-02",
     "tags": [
@@ -565,12 +671,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "32077": {
+    "downloads": 41537,
+    "likes": 10831,
+    "prints": 35168,
+    "saves": 32406,
+    "comments": 2940,
+    "picked": false,
+    "published": "2023-10-02",
+    "tags": [
+      "tooth",
+      "toothbrush",
+      "holder",
+      "case",
+      "brush",
+      "teeth",
+      "travel",
+      "pla",
+      "fun",
+      "cool",
+      "easy",
+      "easy print"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "35620": {
-    "downloads": 1207,
-    "likes": 225,
-    "prints": 483,
-    "saves": 687,
-    "comments": 38,
+    "downloads": 1318,
+    "likes": 237,
+    "prints": 527,
+    "saves": 757,
+    "comments": 41,
     "picked": false,
     "published": "2023-10-06",
     "tags": [
@@ -593,11 +726,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "35697": {
-    "downloads": 13301,
-    "likes": 2591,
-    "prints": 11621,
-    "saves": 7809,
-    "comments": 1452,
+    "downloads": 13739,
+    "likes": 2666,
+    "prints": 11926,
+    "saves": 8143,
+    "comments": 1494,
     "picked": false,
     "published": "2023-10-06",
     "tags": [
@@ -631,12 +764,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "36762": {
+    "downloads": 18762,
+    "likes": 8780,
+    "prints": 11949,
+    "saves": 22497,
+    "comments": 1892,
+    "picked": true,
+    "published": "2023-10-08",
+    "tags": [
+      "halloween",
+      "ghost",
+      "bowl",
+      "candy"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "38255": {
-    "downloads": 86783,
-    "likes": 18547,
-    "prints": 47361,
-    "saves": 53520,
-    "comments": 4861,
+    "downloads": 92502,
+    "likes": 19341,
+    "prints": 50141,
+    "saves": 56829,
+    "comments": 5097,
     "picked": false,
     "published": "2023-10-10",
     "tags": [
@@ -649,11 +801,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "38661": {
-    "downloads": 1359,
-    "likes": 290,
-    "prints": 840,
-    "saves": 607,
-    "comments": 89,
+    "downloads": 1550,
+    "likes": 313,
+    "prints": 954,
+    "saves": 691,
+    "comments": 93,
     "picked": false,
     "published": "2023-10-11",
     "tags": [
@@ -672,11 +824,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "40121": {
-    "downloads": 1985,
-    "likes": 888,
-    "prints": 1595,
-    "saves": 2147,
-    "comments": 218,
+    "downloads": 2030,
+    "likes": 909,
+    "prints": 1636,
+    "saves": 2228,
+    "comments": 222,
     "picked": false,
     "published": "2023-10-13",
     "tags": [
@@ -692,11 +844,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "40146": {
-    "downloads": 406097,
-    "likes": 12787,
-    "prints": 302504,
-    "saves": 27330,
-    "comments": 11253,
+    "downloads": 512304,
+    "likes": 15552,
+    "prints": 376736,
+    "saves": 35018,
+    "comments": 34827,
     "picked": false,
     "published": "2023-10-13",
     "tags": [
@@ -708,11 +860,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "40644": {
-    "downloads": 1606,
-    "likes": 339,
-    "prints": 1316,
-    "saves": 1229,
-    "comments": 75,
+    "downloads": 1784,
+    "likes": 373,
+    "prints": 1457,
+    "saves": 1406,
+    "comments": 78,
     "picked": false,
     "published": "2023-10-13",
     "tags": [
@@ -728,10 +880,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "41887": {
-    "downloads": 248,
+    "downloads": 257,
     "likes": 119,
-    "prints": 242,
-    "saves": 259,
+    "prints": 246,
+    "saves": 268,
     "comments": 49,
     "picked": false,
     "published": "2023-10-15",
@@ -762,11 +914,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "42516": {
-    "downloads": 651,
-    "likes": 278,
-    "prints": 426,
-    "saves": 801,
-    "comments": 58,
+    "downloads": 766,
+    "likes": 321,
+    "prints": 486,
+    "saves": 963,
+    "comments": 62,
     "picked": false,
     "published": "2023-10-16",
     "tags": [
@@ -786,11 +938,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "42910": {
-    "downloads": 571,
-    "likes": 80,
-    "prints": 469,
-    "saves": 229,
-    "comments": 37,
+    "downloads": 593,
+    "likes": 83,
+    "prints": 488,
+    "saves": 239,
+    "comments": 41,
     "picked": false,
     "published": "2023-10-16",
     "tags": [
@@ -808,11 +960,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "44198": {
-    "downloads": 1139,
-    "likes": 136,
-    "prints": 961,
-    "saves": 472,
-    "comments": 84,
+    "downloads": 1260,
+    "likes": 139,
+    "prints": 1050,
+    "saves": 530,
+    "comments": 86,
     "picked": false,
     "published": "2023-10-18",
     "tags": [
@@ -832,11 +984,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "44432": {
-    "downloads": 131,
+    "downloads": 134,
     "likes": 42,
-    "prints": 90,
-    "saves": 68,
-    "comments": 18,
+    "prints": 92,
+    "saves": 70,
+    "comments": 19,
     "picked": false,
     "published": "2023-10-18",
     "tags": [
@@ -849,10 +1001,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "48131": {
-    "downloads": 181,
-    "likes": 47,
-    "prints": 57,
-    "saves": 96,
+    "downloads": 185,
+    "likes": 48,
+    "prints": 58,
+    "saves": 101,
     "comments": 4,
     "picked": false,
     "published": "2023-10-23",
@@ -865,11 +1017,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "48552": {
-    "downloads": 285,
+    "downloads": 287,
     "likes": 156,
-    "prints": 325,
-    "saves": 284,
-    "comments": 72,
+    "prints": 328,
+    "saves": 299,
+    "comments": 74,
     "picked": false,
     "published": "2023-10-24",
     "tags": [
@@ -884,11 +1036,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "50369": {
-    "downloads": 807,
-    "likes": 158,
-    "prints": 552,
-    "saves": 445,
-    "comments": 55,
+    "downloads": 988,
+    "likes": 181,
+    "prints": 654,
+    "saves": 541,
+    "comments": 58,
     "picked": false,
     "published": "2023-10-26",
     "tags": [
@@ -912,11 +1064,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "50835": {
-    "downloads": 75310,
-    "likes": 12466,
-    "prints": 37273,
-    "saves": 28175,
-    "comments": 5500,
+    "downloads": 78208,
+    "likes": 12777,
+    "prints": 38322,
+    "saves": 29334,
+    "comments": 5555,
     "picked": false,
     "published": "2023-10-27",
     "tags": [
@@ -934,11 +1086,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "55289": {
-    "downloads": 222340,
-    "likes": 35464,
-    "prints": 141456,
-    "saves": 82081,
-    "comments": 12281,
+    "downloads": 241596,
+    "likes": 38380,
+    "prints": 152578,
+    "saves": 92576,
+    "comments": 23198,
     "picked": true,
     "published": "2023-11-01",
     "tags": [
@@ -963,6 +1115,60 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "57149": {
+    "downloads": 3447,
+    "likes": 1196,
+    "prints": 2162,
+    "saves": 3415,
+    "comments": 216,
+    "picked": false,
+    "published": "2023-11-04",
+    "tags": [
+      "christmas",
+      "ball",
+      "decoration",
+      "christmasball",
+      "bambu",
+      "decor",
+      "ornament",
+      "voronoi",
+      "tree",
+      "christmastree",
+      "holiday",
+      "season",
+      "winter",
+      "snow",
+      "globe",
+      "weihnachten",
+      "kugel",
+      "deko",
+      "dekoration"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "59470": {
+    "downloads": 12888,
+    "likes": 5598,
+    "prints": 10877,
+    "saves": 13362,
+    "comments": 1359,
+    "picked": false,
+    "published": "2023-11-07",
+    "tags": [
+      "penholder",
+      "pen",
+      "pencil",
+      "doodle",
+      "fanart"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "59619": {
     "downloads": 322,
     "likes": 47,
@@ -983,11 +1189,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "59737": {
-    "downloads": 40644,
-    "likes": 7098,
-    "prints": 27090,
-    "saves": 17072,
-    "comments": 3513,
+    "downloads": 42709,
+    "likes": 7414,
+    "prints": 28257,
+    "saves": 18204,
+    "comments": 3566,
     "picked": false,
     "published": "2023-11-08",
     "tags": [
@@ -1002,7 +1208,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "59837": {
     "downloads": 482,
-    "likes": 74,
+    "likes": 73,
     "prints": 241,
     "saves": 184,
     "comments": 23,
@@ -1017,12 +1223,75 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "60457": {
+    "downloads": 19308,
+    "likes": 6494,
+    "prints": 16336,
+    "saves": 20372,
+    "comments": 1587,
+    "picked": false,
+    "published": "2023-11-09",
+    "tags": [
+      "earrings",
+      "ring",
+      "jewelry",
+      "dinosaur",
+      "ringholder",
+      "jewelryholder",
+      "jewelrydisplay",
+      "jewellery",
+      "jewelrystand"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "62388": {
+    "downloads": 107602,
+    "likes": 24740,
+    "prints": 81576,
+    "saves": 79274,
+    "comments": 9573,
+    "picked": false,
+    "published": "2023-11-11",
+    "tags": [
+      "toy",
+      "spinner",
+      "present",
+      "propeller",
+      "party",
+      "game",
+      "kids",
+      "birthday",
+      "gears",
+      "pull",
+      "aircraft",
+      "flying",
+      "outdoor",
+      "copter",
+      "helicopter",
+      "outdoors",
+      "kinder",
+      "puddle",
+      "spielzeug",
+      "geschenk",
+      "flugzeug",
+      "getriebe",
+      "whirlybird",
+      "fliegend"
+    ],
+    "cats": [
+      "Outdoor Toys",
+      "Toys & Games"
+    ]
+  },
   "64384": {
-    "downloads": 4477,
-    "likes": 701,
-    "prints": 2860,
-    "saves": 1808,
-    "comments": 336,
+    "downloads": 4801,
+    "likes": 741,
+    "prints": 3006,
+    "saves": 1942,
+    "comments": 340,
     "picked": false,
     "published": "2023-11-14",
     "tags": [
@@ -1051,12 +1320,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "64414": {
+    "downloads": 12919,
+    "likes": 7186,
+    "prints": 9841,
+    "saves": 25510,
+    "comments": 1184,
+    "picked": false,
+    "published": "2023-11-14",
+    "tags": [
+      "xmas",
+      "christmas",
+      "new year",
+      "ornement",
+      "christamast decorations",
+      "tree decorations",
+      "tree decoration",
+      "snow",
+      "snowflake",
+      "gift",
+      "santa",
+      "santa claus",
+      "decor christmas",
+      "deco",
+      "decor",
+      "decoraations",
+      "christmas",
+      "chrismas",
+      "christmas art",
+      "star",
+      "quick",
+      "2023",
+      "easy",
+      "christmas tree"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "65426": {
-    "downloads": 182494,
-    "likes": 30333,
-    "prints": 160714,
-    "saves": 80552,
-    "comments": 11149,
+    "downloads": 217001,
+    "likes": 35444,
+    "prints": 189493,
+    "saves": 98567,
+    "comments": 22625,
     "picked": false,
     "published": "2023-11-15",
     "tags": [
@@ -1069,10 +1377,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "65972": {
-    "downloads": 461,
+    "downloads": 470,
     "likes": 57,
-    "prints": 255,
-    "saves": 121,
+    "prints": 259,
+    "saves": 126,
     "comments": 26,
     "picked": false,
     "published": "2023-11-16",
@@ -1085,6 +1393,42 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "cats": [
       "Coin & Badges",
       "Art"
+    ]
+  },
+  "69865": {
+    "downloads": 638,
+    "likes": 213,
+    "prints": 522,
+    "saves": 775,
+    "comments": 24,
+    "picked": false,
+    "published": "2023-11-21",
+    "tags": [
+      "deco",
+      "decoartions",
+      "decor",
+      "decor door",
+      "dekoration",
+      "decoration",
+      "decorations",
+      "toilet",
+      "easy",
+      "bath",
+      "bathroom",
+      "bathroom accessory",
+      "bathroom decor",
+      "bathroom sign",
+      "sign",
+      "men",
+      "woman",
+      "women",
+      "fast",
+      "fast print",
+      "fashion"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
     ]
   },
   "74959": {
@@ -1113,12 +1457,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "78331": {
+    "downloads": 18750,
+    "likes": 6884,
+    "prints": 12930,
+    "saves": 16583,
+    "comments": 2850,
+    "picked": false,
+    "published": "2023-11-29",
+    "tags": [
+      "present",
+      "christmas",
+      "christmas",
+      "christmas 2023",
+      "gift",
+      "giftbox",
+      "presentbox",
+      "waikikiprod",
+      "toy",
+      "kid",
+      "kids",
+      "deco",
+      "decoration",
+      "decor christmas",
+      "christmas decoration",
+      "christmas decoration design contest",
+      "fun",
+      "birthday",
+      "festive",
+      "holiday",
+      "winter",
+      "santa",
+      "mechanism",
+      "ingenious"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "80875": {
-    "downloads": 1205,
-    "likes": 596,
-    "prints": 382,
-    "saves": 1430,
-    "comments": 30,
+    "downloads": 1436,
+    "likes": 676,
+    "prints": 442,
+    "saves": 1776,
+    "comments": 31,
     "picked": false,
     "published": "2023-12-02",
     "tags": [
@@ -1132,12 +1515,122 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "82891": {
+    "downloads": 722,
+    "likes": 82,
+    "prints": 455,
+    "saves": 210,
+    "comments": 32,
+    "picked": false,
+    "published": "2023-12-04",
+    "tags": [
+      "hanukkah",
+      "dreidel",
+      "ams",
+      "mmu"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "84366": {
+    "downloads": 5806,
+    "likes": 1364,
+    "prints": 4155,
+    "saves": 3365,
+    "comments": 498,
+    "picked": false,
+    "published": "2023-12-05",
+    "tags": [
+      "voronoi",
+      "new year",
+      "ball",
+      "drop",
+      "fidget",
+      "print in place",
+      "no support",
+      "holiday",
+      "christmas",
+      "contest",
+      "spiral",
+      "silk",
+      "pla",
+      "nukddd"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "89698": {
+    "downloads": 40898,
+    "likes": 12114,
+    "prints": 31968,
+    "saves": 28244,
+    "comments": 5710,
+    "picked": false,
+    "published": "2023-12-11",
+    "tags": [
+      "rose",
+      "vase",
+      "vasemode",
+      "flower",
+      "flower art",
+      "flower planter",
+      "stem",
+      "decoration",
+      "gift",
+      "gift idea",
+      "valentin",
+      "roses",
+      "rose stems",
+      "spiral",
+      "spiral vase mode",
+      "realistic",
+      "girl",
+      "girlfriend",
+      "flower creature",
+      "flower pot",
+      "flowers",
+      "rosemary",
+      "rosetta",
+      "plant"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "89774": {
+    "downloads": 10699,
+    "likes": 6301,
+    "prints": 6204,
+    "saves": 15660,
+    "comments": 982,
+    "picked": false,
+    "published": "2023-12-11",
+    "tags": [
+      "flower",
+      "flowerpot",
+      "pot",
+      "planter",
+      "classic",
+      "sculpture",
+      "david",
+      "eirene"
+    ],
+    "cats": [
+      "Garden",
+      "Household"
+    ]
+  },
   "90174": {
-    "downloads": 32355,
-    "likes": 5022,
-    "prints": 26969,
-    "saves": 11840,
-    "comments": 3122,
+    "downloads": 34632,
+    "likes": 5300,
+    "prints": 28554,
+    "saves": 12871,
+    "comments": 3208,
     "picked": false,
     "published": "2023-12-11",
     "tags": [
@@ -1153,11 +1646,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "95207": {
-    "downloads": 23432,
-    "likes": 7377,
-    "prints": 18654,
-    "saves": 25178,
-    "comments": 2167,
+    "downloads": 26706,
+    "likes": 8321,
+    "prints": 20995,
+    "saves": 30040,
+    "comments": 2306,
     "picked": false,
     "published": "2023-12-16",
     "tags": [
@@ -1169,11 +1662,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "96585": {
-    "downloads": 6604,
-    "likes": 1753,
-    "prints": 3258,
-    "saves": 4474,
-    "comments": 383,
+    "downloads": 8028,
+    "likes": 2096,
+    "prints": 3784,
+    "saves": 5567,
+    "comments": 408,
     "picked": false,
     "published": "2023-12-17",
     "tags": [
@@ -1202,12 +1695,37 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "97134": {
+    "downloads": 20797,
+    "likes": 7988,
+    "prints": 15927,
+    "saves": 21046,
+    "comments": 1955,
+    "picked": false,
+    "published": "2023-12-17",
+    "tags": [
+      "kiss",
+      "couple",
+      "sculpture",
+      "love",
+      "statue",
+      "statuette",
+      "valentines",
+      "valentiens day",
+      "valentiensday",
+      "gift"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "103266": {
-    "downloads": 68168,
-    "likes": 23443,
-    "prints": 46084,
-    "saves": 68992,
-    "comments": 5574,
+    "downloads": 72880,
+    "likes": 24707,
+    "prints": 48987,
+    "saves": 73698,
+    "comments": 5723,
     "picked": false,
     "published": "2023-12-22",
     "tags": [
@@ -1225,12 +1743,28 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "114898": {
+    "downloads": 30042,
+    "likes": 5048,
+    "prints": 19312,
+    "saves": 13953,
+    "comments": 2105,
+    "picked": false,
+    "published": "2023-12-30",
+    "tags": [
+      "vase"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "115260": {
-    "downloads": 15619,
-    "likes": 9053,
-    "prints": 11973,
-    "saves": 20714,
-    "comments": 1529,
+    "downloads": 16284,
+    "likes": 9421,
+    "prints": 12238,
+    "saves": 22080,
+    "comments": 1566,
     "picked": true,
     "published": "2023-12-30",
     "tags": [
@@ -1248,12 +1782,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "117734": {
+    "downloads": 3629,
+    "likes": 465,
+    "prints": 556,
+    "saves": 1102,
+    "comments": 63,
+    "picked": false,
+    "published": "2024-01-01",
+    "tags": [
+      "新年",
+      "剪纸",
+      "福",
+      "fu"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "119995": {
-    "downloads": 93448,
-    "likes": 13373,
-    "prints": 82240,
-    "saves": 33421,
-    "comments": 10719,
+    "downloads": 102839,
+    "likes": 14287,
+    "prints": 89502,
+    "saves": 36511,
+    "comments": 11121,
     "picked": false,
     "published": "2024-01-02",
     "tags": [
@@ -1283,11 +1836,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "128570": {
-    "downloads": 11339,
-    "likes": 6209,
-    "prints": 10302,
-    "saves": 14988,
-    "comments": 1548,
+    "downloads": 11628,
+    "likes": 6275,
+    "prints": 10477,
+    "saves": 15358,
+    "comments": 1570,
     "picked": true,
     "published": "2024-01-07",
     "tags": [
@@ -1309,11 +1862,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "129872": {
-    "downloads": 81972,
-    "likes": 19280,
-    "prints": 58516,
-    "saves": 44801,
-    "comments": 7379,
+    "downloads": 86794,
+    "likes": 20197,
+    "prints": 61821,
+    "saves": 48273,
+    "comments": 7583,
     "picked": false,
     "published": "2024-01-08",
     "tags": [
@@ -1337,12 +1890,85 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "134349": {
+    "downloads": 6742,
+    "likes": 3042,
+    "prints": 3836,
+    "saves": 6895,
+    "comments": 526,
+    "picked": false,
+    "published": "2024-01-11",
+    "tags": [
+      "spilling coffee",
+      "floating cup",
+      "disney",
+      "mickey",
+      "mickey mouse",
+      "disney world",
+      "disneyland",
+      "sculpture",
+      "kitchen",
+      "kitchen accessories",
+      "home art gallery",
+      "kitchen accessory",
+      "coffee art"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "136793": {
+    "downloads": 26483,
+    "likes": 5797,
+    "prints": 21091,
+    "saves": 14757,
+    "comments": 2180,
+    "picked": false,
+    "published": "2024-01-13",
+    "tags": [
+      "3dpmom",
+      "fidget",
+      "fidgettoy",
+      "layeredfidget",
+      "heart",
+      "valentine",
+      "love"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "138706": {
+    "downloads": 337,
+    "likes": 124,
+    "prints": 282,
+    "saves": 175,
+    "comments": 61,
+    "picked": false,
+    "published": "2024-01-14",
+    "tags": [
+      "israel",
+      "israel flag",
+      "key",
+      "key accessories",
+      "key accessory",
+      "key accessory design",
+      "blue",
+      "heart"
+    ],
+    "cats": [
+      "3D Printer Accessories",
+      "3D Printer"
+    ]
+  },
   "141620": {
-    "downloads": 13962,
-    "likes": 6221,
-    "prints": 4382,
-    "saves": 15754,
-    "comments": 602,
+    "downloads": 19442,
+    "likes": 9933,
+    "prints": 6070,
+    "saves": 27312,
+    "comments": 813,
     "picked": false,
     "published": "2024-01-16",
     "tags": [
@@ -1368,12 +1994,194 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "143736": {
+    "downloads": 20818,
+    "likes": 6944,
+    "prints": 14823,
+    "saves": 15342,
+    "comments": 2440,
+    "picked": false,
+    "published": "2024-01-17",
+    "tags": [
+      "happy",
+      "valentine",
+      "decoration",
+      "toy",
+      "holiday",
+      "kids",
+      "decor",
+      "deco",
+      "color",
+      "gift",
+      "funny",
+      "sign",
+      "cute",
+      "diy",
+      "flower",
+      "rose",
+      "heart",
+      "sweetheart",
+      "sweet",
+      "girl",
+      "boy",
+      "adult",
+      "children",
+      "cool"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "144297": {
+    "downloads": 38140,
+    "likes": 12320,
+    "prints": 35272,
+    "saves": 33334,
+    "comments": 4588,
+    "picked": true,
+    "published": "2024-01-17",
+    "tags": [
+      "beer",
+      "beercan",
+      "can",
+      "can cover",
+      "cover",
+      "protector",
+      "beer protector",
+      "can lid",
+      "lid",
+      "dosen",
+      "aluminum can",
+      "soda"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "145956": {
+    "downloads": 1734,
+    "likes": 526,
+    "prints": 1106,
+    "saves": 1259,
+    "comments": 97,
+    "picked": false,
+    "published": "2024-01-18",
+    "tags": [
+      "venetian carnival mask"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "150302": {
+    "downloads": 1410,
+    "likes": 708,
+    "prints": 703,
+    "saves": 1558,
+    "comments": 88,
+    "picked": false,
+    "published": "2024-01-21",
+    "tags": [
+      "mask",
+      "venetian",
+      "silver",
+      "ball",
+      "bambu",
+      "a1",
+      "gray"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "151111": {
+    "downloads": 23386,
+    "likes": 3141,
+    "prints": 20373,
+    "saves": 9129,
+    "comments": 1527,
+    "picked": false,
+    "published": "2024-01-21",
+    "tags": [
+      "dog",
+      "whistle",
+      "dogwhistle",
+      "dog whistle",
+      "ultrasonic",
+      "whistles",
+      "training",
+      "education",
+      "high",
+      "pitch",
+      "highpitch",
+      "dogwhistles",
+      "23khz",
+      "hund",
+      "hundepfeife",
+      "hundepfeifen",
+      "pfeife",
+      "quiet",
+      "silent"
+    ],
+    "cats": [
+      "Pets",
+      "Household"
+    ]
+  },
+  "151878": {
+    "downloads": 22135,
+    "likes": 4388,
+    "prints": 17017,
+    "saves": 10823,
+    "comments": 1904,
+    "picked": false,
+    "published": "2024-01-22",
+    "tags": [
+      "valentine",
+      "printinplace",
+      "dinosaur",
+      "trex",
+      "felxi",
+      "flexi"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "152175": {
+    "downloads": 33661,
+    "likes": 9170,
+    "prints": 18482,
+    "saves": 18613,
+    "comments": 2855,
+    "picked": true,
+    "published": "2024-01-22",
+    "tags": [
+      "valentiensday",
+      "rose",
+      "bear",
+      "teddy",
+      "love",
+      "gift",
+      "valentines day",
+      "valentines"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "154218": {
-    "downloads": 89559,
-    "likes": 20970,
-    "prints": 41622,
-    "saves": 66177,
-    "comments": 4930,
+    "downloads": 94614,
+    "likes": 21559,
+    "prints": 43550,
+    "saves": 69347,
+    "comments": 5089,
     "picked": false,
     "published": "2024-01-23",
     "tags": [
@@ -1389,12 +2197,68 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "163275": {
+    "downloads": 23072,
+    "likes": 6794,
+    "prints": 13516,
+    "saves": 15279,
+    "comments": 1784,
+    "picked": false,
+    "published": "2024-01-30",
+    "tags": [
+      "heart",
+      "valentine",
+      "valentines day",
+      "red",
+      "suspended",
+      "strings",
+      "love",
+      "bambu pla",
+      "bambulab",
+      "deco",
+      "gift",
+      "present",
+      "floating",
+      "overhang",
+      "bridge",
+      "multi color",
+      "ams",
+      "mother",
+      "mothers day",
+      "mothersday",
+      "motherday",
+      "mom",
+      "moms day"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "165579": {
+    "downloads": 148,
+    "likes": 88,
+    "prints": 65,
+    "saves": 104,
+    "comments": 76,
+    "picked": false,
+    "published": "2024-01-31",
+    "tags": [
+      "israel",
+      "israel flag",
+      "hebrew"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "171580": {
-    "downloads": 65416,
-    "likes": 19467,
-    "prints": 53076,
-    "saves": 57078,
-    "comments": 5577,
+    "downloads": 71139,
+    "likes": 20330,
+    "prints": 57499,
+    "saves": 60592,
+    "comments": 5798,
     "picked": false,
     "published": "2024-02-04",
     "tags": [
@@ -1416,12 +2280,61 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "173209": {
+    "downloads": 1740,
+    "likes": 1317,
+    "prints": 875,
+    "saves": 3430,
+    "comments": 95,
+    "picked": false,
+    "published": "2024-02-05",
+    "tags": [
+      "decoration",
+      "3d",
+      "design",
+      "face",
+      "interior",
+      "art",
+      "sculpture",
+      "abstract",
+      "artist",
+      "modernart"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "185771": {
+    "downloads": 9666,
+    "likes": 3541,
+    "prints": 6588,
+    "saves": 9278,
+    "comments": 575,
+    "picked": false,
+    "published": "2024-02-14",
+    "tags": [
+      "spin",
+      "spinner",
+      "toy",
+      "fun",
+      "kid",
+      "children",
+      "fidget",
+      "fidget",
+      "table"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "186199": {
-    "downloads": 24757,
-    "likes": 4495,
-    "prints": 14335,
-    "saves": 10296,
-    "comments": 1676,
+    "downloads": 25344,
+    "likes": 4559,
+    "prints": 14693,
+    "saves": 10566,
+    "comments": 1705,
     "picked": false,
     "published": "2024-02-14",
     "tags": [
@@ -1451,12 +2364,45 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "197240": {
+    "downloads": 2587,
+    "likes": 2269,
+    "prints": 1653,
+    "saves": 4861,
+    "comments": 502,
+    "picked": false,
+    "published": "2024-02-21",
+    "tags": [
+      "torso",
+      "sculpture",
+      "modern",
+      "art",
+      "space",
+      "minimal",
+      "meditation",
+      "design",
+      "pop",
+      "culture",
+      "roman",
+      "greek",
+      "beauty",
+      "string",
+      "art string",
+      "suspended",
+      "male",
+      "character"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "198362": {
-    "downloads": 69924,
-    "likes": 18269,
-    "prints": 57831,
-    "saves": 55720,
-    "comments": 7070,
+    "downloads": 85954,
+    "likes": 20691,
+    "prints": 69738,
+    "saves": 66782,
+    "comments": 7842,
     "picked": true,
     "published": "2024-02-22",
     "tags": [
@@ -1468,11 +2414,8 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "measure",
       "education",
       "printer accessories",
-      "multi color",
-      "a1",
       "tool",
-      "3d printer",
-      "trending"
+      "3d printer"
     ],
     "cats": [
       "Measure Tools",
@@ -1493,12 +2436,59 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "206888": {
+    "downloads": 17902,
+    "likes": 5352,
+    "prints": 13752,
+    "saves": 15779,
+    "comments": 1430,
+    "picked": false,
+    "published": "2024-02-26",
+    "tags": [
+      "planter",
+      "plant",
+      "garden",
+      "watering can",
+      "modern",
+      "home",
+      "decor",
+      "pot"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "208309": {
+    "downloads": 28892,
+    "likes": 9308,
+    "prints": 19340,
+    "saves": 25235,
+    "comments": 1243,
+    "picked": false,
+    "published": "2024-02-27",
+    "tags": [
+      "slinky",
+      "ghosts",
+      "ghost",
+      "halloween",
+      "spooky",
+      "spring",
+      "3dpmom",
+      "fidget",
+      "slinkyghost"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "219200": {
-    "downloads": 82600,
-    "likes": 14034,
-    "prints": 67035,
-    "saves": 40685,
-    "comments": 9715,
+    "downloads": 82948,
+    "likes": 14254,
+    "prints": 67226,
+    "saves": 42020,
+    "comments": 9840,
     "picked": false,
     "published": "2024-03-02",
     "tags": [
@@ -1525,11 +2515,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "239395": {
-    "downloads": 26427,
-    "likes": 7559,
-    "prints": 12903,
-    "saves": 16861,
-    "comments": 1634,
+    "downloads": 27258,
+    "likes": 7873,
+    "prints": 13346,
+    "saves": 17937,
+    "comments": 1656,
     "picked": false,
     "published": "2024-03-09",
     "tags": [
@@ -1559,11 +2549,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "253687": {
-    "downloads": 93525,
-    "likes": 19311,
-    "prints": 62677,
-    "saves": 50222,
-    "comments": 6421,
+    "downloads": 104030,
+    "likes": 21103,
+    "prints": 69435,
+    "saves": 57261,
+    "comments": 6740,
     "picked": true,
     "published": "2024-03-14",
     "tags": [
@@ -1584,12 +2574,64 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "404065": {
+    "downloads": 14826,
+    "likes": 2993,
+    "prints": 8665,
+    "saves": 9211,
+    "comments": 898,
+    "picked": false,
+    "published": "2024-03-30",
+    "tags": [
+      "vase",
+      "planter",
+      "spiral vase",
+      "vasemode"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "412923": {
+    "downloads": 8065,
+    "likes": 5864,
+    "prints": 4100,
+    "saves": 11683,
+    "comments": 894,
+    "picked": true,
+    "published": "2024-04-04",
+    "tags": [
+      "art",
+      "sculpture",
+      "modern",
+      "pop",
+      "design",
+      "minimal",
+      "greek",
+      "zeus",
+      "decor",
+      "home",
+      "house",
+      "intelock",
+      "support",
+      "piece",
+      "diy",
+      "assemble",
+      "classic",
+      "roman"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "415825": {
-    "downloads": 9100,
-    "likes": 3074,
-    "prints": 3282,
-    "saves": 7429,
-    "comments": 807,
+    "downloads": 9402,
+    "likes": 3133,
+    "prints": 3401,
+    "saves": 7644,
+    "comments": 830,
     "picked": false,
     "published": "2024-04-06",
     "tags": [
@@ -1615,12 +2657,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "416844": {
+    "downloads": 28671,
+    "likes": 13352,
+    "prints": 18107,
+    "saves": 41384,
+    "comments": 1848,
+    "picked": false,
+    "published": "2024-04-06",
+    "tags": [
+      "sunglassesholder",
+      "eyeglassesholder",
+      "eyeglasses",
+      "glasses",
+      "glassesstand",
+      "glassesholder"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "420924": {
-    "downloads": 79884,
-    "likes": 11966,
-    "prints": 59126,
-    "saves": 28278,
-    "comments": 4349,
+    "downloads": 84933,
+    "likes": 12846,
+    "prints": 62842,
+    "saves": 31084,
+    "comments": 4533,
     "picked": false,
     "published": "2024-04-09",
     "tags": [
@@ -1633,12 +2696,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "423131": {
+    "downloads": 336,
+    "likes": 88,
+    "prints": 169,
+    "saves": 174,
+    "comments": 22,
+    "picked": false,
+    "published": "2024-04-10",
+    "tags": [
+      "menorah",
+      "jewish",
+      "israel",
+      "seder",
+      "chanukah",
+      "hanukkah",
+      "hanukkah decoration",
+      "candle",
+      "religious",
+      "passover",
+      "yom kippur",
+      "purim",
+      "rabbi",
+      "rosh hashanah",
+      "jesus",
+      "levant",
+      "holy",
+      "holy land",
+      "church",
+      "synagogue",
+      "temple",
+      "8 crazy nights",
+      "maccabee",
+      "christmas"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "427080": {
-    "downloads": 40799,
-    "likes": 5484,
-    "prints": 35666,
-    "saves": 16582,
-    "comments": 2946,
+    "downloads": 45497,
+    "likes": 5835,
+    "prints": 39367,
+    "saves": 18165,
+    "comments": 3138,
     "picked": false,
     "published": "2024-04-13",
     "tags": [
@@ -1655,12 +2757,245 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "428498": {
+    "downloads": 27385,
+    "likes": 9998,
+    "prints": 12660,
+    "saves": 28019,
+    "comments": 1957,
+    "picked": true,
+    "published": "2024-04-14",
+    "tags": [
+      "vase",
+      "plant",
+      "plantpod",
+      "plantpot",
+      "plant pot",
+      "modern",
+      "art",
+      "decor",
+      "deco",
+      "household",
+      "kitchen",
+      "bathroom",
+      "living room",
+      "bedroom",
+      "minimalistic",
+      "grooves",
+      "ribs",
+      "ribbed",
+      "grooved",
+      "fluted",
+      "abstreact",
+      "abstract",
+      "model",
+      "3d"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "432476": {
+    "downloads": 5396,
+    "likes": 2758,
+    "prints": 3575,
+    "saves": 7308,
+    "comments": 308,
+    "picked": false,
+    "published": "2024-04-17",
+    "tags": [
+      "toy",
+      "fidget",
+      "clicker",
+      "fidgetclicker",
+      "adhd",
+      "fidgetclickers",
+      "pokemon",
+      "bulbasaur",
+      "keyboard switch",
+      "switch"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "432989": {
+    "downloads": 11785,
+    "likes": 5486,
+    "prints": 6617,
+    "saves": 14684,
+    "comments": 1283,
+    "picked": false,
+    "published": "2024-04-17",
+    "tags": [
+      "v",
+      "for",
+      "vendetta",
+      "v for vendetta",
+      "mask",
+      "guy",
+      "fawkes",
+      "guy fawkes",
+      "guy fawkes mask"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "436531": {
+    "downloads": 107364,
+    "likes": 11373,
+    "prints": 41369,
+    "saves": 27620,
+    "comments": 962,
+    "picked": false,
+    "published": "2024-04-20",
+    "tags": [
+      "decoration",
+      "office",
+      "desk",
+      "desktop",
+      "plate",
+      "tag",
+      "decor",
+      "design",
+      "geek",
+      "customizable",
+      "cool",
+      "custom",
+      "customizer",
+      "accessories",
+      "openscad",
+      "ornament",
+      "name",
+      "text",
+      "cubicle",
+      "customize",
+      "customized",
+      "nameplate",
+      "nametag",
+      "3dtext"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "448592": {
+    "downloads": 13638,
+    "likes": 3803,
+    "prints": 9112,
+    "saves": 10176,
+    "comments": 872,
+    "picked": false,
+    "published": "2024-04-30",
+    "tags": [
+      "slimprint",
+      "office",
+      "organizer",
+      "organiser",
+      "pencil",
+      "pen",
+      "voronoi",
+      "organic",
+      "pencil pot",
+      "pencil holder",
+      "organization",
+      "organize",
+      "office accessories",
+      "office accessory",
+      "office organization",
+      "organizers",
+      "voronoi art",
+      "voronoi style",
+      "office organizer"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "449445": {
+    "downloads": 20362,
+    "likes": 6103,
+    "prints": 13817,
+    "saves": 13626,
+    "comments": 1950,
+    "picked": false,
+    "published": "2024-04-30",
+    "tags": [
+      "rose",
+      "mothers day",
+      "gift",
+      "present",
+      "box",
+      "flower",
+      "wedding",
+      "wedding gift",
+      "valentine",
+      "giftbox",
+      "gift box",
+      "valentine's day",
+      "mother's day",
+      "love",
+      "valentines",
+      "flor",
+      "rosa",
+      "real"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "452212": {
+    "downloads": 17842,
+    "likes": 7510,
+    "prints": 9881,
+    "saves": 17934,
+    "comments": 1544,
+    "picked": false,
+    "published": "2024-05-03",
+    "tags": [
+      "vase",
+      "planter",
+      "plant",
+      "plantpot",
+      "plant pot",
+      "pot",
+      "modern",
+      "art",
+      "decor",
+      "household",
+      "kitchen",
+      "bathroom",
+      "livingroom",
+      "bedroom",
+      "minimalistic",
+      "clothes",
+      "soft",
+      "fabric",
+      "cloth",
+      "scifi",
+      "futuristic",
+      "model",
+      "3d",
+      "3d model"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "463778": {
-    "downloads": 109832,
-    "likes": 21165,
-    "prints": 88284,
-    "saves": 50710,
-    "comments": 8963,
+    "downloads": 122779,
+    "likes": 23285,
+    "prints": 98374,
+    "saves": 57988,
+    "comments": 9443,
     "picked": true,
     "published": "2024-05-14",
     "tags": [
@@ -1677,11 +3012,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "469275": {
-    "downloads": 40447,
-    "likes": 12798,
-    "prints": 23953,
-    "saves": 29946,
-    "comments": 3808,
+    "downloads": 43916,
+    "likes": 13442,
+    "prints": 25967,
+    "saves": 32408,
+    "comments": 4005,
     "picked": false,
     "published": "2024-05-19",
     "tags": [
@@ -1704,11 +3039,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "470355": {
-    "downloads": 10941,
-    "likes": 2092,
-    "prints": 6527,
-    "saves": 4605,
-    "comments": 777,
+    "downloads": 11176,
+    "likes": 2107,
+    "prints": 6660,
+    "saves": 4690,
+    "comments": 790,
     "picked": false,
     "published": "2024-05-20",
     "tags": [
@@ -1725,11 +3060,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "471428": {
-    "downloads": 14871,
-    "likes": 6841,
-    "prints": 6800,
-    "saves": 13742,
-    "comments": 1101,
+    "downloads": 16566,
+    "likes": 7378,
+    "prints": 7612,
+    "saves": 15451,
+    "comments": 1151,
     "picked": true,
     "published": "2024-05-21",
     "tags": [
@@ -1755,12 +3090,62 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "473000": {
+    "downloads": 2608,
+    "likes": 407,
+    "prints": 1915,
+    "saves": 949,
+    "comments": 231,
+    "picked": false,
+    "published": "2024-05-23",
+    "tags": [
+      "coin",
+      "cart",
+      "shekels",
+      "israel",
+      "shopping"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "474831": {
+    "downloads": 39877,
+    "likes": 13629,
+    "prints": 23152,
+    "saves": 36498,
+    "comments": 4232,
+    "picked": true,
+    "published": "2024-05-25",
+    "tags": [
+      "planter",
+      "pot",
+      "vase",
+      "plate",
+      "wrap",
+      "around",
+      "polygon",
+      "pattern",
+      "design",
+      "clean",
+      "drain",
+      "elevated",
+      "drainage",
+      "plants",
+      "flowers"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "476243": {
-    "downloads": 51140,
-    "likes": 23508,
-    "prints": 35021,
-    "saves": 70849,
-    "comments": 5466,
+    "downloads": 58800,
+    "likes": 25795,
+    "prints": 40068,
+    "saves": 81686,
+    "comments": 5733,
     "picked": true,
     "published": "2024-05-27",
     "tags": [
@@ -1795,11 +3180,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "477964": {
-    "downloads": 20100,
-    "likes": 3735,
-    "prints": 11803,
-    "saves": 8290,
-    "comments": 1228,
+    "downloads": 22568,
+    "likes": 4257,
+    "prints": 13253,
+    "saves": 9791,
+    "comments": 1311,
     "picked": false,
     "published": "2024-05-28",
     "tags": [
@@ -1814,11 +3199,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "482093": {
-    "downloads": 36226,
-    "likes": 7733,
-    "prints": 15820,
-    "saves": 17486,
-    "comments": 1578,
+    "downloads": 37196,
+    "likes": 7855,
+    "prints": 16225,
+    "saves": 17987,
+    "comments": 1608,
     "picked": false,
     "published": "2024-06-02",
     "tags": [
@@ -1840,11 +3225,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "490385": {
-    "downloads": 4208,
-    "likes": 3076,
-    "prints": 1841,
-    "saves": 8788,
-    "comments": 236,
+    "downloads": 4469,
+    "likes": 3216,
+    "prints": 1936,
+    "saves": 9527,
+    "comments": 247,
     "picked": false,
     "published": "2024-06-10",
     "tags": [
@@ -1865,11 +3250,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "491769": {
-    "downloads": 5940,
-    "likes": 1107,
-    "prints": 4414,
-    "saves": 3194,
-    "comments": 293,
+    "downloads": 6027,
+    "likes": 1113,
+    "prints": 4455,
+    "saves": 3202,
+    "comments": 301,
     "picked": false,
     "published": "2024-06-11",
     "tags": [
@@ -1903,12 +3288,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "497342": {
+    "downloads": 15164,
+    "likes": 3952,
+    "prints": 8368,
+    "saves": 12648,
+    "comments": 896,
+    "picked": false,
+    "published": "2024-06-15",
+    "tags": [
+      "hexagonal",
+      "hexagon",
+      "vase",
+      "pot",
+      "decoration",
+      "cup",
+      "holder",
+      "plant",
+      "planter",
+      "decor",
+      "designer",
+      "garden",
+      "quickprint",
+      "hex",
+      "modern",
+      "plantpot",
+      "mode",
+      "vasemode",
+      "gardening",
+      "quick",
+      "vases",
+      "house",
+      "plants",
+      "indoor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "498558": {
-    "downloads": 72446,
-    "likes": 13024,
-    "prints": 53151,
-    "saves": 30653,
-    "comments": 5281,
+    "downloads": 76631,
+    "likes": 13662,
+    "prints": 56368,
+    "saves": 32867,
+    "comments": 5436,
     "picked": false,
     "published": "2024-06-16",
     "tags": [
@@ -1932,11 +3356,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "515356": {
-    "downloads": 43995,
-    "likes": 11053,
-    "prints": 27609,
-    "saves": 32567,
-    "comments": 2236,
+    "downloads": 48496,
+    "likes": 11832,
+    "prints": 30293,
+    "saves": 35654,
+    "comments": 2341,
     "picked": false,
     "published": "2024-06-28",
     "tags": [
@@ -1964,11 +3388,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "520956": {
-    "downloads": 67202,
-    "likes": 23085,
-    "prints": 45006,
-    "saves": 72862,
-    "comments": 6654,
+    "downloads": 75563,
+    "likes": 25101,
+    "prints": 50208,
+    "saves": 81697,
+    "comments": 6994,
     "picked": false,
     "published": "2024-07-02",
     "tags": [
@@ -2003,11 +3427,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "521944": {
-    "downloads": 98464,
-    "likes": 12609,
-    "prints": 75432,
-    "saves": 29759,
-    "comments": 8964,
+    "downloads": 101090,
+    "likes": 12801,
+    "prints": 77475,
+    "saves": 30674,
+    "comments": 9068,
     "picked": false,
     "published": "2024-07-02",
     "tags": [
@@ -2021,11 +3445,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "524091": {
-    "downloads": 5138,
-    "likes": 2996,
-    "prints": 3974,
-    "saves": 8410,
-    "comments": 364,
+    "downloads": 6450,
+    "likes": 3557,
+    "prints": 4825,
+    "saves": 10423,
+    "comments": 413,
     "picked": false,
     "published": "2024-07-04",
     "tags": [
@@ -2046,11 +3470,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "541722": {
-    "downloads": 61667,
-    "likes": 23997,
-    "prints": 39587,
-    "saves": 66745,
-    "comments": 4839,
+    "downloads": 64950,
+    "likes": 24840,
+    "prints": 41609,
+    "saves": 70215,
+    "comments": 5003,
     "picked": false,
     "published": "2024-07-15",
     "tags": [
@@ -2072,11 +3496,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "550723": {
-    "downloads": 2236,
-    "likes": 907,
-    "prints": 563,
-    "saves": 2099,
-    "comments": 43,
+    "downloads": 2400,
+    "likes": 948,
+    "prints": 604,
+    "saves": 2277,
+    "comments": 44,
     "picked": false,
     "published": "2024-07-21",
     "tags": [
@@ -2095,12 +3519,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "561477": {
+    "downloads": 26594,
+    "likes": 7962,
+    "prints": 15441,
+    "saves": 27364,
+    "comments": 1946,
+    "picked": false,
+    "published": "2024-07-28",
+    "tags": [
+      "self watering",
+      "self watering flower pot",
+      "self watering plant pot decor flower",
+      "self watering planter",
+      "pot",
+      "plant",
+      "plant accessories",
+      "planter",
+      "flower",
+      "flower accessories",
+      "carnivorous plant",
+      "venus fly trap"
+    ],
+    "cats": [
+      "Garden",
+      "Household"
+    ]
+  },
   "567166": {
-    "downloads": 5172,
-    "likes": 4000,
-    "prints": 3247,
-    "saves": 7634,
-    "comments": 376,
+    "downloads": 5915,
+    "likes": 4797,
+    "prints": 3734,
+    "saves": 9615,
+    "comments": 517,
     "picked": false,
     "published": "2024-08-01",
     "tags": [
@@ -2120,11 +3571,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "568279": {
-    "downloads": 38861,
-    "likes": 6664,
-    "prints": 29783,
-    "saves": 18055,
-    "comments": 4832,
+    "downloads": 39585,
+    "likes": 6747,
+    "prints": 30324,
+    "saves": 18407,
+    "comments": 4871,
     "picked": true,
     "published": "2024-08-01",
     "tags": [
@@ -2138,12 +3589,37 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "570607": {
+    "downloads": 19968,
+    "likes": 5728,
+    "prints": 12163,
+    "saves": 19081,
+    "comments": 983,
+    "picked": false,
+    "published": "2024-08-03",
+    "tags": [
+      "planter",
+      "pot",
+      "pflanzentopf",
+      "topf",
+      "plant pot",
+      "vase",
+      "flower pot",
+      "plant",
+      "drip tray",
+      "houseplant"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "574787": {
-    "downloads": 23869,
-    "likes": 5511,
-    "prints": 19246,
-    "saves": 14177,
-    "comments": 1013,
+    "downloads": 30576,
+    "likes": 6945,
+    "prints": 24185,
+    "saves": 18393,
+    "comments": 1186,
     "picked": false,
     "published": "2024-08-06",
     "tags": [
@@ -2161,11 +3637,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "583017": {
-    "downloads": 148473,
-    "likes": 19464,
-    "prints": 102765,
-    "saves": 46027,
-    "comments": 11195,
+    "downloads": 165895,
+    "likes": 21738,
+    "prints": 114825,
+    "saves": 53350,
+    "comments": 12419,
     "picked": false,
     "published": "2024-08-11",
     "tags": [
@@ -2176,6 +3652,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "cats": [
       "Other Art Models",
       "Art"
+    ]
+  },
+  "583150": {
+    "downloads": 5089,
+    "likes": 3377,
+    "prints": 4211,
+    "saves": 8010,
+    "comments": 403,
+    "picked": false,
+    "published": "2024-08-11",
+    "tags": [
+      "hangman",
+      "gallow",
+      "game",
+      "tabletop",
+      "toy",
+      "family game",
+      "friends",
+      "puzzle",
+      "word game",
+      "brain game",
+      "thinking"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
     ]
   },
   "585144": {
@@ -2215,11 +3717,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "587584": {
-    "downloads": 87185,
-    "likes": 19661,
-    "prints": 62755,
-    "saves": 46879,
-    "comments": 8288,
+    "downloads": 88979,
+    "likes": 19945,
+    "prints": 63988,
+    "saves": 47958,
+    "comments": 8427,
     "picked": false,
     "published": "2024-08-14",
     "tags": [
@@ -2237,12 +3739,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "613222": {
+    "downloads": 252,
+    "likes": 89,
+    "prints": 134,
+    "saves": 187,
+    "comments": 25,
+    "picked": false,
+    "published": "2024-08-30",
+    "tags": [
+      "decor accessories",
+      "decor accessory",
+      "decoration",
+      "jewish",
+      "jewish decoration",
+      "fruitsdeco",
+      "spiral",
+      "pomegranate"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "614282": {
-    "downloads": 2134,
-    "likes": 651,
-    "prints": 1308,
-    "saves": 1600,
-    "comments": 172,
+    "downloads": 2293,
+    "likes": 699,
+    "prints": 1390,
+    "saves": 1775,
+    "comments": 181,
     "picked": false,
     "published": "2024-08-30",
     "tags": [
@@ -2257,11 +3782,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "615735": {
-    "downloads": 18421,
-    "likes": 1773,
-    "prints": 12397,
-    "saves": 3365,
-    "comments": 986,
+    "downloads": 20691,
+    "likes": 1974,
+    "prints": 13862,
+    "saves": 3952,
+    "comments": 1036,
     "picked": false,
     "published": "2024-08-31",
     "tags": [
@@ -2273,11 +3798,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "616565": {
-    "downloads": 24524,
-    "likes": 12933,
-    "prints": 11870,
-    "saves": 31676,
-    "comments": 1129,
+    "downloads": 27747,
+    "likes": 14636,
+    "prints": 13408,
+    "saves": 37508,
+    "comments": 1194,
     "picked": false,
     "published": "2024-09-01",
     "tags": [
@@ -2296,11 +3821,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "620207": {
-    "downloads": 161029,
-    "likes": 19071,
-    "prints": 126599,
-    "saves": 42716,
-    "comments": 11310,
+    "downloads": 173829,
+    "likes": 20081,
+    "prints": 136781,
+    "saves": 46259,
+    "comments": 13323,
     "picked": false,
     "published": "2024-09-03",
     "tags": [],
@@ -2309,12 +3834,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "621401": {
+    "downloads": 1678,
+    "likes": 605,
+    "prints": 1037,
+    "saves": 1553,
+    "comments": 224,
+    "picked": false,
+    "published": "2024-09-03",
+    "tags": [
+      "mask",
+      "halloween",
+      "halloween 2025",
+      "skull"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "624571": {
-    "downloads": 10665,
-    "likes": 2877,
-    "prints": 8967,
-    "saves": 6261,
-    "comments": 635,
+    "downloads": 13506,
+    "likes": 3614,
+    "prints": 11169,
+    "saves": 8051,
+    "comments": 709,
     "picked": false,
     "published": "2024-09-05",
     "tags": [
@@ -2332,12 +3876,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "635073": {
+    "downloads": 4426,
+    "likes": 3058,
+    "prints": 1466,
+    "saves": 6904,
+    "comments": 230,
+    "picked": false,
+    "published": "2024-09-11",
+    "tags": [
+      "kaws",
+      "kaws companion",
+      "kawscompanion",
+      "stormtrooper",
+      "stormtrooper doll",
+      "star wars",
+      "star wars art",
+      "star wars accessories"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "638587": {
-    "downloads": 137590,
-    "likes": 37463,
-    "prints": 107031,
-    "saves": 76341,
-    "comments": 15156,
+    "downloads": 151402,
+    "likes": 40543,
+    "prints": 116844,
+    "saves": 84672,
+    "comments": 24604,
     "picked": false,
     "published": "2024-09-13",
     "tags": [
@@ -2353,11 +3920,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "641029": {
-    "downloads": 3853,
-    "likes": 2533,
-    "prints": 1194,
-    "saves": 4750,
-    "comments": 311,
+    "downloads": 4299,
+    "likes": 2836,
+    "prints": 1333,
+    "saves": 5595,
+    "comments": 344,
     "picked": false,
     "published": "2024-09-14",
     "tags": [
@@ -2377,12 +3944,152 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "642250": {
+    "downloads": 9028,
+    "likes": 7992,
+    "prints": 7921,
+    "saves": 38527,
+    "comments": 515,
+    "picked": false,
+    "published": "2024-09-14",
+    "tags": [
+      "spray bottle",
+      "spray bottle rack",
+      "hanger",
+      "organize",
+      "orgainizer",
+      "holder",
+      "useful",
+      "rack",
+      "cabinet",
+      "easy",
+      "modular",
+      "door",
+      "door hanger",
+      "cabinet bracket"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "644147": {
+    "downloads": 16445,
+    "likes": 5619,
+    "prints": 9644,
+    "saves": 16290,
+    "comments": 1062,
+    "picked": false,
+    "published": "2024-09-15",
+    "tags": [
+      "plant",
+      "planter",
+      "plantpot",
+      "plant pot",
+      "plant potpot",
+      "vase",
+      "plantlovers",
+      "indoorplants",
+      "homegarden",
+      "botanicaldesign",
+      "ecofriendly",
+      "customplanter",
+      "urbanjungle",
+      "floraldesign",
+      "modern",
+      "art",
+      "decor",
+      "deco",
+      "household",
+      "kitchen",
+      "bathroom",
+      "livingroom",
+      "livingroomroom",
+      "bedroom"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "649049": {
+    "downloads": 3442,
+    "likes": 1520,
+    "prints": 2309,
+    "saves": 4322,
+    "comments": 153,
+    "picked": false,
+    "published": "2024-09-18",
+    "tags": [
+      "mask",
+      "venetian",
+      "venetian carnival mask"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "652863": {
+    "downloads": 24205,
+    "likes": 16360,
+    "prints": 11234,
+    "saves": 38305,
+    "comments": 2340,
+    "picked": true,
+    "published": "2024-09-20",
+    "tags": [
+      "desk",
+      "office",
+      "horror",
+      "apple",
+      "skull",
+      "shelf",
+      "fantasy",
+      "halloween",
+      "core",
+      "gothic",
+      "3d",
+      "a1",
+      "decor",
+      "dark"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "654460": {
+    "downloads": 17031,
+    "likes": 8147,
+    "prints": 11829,
+    "saves": 22110,
+    "comments": 2559,
+    "picked": false,
+    "published": "2024-09-21",
+    "tags": [
+      "ghost",
+      "halloween",
+      "te light",
+      "decor",
+      "cute",
+      "book",
+      "ams",
+      "no ams",
+      "spooky",
+      "kawaii"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "654785": {
-    "downloads": 161304,
-    "likes": 23137,
-    "prints": 119498,
-    "saves": 65207,
-    "comments": 10988,
+    "downloads": 184498,
+    "likes": 25562,
+    "prints": 135342,
+    "saves": 75690,
+    "comments": 13750,
     "picked": false,
     "published": "2024-09-21",
     "tags": [
@@ -2398,12 +4105,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "656865": {
+    "downloads": 37836,
+    "likes": 9712,
+    "prints": 29335,
+    "saves": 24580,
+    "comments": 3899,
+    "picked": false,
+    "published": "2024-09-22",
+    "tags": [
+      "halloween",
+      "pumpkin",
+      "articulated",
+      "citrouille",
+      "buddy",
+      "flexi",
+      "flexi",
+      "flexi 2025",
+      "articulated 3d",
+      "articulated 3d figures",
+      "minimovers",
+      "minimover",
+      "halloween",
+      "fidget",
+      "fidget",
+      "toy",
+      "toy",
+      "decoration",
+      "decoration 2025",
+      "decoration 3d",
+      "pumpkin 2027",
+      "horror",
+      "horror 3d print",
+      "horror accessory"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "657056": {
-    "downloads": 530,
-    "likes": 153,
-    "prints": 247,
-    "saves": 337,
-    "comments": 24,
+    "downloads": 559,
+    "likes": 160,
+    "prints": 255,
+    "saves": 362,
+    "comments": 25,
     "picked": false,
     "published": "2024-09-22",
     "tags": [
@@ -2417,12 +4163,83 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "662896": {
+    "downloads": 19128,
+    "likes": 5863,
+    "prints": 11387,
+    "saves": 12096,
+    "comments": 1686,
+    "picked": false,
+    "published": "2024-09-25",
+    "tags": [
+      "home",
+      "decor",
+      "rose",
+      "flower",
+      "love",
+      "garden",
+      "stem",
+      "leaf",
+      "desk",
+      "shelf",
+      "office",
+      "plant",
+      "window",
+      "gift",
+      "present",
+      "thorn"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "663889": {
+    "downloads": 366,
+    "likes": 130,
+    "prints": 210,
+    "saves": 206,
+    "comments": 48,
+    "picked": false,
+    "published": "2024-09-25",
+    "tags": [
+      "beeper",
+      "pager",
+      "israel"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "674008": {
+    "downloads": 135,
+    "likes": 43,
+    "prints": 104,
+    "saves": 106,
+    "comments": 26,
+    "picked": false,
+    "published": "2024-09-30",
+    "tags": [
+      "napkinring",
+      "apple",
+      "napkin",
+      "rosh hashanah",
+      "jewish",
+      "jewish decoration",
+      "israel"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "679352": {
-    "downloads": 109466,
-    "likes": 19985,
-    "prints": 71941,
-    "saves": 50553,
-    "comments": 9796,
+    "downloads": 131660,
+    "likes": 22995,
+    "prints": 85420,
+    "saves": 61317,
+    "comments": 10636,
     "picked": false,
     "published": "2024-10-03",
     "tags": [
@@ -2434,12 +4251,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "679857": {
+    "downloads": 21760,
+    "likes": 8262,
+    "prints": 11005,
+    "saves": 25499,
+    "comments": 1402,
+    "picked": false,
+    "published": "2024-10-03",
+    "tags": [
+      "halloween",
+      "halloween2024",
+      "spooky",
+      "pumpkin"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "681033": {
-    "downloads": 19040,
-    "likes": 5336,
-    "prints": 13748,
-    "saves": 13385,
-    "comments": 1604,
+    "downloads": 20156,
+    "likes": 5554,
+    "prints": 14533,
+    "saves": 14044,
+    "comments": 1655,
     "picked": false,
     "published": "2024-10-02",
     "tags": [
@@ -2455,12 +4291,81 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "685353": {
+    "downloads": 3181,
+    "likes": 1938,
+    "prints": 2456,
+    "saves": 5175,
+    "comments": 183,
+    "picked": false,
+    "published": "2024-10-06",
+    "tags": [
+      "sigarette",
+      "case",
+      "lighter",
+      "lighter bic",
+      "cigarette",
+      "cigarette box"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "692453": {
+    "downloads": 42934,
+    "likes": 11055,
+    "prints": 29988,
+    "saves": 24997,
+    "comments": 2851,
+    "picked": false,
+    "published": "2024-10-09",
+    "tags": [
+      "flexi",
+      "articulated",
+      "skeleton",
+      "halloween",
+      "spooky",
+      "creature",
+      "toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "692942": {
+    "downloads": 7162,
+    "likes": 4384,
+    "prints": 2802,
+    "saves": 10922,
+    "comments": 537,
+    "picked": false,
+    "published": "2024-10-10",
+    "tags": [
+      "traditional",
+      "hannya",
+      "mask",
+      "japanese",
+      "oni",
+      "demon",
+      "samurai",
+      "sword",
+      "katana",
+      "ninja",
+      "halloween"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "697819": {
-    "downloads": 7086,
-    "likes": 894,
-    "prints": 5726,
-    "saves": 2061,
-    "comments": 328,
+    "downloads": 8246,
+    "likes": 973,
+    "prints": 6590,
+    "saves": 2330,
+    "comments": 358,
     "picked": false,
     "published": "2024-10-12",
     "tags": [
@@ -2493,12 +4398,88 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "698157": {
+    "downloads": 18107,
+    "likes": 5809,
+    "prints": 13006,
+    "saves": 15237,
+    "comments": 1331,
+    "picked": false,
+    "published": "2024-10-12",
+    "tags": [
+      "toothbrush",
+      "toothbrush accessory",
+      "toothbrush case",
+      "slider",
+      "slider box",
+      "zahnbuerste",
+      "zahnbuersten box",
+      "slide",
+      "slide box",
+      "sliding",
+      "sliding case"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "700296": {
+    "downloads": 23078,
+    "likes": 6173,
+    "prints": 16748,
+    "saves": 16551,
+    "comments": 2146,
+    "picked": false,
+    "published": "2024-10-13",
+    "tags": [
+      "halloween",
+      "halloween 2024",
+      "halloween2025",
+      "halloween ghost",
+      "ghost",
+      "ghosts",
+      "decoration",
+      "scary",
+      "haunted",
+      "cute",
+      "cute decor",
+      "little"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "704813": {
+    "downloads": 138,
+    "likes": 51,
+    "prints": 92,
+    "saves": 106,
+    "comments": 6,
+    "picked": false,
+    "published": "2024-10-15",
+    "tags": [
+      "pomegranate",
+      "ornament",
+      "sukkot",
+      "jewish",
+      "jewish decoration",
+      "holiday",
+      "holiday decor",
+      "holiday decoration"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "707208": {
-    "downloads": 84464,
-    "likes": 12881,
-    "prints": 68731,
-    "saves": 29196,
-    "comments": 5979,
+    "downloads": 88011,
+    "likes": 13185,
+    "prints": 71343,
+    "saves": 30268,
+    "comments": 6115,
     "picked": false,
     "published": "2024-10-16",
     "tags": [
@@ -2524,12 +4505,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "710205": {
+    "downloads": 1208,
+    "likes": 729,
+    "prints": 737,
+    "saves": 1819,
+    "comments": 106,
+    "picked": false,
+    "published": "2024-10-17",
+    "tags": [
+      "helmet",
+      "mask",
+      "cosplay",
+      "costume",
+      "halloween",
+      "masque",
+      "deguisement",
+      "disguise",
+      "gift",
+      "cadeau",
+      "carnaval",
+      "carnival"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "710726": {
-    "downloads": 19175,
-    "likes": 9884,
-    "prints": 9667,
-    "saves": 29865,
-    "comments": 465,
+    "downloads": 21051,
+    "likes": 10306,
+    "prints": 10687,
+    "saves": 31683,
+    "comments": 483,
     "picked": false,
     "published": "2024-10-17",
     "tags": [
@@ -2555,12 +4563,97 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "710789": {
+    "downloads": 6473,
+    "likes": 4642,
+    "prints": 3647,
+    "saves": 10782,
+    "comments": 584,
+    "picked": false,
+    "published": "2024-10-17",
+    "tags": [
+      "the mask",
+      "mask",
+      "jim carrey",
+      "mask movie",
+      "film",
+      "masks",
+      "cosplay",
+      "ipkiss",
+      "stanley ipkiss",
+      "loki",
+      "loki mask",
+      "mask of loki"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "713458": {
+    "downloads": 8696,
+    "likes": 4499,
+    "prints": 4690,
+    "saves": 10343,
+    "comments": 574,
+    "picked": false,
+    "published": "2024-10-18",
+    "tags": [
+      "scary movie",
+      "mask",
+      "halloween",
+      "scream"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "713459": {
+    "downloads": 11575,
+    "likes": 7149,
+    "prints": 7323,
+    "saves": 16836,
+    "comments": 798,
+    "picked": false,
+    "published": "2024-10-18",
+    "tags": [
+      "halloween",
+      "3d",
+      "art",
+      "sculpture",
+      "mask",
+      "skull",
+      "scary",
+      "beautiful",
+      "cute",
+      "design",
+      "color",
+      "bambu",
+      "a11",
+      "a1 mini",
+      "p1p",
+      "p1s",
+      "deco",
+      "print in place",
+      "print",
+      "cosplay",
+      "costume",
+      "面具",
+      "建筑",
+      "装饰"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "713529": {
-    "downloads": 2183,
-    "likes": 497,
-    "prints": 837,
-    "saves": 1194,
-    "comments": 77,
+    "downloads": 2436,
+    "likes": 539,
+    "prints": 920,
+    "saves": 1325,
+    "comments": 81,
     "picked": false,
     "published": "2024-10-19",
     "tags": [
@@ -2590,11 +4683,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "714302": {
-    "downloads": 7843,
-    "likes": 2467,
-    "prints": 5600,
-    "saves": 5634,
-    "comments": 699,
+    "downloads": 8029,
+    "likes": 2520,
+    "prints": 5736,
+    "saves": 5795,
+    "comments": 705,
     "picked": false,
     "published": "2024-10-19",
     "tags": [
@@ -2611,10 +4704,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "714373": {
-    "downloads": 253,
-    "likes": 74,
-    "prints": 129,
-    "saves": 161,
+    "downloads": 329,
+    "likes": 80,
+    "prints": 158,
+    "saves": 185,
     "comments": 11,
     "picked": false,
     "published": "2024-10-19",
@@ -2632,11 +4725,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "715812": {
-    "downloads": 1452,
-    "likes": 678,
-    "prints": 555,
-    "saves": 1614,
-    "comments": 71,
+    "downloads": 1729,
+    "likes": 847,
+    "prints": 656,
+    "saves": 2067,
+    "comments": 84,
     "picked": false,
     "published": "2024-10-19",
     "tags": [
@@ -2652,11 +4745,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "716663": {
-    "downloads": 7091,
-    "likes": 5479,
-    "prints": 2588,
-    "saves": 17482,
-    "comments": 236,
+    "downloads": 8871,
+    "likes": 6793,
+    "prints": 3284,
+    "saves": 23009,
+    "comments": 264,
     "picked": false,
     "published": "2024-10-20",
     "tags": [
@@ -2677,11 +4770,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "716803": {
-    "downloads": 54072,
-    "likes": 9107,
-    "prints": 41500,
-    "saves": 23245,
-    "comments": 3381,
+    "downloads": 56753,
+    "likes": 9349,
+    "prints": 43457,
+    "saves": 24257,
+    "comments": 3497,
     "picked": false,
     "published": "2024-10-20",
     "tags": [
@@ -2705,12 +4798,34 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "717278": {
+    "downloads": 1355,
+    "likes": 658,
+    "prints": 525,
+    "saves": 1680,
+    "comments": 90,
+    "picked": false,
+    "published": "2024-10-20",
+    "tags": [
+      "plague mask",
+      "plague",
+      "plague doctor",
+      "halloween",
+      "halloween 2024",
+      "plaguedoctor",
+      "cosplay"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "719725": {
-    "downloads": 106012,
-    "likes": 16642,
-    "prints": 89556,
-    "saves": 42092,
-    "comments": 7839,
+    "downloads": 113591,
+    "likes": 17663,
+    "prints": 95878,
+    "saves": 45708,
+    "comments": 8105,
     "picked": false,
     "published": "2024-10-21",
     "tags": [
@@ -2735,12 +4850,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "719825": {
+    "downloads": 8478,
+    "likes": 4667,
+    "prints": 6065,
+    "saves": 11201,
+    "comments": 565,
+    "picked": false,
+    "published": "2024-10-21",
+    "tags": [
+      "moustache",
+      "moustaches",
+      "mask",
+      "costum",
+      "halloween"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "731832": {
-    "downloads": 20984,
-    "likes": 5419,
-    "prints": 10605,
-    "saves": 11436,
-    "comments": 1059,
+    "downloads": 21840,
+    "likes": 5549,
+    "prints": 11029,
+    "saves": 11854,
+    "comments": 1080,
     "picked": true,
     "published": "2024-10-26",
     "tags": [
@@ -2759,12 +4894,117 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "731905": {
+    "downloads": 13232,
+    "likes": 3424,
+    "prints": 9043,
+    "saves": 7333,
+    "comments": 757,
+    "picked": false,
+    "published": "2024-10-26",
+    "tags": [
+      "bicycle",
+      "cell phone",
+      "mount",
+      "holder",
+      "holder",
+      "handlebar",
+      "bike",
+      "bike accessories",
+      "bambu",
+      "bambu a1",
+      "minimal",
+      "simple",
+      "cycle",
+      "bike accessory",
+      "mobile",
+      "mobile accessory",
+      "mobile holder",
+      "travel",
+      "travel accessories",
+      "travel accessory",
+      "gps",
+      "cycle mount",
+      "phone holder",
+      "phone"
+    ],
+    "cats": [
+      "Sport & Outdoors",
+      "Hobby & DIY"
+    ]
+  },
+  "736516": {
+    "downloads": 11860,
+    "likes": 4795,
+    "prints": 7231,
+    "saves": 12414,
+    "comments": 1769,
+    "picked": false,
+    "published": "2024-10-27",
+    "tags": [
+      "christmas",
+      "tree",
+      "led",
+      "tea light",
+      "holiday",
+      "new year",
+      "lattice",
+      "nukddd",
+      "voronoi"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "737254": {
+    "downloads": 96155,
+    "likes": 32914,
+    "prints": 54700,
+    "saves": 95861,
+    "comments": 11461,
+    "picked": false,
+    "published": "2024-10-28",
+    "tags": [
+      "connect 4",
+      "passthrough",
+      "passthrough design",
+      "impossible passthrough",
+      "game",
+      "toy",
+      "board game",
+      "4 in a row",
+      "spiral",
+      "twist",
+      "vortex",
+      "self sort",
+      "sort"
+    ],
+    "cats": [
+      "Board Games",
+      "Toys & Games"
+    ]
+  },
+  "737469": {
+    "downloads": 380,
+    "likes": 164,
+    "prints": 318,
+    "saves": 444,
+    "comments": 18,
+    "picked": false,
+    "published": "2024-10-28",
+    "tags": [],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "740269": {
-    "downloads": 2158,
-    "likes": 3495,
-    "prints": 1113,
-    "saves": 6759,
-    "comments": 144,
+    "downloads": 2437,
+    "likes": 3769,
+    "prints": 1246,
+    "saves": 7570,
+    "comments": 157,
     "picked": false,
     "published": "2024-10-29",
     "tags": [
@@ -2785,11 +5025,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "741443": {
-    "downloads": 4309,
-    "likes": 1083,
-    "prints": 799,
-    "saves": 2783,
-    "comments": 76,
+    "downloads": 5059,
+    "likes": 1190,
+    "prints": 901,
+    "saves": 3179,
+    "comments": 79,
     "picked": false,
     "published": "2024-10-29",
     "tags": [
@@ -2808,12 +5048,146 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "744856": {
+    "downloads": 16912,
+    "likes": 6752,
+    "prints": 10333,
+    "saves": 16324,
+    "comments": 1396,
+    "picked": false,
+    "published": "2024-10-31",
+    "tags": [
+      "pen holder",
+      "dino",
+      "dinosaur",
+      "pen holders",
+      "pen accessories",
+      "pen",
+      "holder",
+      "holder",
+      "t-rex",
+      "pencil holder",
+      "pencil",
+      "pencil accessories",
+      "kids",
+      "desk",
+      "office",
+      "cute",
+      "kid"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "747806": {
+    "downloads": 5985,
+    "likes": 4633,
+    "prints": 2683,
+    "saves": 10178,
+    "comments": 379,
+    "picked": true,
+    "published": "2024-11-01",
+    "tags": [
+      "oni",
+      "demon",
+      "mask",
+      "samurai",
+      "mempo",
+      "samurai mask",
+      "halloween",
+      "halloween2024",
+      "dark",
+      "horror",
+      "scary",
+      "costume",
+      "wearable",
+      "deco",
+      "walldecoration"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "757088": {
+    "downloads": 3949,
+    "likes": 1908,
+    "prints": 1327,
+    "saves": 4545,
+    "comments": 130,
+    "picked": false,
+    "published": "2024-11-04",
+    "tags": [
+      "rope",
+      "rope stand",
+      "rope holder",
+      "wire stand",
+      "wire",
+      "steel wire",
+      "stand",
+      "holder",
+      "holder",
+      "controller",
+      "controller base",
+      "joystick controller",
+      "joystick",
+      "controller stand",
+      "joystick stand",
+      "ps5",
+      "ps5",
+      "ps5 accessories",
+      "ps5 accessories organizer",
+      "ps5 accessory holder",
+      "ps4",
+      "ps4 accessory",
+      "ps4 controller",
+      "ps4 controller stand"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "757937": {
+    "downloads": 7836,
+    "likes": 4115,
+    "prints": 3789,
+    "saves": 8109,
+    "comments": 514,
+    "picked": false,
+    "published": "2024-11-04",
+    "tags": [
+      "snowman",
+      "christmas",
+      "winter",
+      "snow",
+      "man",
+      "snowmen",
+      "cute",
+      "toy",
+      "mini",
+      "tiny",
+      "small",
+      "keychain",
+      "key chain",
+      "flexi",
+      "fidget",
+      "articulating",
+      "articulated",
+      "3deep"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
   "762990": {
-    "downloads": 91753,
-    "likes": 15595,
-    "prints": 59177,
-    "saves": 34745,
-    "comments": 7745,
+    "downloads": 95565,
+    "likes": 16057,
+    "prints": 61517,
+    "saves": 36313,
+    "comments": 7876,
     "picked": false,
     "published": "2024-11-06",
     "tags": [
@@ -2835,12 +5209,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "765975": {
+    "downloads": 20168,
+    "likes": 5187,
+    "prints": 10415,
+    "saves": 13695,
+    "comments": 1020,
+    "picked": false,
+    "published": "2024-11-07",
+    "tags": [
+      "christmas",
+      "present box",
+      "present",
+      "gift",
+      "giftbox",
+      "geschenkbox",
+      "weihnachten",
+      "schachtel",
+      "valentien"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "766336": {
-    "downloads": 44698,
-    "likes": 9935,
-    "prints": 34716,
-    "saves": 26966,
-    "comments": 3814,
+    "downloads": 50703,
+    "likes": 10849,
+    "prints": 39251,
+    "saves": 30474,
+    "comments": 3995,
     "picked": false,
     "published": "2024-11-07",
     "tags": [
@@ -2855,7 +5253,12 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "chips",
       "casino",
       "coin",
-      "fun"
+      "fun",
+      "game",
+      "poker",
+      "poker chip",
+      "fidget toy",
+      "slider"
     ],
     "cats": [
       "Other Toys & Games",
@@ -2863,11 +5266,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "771439": {
-    "downloads": 19693,
-    "likes": 7173,
-    "prints": 10417,
-    "saves": 14677,
-    "comments": 1345,
+    "downloads": 23397,
+    "likes": 8644,
+    "prints": 12622,
+    "saves": 18268,
+    "comments": 1565,
     "picked": false,
     "published": "2024-11-09",
     "tags": [
@@ -2886,12 +5289,161 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "775156": {
+    "downloads": 38494,
+    "likes": 14253,
+    "prints": 26099,
+    "saves": 44060,
+    "comments": 3991,
+    "picked": false,
+    "published": "2024-11-10",
+    "tags": [
+      "vase",
+      "vase art",
+      "vase design",
+      "home",
+      "home accent",
+      "midcentury",
+      "no supports",
+      "vasemode",
+      "flower",
+      "stem",
+      "decoration",
+      "home accessories",
+      "gift",
+      "valentine",
+      "father",
+      "planter",
+      "rose",
+      "spiral",
+      "vasemodeprinting",
+      "realistic",
+      "girl",
+      "girlfriend",
+      "pot",
+      "plant"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "779430": {
+    "downloads": 35202,
+    "likes": 13222,
+    "prints": 18685,
+    "saves": 33727,
+    "comments": 2306,
+    "picked": false,
+    "published": "2024-11-11",
+    "tags": [
+      "christmas",
+      "christmas tree",
+      "holidays",
+      "christmas\\",
+      "christmas",
+      "christmas 2023",
+      "christmas decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "787352": {
+    "downloads": 19858,
+    "likes": 4974,
+    "prints": 12123,
+    "saves": 13328,
+    "comments": 1449,
+    "picked": false,
+    "published": "2024-11-14",
+    "tags": [
+      "christmas",
+      "christmas 2024",
+      "snow",
+      "snowman",
+      "tiny",
+      "little",
+      "small",
+      "cute",
+      "a1mini",
+      "fast",
+      "quick",
+      "gift",
+      "winter",
+      "christmasdecoration"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "791362": {
+    "downloads": 6686,
+    "likes": 2742,
+    "prints": 3507,
+    "saves": 10925,
+    "comments": 339,
+    "picked": false,
+    "published": "2024-11-16",
+    "tags": [
+      "绕线器",
+      "收纳盒",
+      "数据线",
+      "数据线收纳",
+      "整理桌面"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
+  "796264": {
+    "downloads": 21843,
+    "likes": 14326,
+    "prints": 12248,
+    "saves": 41682,
+    "comments": 1599,
+    "picked": false,
+    "published": "2024-11-17",
+    "tags": [
+      "modern",
+      "art",
+      "decor",
+      "deco",
+      "household",
+      "kitchen",
+      "bathroom",
+      "livingroom",
+      "room",
+      "bedroom",
+      "minimalistic",
+      "elegant",
+      "stylish",
+      "model",
+      "3d print",
+      "plant",
+      "planter",
+      "plantpot",
+      "plant pot",
+      "pot",
+      "vase",
+      "plantlovers",
+      "indoorplants",
+      "homegarden"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "799571": {
-    "downloads": 51629,
-    "likes": 29489,
-    "prints": 24478,
-    "saves": 108145,
-    "comments": 1418,
+    "downloads": 61639,
+    "likes": 33442,
+    "prints": 29006,
+    "saves": 128208,
+    "comments": 1618,
     "picked": true,
     "published": "2024-11-18",
     "tags": [
@@ -2924,12 +5476,83 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "800827": {
+    "downloads": 36652,
+    "likes": 10052,
+    "prints": 24602,
+    "saves": 30874,
+    "comments": 4264,
+    "picked": false,
+    "published": "2024-11-18",
+    "tags": [
+      "christmas",
+      "tree",
+      "trees",
+      "christmastrees",
+      "navidad",
+      "kerst",
+      "weihnachten",
+      "tannenbaum",
+      "baum",
+      "weihnachtsbaum",
+      "kertboom",
+      "noel",
+      "圣诞节",
+      "聖誕節",
+      "聖誕樹",
+      "arbol",
+      "deco",
+      "decor",
+      "decoration",
+      "modern",
+      "design",
+      "sabredesign",
+      "light",
+      "tealight"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "800845": {
+    "downloads": 43953,
+    "likes": 16415,
+    "prints": 20069,
+    "saves": 42948,
+    "comments": 2318,
+    "picked": false,
+    "published": "2024-11-18",
+    "tags": [
+      "christmas",
+      "pinkywings",
+      "snowman",
+      "snow",
+      "santa",
+      "charachter",
+      "toy",
+      "keychain",
+      "game",
+      "man",
+      "christmas 20204",
+      "baby",
+      "decor",
+      "child",
+      "cute",
+      "ccessory",
+      "articulada"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "805546": {
-    "downloads": 13514,
-    "likes": 3217,
-    "prints": 7205,
-    "saves": 6734,
-    "comments": 995,
+    "downloads": 14232,
+    "likes": 3308,
+    "prints": 7604,
+    "saves": 7062,
+    "comments": 1024,
     "picked": false,
     "published": "2024-11-20",
     "tags": [
@@ -2950,12 +5573,92 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "811403": {
+    "downloads": 6730,
+    "likes": 4445,
+    "prints": 3773,
+    "saves": 11166,
+    "comments": 406,
+    "picked": false,
+    "published": "2024-11-22",
+    "tags": [
+      "cod",
+      "ghost",
+      "mask",
+      "modernwarfare",
+      "cosplay",
+      "skull",
+      "softgun",
+      "milsim",
+      "gaming",
+      "callofduty"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "813117": {
+    "downloads": 19516,
+    "likes": 11765,
+    "prints": 15933,
+    "saves": 24781,
+    "comments": 1619,
+    "picked": false,
+    "published": "2024-11-23",
+    "tags": [
+      "comb",
+      "funny comb",
+      "toy",
+      "bald comb",
+      "prank",
+      "fidget",
+      "gift",
+      "gift for him",
+      "gift for her",
+      "party"
+    ],
+    "cats": [
+      "Other Props & Cosplays",
+      "Props & Cosplays"
+    ]
+  },
+  "817434": {
+    "downloads": 29698,
+    "likes": 9207,
+    "prints": 15735,
+    "saves": 25416,
+    "comments": 2774,
+    "picked": false,
+    "published": "2024-11-24",
+    "tags": [
+      "deer",
+      "reindeer",
+      "animal",
+      "sculpture",
+      "art",
+      "modern",
+      "minimalist",
+      "elegant",
+      "decor",
+      "decoration",
+      "home decor",
+      "stag",
+      "winter",
+      "christmas",
+      "santa"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "819327": {
-    "downloads": 78271,
-    "likes": 14434,
-    "prints": 56896,
-    "saves": 36605,
-    "comments": 5472,
+    "downloads": 88402,
+    "likes": 15658,
+    "prints": 64156,
+    "saves": 41120,
+    "comments": 5921,
     "picked": false,
     "published": "2024-11-24",
     "tags": [
@@ -2975,11 +5678,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "824320": {
-    "downloads": 76476,
-    "likes": 18492,
-    "prints": 52634,
-    "saves": 48460,
-    "comments": 9289,
+    "downloads": 83079,
+    "likes": 19357,
+    "prints": 57141,
+    "saves": 52276,
+    "comments": 9676,
     "picked": false,
     "published": "2024-11-26",
     "tags": [
@@ -2996,11 +5699,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "825671": {
-    "downloads": 4092,
-    "likes": 3577,
-    "prints": 1267,
-    "saves": 10015,
-    "comments": 238,
+    "downloads": 5006,
+    "likes": 4766,
+    "prints": 1524,
+    "saves": 13569,
+    "comments": 342,
     "picked": false,
     "published": "2024-11-26",
     "tags": [
@@ -3015,12 +5718,194 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "826488": {
+    "downloads": 33009,
+    "likes": 7889,
+    "prints": 23144,
+    "saves": 18468,
+    "comments": 3189,
+    "picked": false,
+    "published": "2024-11-27",
+    "tags": [
+      "解压",
+      "玩具",
+      "平衡",
+      "柔性",
+      "链条",
+      "机械",
+      "flexible",
+      "flexible wing",
+      "flexible balance toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "827770": {
+    "downloads": 534,
+    "likes": 153,
+    "prints": 302,
+    "saves": 280,
+    "comments": 124,
+    "picked": false,
+    "published": "2024-11-27",
+    "tags": [
+      "star of david",
+      "magen dovid",
+      "am yisrael chai",
+      "chai",
+      "israel",
+      "star",
+      "6 sided star",
+      "star of israel",
+      "jewish star"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "836646": {
+    "downloads": 1063,
+    "likes": 1580,
+    "prints": 542,
+    "saves": 4097,
+    "comments": 70,
+    "picked": false,
+    "published": "2024-11-30",
+    "tags": [
+      "balloon",
+      "mini",
+      "minigame",
+      "board agmes",
+      "board game",
+      "game",
+      "friend",
+      "pop",
+      "boom",
+      "baloon",
+      "party",
+      "partygame",
+      "party game",
+      "design"
+    ],
+    "cats": [
+      "Board Games",
+      "Toys & Games"
+    ]
+  },
+  "840028": {
+    "downloads": 28555,
+    "likes": 7736,
+    "prints": 15709,
+    "saves": 18550,
+    "comments": 1942,
+    "picked": false,
+    "published": "2024-12-01",
+    "tags": [
+      "christmas",
+      "christmas",
+      "xmas",
+      "ornament",
+      "christmas ornament",
+      "christmas decor",
+      "christmas tree",
+      "articulated",
+      "christmastree",
+      "grinch",
+      "christmas decoration"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "840180": {
+    "downloads": 29274,
+    "likes": 11097,
+    "prints": 19477,
+    "saves": 38121,
+    "comments": 2735,
+    "picked": false,
+    "published": "2024-12-01",
+    "tags": [
+      "snowman",
+      "christmas",
+      "decoration",
+      "deco",
+      "decor",
+      "modern",
+      "minimalistic",
+      "weihnachten",
+      "schneemann",
+      "schnee",
+      "mann",
+      "雪人",
+      "tealight",
+      "light",
+      "cosy",
+      "tea",
+      "sabre design",
+      "sabredesign"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "840450": {
+    "downloads": 898,
+    "likes": 189,
+    "prints": 560,
+    "saves": 547,
+    "comments": 126,
+    "picked": false,
+    "published": "2024-12-01",
+    "tags": [
+      "articulated",
+      "articulating",
+      "dreidel",
+      "hanukkah",
+      "holiday",
+      "flexible",
+      "flexi",
+      "character",
+      "christmas"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "843086": {
+    "downloads": 12028,
+    "likes": 3690,
+    "prints": 7230,
+    "saves": 9345,
+    "comments": 676,
+    "picked": false,
+    "published": "2024-12-02",
+    "tags": [
+      "mf doom",
+      "mfdoom",
+      "mfdoommask",
+      "mf doom mask",
+      "mask",
+      "gladiator",
+      "helmet"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "844154": {
-    "downloads": 51888,
-    "likes": 21142,
-    "prints": 47453,
-    "saves": 75417,
-    "comments": 10077,
+    "downloads": 61998,
+    "likes": 25243,
+    "prints": 56207,
+    "saves": 96530,
+    "comments": 11030,
     "picked": false,
     "published": "2024-12-03",
     "tags": [
@@ -3046,12 +5931,28 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "844169": {
+    "downloads": 1551,
+    "likes": 925,
+    "prints": 694,
+    "saves": 2022,
+    "comments": 51,
+    "picked": false,
+    "published": "2024-12-03",
+    "tags": [
+      "面具"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "844346": {
-    "downloads": 21650,
-    "likes": 7802,
-    "prints": 18406,
-    "saves": 21614,
-    "comments": 2555,
+    "downloads": 23554,
+    "likes": 8109,
+    "prints": 19993,
+    "saves": 23059,
+    "comments": 2675,
     "picked": true,
     "published": "2024-12-03",
     "tags": [
@@ -3076,11 +5977,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "847695": {
-    "downloads": 9457,
-    "likes": 5398,
-    "prints": 8221,
-    "saves": 13082,
-    "comments": 814,
+    "downloads": 11534,
+    "likes": 6365,
+    "prints": 9834,
+    "saves": 15915,
+    "comments": 931,
     "picked": false,
     "published": "2024-12-04",
     "tags": [
@@ -3106,11 +6007,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "849620": {
-    "downloads": 13163,
-    "likes": 2683,
-    "prints": 10874,
-    "saves": 7447,
-    "comments": 943,
+    "downloads": 14423,
+    "likes": 2835,
+    "prints": 12006,
+    "saves": 8000,
+    "comments": 988,
     "picked": false,
     "published": "2024-12-04",
     "tags": [
@@ -3118,12 +6019,22 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "headphone accessory",
       "headset",
       "hook",
-      "hook",
       "headset accessory",
       "headphone stand",
       "industrial",
       "modern",
-      "style"
+      "style",
+      "organizer",
+      "holder",
+      "desk",
+      "office",
+      "hanger",
+      "headphone holder",
+      "stand",
+      "mount",
+      "headphone hanger",
+      "headset hanger",
+      "clamp"
     ],
     "cats": [
       "Office",
@@ -3131,11 +6042,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "850834": {
-    "downloads": 21847,
-    "likes": 14522,
-    "prints": 9029,
-    "saves": 32713,
-    "comments": 1155,
+    "downloads": 24584,
+    "likes": 16648,
+    "prints": 10270,
+    "saves": 39196,
+    "comments": 1253,
     "picked": false,
     "published": "2024-12-05",
     "tags": [
@@ -3156,11 +6067,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "851444": {
-    "downloads": 6233,
-    "likes": 3430,
-    "prints": 4142,
-    "saves": 7398,
-    "comments": 565,
+    "downloads": 6556,
+    "likes": 3577,
+    "prints": 4333,
+    "saves": 7856,
+    "comments": 579,
     "picked": false,
     "published": "2024-12-05",
     "tags": [
@@ -3176,11 +6087,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "856029": {
-    "downloads": 94857,
-    "likes": 20359,
-    "prints": 67201,
-    "saves": 48042,
-    "comments": 5961,
+    "downloads": 96674,
+    "likes": 20561,
+    "prints": 68335,
+    "saves": 48904,
+    "comments": 6062,
     "picked": false,
     "published": "2024-12-07",
     "tags": [
@@ -3214,12 +6125,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "857270": {
+    "downloads": 16664,
+    "likes": 3848,
+    "prints": 10480,
+    "saves": 9269,
+    "comments": 2233,
+    "picked": false,
+    "published": "2024-12-07",
+    "tags": [
+      "frustrating",
+      "annoying",
+      "box",
+      "gift",
+      "screws",
+      "puzzle",
+      "sizes",
+      "different",
+      "universal",
+      "modular",
+      "easy",
+      "hidden",
+      "key",
+      "christmas",
+      "birthday",
+      "present",
+      "container",
+      "lid",
+      "ribbon",
+      "cool",
+      "large",
+      "small",
+      "medium",
+      "singlecolor"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "860190": {
-    "downloads": 35877,
-    "likes": 18885,
-    "prints": 21010,
-    "saves": 49971,
-    "comments": 3972,
+    "downloads": 37832,
+    "likes": 19479,
+    "prints": 22066,
+    "saves": 52431,
+    "comments": 4086,
     "picked": false,
     "published": "2024-12-08",
     "tags": [
@@ -3253,12 +6203,68 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "862583": {
+    "downloads": 21546,
+    "likes": 7939,
+    "prints": 14615,
+    "saves": 18939,
+    "comments": 1144,
+    "picked": false,
+    "published": "2024-12-09",
+    "tags": [
+      "ring",
+      "rings",
+      "jewelry",
+      "cat",
+      "cats",
+      "kitten",
+      "kittens",
+      "longing",
+      "love",
+      "pet",
+      "pets",
+      "animal",
+      "animals",
+      "feline"
+    ],
+    "cats": [
+      "Jewelry",
+      "Fashion"
+    ]
+  },
+  "866974": {
+    "downloads": 205,
+    "likes": 20,
+    "prints": 138,
+    "saves": 53,
+    "comments": 12,
+    "picked": false,
+    "published": "2024-12-10",
+    "tags": [
+      "star",
+      "star of david",
+      "jewish",
+      "jewish decoration",
+      "jewish star",
+      "keyring",
+      "keychain",
+      "shield of david",
+      "chanukah",
+      "hanukkah",
+      "hanukkah decor",
+      "purim"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "878180": {
-    "downloads": 58329,
-    "likes": 21377,
-    "prints": 45298,
-    "saves": 66847,
-    "comments": 4967,
+    "downloads": 66825,
+    "likes": 23140,
+    "prints": 51776,
+    "saves": 74824,
+    "comments": 5542,
     "picked": false,
     "published": "2024-12-14",
     "tags": [
@@ -3282,11 +6288,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "881223": {
-    "downloads": 59026,
-    "likes": 14100,
-    "prints": 36392,
-    "saves": 33466,
-    "comments": 3631,
+    "downloads": 63929,
+    "likes": 15068,
+    "prints": 39176,
+    "saves": 36737,
+    "comments": 3790,
     "picked": false,
     "published": "2024-12-15",
     "tags": [
@@ -3321,11 +6327,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "883429": {
-    "downloads": 3485,
-    "likes": 1193,
-    "prints": 1591,
-    "saves": 3272,
-    "comments": 172,
+    "downloads": 3960,
+    "likes": 1312,
+    "prints": 1790,
+    "saves": 3738,
+    "comments": 187,
     "picked": false,
     "published": "2024-12-15",
     "tags": [
@@ -3339,12 +6345,108 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "892160": {
+    "downloads": 271,
+    "likes": 66,
+    "prints": 176,
+    "saves": 246,
+    "comments": 15,
+    "picked": false,
+    "published": "2024-12-18",
+    "tags": [
+      "hanukkah",
+      "hanukkah game",
+      "dreidel",
+      "dreidel coins",
+      "dreidel token",
+      "dreidel game",
+      "token",
+      "game",
+      "coin",
+      "jewish",
+      "menorah",
+      "hanukkiah",
+      "chanukah"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "893944": {
+    "downloads": 14389,
+    "likes": 3595,
+    "prints": 10542,
+    "saves": 9934,
+    "comments": 1379,
+    "picked": false,
+    "published": "2024-12-19",
+    "tags": [
+      "pork3d",
+      "giftbox",
+      "annoying box",
+      "annoying gift",
+      "annoying gift box",
+      "giftboxes",
+      "giftcard",
+      "giftcardbox",
+      "giftcardholder",
+      "christmas",
+      "present box",
+      "present container",
+      "container box",
+      "container",
+      "container and lid",
+      "box",
+      "gift",
+      "gift accessory"
+    ],
+    "cats": [
+      "Puzzles",
+      "Toys & Games"
+    ]
+  },
+  "895044": {
+    "downloads": 17520,
+    "likes": 10710,
+    "prints": 9812,
+    "saves": 29262,
+    "comments": 789,
+    "picked": false,
+    "published": "2024-12-19",
+    "tags": [
+      "gift box",
+      "present",
+      "christmas",
+      "christmas present",
+      "present box",
+      "present container",
+      "hinge",
+      "opening",
+      "snow",
+      "christmas 2024",
+      "birthday",
+      "special",
+      "cool",
+      "ring",
+      "ring",
+      "gift bag",
+      "jewelery",
+      "gift accessory",
+      "jewelery case",
+      "fidget"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "896722": {
-    "downloads": 458,
-    "likes": 423,
-    "prints": 207,
-    "saves": 892,
-    "comments": 28,
+    "downloads": 750,
+    "likes": 721,
+    "prints": 329,
+    "saves": 1773,
+    "comments": 35,
     "picked": false,
     "published": "2024-12-20",
     "tags": [
@@ -3360,12 +6462,43 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "898647": {
+    "downloads": 2503,
+    "likes": 1348,
+    "prints": 1545,
+    "saves": 3925,
+    "comments": 127,
+    "picked": false,
+    "published": "2024-12-20",
+    "tags": [
+      "pillow",
+      "air pods pro",
+      "air pods",
+      "charching",
+      "wireless charge",
+      "wireless charger",
+      "cushion",
+      "apple watch charger",
+      "apple",
+      "desktop",
+      "desktop accessories",
+      "desktop accesories",
+      "tabletop",
+      "tabletop accessories",
+      "desktopaccessories",
+      "airpods pro 3"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "899478": {
-    "downloads": 43977,
-    "likes": 22233,
-    "prints": 25639,
-    "saves": 64259,
-    "comments": 2868,
+    "downloads": 50493,
+    "likes": 24556,
+    "prints": 29758,
+    "saves": 74489,
+    "comments": 3063,
     "picked": true,
     "published": "2024-12-21",
     "tags": [
@@ -3386,12 +6519,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "899809": {
+    "downloads": 84072,
+    "likes": 26617,
+    "prints": 52269,
+    "saves": 87641,
+    "comments": 3707,
+    "picked": false,
+    "published": "2024-12-21",
+    "tags": [
+      "christmas",
+      "decor",
+      "snow",
+      "snowflake",
+      "decoration",
+      "tree"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "900743": {
-    "downloads": 16464,
-    "likes": 7509,
-    "prints": 13676,
-    "saves": 24207,
-    "comments": 1350,
+    "downloads": 18607,
+    "likes": 8493,
+    "prints": 15442,
+    "saves": 28839,
+    "comments": 1437,
     "picked": false,
     "published": "2024-12-21",
     "tags": [
@@ -3409,11 +6563,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "900903": {
-    "downloads": 61176,
-    "likes": 18529,
-    "prints": 33412,
-    "saves": 44741,
-    "comments": 4340,
+    "downloads": 67163,
+    "likes": 19881,
+    "prints": 36695,
+    "saves": 48757,
+    "comments": 4604,
     "picked": false,
     "published": "2024-12-21",
     "tags": [
@@ -3448,11 +6602,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "906972": {
-    "downloads": 8213,
-    "likes": 3341,
-    "prints": 5146,
-    "saves": 7795,
-    "comments": 542,
+    "downloads": 8910,
+    "likes": 3534,
+    "prints": 5546,
+    "saves": 8500,
+    "comments": 569,
     "picked": false,
     "published": "2024-12-23",
     "tags": [
@@ -3468,12 +6622,64 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "907661": {
+    "downloads": 71809,
+    "likes": 13653,
+    "prints": 54493,
+    "saves": 31480,
+    "comments": 6205,
+    "picked": false,
+    "published": "2024-12-23",
+    "tags": [
+      "valentine",
+      "valentine's day",
+      "love",
+      "heart",
+      "articulated",
+      "flexi",
+      "valentines day"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "913492": {
+    "downloads": 17954,
+    "likes": 3526,
+    "prints": 16094,
+    "saves": 10487,
+    "comments": 1390,
+    "picked": false,
+    "published": "2024-12-26",
+    "tags": [
+      "viaggio",
+      "viaggi",
+      "oralb",
+      "custodia",
+      "protezione",
+      "accessori",
+      "denti",
+      "travel",
+      "tooth brush",
+      "tooth brush holder",
+      "toothbrush accessory",
+      "toothbrush case",
+      "tooth",
+      "simple",
+      "pla"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "919124": {
-    "downloads": 75704,
-    "likes": 16487,
-    "prints": 60680,
-    "saves": 38743,
-    "comments": 7725,
+    "downloads": 91460,
+    "likes": 18878,
+    "prints": 71901,
+    "saves": 46501,
+    "comments": 8312,
     "picked": false,
     "published": "2024-12-27",
     "tags": [
@@ -3496,11 +6702,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "926328": {
-    "downloads": 1287,
-    "likes": 570,
-    "prints": 1137,
-    "saves": 1415,
-    "comments": 87,
+    "downloads": 1553,
+    "likes": 704,
+    "prints": 1321,
+    "saves": 1791,
+    "comments": 90,
     "picked": false,
     "published": "2024-12-29",
     "tags": [
@@ -3519,11 +6725,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "927520": {
-    "downloads": 111336,
-    "likes": 15908,
-    "prints": 101605,
-    "saves": 47045,
-    "comments": 7505,
+    "downloads": 124959,
+    "likes": 17276,
+    "prints": 113986,
+    "saves": 52841,
+    "comments": 8024,
     "picked": false,
     "published": "2024-12-30",
     "tags": [
@@ -3534,7 +6740,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "4 ring spinner",
       "fun",
       "toy",
-      "toy"
+      "toy",
+      "4 ring gyro",
+      "fidget"
     ],
     "cats": [
       "Puzzles",
@@ -3542,11 +6750,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "935162": {
-    "downloads": 828,
-    "likes": 584,
-    "prints": 376,
-    "saves": 1561,
-    "comments": 55,
+    "downloads": 850,
+    "likes": 590,
+    "prints": 393,
+    "saves": 1572,
+    "comments": 56,
     "picked": false,
     "published": "2024-12-31",
     "tags": [
@@ -3572,12 +6780,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "935499": {
+    "downloads": 68773,
+    "likes": 17755,
+    "prints": 58281,
+    "saves": 47465,
+    "comments": 7240,
+    "picked": false,
+    "published": "2025-01-01",
+    "tags": [
+      "sign",
+      "wet floor sign",
+      "i love you",
+      "love",
+      "valentine",
+      "valentines",
+      "valentines day",
+      "anniversary",
+      "gift",
+      "wedding",
+      "mother",
+      "girlfriend",
+      "dad",
+      "boyfriend",
+      "wife",
+      "husband",
+      "mini",
+      "little",
+      "heart",
+      "flowers",
+      "roses",
+      "birthday",
+      "card",
+      "candle"
+    ],
+    "cats": [
+      "Other Miniatures",
+      "Miniatures"
+    ]
+  },
   "942697": {
-    "downloads": 15100,
-    "likes": 9091,
-    "prints": 8045,
-    "saves": 23326,
-    "comments": 1339,
+    "downloads": 16427,
+    "likes": 9941,
+    "prints": 8791,
+    "saves": 26873,
+    "comments": 1403,
     "picked": false,
     "published": "2025-01-02",
     "tags": [
@@ -3610,12 +6857,135 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "945575": {
+    "downloads": 9894,
+    "likes": 3923,
+    "prints": 6470,
+    "saves": 8945,
+    "comments": 562,
+    "picked": false,
+    "published": "2025-01-03",
+    "tags": [
+      "cat",
+      "mask",
+      "body",
+      "3dbody3dcats",
+      "props",
+      "prop",
+      "cosplay",
+      "helmet",
+      "bat",
+      "man",
+      "batman",
+      "dare",
+      "daredevil",
+      "devil",
+      "catman",
+      "animal",
+      "animals",
+      "dog",
+      "dogs",
+      "cats",
+      "cute",
+      "adorable",
+      "hat",
+      "pet"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "947397": {
+    "downloads": 22730,
+    "likes": 5425,
+    "prints": 15451,
+    "saves": 11649,
+    "comments": 1919,
+    "picked": false,
+    "published": "2025-01-03",
+    "tags": [
+      "valentine",
+      "valentines",
+      "valentine's day",
+      "valentinesday",
+      "valentines day",
+      "love",
+      "heart",
+      "rose",
+      "articulated",
+      "flexi",
+      "suspended",
+      "red",
+      "valentinegift",
+      "deco",
+      "decoration",
+      "iloveyou",
+      "i love you",
+      "inlove",
+      "engagement",
+      "women's day",
+      "womensday",
+      "women",
+      "mother",
+      "mothers"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "951493": {
+    "downloads": 8221,
+    "likes": 2632,
+    "prints": 5790,
+    "saves": 5425,
+    "comments": 481,
+    "picked": false,
+    "published": "2025-01-04",
+    "tags": [
+      "iphone",
+      "iphone case",
+      "iphone 16 pro max",
+      "iphone 16 pro max case",
+      "iphone16promax",
+      "phone",
+      "phone case",
+      "cellphone"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "952087": {
+    "downloads": 502,
+    "likes": 119,
+    "prints": 367,
+    "saves": 368,
+    "comments": 26,
+    "picked": false,
+    "published": "2025-01-04",
+    "tags": [
+      "hamsa",
+      "hand",
+      "hand of fatima",
+      "jew",
+      "jewish",
+      "design",
+      "good luck"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "953502": {
-    "downloads": 37051,
-    "likes": 19477,
-    "prints": 21562,
-    "saves": 57790,
-    "comments": 2667,
+    "downloads": 38809,
+    "likes": 20271,
+    "prints": 22596,
+    "saves": 61276,
+    "comments": 2735,
     "picked": false,
     "published": "2025-01-05",
     "tags": [
@@ -3649,12 +7019,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "958472": {
+    "downloads": 2608,
+    "likes": 2913,
+    "prints": 1340,
+    "saves": 7477,
+    "comments": 201,
+    "picked": false,
+    "published": "2025-01-06",
+    "tags": [
+      "vase",
+      "vase art",
+      "vase design",
+      "home",
+      "home accent",
+      "home accents",
+      "home accessories",
+      "home accessory",
+      "house",
+      "house accessories",
+      "house accessory",
+      "mid century modern",
+      "no supports",
+      "vase mode",
+      "vasemode",
+      "flower",
+      "flowers",
+      "flower accessories",
+      "flowers art",
+      "stem",
+      "decoration",
+      "gift",
+      "father",
+      "mother"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "961340": {
-    "downloads": 86624,
-    "likes": 20832,
-    "prints": 62077,
-    "saves": 55043,
-    "comments": 6063,
+    "downloads": 103479,
+    "likes": 23801,
+    "prints": 73245,
+    "saves": 64576,
+    "comments": 6716,
     "picked": false,
     "published": "2025-01-07",
     "tags": [
@@ -3689,11 +7098,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "964016": {
-    "downloads": 56195,
-    "likes": 19644,
-    "prints": 30988,
-    "saves": 65439,
-    "comments": 3631,
+    "downloads": 60331,
+    "likes": 20710,
+    "prints": 33178,
+    "saves": 71101,
+    "comments": 3783,
     "picked": false,
     "published": "2025-01-07",
     "tags": [
@@ -3717,11 +7126,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "969468": {
-    "downloads": 27180,
-    "likes": 7907,
-    "prints": 23142,
-    "saves": 17909,
-    "comments": 2117,
+    "downloads": 37332,
+    "likes": 9985,
+    "prints": 31111,
+    "saves": 23637,
+    "comments": 2428,
     "picked": false,
     "published": "2025-01-09",
     "tags": [
@@ -3741,12 +7150,111 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "969952": {
+    "downloads": 59474,
+    "likes": 23550,
+    "prints": 51601,
+    "saves": 79068,
+    "comments": 2706,
+    "picked": false,
+    "published": "2025-01-09",
+    "tags": [
+      "toy",
+      "egg",
+      "egg shell",
+      "kids",
+      "child",
+      "play"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "972047": {
+    "downloads": 3822,
+    "likes": 1849,
+    "prints": 2298,
+    "saves": 4799,
+    "comments": 331,
+    "picked": false,
+    "published": "2025-01-09",
+    "tags": [
+      "lunarnewyear",
+      "lunar",
+      "new",
+      "year",
+      "snake",
+      "yearofthesnake",
+      "decoration",
+      "deco",
+      "decor",
+      "mondneujahr",
+      "農曆新年",
+      "农历新年快乐",
+      "tealight",
+      "candle",
+      "holder",
+      "tealightholder",
+      "茶蜡",
+      "茶蠟"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "973668": {
+    "downloads": 39474,
+    "likes": 16501,
+    "prints": 23510,
+    "saves": 41551,
+    "comments": 4390,
+    "picked": false,
+    "published": "2025-01-10",
+    "tags": [
+      "rose",
+      "valentiens day",
+      "flower",
+      "roses",
+      "valentiens",
+      "flowers",
+      "vase",
+      "gift",
+      "birthday",
+      "valentines day",
+      "mothers day"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "978035": {
+    "downloads": 23726,
+    "likes": 5542,
+    "prints": 16724,
+    "saves": 13877,
+    "comments": 1557,
+    "picked": false,
+    "published": "2025-01-11",
+    "tags": [
+      "heart",
+      "valentines day",
+      "decor",
+      "love"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "978372": {
-    "downloads": 65727,
-    "likes": 23924,
-    "prints": 34163,
-    "saves": 70613,
-    "comments": 3510,
+    "downloads": 69983,
+    "likes": 24821,
+    "prints": 36177,
+    "saves": 75019,
+    "comments": 3622,
     "picked": false,
     "published": "2025-01-11",
     "tags": [
@@ -3763,12 +7271,126 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "984298": {
+    "downloads": 34701,
+    "likes": 22449,
+    "prints": 20348,
+    "saves": 76785,
+    "comments": 3540,
+    "picked": false,
+    "published": "2025-01-12",
+    "tags": [
+      "tea",
+      "tea accessories",
+      "tea accessory",
+      "tea bag",
+      "organizer",
+      "tea organizer",
+      "dispenser",
+      "tea dispenser",
+      "tea and coffee",
+      "home",
+      "kitchen",
+      "kitchenaccessories",
+      "kitchen helper",
+      "homedecor",
+      "decor",
+      "deco",
+      "teabox",
+      "tea box",
+      "tea bags",
+      "modern",
+      "design",
+      "drink",
+      "drink accessories",
+      "drink accessory"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "994069": {
+    "downloads": 26528,
+    "likes": 8859,
+    "prints": 17416,
+    "saves": 20840,
+    "comments": 1920,
+    "picked": false,
+    "published": "2025-01-14",
+    "tags": [
+      "valentine",
+      "heart",
+      "gift box",
+      "knitted",
+      "rose",
+      "storage",
+      "box",
+      "vault",
+      "women's day",
+      "mother's day",
+      "mother",
+      "jewelry",
+      "decor",
+      "marriage",
+      "love",
+      "gift",
+      "anniverary",
+      "idea",
+      "present",
+      "wedding",
+      "easter",
+      "holiday",
+      "bracelet",
+      "band"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "1000117": {
+    "downloads": 571,
+    "likes": 201,
+    "prints": 359,
+    "saves": 655,
+    "comments": 14,
+    "picked": false,
+    "published": "2025-01-16",
+    "tags": [
+      "kerze",
+      "candle",
+      "kerzenhalter",
+      "candle holder",
+      "dekoration",
+      "decoration",
+      "licht",
+      "light",
+      "light",
+      "indoor",
+      "zuhause",
+      "home",
+      "modern",
+      "deko",
+      "deco",
+      "teelicht",
+      "tealight",
+      "candlelight",
+      "candle accessories",
+      "cozy",
+      "mood"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1002706": {
-    "downloads": 143719,
-    "likes": 17967,
-    "prints": 117258,
-    "saves": 54893,
-    "comments": 9114,
+    "downloads": 183004,
+    "likes": 21439,
+    "prints": 144603,
+    "saves": 69127,
+    "comments": 10231,
     "picked": false,
     "published": "2025-01-17",
     "tags": [
@@ -3797,11 +7419,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1003010": {
-    "downloads": 6977,
-    "likes": 4109,
-    "prints": 4333,
-    "saves": 9634,
-    "comments": 511,
+    "downloads": 8131,
+    "likes": 4608,
+    "prints": 5005,
+    "saves": 11194,
+    "comments": 563,
     "picked": false,
     "published": "2025-01-17",
     "tags": [
@@ -3821,12 +7443,298 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "1004251": {
+    "downloads": 24831,
+    "likes": 5488,
+    "prints": 19000,
+    "saves": 15314,
+    "comments": 1243,
+    "picked": false,
+    "published": "2025-01-17",
+    "tags": [
+      "phone",
+      "stand",
+      "heart",
+      "love",
+      "decor",
+      "gift",
+      "3dprint",
+      "valentine",
+      "smartphone",
+      "holder",
+      "minimalistic",
+      "desk",
+      "accessory",
+      "organizer"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1005519": {
+    "downloads": 38794,
+    "likes": 15378,
+    "prints": 20053,
+    "saves": 40277,
+    "comments": 2887,
+    "picked": false,
+    "published": "2025-01-17",
+    "tags": [
+      "knitted",
+      "valentine",
+      "valentines",
+      "teddy",
+      "teddy bear",
+      "gift",
+      "love",
+      "valentines day",
+      "ams",
+      "cute",
+      "bear",
+      "mothers day",
+      "no ams"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
+  "1006333": {
+    "downloads": 384,
+    "likes": 66,
+    "prints": 148,
+    "saves": 135,
+    "comments": 28,
+    "picked": false,
+    "published": "2025-01-18",
+    "tags": [
+      "david",
+      "star of david",
+      "religious",
+      "home decor",
+      "jewish",
+      "jewish decor",
+      "religious art",
+      "star"
+    ],
+    "cats": [
+      "2D Art",
+      "Art"
+    ]
+  },
+  "1014357": {
+    "downloads": 8922,
+    "likes": 3879,
+    "prints": 3768,
+    "saves": 8751,
+    "comments": 476,
+    "picked": false,
+    "published": "2025-01-19",
+    "tags": [
+      "controller stand ps5",
+      "controller stand",
+      "controller",
+      "controller ps5",
+      "controller ps5 stand",
+      "holder",
+      "holder",
+      "snake and skull",
+      "snake",
+      "skull",
+      "skull 3d",
+      "skull 3d printed art",
+      "ps5",
+      "ps5",
+      "ps5 accessiori",
+      "ps5 accessories",
+      "ps5 accessories organizer",
+      "ps5 organaizer",
+      "ps5 organizer",
+      "ps5 accessory holder",
+      "joystick ps5",
+      "playstation",
+      "playstation",
+      "playstation 5"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "1014721": {
+    "downloads": 31017,
+    "likes": 4813,
+    "prints": 19993,
+    "saves": 13072,
+    "comments": 1308,
+    "picked": false,
+    "published": "2025-01-19",
+    "tags": [
+      "love",
+      "heart",
+      "valentine",
+      "valentine 's day decor",
+      "gift",
+      "mother's day"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "1017272": {
+    "downloads": 27971,
+    "likes": 7999,
+    "prints": 19005,
+    "saves": 18711,
+    "comments": 1955,
+    "picked": false,
+    "published": "2025-01-20",
+    "tags": [
+      "valentines",
+      "valentines day",
+      "fidget",
+      "cute",
+      "passthrough",
+      "fun",
+      "3d",
+      "art",
+      "thread"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1017921": {
+    "downloads": 20767,
+    "likes": 8097,
+    "prints": 11589,
+    "saves": 18171,
+    "comments": 1373,
+    "picked": false,
+    "published": "2025-01-20",
+    "tags": [
+      "flower",
+      "valentine",
+      "valentines",
+      "valentine's day",
+      "sculpture",
+      "decor",
+      "home decor",
+      "elegant",
+      "minimalist",
+      "modern",
+      "art"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1021047": {
+    "downloads": 14933,
+    "likes": 6102,
+    "prints": 7147,
+    "saves": 12944,
+    "comments": 851,
+    "picked": false,
+    "published": "2025-01-21",
+    "tags": [
+      "rose",
+      "flower",
+      "decor",
+      "decoration",
+      "valentine",
+      "valentines",
+      "love",
+      "romance",
+      "statue",
+      "figure",
+      "fuzzyskin",
+      "leaf",
+      "nature",
+      "blossom",
+      "gift",
+      "home",
+      "shelf",
+      "ornament"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1021815": {
+    "downloads": 31407,
+    "likes": 10799,
+    "prints": 21619,
+    "saves": 26018,
+    "comments": 4116,
+    "picked": false,
+    "published": "2025-01-21",
+    "tags": [
+      "elephant",
+      "cute",
+      "heart",
+      "love",
+      "animal",
+      "valentine",
+      "valentines day",
+      "valentines day accessories",
+      "valentines 2025",
+      "knitted",
+      "baby",
+      "gift accessory",
+      "gift",
+      "sculpture",
+      "miniture",
+      "miniture animals",
+      "art",
+      "crochet",
+      "adorable",
+      "adorable animal",
+      "crochet animal",
+      "fabric",
+      "decor",
+      "beautiful"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1023430": {
+    "downloads": 6442,
+    "likes": 1228,
+    "prints": 4742,
+    "saves": 2974,
+    "comments": 409,
+    "picked": false,
+    "published": "2025-01-22",
+    "tags": [
+      "headband",
+      "new year",
+      "newyear",
+      "newyear2026",
+      "hairband",
+      "decoration",
+      "party",
+      "2027",
+      "newyear 2027"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "1024791": {
-    "downloads": 31485,
-    "likes": 18103,
-    "prints": 24051,
-    "saves": 57984,
-    "comments": 2932,
+    "downloads": 38554,
+    "likes": 21049,
+    "prints": 29075,
+    "saves": 71272,
+    "comments": 3255,
     "picked": false,
     "published": "2025-01-22",
     "tags": [
@@ -3849,12 +7757,46 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1024945": {
+    "downloads": 7976,
+    "likes": 5990,
+    "prints": 3864,
+    "saves": 13637,
+    "comments": 536,
+    "picked": false,
+    "published": "2025-01-22",
+    "tags": [
+      "中国",
+      "中国武侠",
+      "侠客",
+      "剑客",
+      "武林",
+      "江湖",
+      "武侠小说",
+      "武功",
+      "高手",
+      "创意",
+      "原创",
+      "设计",
+      "装饰品",
+      "工艺品",
+      "2025",
+      "摆件",
+      "雕塑",
+      "微缩",
+      "剑气"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1025259": {
-    "downloads": 8098,
-    "likes": 3635,
-    "prints": 4089,
-    "saves": 11492,
-    "comments": 316,
+    "downloads": 10198,
+    "likes": 4363,
+    "prints": 5114,
+    "saves": 14673,
+    "comments": 371,
     "picked": false,
     "published": "2025-01-22",
     "tags": [
@@ -3885,12 +7827,60 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Fashion"
     ]
   },
+  "1026602": {
+    "downloads": 16260,
+    "likes": 8261,
+    "prints": 9184,
+    "saves": 24705,
+    "comments": 1045,
+    "picked": false,
+    "published": "2025-01-22",
+    "tags": [
+      "holder",
+      "pen holder",
+      "pencil holder",
+      "sticky",
+      "sticky note",
+      "note",
+      "monitor",
+      "monitor accesory",
+      "monitor accessory",
+      "pencil",
+      "pencil",
+      "pen"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "1027357": {
+    "downloads": 572,
+    "likes": 116,
+    "prints": 393,
+    "saves": 318,
+    "comments": 19,
+    "picked": false,
+    "published": "2025-01-23",
+    "tags": [
+      "star of david",
+      "hanukkah",
+      "hanukkah decor",
+      "hanukkah decoration",
+      "chanukah",
+      "chanukah ornament"
+    ],
+    "cats": [
+      "Christmas Ornament Maker",
+      "Generative 3D Model"
+    ]
+  },
   "1029890": {
-    "downloads": 94825,
-    "likes": 27181,
-    "prints": 67792,
-    "saves": 68560,
-    "comments": 6517,
+    "downloads": 116496,
+    "likes": 31322,
+    "prints": 83028,
+    "saves": 83747,
+    "comments": 7349,
     "picked": false,
     "published": "2025-01-23",
     "tags": [
@@ -3922,11 +7912,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1032328": {
-    "downloads": 21686,
-    "likes": 11897,
-    "prints": 10747,
-    "saves": 33763,
-    "comments": 1057,
+    "downloads": 28119,
+    "likes": 14097,
+    "prints": 13288,
+    "saves": 41981,
+    "comments": 1189,
     "picked": false,
     "published": "2025-01-24",
     "tags": [
@@ -3948,12 +7938,47 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "1033319": {
+    "downloads": 170941,
+    "likes": 35362,
+    "prints": 131745,
+    "saves": 87022,
+    "comments": 11690,
+    "picked": false,
+    "published": "2025-01-24",
+    "tags": [
+      "sword",
+      "anime",
+      "dragon",
+      "one piece",
+      "collapsible",
+      "katana sword",
+      "2025",
+      "a1 mini",
+      "a1mini",
+      "warrior",
+      "samurai",
+      "ninja",
+      "boy",
+      "child",
+      "fun",
+      "fast",
+      "pla",
+      "petg",
+      "print in place",
+      "cosplay"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1037541": {
-    "downloads": 37106,
-    "likes": 23304,
-    "prints": 15259,
-    "saves": 66758,
-    "comments": 975,
+    "downloads": 45440,
+    "likes": 25867,
+    "prints": 18566,
+    "saves": 77145,
+    "comments": 1086,
     "picked": false,
     "published": "2025-01-25",
     "tags": [
@@ -3987,11 +8012,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1041258": {
-    "downloads": 2429,
-    "likes": 693,
-    "prints": 1668,
-    "saves": 2244,
-    "comments": 115,
+    "downloads": 2852,
+    "likes": 855,
+    "prints": 1935,
+    "saves": 2749,
+    "comments": 136,
     "picked": false,
     "published": "2025-01-26",
     "tags": [
@@ -4008,11 +8033,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1045499": {
-    "downloads": 4817,
-    "likes": 1442,
-    "prints": 2927,
-    "saves": 3653,
-    "comments": 335,
+    "downloads": 5991,
+    "likes": 1691,
+    "prints": 3638,
+    "saves": 4458,
+    "comments": 387,
     "picked": false,
     "published": "2025-01-27",
     "tags": [
@@ -4025,11 +8050,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1047815": {
-    "downloads": 31527,
-    "likes": 13435,
-    "prints": 28477,
-    "saves": 40878,
-    "comments": 4178,
+    "downloads": 36301,
+    "likes": 14825,
+    "prints": 32664,
+    "saves": 46591,
+    "comments": 4543,
     "picked": false,
     "published": "2025-01-28",
     "tags": [
@@ -4063,12 +8088,55 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1068431": {
+    "downloads": 12938,
+    "likes": 4260,
+    "prints": 8085,
+    "saves": 14454,
+    "comments": 679,
+    "picked": false,
+    "published": "2025-02-03",
+    "tags": [
+      "plant pot",
+      "planter",
+      "boho"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1074375": {
+    "downloads": 21010,
+    "likes": 6111,
+    "prints": 14884,
+    "saves": 14567,
+    "comments": 1383,
+    "picked": false,
+    "published": "2025-02-04",
+    "tags": [
+      "heart",
+      "valentine",
+      "fidget",
+      "fidget",
+      "heart fidget",
+      "pixel",
+      "pixel fidget",
+      "3dpmom",
+      "articulated",
+      "print in place"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1074963": {
-    "downloads": 19793,
-    "likes": 11022,
-    "prints": 15154,
-    "saves": 26786,
-    "comments": 2155,
+    "downloads": 21430,
+    "likes": 11790,
+    "prints": 16496,
+    "saves": 29531,
+    "comments": 2248,
     "picked": false,
     "published": "2025-02-05",
     "tags": [
@@ -4103,11 +8171,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1076262": {
-    "downloads": 6252,
-    "likes": 3611,
-    "prints": 3893,
-    "saves": 9607,
-    "comments": 349,
+    "downloads": 7515,
+    "likes": 4032,
+    "prints": 4679,
+    "saves": 11379,
+    "comments": 375,
     "picked": false,
     "published": "2025-02-05",
     "tags": [
@@ -4125,12 +8193,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1085626": {
+    "downloads": 12473,
+    "likes": 7772,
+    "prints": 4575,
+    "saves": 22297,
+    "comments": 603,
+    "picked": false,
+    "published": "2025-02-08",
+    "tags": [
+      "modern",
+      "art",
+      "decor",
+      "deco",
+      "household",
+      "kitchen",
+      "bathroom",
+      "livingroom",
+      "room",
+      "bedroom",
+      "minimalistic",
+      "elegant",
+      "stylish",
+      "model",
+      "3d print",
+      "plant",
+      "plant pot",
+      "pot",
+      "vase",
+      "plantlovers",
+      "indoorplants",
+      "homegarden",
+      "botanicaldesign",
+      "ecofriendly"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1087279": {
-    "downloads": 79473,
-    "likes": 20459,
-    "prints": 66942,
-    "saves": 56357,
-    "comments": 5650,
+    "downloads": 158417,
+    "likes": 31754,
+    "prints": 121945,
+    "saves": 95077,
+    "comments": 8784,
     "picked": false,
     "published": "2025-02-08",
     "tags": [
@@ -4155,7 +8262,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "stand foldable",
       "can",
       "can opener",
-      "dosen oeffner"
+      "dosen oeffner",
+      "tablet stand",
+      "tablet holder"
     ],
     "cats": [
       "Other House Models",
@@ -4163,11 +8272,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1087329": {
-    "downloads": 29643,
-    "likes": 10810,
-    "prints": 17094,
-    "saves": 26744,
-    "comments": 1787,
+    "downloads": 33790,
+    "likes": 11868,
+    "prints": 19263,
+    "saves": 30326,
+    "comments": 1911,
     "picked": false,
     "published": "2025-02-08",
     "tags": [
@@ -4191,11 +8300,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1087625": {
-    "downloads": 36473,
-    "likes": 30951,
-    "prints": 10438,
-    "saves": 86689,
-    "comments": 1943,
+    "downloads": 44796,
+    "likes": 37515,
+    "prints": 12737,
+    "saves": 110648,
+    "comments": 2421,
     "picked": false,
     "published": "2025-02-08",
     "tags": [
@@ -4218,11 +8327,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1090887": {
-    "downloads": 63802,
-    "likes": 23710,
-    "prints": 34103,
-    "saves": 59372,
-    "comments": 4919,
+    "downloads": 66510,
+    "likes": 24342,
+    "prints": 35671,
+    "saves": 61963,
+    "comments": 5100,
     "picked": false,
     "published": "2025-02-09",
     "tags": [
@@ -4242,11 +8351,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1099461": {
-    "downloads": 67953,
-    "likes": 37469,
-    "prints": 41100,
-    "saves": 115876,
-    "comments": 12041,
+    "downloads": 76838,
+    "likes": 41074,
+    "prints": 45792,
+    "saves": 130746,
+    "comments": 12788,
     "picked": false,
     "published": "2025-02-12",
     "tags": [
@@ -4263,12 +8372,30 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "3D Printer"
     ]
   },
+  "1100275": {
+    "downloads": 7177,
+    "likes": 2185,
+    "prints": 5447,
+    "saves": 6272,
+    "comments": 378,
+    "picked": false,
+    "published": "2025-02-12",
+    "tags": [
+      "decor",
+      "flower",
+      "spring"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1101226": {
-    "downloads": 135970,
-    "likes": 29172,
-    "prints": 121555,
-    "saves": 89538,
-    "comments": 10082,
+    "downloads": 180557,
+    "likes": 36234,
+    "prints": 156759,
+    "saves": 118586,
+    "comments": 11920,
     "picked": false,
     "published": "2025-02-12",
     "tags": [
@@ -4320,17 +8447,30 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1122798": {
-    "downloads": 17709,
-    "likes": 4682,
-    "prints": 14457,
-    "saves": 10651,
-    "comments": 1128,
+    "downloads": 19717,
+    "likes": 5079,
+    "prints": 16056,
+    "saves": 11873,
+    "comments": 1203,
     "picked": false,
     "published": "2025-02-18",
     "tags": [
       "fidget",
       "button",
-      "clicker"
+      "clicker",
+      "infinity cube",
+      "toy",
+      "cube",
+      "infinity",
+      "fidget toy",
+      "satisfying",
+      "infinite",
+      "desk toy",
+      "fidget cube",
+      "stress relief",
+      "articulated",
+      "adhd",
+      "kids"
     ],
     "cats": [
       "Other Toys & Games",
@@ -4338,11 +8478,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1125088": {
-    "downloads": 61193,
-    "likes": 22155,
-    "prints": 50844,
-    "saves": 82500,
-    "comments": 6366,
+    "downloads": 66403,
+    "likes": 23447,
+    "prints": 55617,
+    "saves": 91011,
+    "comments": 6769,
     "picked": false,
     "published": "2025-02-18",
     "tags": [
@@ -4377,11 +8517,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1132819": {
-    "downloads": 9426,
-    "likes": 2721,
-    "prints": 7728,
-    "saves": 9654,
-    "comments": 475,
+    "downloads": 10052,
+    "likes": 2873,
+    "prints": 8184,
+    "saves": 10357,
+    "comments": 508,
     "picked": false,
     "published": "2025-02-21",
     "tags": [
@@ -4415,12 +8555,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1141565": {
+    "downloads": 196,
+    "likes": 102,
+    "prints": 66,
+    "saves": 207,
+    "comments": 5,
+    "picked": false,
+    "published": "2025-02-23",
+    "tags": [
+      "clipper",
+      "clipper accessory",
+      "clipper case",
+      "clipper display",
+      "clipper guards",
+      "clipper cover",
+      "gadget",
+      "gadget accessory",
+      "gadget accessory case",
+      "gadget bag",
+      "gadget bagno",
+      "gadgets",
+      "gadgets and gizmos",
+      "gadgets phone",
+      "gadgets sony",
+      "gadgets3d",
+      "cover",
+      "cover 454577",
+      "cover a1",
+      "cover a1 extruder",
+      "cover a1 mini",
+      "funny",
+      "funny 2025",
+      "funny 3d"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "1149725": {
-    "downloads": 1596,
-    "likes": 1152,
-    "prints": 897,
-    "saves": 3707,
-    "comments": 108,
+    "downloads": 2437,
+    "likes": 1484,
+    "prints": 1207,
+    "saves": 5035,
+    "comments": 133,
     "picked": false,
     "published": "2025-02-25",
     "tags": [],
@@ -4429,12 +8608,86 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1154305": {
+    "downloads": 16321,
+    "likes": 11982,
+    "prints": 10808,
+    "saves": 45779,
+    "comments": 1278,
+    "picked": false,
+    "published": "2025-02-26",
+    "tags": [
+      "gardening",
+      "seedstarter",
+      "selfwatering",
+      "planting",
+      "growyourown",
+      "gardentools",
+      "herbgarden",
+      "homegardening"
+    ],
+    "cats": [
+      "Garden",
+      "Household"
+    ]
+  },
+  "1156265": {
+    "downloads": 29716,
+    "likes": 14174,
+    "prints": 12787,
+    "saves": 39918,
+    "comments": 1773,
+    "picked": true,
+    "published": "2025-02-27",
+    "tags": [
+      "kitcard",
+      "fidget",
+      "plane",
+      "puzzle",
+      "aircraft",
+      "airforce",
+      "kit card",
+      "desk accessories",
+      "decor",
+      "fighterjet",
+      "toy",
+      "pbbence1994"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
+  "1157120": {
+    "downloads": 1536,
+    "likes": 938,
+    "prints": 750,
+    "saves": 3481,
+    "comments": 32,
+    "picked": false,
+    "published": "2025-02-27",
+    "tags": [
+      "bed mount",
+      "smartphone holder",
+      "phone stand",
+      "bedside accessory",
+      "23mm clamp",
+      "phone clip",
+      "charging stand",
+      "hands-free",
+      "bedside organizer"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
   "1159179": {
-    "downloads": 2275,
-    "likes": 2637,
-    "prints": 1658,
-    "saves": 9598,
-    "comments": 92,
+    "downloads": 3431,
+    "likes": 4151,
+    "prints": 2343,
+    "saves": 16314,
+    "comments": 117,
     "picked": false,
     "published": "2025-02-28",
     "tags": [
@@ -4464,11 +8717,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1160355": {
-    "downloads": 9254,
-    "likes": 2780,
-    "prints": 6543,
-    "saves": 6595,
-    "comments": 806,
+    "downloads": 11525,
+    "likes": 3277,
+    "prints": 7928,
+    "saves": 8238,
+    "comments": 928,
     "picked": false,
     "published": "2025-02-28",
     "tags": [
@@ -4483,12 +8736,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1161151": {
+    "downloads": 17999,
+    "likes": 6090,
+    "prints": 13051,
+    "saves": 24669,
+    "comments": 1568,
+    "picked": false,
+    "published": "2025-02-28",
+    "tags": [
+      "crocodile",
+      "clip",
+      "snacks",
+      "gift",
+      "easyprint",
+      "bagclip",
+      "fidget",
+      "toy",
+      "funprint",
+      "uniquegift",
+      "functionalprint",
+      "bag"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1163767": {
-    "downloads": 88517,
-    "likes": 16957,
-    "prints": 58227,
-    "saves": 43645,
-    "comments": 6982,
+    "downloads": 93197,
+    "likes": 17574,
+    "prints": 61295,
+    "saves": 45995,
+    "comments": 7245,
     "picked": false,
     "published": "2025-03-01",
     "tags": [
@@ -4513,11 +8793,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1167297": {
-    "downloads": 20452,
-    "likes": 6310,
-    "prints": 12923,
-    "saves": 14651,
-    "comments": 1407,
+    "downloads": 21661,
+    "likes": 6588,
+    "prints": 13746,
+    "saves": 15639,
+    "comments": 1449,
     "picked": false,
     "published": "2025-03-02",
     "tags": [
@@ -4534,12 +8814,140 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1167542": {
+    "downloads": 24571,
+    "likes": 20370,
+    "prints": 16772,
+    "saves": 77070,
+    "comments": 968,
+    "picked": false,
+    "published": "2025-03-02",
+    "tags": [
+      "kitchen",
+      "foil holder",
+      "cling film holder",
+      "cling film",
+      "aluminum foil",
+      "kitchen organizer"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "1167610": {
+    "downloads": 14284,
+    "likes": 7158,
+    "prints": 9492,
+    "saves": 19646,
+    "comments": 642,
+    "picked": false,
+    "published": "2025-03-02",
+    "tags": [
+      "phone holder",
+      "monitor",
+      "monitor phone holder",
+      "monitor phone mount",
+      "phone mount",
+      "phone stand",
+      "phone accessories",
+      "mobile phone",
+      "mobile phone holder",
+      "monitor holder",
+      "laptop monitor",
+      "laptop",
+      "computer",
+      "computer monitor",
+      "desktop computer",
+      "monitor accessory",
+      "monitor adapter",
+      "office accesories",
+      "office accessories",
+      "office accessory",
+      "mount",
+      "adapter"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "1176767": {
+    "downloads": 11641,
+    "likes": 2778,
+    "prints": 10734,
+    "saves": 7172,
+    "comments": 774,
+    "picked": false,
+    "published": "2025-03-05",
+    "tags": [
+      "collapsible",
+      "printinplace",
+      "backscratcher",
+      "helpful",
+      "useful",
+      "fun"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "1177459": {
+    "downloads": 2712,
+    "likes": 1793,
+    "prints": 1421,
+    "saves": 3821,
+    "comments": 156,
+    "picked": false,
+    "published": "2025-03-05",
+    "tags": [
+      "男人",
+      "多边形",
+      "瑜伽",
+      "锻炼",
+      "体育",
+      "体操",
+      "运动",
+      "摆件",
+      "雕塑",
+      "雕像",
+      "健身"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1187372": {
+    "downloads": 3268,
+    "likes": 2550,
+    "prints": 2388,
+    "saves": 6669,
+    "comments": 227,
+    "picked": false,
+    "published": "2025-03-08",
+    "tags": [
+      "flower",
+      "clicker",
+      "clicky",
+      "tulip",
+      "fidget",
+      "decoration",
+      "switch",
+      "spring"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1197949": {
-    "downloads": 288,
-    "likes": 128,
-    "prints": 171,
-    "saves": 277,
-    "comments": 25,
+    "downloads": 384,
+    "likes": 151,
+    "prints": 234,
+    "saves": 394,
+    "comments": 32,
     "picked": false,
     "published": "2025-03-11",
     "tags": [
@@ -4553,11 +8961,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1203450": {
-    "downloads": 19981,
-    "likes": 4086,
-    "prints": 15787,
-    "saves": 7865,
-    "comments": 935,
+    "downloads": 26181,
+    "likes": 5508,
+    "prints": 20153,
+    "saves": 11021,
+    "comments": 1089,
     "picked": false,
     "published": "2025-03-12",
     "tags": [],
@@ -4566,12 +8974,38 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Education"
     ]
   },
+  "1209640": {
+    "downloads": 50803,
+    "likes": 14107,
+    "prints": 36310,
+    "saves": 50393,
+    "comments": 3632,
+    "picked": false,
+    "published": "2025-03-14",
+    "tags": [
+      "beer",
+      "crate",
+      "battery",
+      "organizer",
+      "battery crate",
+      "battery box",
+      "battery organizer",
+      "aa",
+      "aa",
+      "aaa",
+      "aaa"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "1209712": {
-    "downloads": 24540,
-    "likes": 9423,
-    "prints": 19674,
-    "saves": 32828,
-    "comments": 1963,
+    "downloads": 29170,
+    "likes": 10750,
+    "prints": 23182,
+    "saves": 39032,
+    "comments": 2170,
     "picked": false,
     "published": "2025-03-14",
     "tags": [
@@ -4603,11 +9037,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1212943": {
-    "downloads": 12086,
-    "likes": 6553,
-    "prints": 8670,
-    "saves": 16252,
-    "comments": 1630,
+    "downloads": 13216,
+    "likes": 7141,
+    "prints": 9560,
+    "saves": 18578,
+    "comments": 1761,
     "picked": false,
     "published": "2025-03-15",
     "tags": [
@@ -4636,12 +9070,97 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1217332": {
+    "downloads": 16244,
+    "likes": 3072,
+    "prints": 16817,
+    "saves": 8434,
+    "comments": 1256,
+    "picked": false,
+    "published": "2025-03-16",
+    "tags": [
+      "fly swatter",
+      "fliegenklatsche",
+      "insektenklatsche",
+      "bug swatter",
+      "klatsche"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "1226214": {
+    "downloads": 2122,
+    "likes": 806,
+    "prints": 715,
+    "saves": 1847,
+    "comments": 80,
+    "picked": false,
+    "published": "2025-03-19",
+    "tags": [
+      "瑜伽",
+      "雕塑",
+      "摆件",
+      "姿势",
+      "锻炼",
+      "多边形",
+      "简约",
+      "现代",
+      "块面",
+      "减面",
+      "艺术品"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1227150": {
+    "downloads": 1344,
+    "likes": 718,
+    "prints": 1034,
+    "saves": 1964,
+    "comments": 89,
+    "picked": false,
+    "published": "2025-03-19",
+    "tags": [
+      "light",
+      "lighter",
+      "lighter accessory",
+      "accendino",
+      "bic",
+      "bic case",
+      "case",
+      "box",
+      "design",
+      "fashion",
+      "fashion accessories",
+      "fashion accessories organizer",
+      "fashion accessory",
+      "gift",
+      "gift accessory",
+      "gift bag",
+      "smoke",
+      "zippo",
+      "zippo case",
+      "zippo holder",
+      "zippo",
+      "bicco",
+      "speed",
+      "fidget"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
   "1227919": {
-    "downloads": 1587,
-    "likes": 423,
-    "prints": 1011,
-    "saves": 1117,
-    "comments": 96,
+    "downloads": 1920,
+    "likes": 515,
+    "prints": 1222,
+    "saves": 1383,
+    "comments": 106,
     "picked": false,
     "published": "2025-03-19",
     "tags": [
@@ -4664,12 +9183,130 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1235407": {
+    "downloads": 8342,
+    "likes": 3677,
+    "prints": 7225,
+    "saves": 10608,
+    "comments": 377,
+    "picked": false,
+    "published": "2025-03-22",
+    "tags": [
+      "clicker fidget",
+      "fridge magnets",
+      "fighet",
+      "egg",
+      "easter",
+      "fried egg",
+      "stress relief"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "1240386": {
+    "downloads": 2857,
+    "likes": 1860,
+    "prints": 1874,
+    "saves": 5119,
+    "comments": 170,
+    "picked": false,
+    "published": "2025-03-23",
+    "tags": [
+      "男人",
+      "男性",
+      "锻炼",
+      "瑜伽",
+      "动作",
+      "健美",
+      "多边形",
+      "简约",
+      "雕塑",
+      "摆件"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1245872": {
+    "downloads": 40165,
+    "likes": 6804,
+    "prints": 31357,
+    "saves": 18984,
+    "comments": 2271,
+    "picked": false,
+    "published": "2025-03-25",
+    "tags": [
+      "dragon",
+      "articualated",
+      "flexi",
+      "desk toy",
+      "fidget",
+      "surprise",
+      "cute",
+      "adorable"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
+  "1249287": {
+    "downloads": 1902,
+    "likes": 845,
+    "prints": 1012,
+    "saves": 2410,
+    "comments": 93,
+    "picked": false,
+    "published": "2025-03-26",
+    "tags": [
+      "escultura"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1250981": {
+    "downloads": 439,
+    "likes": 224,
+    "prints": 261,
+    "saves": 588,
+    "comments": 23,
+    "picked": false,
+    "published": "2025-03-26",
+    "tags": [
+      "raw",
+      "raw 420",
+      "420",
+      "420 accessories",
+      "ashtray",
+      "ashtray design",
+      "aschenbecher",
+      "weed",
+      "weed accessory",
+      "weed acessories",
+      "weed ashtray",
+      "stoner",
+      "cigar ash tray",
+      "cigar ashtray",
+      "cigarette accesory",
+      "cigarette accessories",
+      "cigarette"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "1253219": {
-    "downloads": 27235,
-    "likes": 4029,
-    "prints": 18233,
-    "saves": 8951,
-    "comments": 2052,
+    "downloads": 33579,
+    "likes": 4472,
+    "prints": 22317,
+    "saves": 10441,
+    "comments": 2358,
     "picked": false,
     "published": "2025-03-27",
     "tags": [
@@ -4681,12 +9318,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1257690": {
+    "downloads": 181,
+    "likes": 312,
+    "prints": 47,
+    "saves": 737,
+    "comments": 7,
+    "picked": false,
+    "published": "2025-03-28",
+    "tags": [
+      "sculpture",
+      "3d art",
+      "3d sculpture",
+      "modern art",
+      "modern sculpture",
+      "decor",
+      "desk decor",
+      "shelf decor",
+      "abstract",
+      "abstract art",
+      "minimalist",
+      "minimalist sculpture",
+      "creative",
+      "unique"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1259184": {
-    "downloads": 4073,
-    "likes": 5910,
-    "prints": 2608,
-    "saves": 14593,
-    "comments": 510,
+    "downloads": 4895,
+    "likes": 6918,
+    "prints": 3116,
+    "saves": 17654,
+    "comments": 618,
     "picked": false,
     "published": "2025-03-28",
     "tags": [
@@ -4705,11 +9371,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1261340": {
-    "downloads": 20639,
-    "likes": 9513,
-    "prints": 15518,
-    "saves": 25341,
-    "comments": 1221,
+    "downloads": 32731,
+    "likes": 13191,
+    "prints": 23554,
+    "saves": 37318,
+    "comments": 1618,
     "picked": false,
     "published": "2025-03-29",
     "tags": [
@@ -4756,11 +9422,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1271221": {
-    "downloads": 6334,
-    "likes": 3099,
-    "prints": 3933,
-    "saves": 8077,
-    "comments": 409,
+    "downloads": 6895,
+    "likes": 3345,
+    "prints": 4308,
+    "saves": 9063,
+    "comments": 433,
     "picked": false,
     "published": "2025-03-31",
     "tags": [
@@ -4782,12 +9448,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "1275973": {
+    "downloads": 27657,
+    "likes": 11653,
+    "prints": 14380,
+    "saves": 33731,
+    "comments": 2243,
+    "picked": true,
+    "published": "2025-04-02",
+    "tags": [
+      "organizer",
+      "organiser",
+      "desk",
+      "pen",
+      "holder",
+      "holder",
+      "kumiko",
+      "design",
+      "office",
+      "pen holder",
+      "modular",
+      "pencil",
+      "modern",
+      "stylish",
+      "storage",
+      "pencil accessories",
+      "penholder",
+      "decor",
+      "home",
+      "office accesories",
+      "tool",
+      "storage box",
+      "stationery",
+      "school"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "1284791": {
-    "downloads": 8906,
-    "likes": 4926,
-    "prints": 6216,
-    "saves": 18334,
-    "comments": 1001,
+    "downloads": 10484,
+    "likes": 5520,
+    "prints": 7311,
+    "saves": 21296,
+    "comments": 1096,
     "picked": false,
     "published": "2025-04-04",
     "tags": [
@@ -4821,12 +9526,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1286913": {
+    "downloads": 7079,
+    "likes": 2374,
+    "prints": 5129,
+    "saves": 5596,
+    "comments": 326,
+    "picked": false,
+    "published": "2025-04-05",
+    "tags": [
+      "苹果无线耳机",
+      "保护壳",
+      "耳机壳",
+      "保护",
+      "airpods",
+      "airpods 4",
+      "苹果airpods",
+      "收纳",
+      "苹果",
+      "苹果耳机保护壳",
+      "苹果耳机",
+      "蓝牙耳机",
+      "镂空",
+      "曲面",
+      "网状",
+      "参数化",
+      "艺术",
+      "时尚",
+      "装饰",
+      "可爱",
+      "mini",
+      "数码",
+      "耳机收纳盒",
+      "apple"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "1288965": {
-    "downloads": 12099,
-    "likes": 3664,
-    "prints": 10641,
-    "saves": 11497,
-    "comments": 840,
+    "downloads": 14940,
+    "likes": 4354,
+    "prints": 12888,
+    "saves": 14213,
+    "comments": 931,
     "picked": false,
     "published": "2025-04-05",
     "tags": [
@@ -4846,11 +9590,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1292618": {
-    "downloads": 3718,
-    "likes": 3027,
-    "prints": 1285,
-    "saves": 8020,
-    "comments": 187,
+    "downloads": 4392,
+    "likes": 3484,
+    "prints": 1532,
+    "saves": 9709,
+    "comments": 216,
     "picked": false,
     "published": "2025-04-06",
     "tags": [
@@ -4878,12 +9622,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1297257": {
+    "downloads": 2312,
+    "likes": 600,
+    "prints": 1482,
+    "saves": 1689,
+    "comments": 82,
+    "picked": false,
+    "published": "2025-04-08",
+    "tags": [
+      "robin",
+      "knight",
+      "nightwing",
+      "night",
+      "wing",
+      "dc",
+      "cosplay",
+      "mask",
+      "batman",
+      "arkham",
+      "gotham",
+      "accessories",
+      "superhero",
+      "super hero"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "1298742": {
-    "downloads": 3576,
-    "likes": 2461,
-    "prints": 1991,
-    "saves": 7747,
-    "comments": 233,
+    "downloads": 3964,
+    "likes": 2599,
+    "prints": 2229,
+    "saves": 8373,
+    "comments": 250,
     "picked": false,
     "published": "2025-04-08",
     "tags": [
@@ -4906,12 +9679,97 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "1305709": {
+    "downloads": 1969,
+    "likes": 619,
+    "prints": 1223,
+    "saves": 1589,
+    "comments": 193,
+    "picked": false,
+    "published": "2025-04-10",
+    "tags": [
+      "easter",
+      "easter 2025",
+      "easter lamb",
+      "easter decor",
+      "easter basket",
+      "ostern",
+      "wielkanoc",
+      "festivities",
+      "sheep"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1326935": {
+    "downloads": 13583,
+    "likes": 5585,
+    "prints": 7197,
+    "saves": 16814,
+    "comments": 626,
+    "picked": false,
+    "published": "2025-04-16",
+    "tags": [
+      "pot",
+      "art",
+      "decor",
+      "vase",
+      "cat",
+      "easter",
+      "flower"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1331914": {
+    "downloads": 39839,
+    "likes": 13396,
+    "prints": 31358,
+    "saves": 39399,
+    "comments": 8356,
+    "picked": false,
+    "published": "2025-04-18",
+    "tags": [
+      "tulip",
+      "flower",
+      "情人節",
+      "valentine's day",
+      "valentine's day 2025",
+      "valentine's day 2026",
+      "birthday",
+      "禮物",
+      "gift",
+      "bookmarks",
+      "tulip bookmark",
+      "rose",
+      "leaves",
+      "stem",
+      "vase",
+      "mother's day",
+      "love",
+      "grandma",
+      "mother",
+      "christmas",
+      "郁金香",
+      "鬱金香",
+      "beautiful",
+      "new years day"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1338377": {
-    "downloads": 1819,
-    "likes": 581,
-    "prints": 1407,
-    "saves": 1371,
-    "comments": 209,
+    "downloads": 2468,
+    "likes": 717,
+    "prints": 1842,
+    "saves": 1830,
+    "comments": 241,
     "picked": false,
     "published": "2025-04-20",
     "tags": [],
@@ -4921,11 +9779,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1341349": {
-    "downloads": 21684,
-    "likes": 4821,
-    "prints": 19538,
-    "saves": 14911,
-    "comments": 1815,
+    "downloads": 25042,
+    "likes": 5404,
+    "prints": 22322,
+    "saves": 17328,
+    "comments": 2012,
     "picked": false,
     "published": "2025-04-21",
     "tags": [
@@ -4959,12 +9817,79 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1341934": {
+    "downloads": 8124,
+    "likes": 2847,
+    "prints": 4973,
+    "saves": 8707,
+    "comments": 482,
+    "picked": false,
+    "published": "2025-04-21",
+    "tags": [
+      "rose",
+      "liebe",
+      "liebe 2026",
+      "liebe dich",
+      "blume",
+      "blumen",
+      "geschenk",
+      "present",
+      "stylich",
+      "modern",
+      "kunst",
+      "deko",
+      "idee",
+      "frau",
+      "3d",
+      "romantic",
+      "art",
+      "gift",
+      "valentine",
+      "flower",
+      "stl",
+      "tulpe"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1343232": {
+    "downloads": 9319,
+    "likes": 4684,
+    "prints": 3540,
+    "saves": 17946,
+    "comments": 112,
+    "picked": false,
+    "published": "2025-04-21",
+    "tags": [
+      "keyring",
+      "gym",
+      "kettlebell",
+      "plate",
+      "shaker",
+      "protein",
+      "gymgoer",
+      "sport",
+      "training",
+      "dumbbell",
+      "ring",
+      "step board",
+      "stepup",
+      "step",
+      "reebok"
+    ],
+    "cats": [
+      "Sport & Outdoors",
+      "Hobby & DIY"
+    ]
+  },
   "1369010": {
-    "downloads": 4067,
-    "likes": 1599,
-    "prints": 2156,
-    "saves": 3303,
-    "comments": 258,
+    "downloads": 5002,
+    "likes": 2025,
+    "prints": 2607,
+    "saves": 4656,
+    "comments": 285,
     "picked": false,
     "published": "2025-04-29",
     "tags": [
@@ -4981,12 +9906,109 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "1370099": {
+    "downloads": 8946,
+    "likes": 4105,
+    "prints": 6059,
+    "saves": 12712,
+    "comments": 631,
+    "picked": false,
+    "published": "2025-04-30",
+    "tags": [
+      "bee",
+      "bumblebee",
+      "honeybee",
+      "honey",
+      "hive",
+      "yellow",
+      "cute",
+      "kawaii",
+      "hanger",
+      "pendant",
+      "earring",
+      "tsumtsum",
+      "happy",
+      "smiling",
+      "joy"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1372404": {
+    "downloads": 5119,
+    "likes": 2326,
+    "prints": 3673,
+    "saves": 6541,
+    "comments": 362,
+    "picked": false,
+    "published": "2025-04-30",
+    "tags": [
+      "edc",
+      "edc",
+      "every day carry",
+      "bic",
+      "lighter",
+      "joint",
+      "lighter bic",
+      "smoking",
+      "marlboro",
+      "american spirits",
+      "pocket",
+      "lighter box",
+      "lighter sleeve",
+      "bic accessory",
+      "cigarette",
+      "cigarette accesory",
+      "cigarette accessories",
+      "cigarette adapter",
+      "design",
+      "container",
+      "smokes",
+      "matches",
+      "no smoking",
+      "rave"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "1373588": {
+    "downloads": 9684,
+    "likes": 6606,
+    "prints": 6958,
+    "saves": 21676,
+    "comments": 643,
+    "picked": false,
+    "published": "2025-05-01",
+    "tags": [
+      "skull",
+      "skull 3d printed art",
+      "snail",
+      "shell",
+      "desk accesories",
+      "shelf accessories",
+      "ornament",
+      "sculpture",
+      "model",
+      "display",
+      "deco",
+      "halloween",
+      "halloween"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1376675": {
-    "downloads": 15421,
-    "likes": 4731,
-    "prints": 12183,
-    "saves": 15661,
-    "comments": 1903,
+    "downloads": 20812,
+    "likes": 6125,
+    "prints": 16464,
+    "saves": 22436,
+    "comments": 2278,
     "picked": false,
     "published": "2025-05-02",
     "tags": [
@@ -5017,11 +10039,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1379807": {
-    "downloads": 3057,
-    "likes": 1701,
-    "prints": 2350,
-    "saves": 4317,
-    "comments": 235,
+    "downloads": 3940,
+    "likes": 2077,
+    "prints": 2972,
+    "saves": 5637,
+    "comments": 263,
     "picked": false,
     "published": "2025-05-03",
     "tags": [
@@ -5056,11 +10078,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1397623": {
-    "downloads": 12075,
-    "likes": 3509,
-    "prints": 10220,
-    "saves": 10548,
-    "comments": 596,
+    "downloads": 17922,
+    "likes": 4974,
+    "prints": 14601,
+    "saves": 15788,
+    "comments": 787,
     "picked": false,
     "published": "2025-05-08",
     "tags": [
@@ -5078,12 +10100,71 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1399976": {
+    "downloads": 16627,
+    "likes": 6047,
+    "prints": 11371,
+    "saves": 23716,
+    "comments": 608,
+    "picked": false,
+    "published": "2025-05-09",
+    "tags": [
+      "planter",
+      "vase",
+      "nordic",
+      "mother&amp;#39;s day",
+      "mother",
+      "wife",
+      "girl",
+      "girlfriend",
+      "decor",
+      "flower",
+      "plant",
+      "modern plant pot",
+      "indoor flower pot",
+      "large decorative vase",
+      "geometric design planter",
+      "tabletop cachepot",
+      "plant container design",
+      "modern vase style",
+      "spiral texture planter",
+      "textured planter",
+      "helical pattern vase",
+      "minimalist plant pot",
+      "office desk planter",
+      "diagonal line planter"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1400015": {
+    "downloads": 184,
+    "likes": 215,
+    "prints": 77,
+    "saves": 928,
+    "comments": 20,
+    "picked": false,
+    "published": "2025-05-09",
+    "tags": [
+      "owala cleaner",
+      "stand",
+      "phone",
+      "phone stand",
+      "magnet"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "1400361": {
-    "downloads": 3040,
-    "likes": 907,
-    "prints": 1697,
-    "saves": 2257,
-    "comments": 148,
+    "downloads": 3527,
+    "likes": 1108,
+    "prints": 1941,
+    "saves": 2909,
+    "comments": 162,
     "picked": false,
     "published": "2025-05-09",
     "tags": [
@@ -5095,12 +10176,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "1402663": {
+    "downloads": 517,
+    "likes": 698,
+    "prints": 236,
+    "saves": 1900,
+    "comments": 26,
+    "picked": false,
+    "published": "2025-05-10",
+    "tags": [
+      "clipper",
+      "clipper",
+      "clipper aufbewahrung",
+      "clipperstaender",
+      "staender"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1414821": {
-    "downloads": 17649,
-    "likes": 4381,
-    "prints": 14263,
-    "saves": 10031,
-    "comments": 799,
+    "downloads": 22491,
+    "likes": 5829,
+    "prints": 17807,
+    "saves": 14068,
+    "comments": 928,
     "picked": false,
     "published": "2025-05-14",
     "tags": [
@@ -5126,12 +10227,237 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1419031": {
+    "downloads": 3820,
+    "likes": 3476,
+    "prints": 2199,
+    "saves": 8352,
+    "comments": 234,
+    "picked": false,
+    "published": "2025-05-15",
+    "tags": [
+      "pixel art",
+      "pixel hand",
+      "pixelated art",
+      "pixelated sculpture",
+      "contemporary sculpture",
+      "contemporary art",
+      "desk decor",
+      "shelf decor",
+      "tech inspired",
+      "glitch",
+      "abstract art",
+      "abstract decor",
+      "hand sculpture"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1431081": {
+    "downloads": 7633,
+    "likes": 1973,
+    "prints": 6187,
+    "saves": 4642,
+    "comments": 324,
+    "picked": false,
+    "published": "2025-05-18",
+    "tags": [
+      "fathers day",
+      "dad",
+      "daddy",
+      "trophy",
+      "dad trophy",
+      "son",
+      "daughter",
+      "family",
+      "birthday",
+      "fathers day 2026"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1437090": {
+    "downloads": 7797,
+    "likes": 3516,
+    "prints": 4324,
+    "saves": 7323,
+    "comments": 1635,
+    "picked": false,
+    "published": "2025-05-20",
+    "tags": [
+      "drill",
+      "drilling",
+      "joke",
+      "fun",
+      "tool",
+      "tools",
+      "tolling",
+      "maschine",
+      "engineering",
+      "design",
+      "industrial",
+      "mechanical",
+      "mechanics",
+      "mechanic",
+      "dad",
+      "gift",
+      "dad gift",
+      "home owner",
+      "diy",
+      "builder",
+      "bit",
+      "drill bit",
+      "drill accessories"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "1439841": {
+    "downloads": 611,
+    "likes": 410,
+    "prints": 461,
+    "saves": 1138,
+    "comments": 48,
+    "picked": false,
+    "published": "2025-05-21",
+    "tags": [
+      "男人",
+      "男性",
+      "锻炼",
+      "瑜伽",
+      "姿势",
+      "支撑",
+      "多边形",
+      "简约",
+      "现代",
+      "雕塑",
+      "摆件",
+      "装饰",
+      "艺术",
+      "时尚"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1440395": {
+    "downloads": 8785,
+    "likes": 2449,
+    "prints": 5296,
+    "saves": 4765,
+    "comments": 1259,
+    "picked": false,
+    "published": "2025-05-21",
+    "tags": [
+      "drill",
+      "joke",
+      "prank",
+      "drill bit",
+      "dade",
+      "dad",
+      "gift",
+      "tools",
+      "tool",
+      "3d print",
+      "engineer",
+      "mechanic",
+      "mechanical",
+      "mechanical engineer"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "1441896": {
+    "downloads": 21549,
+    "likes": 9818,
+    "prints": 17541,
+    "saves": 27043,
+    "comments": 1472,
+    "picked": false,
+    "published": "2025-05-22",
+    "tags": [
+      "keyboard",
+      "clicker",
+      "key board",
+      "keyboard clicker",
+      "fidget",
+      "fidgets",
+      "keyboard switch",
+      "switch",
+      "keychain",
+      "key chain",
+      "toy",
+      "skull",
+      "skulls",
+      "brain",
+      "zombie"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "1442186": {
+    "downloads": 5088,
+    "likes": 1970,
+    "prints": 4234,
+    "saves": 5185,
+    "comments": 492,
+    "picked": false,
+    "published": "2025-05-22",
+    "tags": [
+      "vatertag",
+      "geschenk",
+      "deko",
+      "schriftzug",
+      "love you",
+      "papa",
+      "dad",
+      "familie",
+      "emotionale geschenke"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "1443252": {
+    "downloads": 8405,
+    "likes": 3661,
+    "prints": 6461,
+    "saves": 11915,
+    "comments": 568,
+    "picked": false,
+    "published": "2025-05-22",
+    "tags": [
+      "scrub daddy",
+      "cleaning",
+      "stick",
+      "extention",
+      "mug cleaner",
+      "coffee cleaner",
+      "cup cleaner"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1453243": {
-    "downloads": 82906,
-    "likes": 13107,
-    "prints": 56881,
-    "saves": 31340,
-    "comments": 5565,
+    "downloads": 85453,
+    "likes": 13312,
+    "prints": 58552,
+    "saves": 32203,
+    "comments": 5718,
     "picked": false,
     "published": "2025-05-25",
     "tags": [
@@ -5155,12 +10481,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1454198": {
+    "downloads": 1269,
+    "likes": 431,
+    "prints": 905,
+    "saves": 1524,
+    "comments": 29,
+    "picked": false,
+    "published": "2025-05-25",
+    "tags": [
+      "joint",
+      "joint cone",
+      "joint box",
+      "jointcase"
+    ],
+    "cats": [
+      "Hand Tools",
+      "Tools"
+    ]
+  },
   "1454252": {
-    "downloads": 3562,
-    "likes": 2288,
-    "prints": 1782,
-    "saves": 6922,
-    "comments": 154,
+    "downloads": 4895,
+    "likes": 3120,
+    "prints": 2404,
+    "saves": 10283,
+    "comments": 193,
     "picked": false,
     "published": "2025-05-25",
     "tags": [
@@ -5182,12 +10527,45 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1456827": {
+    "downloads": 29447,
+    "likes": 10429,
+    "prints": 22451,
+    "saves": 28700,
+    "comments": 2477,
+    "picked": false,
+    "published": "2025-05-26",
+    "tags": [
+      "can",
+      "lid",
+      "pop",
+      "soda",
+      "beer",
+      "top",
+      "cap",
+      "poptop",
+      "lite",
+      "aluminum",
+      "flip",
+      "fliptop",
+      "spring loaded",
+      "drink",
+      "cover",
+      "snap",
+      "monster",
+      "camping"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1484481": {
-    "downloads": 1535,
-    "likes": 2877,
-    "prints": 939,
-    "saves": 12200,
-    "comments": 143,
+    "downloads": 3372,
+    "likes": 4730,
+    "prints": 1822,
+    "saves": 20650,
+    "comments": 248,
     "picked": false,
     "published": "2025-06-03",
     "tags": [
@@ -5198,7 +10576,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "strategy board game",
       "strategy game",
       "the devils plan",
-      "the devil's plan",
+      "the devil&amp;amp;amp;#39;s plan",
       "game",
       "wall",
       "wall go",
@@ -5210,11 +10588,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1487479": {
-    "downloads": 234,
-    "likes": 99,
-    "prints": 169,
-    "saves": 293,
-    "comments": 6,
+    "downloads": 322,
+    "likes": 138,
+    "prints": 234,
+    "saves": 412,
+    "comments": 9,
     "picked": false,
     "published": "2025-06-04",
     "tags": [
@@ -5233,12 +10611,111 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "1490865": {
+    "downloads": 6203,
+    "likes": 1544,
+    "prints": 5210,
+    "saves": 4389,
+    "comments": 228,
+    "picked": false,
+    "published": "2025-06-06",
+    "tags": [
+      "fidget",
+      "easy",
+      "smooth",
+      "print in place",
+      "slider",
+      "cliky",
+      "clicky",
+      "click",
+      "toy",
+      "little",
+      "fast"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "1492582": {
+    "downloads": 5497,
+    "likes": 3201,
+    "prints": 3999,
+    "saves": 9324,
+    "comments": 273,
+    "picked": false,
+    "published": "2025-06-06",
+    "tags": [
+      "beer",
+      "holder",
+      "holster",
+      "can",
+      "12oz",
+      "33cl",
+      "drink",
+      "soda",
+      "fishing",
+      "hiking",
+      "drinking",
+      "fun",
+      "holdmybeer",
+      "bbq",
+      "dad",
+      "cup",
+      "easyprint",
+      "can holder",
+      "canholder"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "1505332": {
+    "downloads": 16617,
+    "likes": 6678,
+    "prints": 11678,
+    "saves": 21805,
+    "comments": 888,
+    "picked": false,
+    "published": "2025-06-10",
+    "tags": [
+      "plant",
+      "plant pot",
+      "flower",
+      "vasemode",
+      "vase",
+      "present",
+      "gift",
+      "cute",
+      "realistic",
+      "succulent",
+      "cactus",
+      "woman",
+      "house",
+      "home",
+      "mother",
+      "sister",
+      "girlfriend",
+      "girl",
+      "kids",
+      "daughter",
+      "christmas",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1507073": {
-    "downloads": 87660,
-    "likes": 33677,
-    "prints": 40122,
-    "saves": 107406,
-    "comments": 2947,
+    "downloads": 100443,
+    "likes": 38577,
+    "prints": 46018,
+    "saves": 129441,
+    "comments": 3257,
     "picked": false,
     "published": "2025-06-10",
     "tags": [
@@ -5272,12 +10749,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1509251": {
+    "downloads": 230,
+    "likes": 143,
+    "prints": 99,
+    "saves": 439,
+    "comments": 11,
+    "picked": false,
+    "published": "2025-06-11",
+    "tags": [
+      "clipper",
+      "clipper",
+      "clipper aufbewahrung",
+      "deko",
+      "holder"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1509282": {
-    "downloads": 1249,
-    "likes": 483,
-    "prints": 944,
-    "saves": 1427,
-    "comments": 75,
+    "downloads": 1668,
+    "likes": 578,
+    "prints": 1270,
+    "saves": 1848,
+    "comments": 99,
     "picked": false,
     "published": "2025-06-11",
     "tags": [
@@ -5312,11 +10809,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1509676": {
-    "downloads": 24303,
-    "likes": 6794,
-    "prints": 18259,
-    "saves": 23587,
-    "comments": 1606,
+    "downloads": 34964,
+    "likes": 8728,
+    "prints": 25361,
+    "saves": 33128,
+    "comments": 2054,
     "picked": false,
     "published": "2025-06-11",
     "tags": [
@@ -5350,12 +10847,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1511333": {
+    "downloads": 30181,
+    "likes": 6610,
+    "prints": 14500,
+    "saves": 17052,
+    "comments": 416,
+    "picked": false,
+    "published": "2025-06-12",
+    "tags": [
+      "topper",
+      "name",
+      "name tag",
+      "customiazble",
+      "parametric",
+      "parametrizable",
+      "openscad",
+      "pencil",
+      "pencil",
+      "pencil accerssories",
+      "pencil accessories",
+      "pencilaccessories",
+      "pencil accessory",
+      "pencil topper",
+      "penciltopper",
+      "pen",
+      "pen",
+      "pen topper",
+      "pen accessories",
+      "straw",
+      "straw accessories",
+      "straw accessory",
+      "straw topper",
+      "straw topper accessoriess"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
   "1515698": {
-    "downloads": 48007,
-    "likes": 28254,
-    "prints": 8190,
-    "saves": 72513,
-    "comments": 1934,
+    "downloads": 57325,
+    "likes": 32083,
+    "prints": 9534,
+    "saves": 86327,
+    "comments": 2185,
     "picked": true,
     "published": "2025-06-13",
     "tags": [
@@ -5389,12 +10925,67 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Fashion"
     ]
   },
+  "1516004": {
+    "downloads": 7410,
+    "likes": 3939,
+    "prints": 3509,
+    "saves": 10963,
+    "comments": 324,
+    "picked": false,
+    "published": "2025-06-13",
+    "tags": [
+      "fathers dad",
+      "dad",
+      "gift",
+      "2025",
+      "sculpture",
+      "decor",
+      "home decor",
+      "elegant",
+      "minimalist",
+      "modern",
+      "art",
+      "cute",
+      "fun",
+      "keychain",
+      "statue"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "1516685": {
+    "downloads": 70876,
+    "likes": 30954,
+    "prints": 57972,
+    "saves": 105060,
+    "comments": 3421,
+    "picked": false,
+    "published": "2025-06-14",
+    "tags": [
+      "pass through",
+      "pasta",
+      "fidget",
+      "noodle",
+      "playset",
+      "fork",
+      "funny fork spoon",
+      "3dpmom",
+      "articulated",
+      "print in place"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1517687": {
-    "downloads": 12414,
-    "likes": 3700,
-    "prints": 5436,
-    "saves": 10268,
-    "comments": 532,
+    "downloads": 15235,
+    "likes": 4252,
+    "prints": 6529,
+    "saves": 12084,
+    "comments": 609,
     "picked": false,
     "published": "2025-06-14",
     "tags": [
@@ -5429,11 +11020,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1520536": {
-    "downloads": 60519,
-    "likes": 21843,
-    "prints": 50036,
-    "saves": 70813,
-    "comments": 4377,
+    "downloads": 89924,
+    "likes": 33575,
+    "prints": 70854,
+    "saves": 115840,
+    "comments": 5525,
     "picked": false,
     "published": "2025-06-15",
     "tags": [
@@ -5465,12 +11056,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1522307": {
+    "downloads": 3437,
+    "likes": 1908,
+    "prints": 2614,
+    "saves": 5470,
+    "comments": 189,
+    "picked": false,
+    "published": "2025-06-15",
+    "tags": [
+      "tooth",
+      "toothbrush",
+      "toothbrush accessory",
+      "toothbrush and toothpaste holder",
+      "tooth brush holder",
+      "tooth brush",
+      "bath",
+      "bathroom",
+      "bath accessories",
+      "bathroom accesories",
+      "modern",
+      "asymmetric",
+      "asymmetrical",
+      "design",
+      "cup",
+      "holder",
+      "stand",
+      "home",
+      "home accent",
+      "home accents",
+      "home accessories",
+      "home accessory",
+      "deco",
+      "decor"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1532701": {
-    "downloads": 17649,
-    "likes": 7673,
-    "prints": 11398,
-    "saves": 18526,
-    "comments": 942,
+    "downloads": 19003,
+    "likes": 8128,
+    "prints": 12322,
+    "saves": 20001,
+    "comments": 989,
     "picked": false,
     "published": "2025-06-19",
     "tags": [
@@ -5489,12 +11119,30 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "1534265": {
+    "downloads": 2335,
+    "likes": 1893,
+    "prints": 1321,
+    "saves": 4431,
+    "comments": 123,
+    "picked": false,
+    "published": "2025-06-20",
+    "tags": [
+      "apple",
+      "airpods",
+      "oreo"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
   "1535220": {
-    "downloads": 32932,
-    "likes": 7549,
-    "prints": 23348,
-    "saves": 23271,
-    "comments": 1602,
+    "downloads": 42077,
+    "likes": 8966,
+    "prints": 28917,
+    "saves": 28948,
+    "comments": 1874,
     "picked": false,
     "published": "2025-06-20",
     "tags": [
@@ -5528,12 +11176,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1535819": {
+    "downloads": 1918,
+    "likes": 1540,
+    "prints": 538,
+    "saves": 3690,
+    "comments": 102,
+    "picked": false,
+    "published": "2025-06-20",
+    "tags": [
+      "medusa",
+      "medusa the gorgon",
+      "medusa gorgon",
+      "mythology",
+      "greek mythology",
+      "mythological art",
+      "mythological decor",
+      "elegant sculpture",
+      "unique decor",
+      "unique art",
+      "shelf decor",
+      "sculpture",
+      "modern art",
+      "contemporary art"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1543681": {
-    "downloads": 20030,
-    "likes": 4953,
-    "prints": 12034,
-    "saves": 11177,
-    "comments": 920,
+    "downloads": 20969,
+    "likes": 5080,
+    "prints": 12595,
+    "saves": 11555,
+    "comments": 944,
     "picked": false,
     "published": "2025-06-23",
     "tags": [
@@ -5556,11 +11233,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1545342": {
-    "downloads": 981,
-    "likes": 1197,
-    "prints": 963,
-    "saves": 2481,
-    "comments": 381,
+    "downloads": 1568,
+    "likes": 1746,
+    "prints": 1456,
+    "saves": 3687,
+    "comments": 535,
     "picked": false,
     "published": "2025-06-23",
     "tags": [
@@ -5580,11 +11257,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1553865": {
-    "downloads": 7992,
-    "likes": 1138,
-    "prints": 6259,
-    "saves": 2773,
-    "comments": 197,
+    "downloads": 8331,
+    "likes": 1142,
+    "prints": 6435,
+    "saves": 2801,
+    "comments": 208,
     "picked": false,
     "published": "2025-06-26",
     "tags": [
@@ -5615,11 +11292,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1556315": {
-    "downloads": 459,
-    "likes": 148,
-    "prints": 316,
-    "saves": 441,
-    "comments": 18,
+    "downloads": 483,
+    "likes": 163,
+    "prints": 341,
+    "saves": 466,
+    "comments": 19,
     "picked": false,
     "published": "2025-06-27",
     "tags": [
@@ -5645,11 +11322,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1571798": {
+    "downloads": 27476,
+    "likes": 5798,
+    "prints": 20999,
+    "saves": 18885,
+    "comments": 1171,
+    "picked": false,
+    "published": "2025-07-03",
+    "tags": [
+      "fidget",
+      "减压玩具",
+      "成人解压",
+      "fidget toys",
+      "cool",
+      "cool 3d",
+      "感官玩具",
+      "旋转",
+      "滚珠玩具",
+      "转盘玩具",
+      "转盘",
+      "玩具",
+      "玩具 (toy)",
+      "toys",
+      "toys and game room",
+      "toys and games",
+      "relax",
+      "toys board games",
+      "手指",
+      "relax fidget",
+      "toy",
+      "toy",
+      "toy accesories",
+      "toys and joys"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1580660": {
-    "downloads": 128,
-    "likes": 74,
+    "downloads": 129,
+    "likes": 75,
     "prints": 89,
-    "saves": 175,
+    "saves": 184,
     "comments": 8,
     "picked": false,
     "published": "2025-07-06",
@@ -5662,12 +11378,88 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1597402": {
+    "downloads": 28707,
+    "likes": 14720,
+    "prints": 22812,
+    "saves": 49300,
+    "comments": 1201,
+    "picked": false,
+    "published": "2025-07-11",
+    "tags": [
+      "corn",
+      "its corn",
+      "corn cob",
+      "corn cob fidget",
+      "corncob",
+      "corncob fidget",
+      "fidget",
+      "satisfying",
+      "flexi corn",
+      "flexi corn cob",
+      "flexi corn cob fidget",
+      "flexi cob",
+      "flexible",
+      "flexi",
+      "fun",
+      "toy",
+      "flexi toy",
+      "flexy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "1597539": {
+    "downloads": 9982,
+    "likes": 7729,
+    "prints": 5989,
+    "saves": 23047,
+    "comments": 566,
+    "picked": false,
+    "published": "2025-07-11",
+    "tags": [
+      "dinosaur",
+      "flowerpot",
+      "planter"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1600653": {
+    "downloads": 419,
+    "likes": 199,
+    "prints": 264,
+    "saves": 388,
+    "comments": 68,
+    "picked": false,
+    "published": "2025-07-12",
+    "tags": [
+      "star of david",
+      "israel",
+      "am yisroel chai",
+      "magen dovid",
+      "jewish",
+      "jewish star",
+      "star",
+      "am yisrael chai",
+      "stand with israel",
+      "hebrew"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1600675": {
-    "downloads": 21983,
-    "likes": 3560,
-    "prints": 20490,
-    "saves": 7978,
-    "comments": 1193,
+    "downloads": 33859,
+    "likes": 5616,
+    "prints": 30123,
+    "saves": 13165,
+    "comments": 1744,
     "picked": false,
     "published": "2025-07-12",
     "tags": [
@@ -5691,12 +11483,38 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "1602197": {
+    "downloads": 8634,
+    "likes": 7565,
+    "prints": 3387,
+    "saves": 19738,
+    "comments": 515,
+    "picked": false,
+    "published": "2025-07-13",
+    "tags": [
+      "massage",
+      "massage tool",
+      "medical",
+      "medical tool",
+      "tpu",
+      "massage roller",
+      "medical accessory",
+      "hand accessories",
+      "hand tool",
+      "box",
+      "tool box"
+    ],
+    "cats": [
+      "Medical Tools",
+      "Tools"
+    ]
+  },
   "1602658": {
-    "downloads": 1279,
-    "likes": 544,
-    "prints": 534,
-    "saves": 1288,
-    "comments": 70,
+    "downloads": 1469,
+    "likes": 605,
+    "prints": 622,
+    "saves": 1567,
+    "comments": 76,
     "picked": false,
     "published": "2025-07-13",
     "tags": [
@@ -5716,11 +11534,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1608147": {
-    "downloads": 5032,
-    "likes": 3408,
-    "prints": 2661,
-    "saves": 8641,
-    "comments": 236,
+    "downloads": 6234,
+    "likes": 4161,
+    "prints": 3204,
+    "saves": 10939,
+    "comments": 272,
     "picked": false,
     "published": "2025-07-15",
     "tags": [
@@ -5736,11 +11554,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1615239": {
-    "downloads": 3581,
-    "likes": 2440,
-    "prints": 3698,
-    "saves": 9288,
-    "comments": 263,
+    "downloads": 9138,
+    "likes": 5324,
+    "prints": 7936,
+    "saves": 20913,
+    "comments": 501,
     "picked": false,
     "published": "2025-07-17",
     "tags": [
@@ -5775,11 +11593,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1616971": {
-    "downloads": 20916,
-    "likes": 4871,
-    "prints": 20116,
-    "saves": 10967,
-    "comments": 1063,
+    "downloads": 25136,
+    "likes": 5845,
+    "prints": 23857,
+    "saves": 13426,
+    "comments": 1225,
     "picked": false,
     "published": "2025-07-18",
     "tags": [
@@ -5796,11 +11614,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1623709": {
-    "downloads": 40813,
-    "likes": 9676,
-    "prints": 23844,
-    "saves": 20727,
-    "comments": 2451,
+    "downloads": 44689,
+    "likes": 10368,
+    "prints": 26100,
+    "saves": 22623,
+    "comments": 2613,
     "picked": false,
     "published": "2025-07-20",
     "tags": [
@@ -5816,12 +11634,76 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1627388": {
+    "downloads": 563,
+    "likes": 411,
+    "prints": 412,
+    "saves": 714,
+    "comments": 228,
+    "picked": false,
+    "published": "2025-07-21",
+    "tags": [
+      "flag",
+      "flags",
+      "israel",
+      "israel flag",
+      "decoration",
+      "flexible",
+      "easy print",
+      "no support",
+      "double sided",
+      "fidget"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "1629155": {
+    "downloads": 7374,
+    "likes": 3671,
+    "prints": 4545,
+    "saves": 11748,
+    "comments": 521,
+    "picked": false,
+    "published": "2025-07-22",
+    "tags": [
+      "vase",
+      "vase art",
+      "vasemode",
+      "no support",
+      "flowers",
+      "gift",
+      "wife",
+      "girlfriend",
+      "vase design",
+      "home",
+      "home accent",
+      "midcentury",
+      "stem",
+      "decoration",
+      "home accessories",
+      "valentine",
+      "father",
+      "planter",
+      "rose",
+      "spiral",
+      "vasemodeprint",
+      "realistic",
+      "pot",
+      "plant"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1634871": {
-    "downloads": 101393,
-    "likes": 21952,
-    "prints": 76833,
-    "saves": 58024,
-    "comments": 7245,
+    "downloads": 119727,
+    "likes": 25190,
+    "prints": 90775,
+    "saves": 69458,
+    "comments": 8118,
     "picked": false,
     "published": "2025-07-24",
     "tags": [
@@ -5844,11 +11726,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1636314": {
-    "downloads": 15032,
-    "likes": 11073,
-    "prints": 9436,
-    "saves": 32150,
-    "comments": 1096,
+    "downloads": 21594,
+    "likes": 15156,
+    "prints": 13293,
+    "saves": 47024,
+    "comments": 1393,
     "picked": false,
     "published": "2025-07-24",
     "tags": [
@@ -5869,11 +11751,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1645081": {
-    "downloads": 4490,
-    "likes": 2309,
-    "prints": 2818,
-    "saves": 6270,
-    "comments": 346,
+    "downloads": 4841,
+    "likes": 2469,
+    "prints": 3034,
+    "saves": 6910,
+    "comments": 368,
     "picked": false,
     "published": "2025-07-27",
     "tags": [
@@ -5896,11 +11778,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1645161": {
-    "downloads": 4123,
-    "likes": 1402,
-    "prints": 3162,
-    "saves": 5519,
-    "comments": 180,
+    "downloads": 5483,
+    "likes": 1834,
+    "prints": 4057,
+    "saves": 7370,
+    "comments": 241,
     "picked": false,
     "published": "2025-07-27",
     "tags": [
@@ -5923,12 +11805,175 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "1645606": {
+    "downloads": 759,
+    "likes": 165,
+    "prints": 217,
+    "saves": 381,
+    "comments": 18,
+    "picked": false,
+    "published": "2025-07-27",
+    "tags": [
+      "jet",
+      "bomber",
+      "b2",
+      "gbu-57",
+      "stealth",
+      "israel",
+      "usa",
+      "iran",
+      "spirit",
+      "flacon"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
+  "1647426": {
+    "downloads": 16188,
+    "likes": 5210,
+    "prints": 14902,
+    "saves": 15598,
+    "comments": 641,
+    "picked": false,
+    "published": "2025-07-28",
+    "tags": [
+      "dad",
+      "best dad",
+      "fathers day",
+      "happy fathers day",
+      "number 1 dad",
+      "dad gift",
+      "best dad gift",
+      "school stall",
+      "fathers day stall",
+      "father gift",
+      "cute",
+      "trophy",
+      "cup",
+      "trophy cup",
+      "rad dad",
+      "grandpa",
+      "best pop",
+      "best grandad",
+      "teacher trophy",
+      "best teacher",
+      "number 1 teacher",
+      "teacher gift",
+      "end of year gift",
+      "best teacher gift"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1658083": {
+    "downloads": 13887,
+    "likes": 9908,
+    "prints": 10252,
+    "saves": 36664,
+    "comments": 652,
+    "picked": false,
+    "published": "2025-07-31",
+    "tags": [
+      "monstera leaf",
+      "tropical decor",
+      "leaf coaster",
+      "plant lover gift",
+      "jungle theme",
+      "tropical leaf",
+      "decorative coasters",
+      "drink coaster set",
+      "table protection",
+      "nature inspired",
+      "coffee table accessory",
+      "living room decor",
+      "housewarming gift",
+      "eco friendly vibe",
+      "summer decoration",
+      "leaf design",
+      "plant themed accessory",
+      "modern home decor",
+      "tabletop accessory",
+      "bar accessory",
+      "kitchen accessory",
+      "green leaves decor",
+      "coaster holder",
+      "leaf shaped coasters"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1660269": {
+    "downloads": 6112,
+    "likes": 4103,
+    "prints": 2433,
+    "saves": 10584,
+    "comments": 230,
+    "picked": false,
+    "published": "2025-08-01",
+    "tags": [
+      "spotify",
+      "spotifycode",
+      "spotify code",
+      "code",
+      "customizable",
+      "fusion",
+      "fusion 360",
+      "parameter",
+      "parameterized",
+      "music",
+      "music accessories",
+      "keychain",
+      "personalized",
+      "custom",
+      "song",
+      "album",
+      "playlist",
+      "podcast",
+      "audio",
+      "gift",
+      "ornament",
+      "tag",
+      "keyring",
+      "gadget"
+    ],
+    "cats": [
+      "Music",
+      "Hobby & DIY"
+    ]
+  },
+  "1661099": {
+    "downloads": 268,
+    "likes": 79,
+    "prints": 153,
+    "saves": 220,
+    "comments": 11,
+    "picked": false,
+    "published": "2025-08-01",
+    "tags": [
+      "jew",
+      "jewish",
+      "holiday",
+      "chanukah",
+      "chanukkah",
+      "festive"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "1663289": {
-    "downloads": 28688,
-    "likes": 9170,
-    "prints": 21648,
-    "saves": 22252,
-    "comments": 1858,
+    "downloads": 32692,
+    "likes": 10054,
+    "prints": 24664,
+    "saves": 25153,
+    "comments": 2003,
     "picked": false,
     "published": "2025-08-02",
     "tags": [
@@ -5956,12 +12001,148 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "1665014": {
+    "downloads": 26561,
+    "likes": 9041,
+    "prints": 17813,
+    "saves": 32794,
+    "comments": 1452,
+    "picked": false,
+    "published": "2025-08-03",
+    "tags": [
+      "vase",
+      "blumen",
+      "flower",
+      "flowervase",
+      "vaas",
+      "topf",
+      "blumentopf",
+      "japandi",
+      "modern",
+      "deco",
+      "decoration",
+      "deko",
+      "plantador",
+      "florero",
+      "japan",
+      "scandi",
+      "sabre",
+      "design",
+      "sabredesign"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1666352": {
+    "downloads": 23024,
+    "likes": 4952,
+    "prints": 17254,
+    "saves": 15201,
+    "comments": 1531,
+    "picked": false,
+    "published": "2025-08-03",
+    "tags": [
+      "gift container",
+      "puzzle box",
+      "box",
+      "puzzle",
+      "puzzle3d",
+      "maze",
+      "maze puzzle box",
+      "gift",
+      "difficult puzzle",
+      "present",
+      "gift box",
+      "gift accessories",
+      "gift card accessories",
+      "gift card",
+      "labyrinth",
+      "labyrinth box",
+      "puzzle 3d",
+      "puzzle container",
+      "money gift container",
+      "money",
+      "money gift box",
+      "honeycomb",
+      "honeycomb accessories",
+      "honeycomb design"
+    ],
+    "cats": [
+      "Puzzles",
+      "Toys & Games"
+    ]
+  },
+  "1677551": {
+    "downloads": 13842,
+    "likes": 6320,
+    "prints": 9955,
+    "saves": 21365,
+    "comments": 554,
+    "picked": false,
+    "published": "2025-08-07",
+    "tags": [
+      "pen holder",
+      "office",
+      "-pen holder",
+      "-penholder",
+      "penholder",
+      "holder",
+      "holder",
+      "organize",
+      "organize 3d accessory",
+      "organize accessories",
+      "organize box",
+      "stationery box",
+      "stationery",
+      "stationery case",
+      "pen holder art",
+      "pen",
+      "pencil",
+      "pen",
+      "brush",
+      "brush and pen organizer",
+      "brush and stationery holder",
+      "pen holder brush tools",
+      "office 3d accessories",
+      "stationery container"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "1689132": {
+    "downloads": 49,
+    "likes": 181,
+    "prints": 20,
+    "saves": 496,
+    "comments": 8,
+    "picked": false,
+    "published": "2025-08-10",
+    "tags": [
+      "keychain",
+      "tool keychain",
+      "modular key holder",
+      "lighter",
+      "lighter accessory",
+      "key",
+      "key holder",
+      "gadget",
+      "handy"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "1694714": {
-    "downloads": 474,
-    "likes": 148,
-    "prints": 243,
-    "saves": 353,
-    "comments": 25,
+    "downloads": 522,
+    "likes": 168,
+    "prints": 271,
+    "saves": 424,
+    "comments": 29,
     "picked": false,
     "published": "2025-08-12",
     "tags": [
@@ -5978,11 +12159,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1702633": {
-    "downloads": 30421,
-    "likes": 18867,
-    "prints": 11773,
-    "saves": 59451,
-    "comments": 1833,
+    "downloads": 35679,
+    "likes": 21090,
+    "prints": 13770,
+    "saves": 69690,
+    "comments": 2032,
     "picked": true,
     "published": "2025-08-15",
     "tags": [
@@ -6011,11 +12192,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1706306": {
-    "downloads": 8913,
-    "likes": 3774,
-    "prints": 7161,
-    "saves": 8595,
-    "comments": 640,
+    "downloads": 10833,
+    "likes": 4366,
+    "prints": 8465,
+    "saves": 10266,
+    "comments": 708,
     "picked": false,
     "published": "2025-08-17",
     "tags": [
@@ -6035,12 +12216,112 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1713428": {
+    "downloads": 21255,
+    "likes": 5789,
+    "prints": 13793,
+    "saves": 18668,
+    "comments": 1154,
+    "picked": false,
+    "published": "2025-08-19",
+    "tags": [
+      "halloween",
+      "pumpkin",
+      "mini",
+      "cute",
+      "halloween 2025",
+      "orange",
+      "jacko lantern"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
+  "1726397": {
+    "downloads": 29790,
+    "likes": 6544,
+    "prints": 25745,
+    "saves": 22187,
+    "comments": 1306,
+    "picked": false,
+    "published": "2025-08-23",
+    "tags": [
+      "mini",
+      "tiny",
+      "small",
+      "ghost",
+      "halloween",
+      "halloween2025",
+      "decor",
+      "decoration",
+      "decorative",
+      "fun",
+      "funny",
+      "cute",
+      "adorable",
+      "home",
+      "office",
+      "desk",
+      "shelf",
+      "hide",
+      "scary",
+      "creepy",
+      "horror"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1736112": {
+    "downloads": 17069,
+    "likes": 6470,
+    "prints": 14760,
+    "saves": 20049,
+    "comments": 806,
+    "picked": false,
+    "published": "2025-08-26",
+    "tags": [
+      "heart",
+      "love",
+      "desk",
+      "pencil",
+      "holder"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "1752938": {
+    "downloads": 16825,
+    "likes": 10900,
+    "prints": 10332,
+    "saves": 34095,
+    "comments": 2707,
+    "picked": true,
+    "published": "2025-08-31",
+    "tags": [
+      "hx8",
+      "magnet",
+      "magnets",
+      "magnet pen",
+      "magnets pen",
+      "magnet pencil",
+      "magnet holder"
+    ],
+    "cats": [
+      "Hand Tools",
+      "Tools"
+    ]
+  },
   "1755208": {
-    "downloads": 137266,
-    "likes": 22841,
-    "prints": 122910,
-    "saves": 60940,
-    "comments": 9812,
+    "downloads": 211281,
+    "likes": 31985,
+    "prints": 179875,
+    "saves": 90654,
+    "comments": 13152,
     "picked": false,
     "published": "2025-09-01",
     "tags": [
@@ -6075,20 +12356,29 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1759945": {
-    "downloads": 6472,
-    "likes": 1290,
-    "prints": 4196,
-    "saves": 2583,
-    "comments": 292,
+    "downloads": 7328,
+    "likes": 1400,
+    "prints": 4716,
+    "saves": 2817,
+    "comments": 327,
     "picked": false,
     "published": "2025-09-03",
     "tags": [
       "skull",
       "teschio",
       "fidget",
-      "giocattolo fidget",
-      "giocattolo antistress",
-      "quantum"
+      "quantum",
+      "quantum skull",
+      "sliced",
+      "desk toy",
+      "halloween",
+      "fidget toy",
+      "two piece",
+      "interlocking",
+      "no supports",
+      "flexi",
+      "skull fidget",
+      "gift"
     ],
     "cats": [
       "Other Toys & Games",
@@ -6096,11 +12386,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1761373": {
-    "downloads": 2447,
-    "likes": 2783,
-    "prints": 1625,
-    "saves": 7343,
-    "comments": 231,
+    "downloads": 4844,
+    "likes": 5097,
+    "prints": 2809,
+    "saves": 14570,
+    "comments": 340,
     "picked": false,
     "published": "2025-09-03",
     "tags": [
@@ -6124,12 +12414,44 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1762970": {
+    "downloads": 23132,
+    "likes": 10075,
+    "prints": 22401,
+    "saves": 38653,
+    "comments": 2746,
+    "picked": false,
+    "published": "2025-09-04",
+    "tags": [
+      "pumpkin",
+      "decoration",
+      "kurbis",
+      "kuerbis",
+      "deko",
+      "halloween",
+      "modern",
+      "minimalistic",
+      "japandi",
+      "home",
+      "autumn",
+      "acorn",
+      "pompoen",
+      "citrouille",
+      "zucca",
+      "南瓜",
+      "calabaza"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1764475": {
-    "downloads": 10968,
-    "likes": 4563,
-    "prints": 9764,
-    "saves": 14037,
-    "comments": 786,
+    "downloads": 16033,
+    "likes": 5966,
+    "prints": 13664,
+    "saves": 19412,
+    "comments": 980,
     "picked": false,
     "published": "2025-09-04",
     "tags": [
@@ -6158,11 +12480,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1764712": {
-    "downloads": 15028,
-    "likes": 9079,
-    "prints": 11203,
-    "saves": 20926,
-    "comments": 1253,
+    "downloads": 17045,
+    "likes": 9877,
+    "prints": 12641,
+    "saves": 23261,
+    "comments": 1403,
     "picked": false,
     "published": "2025-09-04",
     "tags": [
@@ -6191,11 +12513,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1768076": {
-    "downloads": 5121,
-    "likes": 2556,
-    "prints": 2289,
-    "saves": 7347,
-    "comments": 1055,
+    "downloads": 5195,
+    "likes": 2548,
+    "prints": 2338,
+    "saves": 7356,
+    "comments": 1075,
     "picked": false,
     "published": "2025-09-06",
     "tags": [
@@ -6216,12 +12538,57 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "1769257": {
+    "downloads": 21467,
+    "likes": 4679,
+    "prints": 15685,
+    "saves": 13208,
+    "comments": 1086,
+    "picked": false,
+    "published": "2025-09-06",
+    "tags": [
+      "skeleton",
+      "halloween",
+      "halloween",
+      "halloween 2024",
+      "halloween2025",
+      "gift",
+      "cute",
+      "keychain",
+      "scary"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
+  "1771851": {
+    "downloads": 4391,
+    "likes": 1789,
+    "prints": 4325,
+    "saves": 3473,
+    "comments": 305,
+    "picked": false,
+    "published": "2025-09-07",
+    "tags": [
+      "best dad",
+      "dad",
+      "best",
+      "father",
+      "fathersday",
+      "birthday"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "1772809": {
-    "downloads": 79567,
-    "likes": 20233,
-    "prints": 57466,
-    "saves": 46830,
-    "comments": 4459,
+    "downloads": 96883,
+    "likes": 24144,
+    "prints": 68737,
+    "saves": 57938,
+    "comments": 4938,
     "picked": false,
     "published": "2025-09-07",
     "tags": [
@@ -6242,12 +12609,187 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1782937": {
+    "downloads": 719,
+    "likes": 364,
+    "prints": 642,
+    "saves": 939,
+    "comments": 46,
+    "picked": false,
+    "published": "2025-09-10",
+    "tags": [
+      "weed",
+      "herb tray",
+      "rolling tray",
+      "cannabis",
+      "hemp",
+      "joint",
+      "rolling",
+      "rolling accessories",
+      "portable",
+      "420",
+      "weed accessories",
+      "420 accessories"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "1785011": {
+    "downloads": 4375,
+    "likes": 2477,
+    "prints": 3083,
+    "saves": 7690,
+    "comments": 239,
+    "picked": false,
+    "published": "2025-09-11",
+    "tags": [
+      "masquerade",
+      "victorian",
+      "venetian mask",
+      "halloween 2025",
+      "carnival mask",
+      "mask",
+      "gothic",
+      "baroque",
+      "halloween mask",
+      "wearable",
+      "ball mask",
+      "gothic mask",
+      "gothic style",
+      "victorian style",
+      "rococo",
+      "fantasy",
+      "steampunk",
+      "steampunk mask",
+      "steampunk accessory",
+      "masquerade mask",
+      "mardi gras",
+      "mardigras",
+      "cosplay mask",
+      "faire"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
+  "1788863": {
+    "downloads": 17987,
+    "likes": 9705,
+    "prints": 11888,
+    "saves": 35528,
+    "comments": 2245,
+    "picked": false,
+    "published": "2025-09-12",
+    "tags": [
+      "gnome",
+      "decoration",
+      "autumn",
+      "halloween",
+      "pumpkin",
+      "christmas",
+      "modern",
+      "deco",
+      "deko",
+      "gnom",
+      "zwerg",
+      "herbst",
+      "hefst",
+      "gnomo",
+      "侏儒"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "1789247": {
+    "downloads": 5188,
+    "likes": 2937,
+    "prints": 3544,
+    "saves": 7809,
+    "comments": 495,
+    "picked": false,
+    "published": "2025-09-12",
+    "tags": [
+      "mask",
+      "masks",
+      "masquerade",
+      "masquerade mask",
+      "devil",
+      "cosplay",
+      "horns",
+      "halloween",
+      "costume",
+      "costume accesory",
+      "horror",
+      "demon",
+      "monster"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "1791434": {
+    "downloads": 983,
+    "likes": 1000,
+    "prints": 552,
+    "saves": 2835,
+    "comments": 62,
+    "picked": false,
+    "published": "2025-09-13",
+    "tags": [
+      "joint",
+      "rolling",
+      "equipment",
+      "box",
+      "case",
+      "transport",
+      "longpapers",
+      "papers",
+      "grinder",
+      "filters"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "1794476": {
+    "downloads": 34,
+    "likes": 36,
+    "prints": 22,
+    "saves": 68,
+    "comments": 4,
+    "picked": false,
+    "published": "2025-09-14",
+    "tags": [
+      "honey",
+      "stand",
+      "holder",
+      "home",
+      "roshhashanah",
+      "jewishnewyear",
+      "shanatova",
+      "holiday",
+      "jewishholiday",
+      "tabledecor",
+      "apple"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1797688": {
-    "downloads": 425,
-    "likes": 2027,
-    "prints": 149,
-    "saves": 6960,
-    "comments": 78,
+    "downloads": 781,
+    "likes": 2763,
+    "prints": 236,
+    "saves": 10126,
+    "comments": 105,
     "picked": false,
     "published": "2025-09-15",
     "tags": [
@@ -6267,11 +12809,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1806217": {
-    "downloads": 19376,
-    "likes": 10900,
-    "prints": 11242,
-    "saves": 26304,
-    "comments": 1400,
+    "downloads": 23137,
+    "likes": 13092,
+    "prints": 13335,
+    "saves": 33349,
+    "comments": 1542,
     "picked": false,
     "published": "2025-09-18",
     "tags": [
@@ -6296,12 +12838,58 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "1808632": {
+    "downloads": 128,
+    "likes": 66,
+    "prints": 123,
+    "saves": 162,
+    "comments": 25,
+    "picked": false,
+    "published": "2025-09-19",
+    "tags": [
+      "judaica",
+      "napkin ring",
+      "decor",
+      "table decor",
+      "rosh hashanah",
+      "shana tova",
+      "holiday decoration",
+      "jewish",
+      "jewish holiday"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1821946": {
+    "downloads": 98,
+    "likes": 62,
+    "prints": 52,
+    "saves": 189,
+    "comments": 2,
+    "picked": false,
+    "published": "2025-09-23",
+    "tags": [
+      "pot",
+      "knit",
+      "knitted",
+      "fruit",
+      "decoratative",
+      "minimalist",
+      "rosh hashanah"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1823071": {
-    "downloads": 983,
-    "likes": 889,
-    "prints": 497,
-    "saves": 2146,
-    "comments": 76,
+    "downloads": 1035,
+    "likes": 931,
+    "prints": 528,
+    "saves": 2263,
+    "comments": 77,
     "picked": false,
     "published": "2025-09-24",
     "tags": [
@@ -6335,12 +12923,72 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1826373": {
+    "downloads": 22639,
+    "likes": 8007,
+    "prints": 18568,
+    "saves": 29141,
+    "comments": 1154,
+    "picked": false,
+    "published": "2025-09-25",
+    "tags": [
+      "halloween",
+      "spook",
+      "spooky",
+      "cute",
+      "kawaii",
+      "- miniature",
+      "tabletop",
+      "miniatures",
+      "decoration",
+      "decor",
+      "collectible",
+      "cat",
+      "kitten",
+      "witch",
+      "ghost",
+      "pumpkin",
+      "lantern",
+      "costume",
+      "figurine",
+      "easy print",
+      "beginner",
+      "begginer friendly",
+      "dispaly",
+      "diorama"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
+  "1829260": {
+    "downloads": 12925,
+    "likes": 3285,
+    "prints": 10945,
+    "saves": 8553,
+    "comments": 897,
+    "picked": false,
+    "published": "2025-09-26",
+    "tags": [
+      "finger",
+      "flipping",
+      "fidget",
+      "spinner",
+      "rotating",
+      "toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1835046": {
-    "downloads": 6790,
-    "likes": 1571,
-    "prints": 4765,
-    "saves": 4053,
-    "comments": 274,
+    "downloads": 8671,
+    "likes": 1894,
+    "prints": 5926,
+    "saves": 5093,
+    "comments": 305,
     "picked": false,
     "published": "2025-09-28",
     "tags": [
@@ -6361,11 +13009,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1841781": {
-    "downloads": 24304,
-    "likes": 6650,
-    "prints": 20213,
-    "saves": 17773,
-    "comments": 930,
+    "downloads": 27366,
+    "likes": 7444,
+    "prints": 22453,
+    "saves": 21153,
+    "comments": 1030,
     "picked": false,
     "published": "2025-09-30",
     "tags": [
@@ -6387,12 +13035,40 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1842008": {
+    "downloads": 18880,
+    "likes": 8984,
+    "prints": 10955,
+    "saves": 26259,
+    "comments": 1263,
+    "picked": false,
+    "published": "2025-09-30",
+    "tags": [
+      "gothic",
+      "gothic statue",
+      "grim reaper",
+      "shelf sitter",
+      "edge sitter",
+      "halloween",
+      "halloween 2025",
+      "dark fantasy",
+      "helloween shelf art",
+      "macabre",
+      "death",
+      "death angel",
+      "grim reaper art"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1842643": {
-    "downloads": 26879,
-    "likes": 6753,
-    "prints": 20938,
-    "saves": 17260,
-    "comments": 839,
+    "downloads": 51908,
+    "likes": 11554,
+    "prints": 37861,
+    "saves": 30636,
+    "comments": 1409,
     "picked": false,
     "published": "2025-09-30",
     "tags": [
@@ -6412,12 +13088,144 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "1844201": {
+    "downloads": 6349,
+    "likes": 7979,
+    "prints": 1407,
+    "saves": 21025,
+    "comments": 698,
+    "picked": true,
+    "published": "2025-09-30",
+    "tags": [
+      "box",
+      "barrel",
+      "whiskey",
+      "gift",
+      "display",
+      "case",
+      "bar",
+      "turntable",
+      "led",
+      "lamp",
+      "jack",
+      "jackdaniels",
+      "maker",
+      "makersmark",
+      "jameson",
+      "bourbon",
+      "showcase",
+      "wood",
+      "wine",
+      "kit 001",
+      "rotating",
+      "functional",
+      "door",
+      "decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1850820": {
+    "downloads": 205,
+    "likes": 93,
+    "prints": 139,
+    "saves": 128,
+    "comments": 123,
+    "picked": false,
+    "published": "2025-10-03",
+    "tags": [
+      "israel",
+      "israeli flag",
+      "star of david",
+      "national flag",
+      "country",
+      "nation",
+      "pride",
+      "heritage",
+      "jerusalem",
+      "tel aviv",
+      "jewish",
+      "hebrew",
+      "culture",
+      "identity",
+      "flag",
+      "religious",
+      "symbol",
+      "unity",
+      "historical",
+      "official",
+      "display",
+      "wall",
+      "desk",
+      "mini"
+    ],
+    "cats": [
+      "Make My Sign",
+      "Generative 3D Model"
+    ]
+  },
+  "1862420": {
+    "downloads": 22390,
+    "likes": 9474,
+    "prints": 18270,
+    "saves": 29572,
+    "comments": 1129,
+    "picked": false,
+    "published": "2025-10-06",
+    "tags": [
+      "ghost",
+      "ghostface",
+      "face",
+      "spooky",
+      "black",
+      "mini",
+      "tiny",
+      "key",
+      "keychain",
+      "toy",
+      "toys",
+      "halloween",
+      "halloween character",
+      "figure",
+      "action",
+      "action figure"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
+  "1864876": {
+    "downloads": 19028,
+    "likes": 9780,
+    "prints": 9937,
+    "saves": 27988,
+    "comments": 1234,
+    "picked": false,
+    "published": "2025-10-07",
+    "tags": [
+      "ghost",
+      "dog",
+      "ghost dog",
+      "illusion",
+      "flying",
+      "floating",
+      "halloween",
+      "halloween2025"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "1876976": {
-    "downloads": 14770,
-    "likes": 5027,
-    "prints": 10922,
-    "saves": 16070,
-    "comments": 934,
+    "downloads": 23539,
+    "likes": 7171,
+    "prints": 16657,
+    "saves": 24461,
+    "comments": 1203,
     "picked": false,
     "published": "2025-10-11",
     "tags": [
@@ -6451,12 +13259,69 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1877116": {
+    "downloads": 2052,
+    "likes": 1701,
+    "prints": 1303,
+    "saves": 5030,
+    "comments": 116,
+    "picked": false,
+    "published": "2025-10-11",
+    "tags": [
+      "nike",
+      "palla",
+      "nike",
+      "basket ball",
+      "vaso",
+      "vase mode",
+      "vase"
+    ],
+    "cats": [
+      "Sport & Outdoors",
+      "Hobby & DIY"
+    ]
+  },
+  "1884855": {
+    "downloads": 19763,
+    "likes": 5907,
+    "prints": 14653,
+    "saves": 19582,
+    "comments": 880,
+    "picked": false,
+    "published": "2025-10-13",
+    "tags": [
+      "christmas",
+      "gift",
+      "maze",
+      "labyrinth",
+      "box",
+      "giftbox",
+      "puzzle",
+      "puzzle gift",
+      "toy",
+      "secret",
+      "container",
+      "special",
+      "funny",
+      "money",
+      "fidget",
+      "logic",
+      "gadget",
+      "gift idea",
+      "christmas",
+      "xmas"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
   "1889932": {
-    "downloads": 13358,
-    "likes": 7676,
-    "prints": 8748,
-    "saves": 25772,
-    "comments": 664,
+    "downloads": 16682,
+    "likes": 9477,
+    "prints": 10873,
+    "saves": 33965,
+    "comments": 746,
     "picked": false,
     "published": "2025-10-15",
     "tags": [
@@ -6490,12 +13355,45 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1898403": {
+    "downloads": 20838,
+    "likes": 6832,
+    "prints": 19910,
+    "saves": 25683,
+    "comments": 1380,
+    "picked": false,
+    "published": "2025-10-17",
+    "tags": [
+      "knitted",
+      "crochet",
+      "bat",
+      "animal",
+      "animals",
+      "keychain",
+      "cute",
+      "toy",
+      "fidget",
+      "fidget",
+      "fun",
+      "gift",
+      "printin place",
+      "black",
+      "playing",
+      "halloween",
+      "halloween",
+      "spooky"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
   "1900215": {
-    "downloads": 1008,
-    "likes": 405,
-    "prints": 607,
-    "saves": 967,
-    "comments": 97,
+    "downloads": 1390,
+    "likes": 500,
+    "prints": 838,
+    "saves": 1307,
+    "comments": 109,
     "picked": false,
     "published": "2025-10-18",
     "tags": [
@@ -6510,12 +13408,64 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1900285": {
+    "downloads": 3939,
+    "likes": 3652,
+    "prints": 1037,
+    "saves": 11553,
+    "comments": 422,
+    "picked": false,
+    "published": "2025-10-18",
+    "tags": [
+      "safe",
+      "piggy bank",
+      "hucha",
+      "money",
+      "dinero",
+      "storage",
+      "almacenamiento",
+      "box",
+      "caja",
+      "caja fuerte",
+      "bank",
+      "piggy",
+      "bank box",
+      "vault",
+      "money bank",
+      "box safe",
+      "lock"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "1901078": {
+    "downloads": 1814,
+    "likes": 677,
+    "prints": 1399,
+    "saves": 2056,
+    "comments": 69,
+    "picked": false,
+    "published": "2025-10-18",
+    "tags": [
+      "mask",
+      "carnival",
+      "carnival costume",
+      "persona",
+      "persona5"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "1903673": {
-    "downloads": 1142,
-    "likes": 583,
-    "prints": 814,
-    "saves": 1491,
-    "comments": 41,
+    "downloads": 1652,
+    "likes": 760,
+    "prints": 1096,
+    "saves": 2037,
+    "comments": 48,
     "picked": false,
     "published": "2025-10-19",
     "tags": [
@@ -6528,11 +13478,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1909628": {
-    "downloads": 7945,
-    "likes": 4608,
-    "prints": 3703,
-    "saves": 11671,
-    "comments": 368,
+    "downloads": 8308,
+    "likes": 4783,
+    "prints": 3908,
+    "saves": 12426,
+    "comments": 387,
     "picked": false,
     "published": "2025-10-21",
     "tags": [
@@ -6567,11 +13517,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1910419": {
-    "downloads": 982,
-    "likes": 812,
-    "prints": 689,
-    "saves": 1902,
-    "comments": 40,
+    "downloads": 1510,
+    "likes": 1173,
+    "prints": 992,
+    "saves": 3081,
+    "comments": 54,
     "picked": false,
     "published": "2025-10-21",
     "tags": [
@@ -6594,11 +13544,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1914756": {
-    "downloads": 3012,
-    "likes": 1178,
-    "prints": 3683,
-    "saves": 3681,
-    "comments": 185,
+    "downloads": 7986,
+    "likes": 2338,
+    "prints": 8082,
+    "saves": 7428,
+    "comments": 362,
     "picked": false,
     "published": "2025-10-22",
     "tags": [
@@ -6615,6 +13565,84 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "cats": [
       "Gadgets",
       "Tools"
+    ]
+  },
+  "1925739": {
+    "downloads": 117675,
+    "likes": 21521,
+    "prints": 109200,
+    "saves": 68982,
+    "comments": 6301,
+    "picked": false,
+    "published": "2025-10-26",
+    "tags": [
+      "snake",
+      "snakeyear",
+      "mini snake",
+      "tiny snake",
+      "small snake",
+      "animal",
+      "mini animal",
+      "tiny animal",
+      "articulated",
+      "articulated snake",
+      "articulated animal",
+      "party favor",
+      "batch snake",
+      "snake toy",
+      "fun toy",
+      "articulation",
+      "mini",
+      "toy snake",
+      "toy",
+      "animal toy",
+      "articulated toy",
+      "stim",
+      "stimming",
+      "fidget"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "1932060": {
+    "downloads": 41341,
+    "likes": 14103,
+    "prints": 29813,
+    "saves": 54844,
+    "comments": 2402,
+    "picked": false,
+    "published": "2025-10-27",
+    "tags": [
+      "nutcracker",
+      "notenkraker",
+      "nut",
+      "cracker",
+      "christmas",
+      "decoration",
+      "deco",
+      "noel",
+      "weihnachten",
+      "weihnachts deko",
+      "nussknacker",
+      "nuss",
+      "modern",
+      "japandi",
+      "sabre",
+      "design",
+      "sabredesign",
+      "casse",
+      "noix",
+      "cascanueces",
+      "noddeknakker",
+      "notknappare",
+      "胡桃鉗",
+      "kerst"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
     ]
   },
   "1935027": {
@@ -6636,12 +13664,58 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1946712": {
+    "downloads": 3685,
+    "likes": 987,
+    "prints": 2878,
+    "saves": 3028,
+    "comments": 181,
+    "picked": false,
+    "published": "2025-11-01",
+    "tags": [
+      "smoke",
+      "smoke accessories",
+      "smoke accessory",
+      "smoke holder",
+      "cigarret",
+      "joint",
+      "joint box",
+      "joint holder"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "1947068": {
+    "downloads": 3430,
+    "likes": 1132,
+    "prints": 2329,
+    "saves": 3588,
+    "comments": 155,
+    "picked": false,
+    "published": "2025-11-01",
+    "tags": [
+      "cigarette",
+      "case",
+      "elegant",
+      "clear",
+      "nice",
+      "stylish",
+      "robust",
+      "smoke"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
   "1954658": {
-    "downloads": 33819,
-    "likes": 8035,
-    "prints": 28469,
-    "saves": 24804,
-    "comments": 1299,
+    "downloads": 42924,
+    "likes": 9498,
+    "prints": 35278,
+    "saves": 31037,
+    "comments": 1557,
     "picked": false,
     "published": "2025-11-03",
     "tags": [
@@ -6660,12 +13734,71 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1963222": {
+    "downloads": 9375,
+    "likes": 6679,
+    "prints": 4357,
+    "saves": 23782,
+    "comments": 410,
+    "picked": false,
+    "published": "2025-11-05",
+    "tags": [
+      "kawaii",
+      "candy",
+      "gift",
+      "navidad",
+      "christmas",
+      "christmas",
+      "christmas2025",
+      "holiday",
+      "holiday 2025",
+      "bowl",
+      "decor",
+      "home decor",
+      "snowman",
+      "snow"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1968949": {
+    "downloads": 67187,
+    "likes": 17657,
+    "prints": 47181,
+    "saves": 68726,
+    "comments": 2041,
+    "picked": false,
+    "published": "2025-11-07",
+    "tags": [
+      "knitted",
+      "crochet",
+      "reindeers",
+      "reindeer",
+      "animal",
+      "animals",
+      "cute",
+      "christmas",
+      "holiday",
+      "decoration",
+      "rudolph",
+      "xmas",
+      "navidad",
+      "no ams",
+      "no ams"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
   "1970508": {
-    "downloads": 1111,
-    "likes": 706,
-    "prints": 788,
-    "saves": 1640,
-    "comments": 53,
+    "downloads": 1253,
+    "likes": 763,
+    "prints": 880,
+    "saves": 1797,
+    "comments": 58,
     "picked": false,
     "published": "2025-11-07",
     "tags": [
@@ -6695,11 +13828,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1971172": {
-    "downloads": 100268,
-    "likes": 25996,
-    "prints": 75470,
-    "saves": 92677,
-    "comments": 7871,
+    "downloads": 132390,
+    "likes": 33557,
+    "prints": 97734,
+    "saves": 127774,
+    "comments": 9843,
     "picked": false,
     "published": "2025-11-08",
     "tags": [
@@ -6733,12 +13866,139 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1975209": {
+    "downloads": 1636,
+    "likes": 1388,
+    "prints": 1037,
+    "saves": 3977,
+    "comments": 75,
+    "picked": false,
+    "published": "2025-11-09",
+    "tags": [
+      "voronoi",
+      "biomechanical",
+      "xenocage",
+      "lightersleeve",
+      "gore",
+      "organic",
+      "lattice",
+      "bic",
+      "lighter",
+      "light",
+      "flame",
+      "torch",
+      "functional",
+      "alien",
+      "brutal",
+      "cyberpunk",
+      "pocket",
+      "dark",
+      "veins",
+      "exoskeleton",
+      "horror",
+      "wavey",
+      "pattern",
+      "grippy"
+    ],
+    "cats": [
+      "Other Tools",
+      "Tools"
+    ]
+  },
+  "1975492": {
+    "downloads": 27393,
+    "likes": 8397,
+    "prints": 20936,
+    "saves": 24184,
+    "comments": 1314,
+    "picked": false,
+    "published": "2025-11-09",
+    "tags": [
+      "articulated",
+      "skeleton",
+      "shark",
+      "shark",
+      "flexi",
+      "flexi",
+      "bone",
+      "bones",
+      "animal"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "1984520": {
+    "downloads": 65753,
+    "likes": 13981,
+    "prints": 47071,
+    "saves": 52375,
+    "comments": 2279,
+    "picked": false,
+    "published": "2025-11-11",
+    "tags": [
+      "knitted",
+      "crochet",
+      "snowman",
+      "snowmans",
+      "christmas",
+      "decoration",
+      "cute",
+      "no ams",
+      "xmas",
+      "navidad"
+    ],
+    "cats": [
+      "Other Miniatures",
+      "Miniatures"
+    ]
+  },
+  "1984986": {
+    "downloads": 9601,
+    "likes": 3285,
+    "prints": 5294,
+    "saves": 7481,
+    "comments": 1088,
+    "picked": false,
+    "published": "2025-11-11",
+    "tags": [
+      "snowman",
+      "snowman 3d print",
+      "bonhomme de neige",
+      "bonhommedeneige",
+      "noel",
+      "christmas",
+      "christmas\\",
+      "christmas",
+      "christmas2025",
+      "figurine",
+      "kawaii",
+      "chibi",
+      "personnage",
+      "no ams",
+      "no ams",
+      "multipart",
+      "multipart color",
+      "multi piece",
+      "multi pieces",
+      "multipartie",
+      "mmu",
+      "fete",
+      "noams",
+      "'cute"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "1994253": {
-    "downloads": 5002,
-    "likes": 1846,
-    "prints": 2355,
-    "saves": 4492,
-    "comments": 197,
+    "downloads": 7279,
+    "likes": 2553,
+    "prints": 3350,
+    "saves": 6702,
+    "comments": 271,
     "picked": false,
     "published": "2025-11-13",
     "tags": [
@@ -6759,11 +14019,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1994754": {
-    "downloads": 3160,
-    "likes": 1642,
-    "prints": 2740,
-    "saves": 4213,
-    "comments": 127,
+    "downloads": 4273,
+    "likes": 2107,
+    "prints": 3619,
+    "saves": 5773,
+    "comments": 168,
     "picked": false,
     "published": "2025-11-14",
     "tags": [
@@ -6782,12 +14042,80 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1996876": {
+    "downloads": 6460,
+    "likes": 2985,
+    "prints": 4329,
+    "saves": 10909,
+    "comments": 210,
+    "picked": false,
+    "published": "2025-11-14",
+    "tags": [
+      "dekor",
+      "wichtl",
+      "silvester",
+      "newyear",
+      "deko",
+      "aufsteller",
+      "gnome decor",
+      "nye decoration",
+      "happy new year",
+      "new years eve",
+      "tomte",
+      "nordic gnome",
+      "tabletop decor",
+      "shelf decor",
+      "home decoration",
+      "cute gnome",
+      "nye party",
+      "celebration decor",
+      "countdown decor",
+      "holiday gnome",
+      "festive gnome",
+      "nye gnome",
+      "new year gift",
+      "silvester deko"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "1999190": {
+    "downloads": 46375,
+    "likes": 9896,
+    "prints": 34918,
+    "saves": 37902,
+    "comments": 1711,
+    "picked": false,
+    "published": "2025-11-15",
+    "tags": [
+      "knitted",
+      "crochet",
+      "polar bear",
+      "polar",
+      "bear",
+      "santa",
+      "santa hat",
+      "animal",
+      "polar bears",
+      "christmas",
+      "xmas",
+      "navidad",
+      "cute",
+      "no ams"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
   "2000966": {
-    "downloads": 24511,
-    "likes": 3443,
-    "prints": 24408,
-    "saves": 9048,
-    "comments": 1232,
+    "downloads": 34492,
+    "likes": 4439,
+    "prints": 32849,
+    "saves": 11921,
+    "comments": 1588,
     "picked": false,
     "published": "2025-11-15",
     "tags": [
@@ -6815,11 +14143,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2002935": {
-    "downloads": 27132,
-    "likes": 11160,
-    "prints": 24137,
-    "saves": 23526,
-    "comments": 1680,
+    "downloads": 36148,
+    "likes": 13783,
+    "prints": 31437,
+    "saves": 30300,
+    "comments": 2126,
     "picked": false,
     "published": "2025-11-16",
     "tags": [
@@ -6834,12 +14162,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2003920": {
+    "downloads": 92295,
+    "likes": 22022,
+    "prints": 65578,
+    "saves": 86457,
+    "comments": 5794,
+    "picked": false,
+    "published": "2025-11-16",
+    "tags": [
+      "reindeer",
+      "deer",
+      "christmas",
+      "modern",
+      "japandi",
+      "reh",
+      "rentier",
+      "ciervo",
+      "cervo",
+      "renne",
+      "cerf",
+      "noel",
+      "navidad",
+      "weihnachten"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2019559": {
-    "downloads": 1176,
-    "likes": 451,
-    "prints": 970,
-    "saves": 1254,
-    "comments": 48,
+    "downloads": 2554,
+    "likes": 776,
+    "prints": 1857,
+    "saves": 2296,
+    "comments": 70,
     "picked": false,
     "published": "2025-11-20",
     "tags": [
@@ -6861,11 +14218,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2020460": {
-    "downloads": 70,
-    "likes": 44,
-    "prints": 41,
-    "saves": 92,
-    "comments": 5,
+    "downloads": 198,
+    "likes": 86,
+    "prints": 118,
+    "saves": 224,
+    "comments": 6,
     "picked": false,
     "published": "2025-11-20",
     "tags": [
@@ -6881,12 +14238,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2024165": {
+    "downloads": 11984,
+    "likes": 1632,
+    "prints": 8964,
+    "saves": 3624,
+    "comments": 1099,
+    "picked": false,
+    "published": "2025-11-21",
+    "tags": [
+      "new year eve",
+      "new year",
+      "new year glasses",
+      "glasses",
+      "2026",
+      "2026 celebration",
+      "2026 accessories",
+      "2026 glasses"
+    ],
+    "cats": [
+      "Glasses",
+      "Fashion"
+    ]
+  },
   "2027619": {
-    "downloads": 10109,
-    "likes": 2018,
-    "prints": 7234,
-    "saves": 5616,
-    "comments": 598,
+    "downloads": 11282,
+    "likes": 2201,
+    "prints": 8029,
+    "saves": 6257,
+    "comments": 643,
     "picked": false,
     "published": "2025-11-22",
     "tags": [
@@ -6921,11 +14301,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2029248": {
-    "downloads": 25474,
-    "likes": 6855,
-    "prints": 23013,
-    "saves": 18432,
-    "comments": 1733,
+    "downloads": 30068,
+    "likes": 7782,
+    "prints": 27057,
+    "saves": 21457,
+    "comments": 1916,
     "picked": false,
     "published": "2025-11-23",
     "tags": [
@@ -6939,12 +14319,288 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2038413": {
+    "downloads": 1893,
+    "likes": 860,
+    "prints": 1733,
+    "saves": 2337,
+    "comments": 80,
+    "picked": false,
+    "published": "2025-11-25",
+    "tags": [
+      "casa",
+      "airpods",
+      "apple",
+      "design",
+      "stand",
+      "sport",
+      "accessori",
+      "cool",
+      "running",
+      "pla",
+      "ergonomic",
+      "secure",
+      "fitness",
+      "headphones",
+      "audio accessories",
+      "- 3dprint",
+      "ear support",
+      "ear hook",
+      "wearable",
+      "print",
+      "- home",
+      "top"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "2049449": {
+    "downloads": 39407,
+    "likes": 9165,
+    "prints": 13645,
+    "saves": 32554,
+    "comments": 721,
+    "picked": false,
+    "published": "2025-11-27",
+    "tags": [
+      "christmas",
+      "ornament",
+      "family",
+      "custom"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2060058": {
+    "downloads": 855,
+    "likes": 2942,
+    "prints": 705,
+    "saves": 10160,
+    "comments": 128,
+    "picked": false,
+    "published": "2025-11-30",
+    "tags": [
+      "ikea",
+      "drawer",
+      "metod",
+      "opener",
+      "open",
+      "toe",
+      "foot",
+      "feet",
+      "easy",
+      "push",
+      "push to open"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "2063478": {
+    "downloads": 4280,
+    "likes": 2848,
+    "prints": 1530,
+    "saves": 10864,
+    "comments": 189,
+    "picked": false,
+    "published": "2025-12-01",
+    "tags": [
+      "ornaments",
+      "sphere",
+      "bauble",
+      "xmas",
+      "xmas2025",
+      "modern",
+      "pattern",
+      "design",
+      "h3li0",
+      "christmas"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2073992": {
+    "downloads": 1275,
+    "likes": 295,
+    "prints": 966,
+    "saves": 822,
+    "comments": 75,
+    "picked": false,
+    "published": "2025-12-03",
+    "tags": [
+      "menorah",
+      "hannukah",
+      "chanukah",
+      "hanukah",
+      "chanukah decoration",
+      "hannukah decoration",
+      "buddy",
+      "holidays",
+      "judaism",
+      "jewish",
+      "jew",
+      "flexi",
+      "articulated",
+      "gift",
+      "kids",
+      "prize",
+      "trend",
+      "funny",
+      "desk",
+      "cute",
+      "seasonal",
+      "holiday decoration",
+      "chanukkah",
+      "hanukkah"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2080966": {
+    "downloads": 6914,
+    "likes": 4864,
+    "prints": 4956,
+    "saves": 13972,
+    "comments": 344,
+    "picked": false,
+    "published": "2025-12-05",
+    "tags": [
+      "christmas",
+      "friendship",
+      "doves",
+      "christmas gift",
+      "giftbox",
+      "christmas ornament",
+      "ornament",
+      "christmas tree decoration",
+      "gift",
+      "easy print",
+      "love",
+      "lovebird",
+      "lovebirds",
+      "turtledove",
+      "home alone",
+      "happy",
+      "happy new year",
+      "happynewyear",
+      "new year",
+      "2026",
+      "valentines",
+      "valentine"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2081246": {
+    "downloads": 30784,
+    "likes": 11957,
+    "prints": 12727,
+    "saves": 48207,
+    "comments": 397,
+    "picked": false,
+    "published": "2025-12-05",
+    "tags": [
+      "christmas",
+      "decoration",
+      "art",
+      "winter",
+      "ornaments",
+      "ornament",
+      "decor",
+      "festives",
+      "xmas",
+      "spiral",
+      "modern",
+      "tree",
+      "chirstmas",
+      "christmas tree",
+      "christmas tree decoration",
+      "hanging"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2082318": {
+    "downloads": 35822,
+    "likes": 10009,
+    "prints": 22374,
+    "saves": 31653,
+    "comments": 1275,
+    "picked": false,
+    "published": "2025-12-06",
+    "tags": [
+      "christmas hat",
+      "santa hat",
+      "bouncy santa hat",
+      "santa hat ornament",
+      "christmas hat decoration",
+      "xmas hat model",
+      "holiday decoration",
+      "3d print model",
+      "desk ornament",
+      "festive toy",
+      "cute christmas model",
+      "holiday miniature"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2084616": {
+    "downloads": 1696,
+    "likes": 500,
+    "prints": 1440,
+    "saves": 1230,
+    "comments": 139,
+    "picked": false,
+    "published": "2025-12-06",
+    "tags": [
+      "button",
+      "fidget",
+      "fidget",
+      "print in place",
+      "fun",
+      "spring",
+      "mechanism",
+      "press",
+      "squish",
+      "cool",
+      "best",
+      "the best",
+      "adhd",
+      "stress",
+      "calming",
+      "focus",
+      "satisfying",
+      "awesome",
+      "ultimate",
+      "fidget toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2094802": {
-    "downloads": 12193,
-    "likes": 3985,
-    "prints": 9462,
-    "saves": 11341,
-    "comments": 479,
+    "downloads": 15210,
+    "likes": 4660,
+    "prints": 11631,
+    "saves": 13775,
+    "comments": 561,
     "picked": false,
     "published": "2025-12-09",
     "tags": [
@@ -6960,12 +14616,243 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2095837": {
+    "downloads": 1203,
+    "likes": 353,
+    "prints": 672,
+    "saves": 1246,
+    "comments": 19,
+    "picked": false,
+    "published": "2025-12-09",
+    "tags": [
+      "mask",
+      "carnival mask",
+      "venetian carnival mask",
+      "cosplay",
+      "carnival"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "2097031": {
+    "downloads": 28851,
+    "likes": 10460,
+    "prints": 15261,
+    "saves": 40391,
+    "comments": 738,
+    "picked": false,
+    "published": "2025-12-09",
+    "tags": [
+      "kitcard",
+      "christmas",
+      "christmas",
+      "xmas",
+      "house",
+      "house",
+      "diy",
+      "diy",
+      "decoration",
+      "snapfit",
+      "print in one",
+      "print in place",
+      "gift",
+      "festive",
+      "mini house"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2100916": {
+    "downloads": 255,
+    "likes": 113,
+    "prints": 116,
+    "saves": 210,
+    "comments": 21,
+    "picked": false,
+    "published": "2025-12-10",
+    "tags": [
+      "spinning top",
+      "dreidel",
+      "spin toy",
+      "fidget toy",
+      "desk toy",
+      "holiday spin",
+      "kids toy",
+      "balance toy",
+      "smooth spin",
+      "chanukah",
+      "jewish toy",
+      "jewish holiday",
+      "hanukkah decoration",
+      "hanukkah",
+      "sevivon"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2101732": {
+    "downloads": 3516,
+    "likes": 2031,
+    "prints": 2178,
+    "saves": 5004,
+    "comments": 137,
+    "picked": false,
+    "published": "2025-12-10",
+    "tags": [
+      "playstation 5",
+      "game",
+      "ps5",
+      "ps5",
+      "ps5 3d print",
+      "ps5 accessiori",
+      "playstation",
+      "shoes",
+      "stand",
+      "stand",
+      "ps5 contoller stand"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "2102633": {
+    "downloads": 19699,
+    "likes": 12023,
+    "prints": 14114,
+    "saves": 49475,
+    "comments": 698,
+    "picked": false,
+    "published": "2025-12-11",
+    "tags": [
+      "-笔筒",
+      "笔筒",
+      "笔架",
+      "收纳",
+      "马克笔",
+      "格架",
+      "多功能",
+      "学生",
+      "创意",
+      "可爱",
+      "桌面",
+      "北欧",
+      "铅笔",
+      "铅笔/笔筒",
+      "马克笔架"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "2103225": {
+    "downloads": 69613,
+    "likes": 12031,
+    "prints": 54050,
+    "saves": 48822,
+    "comments": 1862,
+    "picked": false,
+    "published": "2025-12-11",
+    "tags": [
+      "knitted",
+      "crochet",
+      "santa",
+      "claus",
+      "santa claus",
+      "christmas",
+      "xmas",
+      "navidad",
+      "no ams",
+      "st nick",
+      "saint nick",
+      "father",
+      "father christmas",
+      "kris kringle",
+      "saint",
+      "no ams",
+      "multipart"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2107722": {
+    "downloads": 455,
+    "likes": 138,
+    "prints": 204,
+    "saves": 423,
+    "comments": 20,
+    "picked": false,
+    "published": "2025-12-12",
+    "tags": [
+      "hanukkah",
+      "hanukkah decor",
+      "menorah",
+      "jewish",
+      "jew",
+      "jew's",
+      "jewish christmas",
+      "candle holder",
+      "candleholder",
+      "candle",
+      "candles",
+      "holders"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2110315": {
+    "downloads": 2291,
+    "likes": 264,
+    "prints": 1985,
+    "saves": 1176,
+    "comments": 64,
+    "picked": false,
+    "published": "2025-12-13",
+    "tags": [
+      "fidget",
+      "fidget gyro",
+      "gyro",
+      "gyro fidget",
+      "satisfying fidget",
+      "fidget toy",
+      "toy fidget",
+      "fidget toy adult",
+      "fidget toy satisfying",
+      "satisfying",
+      "fidget game",
+      "fidget for kids",
+      "fidget toys for adults",
+      "fidget toys for kids",
+      "bubble",
+      "bubble surface",
+      "fidget gyro surface",
+      "print in place",
+      "print in place fidget",
+      "print in place fidget toy",
+      "print in place fidget gyro"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2112117": {
-    "downloads": 99519,
-    "likes": 14991,
-    "prints": 71588,
-    "saves": 39304,
-    "comments": 7172,
+    "downloads": 103492,
+    "likes": 15241,
+    "prints": 74454,
+    "saves": 40167,
+    "comments": 7387,
     "picked": false,
     "published": "2025-12-13",
     "tags": [
@@ -6985,12 +14872,40 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2119053": {
+    "downloads": 5223,
+    "likes": 1804,
+    "prints": 3551,
+    "saves": 6683,
+    "comments": 259,
+    "picked": false,
+    "published": "2025-12-15",
+    "tags": [
+      "cable organization",
+      "cable winder",
+      "cable management",
+      "usb c",
+      "usb accessory",
+      "cable accessory",
+      "cable accessories",
+      "cable holder",
+      "cable",
+      "travel accessories",
+      "charging cable",
+      "usb cable",
+      "organizer"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "2121218": {
-    "downloads": 7816,
-    "likes": 6249,
-    "prints": 5600,
-    "saves": 14906,
-    "comments": 421,
+    "downloads": 12327,
+    "likes": 9532,
+    "prints": 8226,
+    "saves": 23733,
+    "comments": 675,
     "picked": false,
     "published": "2025-12-15",
     "tags": [
@@ -7008,12 +14923,34 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2125479": {
+    "downloads": 3017,
+    "likes": 2396,
+    "prints": 1556,
+    "saves": 6560,
+    "comments": 284,
+    "picked": false,
+    "published": "2025-12-17",
+    "tags": [
+      "champagne",
+      "can holder",
+      "can koozie",
+      "new year",
+      "new years eve",
+      "wedding accessories",
+      "anniversary"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2125984": {
-    "downloads": 572,
-    "likes": 256,
-    "prints": 317,
-    "saves": 847,
-    "comments": 30,
+    "downloads": 965,
+    "likes": 338,
+    "prints": 505,
+    "saves": 1187,
+    "comments": 42,
     "picked": false,
     "published": "2025-12-17",
     "tags": [
@@ -7043,11 +14980,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2131460": {
-    "downloads": 3492,
-    "likes": 2172,
-    "prints": 2235,
-    "saves": 5221,
-    "comments": 267,
+    "downloads": 3854,
+    "likes": 2269,
+    "prints": 2423,
+    "saves": 5545,
+    "comments": 274,
     "picked": false,
     "published": "2025-12-18",
     "tags": [
@@ -7061,11 +14998,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2134683": {
-    "downloads": 13937,
-    "likes": 3227,
-    "prints": 8746,
-    "saves": 8742,
-    "comments": 510,
+    "downloads": 14223,
+    "likes": 3248,
+    "prints": 8922,
+    "saves": 8791,
+    "comments": 516,
     "picked": false,
     "published": "2025-12-19",
     "tags": [
@@ -7084,12 +15021,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2141753": {
+    "downloads": 7792,
+    "likes": 3841,
+    "prints": 6259,
+    "saves": 10599,
+    "comments": 827,
+    "picked": false,
+    "published": "2025-12-21",
+    "tags": [
+      "physics",
+      "double",
+      "double cone",
+      "sience",
+      "impossible",
+      "rolling",
+      "upward",
+      "education",
+      "school",
+      "gravity",
+      "illusion",
+      "toy",
+      "experiment",
+      "demonstration"
+    ],
+    "cats": [
+      "Physics & Astronomy",
+      "Education"
+    ]
+  },
   "2142966": {
-    "downloads": 34021,
-    "likes": 7845,
-    "prints": 21231,
-    "saves": 21097,
-    "comments": 1726,
+    "downloads": 39836,
+    "likes": 8629,
+    "prints": 24593,
+    "saves": 23876,
+    "comments": 1902,
     "picked": false,
     "published": "2025-12-21",
     "tags": [
@@ -7114,11 +15080,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2149525": {
-    "downloads": 312,
-    "likes": 180,
-    "prints": 167,
-    "saves": 663,
-    "comments": 9,
+    "downloads": 917,
+    "likes": 489,
+    "prints": 425,
+    "saves": 1668,
+    "comments": 22,
     "picked": false,
     "published": "2025-12-23",
     "tags": [
@@ -7140,11 +15106,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2160924": {
-    "downloads": 21882,
-    "likes": 12583,
-    "prints": 14062,
-    "saves": 37803,
-    "comments": 681,
+    "downloads": 34193,
+    "likes": 16328,
+    "prints": 20524,
+    "saves": 50771,
+    "comments": 849,
     "picked": false,
     "published": "2025-12-26",
     "tags": [
@@ -7172,12 +15138,88 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2164279": {
+    "downloads": 8420,
+    "likes": 7079,
+    "prints": 5701,
+    "saves": 18453,
+    "comments": 417,
+    "picked": false,
+    "published": "2025-12-27",
+    "tags": [
+      "jagermeister",
+      "whisky",
+      "drink",
+      "gift",
+      "party",
+      "new year",
+      "newyear",
+      "2026",
+      "deer",
+      "stag",
+      "deer head",
+      "bottle pourer",
+      "pour spout",
+      "liquor pourer",
+      "whiskey",
+      "bar accessory",
+      "bar",
+      "pub",
+      "bottle cap",
+      "home bar",
+      "decorative",
+      "birthday"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "2167783": {
+    "downloads": 12839,
+    "likes": 4307,
+    "prints": 8852,
+    "saves": 10860,
+    "comments": 880,
+    "picked": false,
+    "published": "2025-12-28",
+    "tags": [
+      "decor",
+      "hoodie",
+      "jacket",
+      "penholder",
+      "deskorganizer",
+      "pencil cup",
+      "pencilcup",
+      "puffer jacket",
+      "pufferjacket",
+      "urban style",
+      "streetwaer",
+      "street",
+      "urban",
+      "desk accessory",
+      "office decor",
+      "functional print",
+      "a1",
+      "p1s",
+      "p2s",
+      "h2d",
+      "h2c",
+      "a1mini",
+      "mas",
+      "noams"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2169245": {
-    "downloads": 18566,
-    "likes": 5534,
-    "prints": 15461,
-    "saves": 13452,
-    "comments": 1028,
+    "downloads": 23759,
+    "likes": 6763,
+    "prints": 20065,
+    "saves": 16554,
+    "comments": 1241,
     "picked": false,
     "published": "2025-12-28",
     "tags": [
@@ -7194,11 +15236,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2172202": {
-    "downloads": 4690,
-    "likes": 2983,
-    "prints": 2826,
-    "saves": 8571,
-    "comments": 272,
+    "downloads": 5866,
+    "likes": 3655,
+    "prints": 3519,
+    "saves": 10941,
+    "comments": 311,
     "picked": false,
     "published": "2025-12-29",
     "tags": [
@@ -7222,12 +15264,29 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2188475": {
+    "downloads": 19750,
+    "likes": 11656,
+    "prints": 12383,
+    "saves": 44098,
+    "comments": 776,
+    "picked": false,
+    "published": "2026-01-02",
+    "tags": [
+      "harry potter",
+      "bookend"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2193499": {
-    "downloads": 5747,
-    "likes": 1251,
-    "prints": 4627,
-    "saves": 3386,
-    "comments": 287,
+    "downloads": 6675,
+    "likes": 1476,
+    "prints": 5411,
+    "saves": 3969,
+    "comments": 323,
     "picked": false,
     "published": "2026-01-03",
     "tags": [
@@ -7261,12 +15320,90 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2194333": {
+    "downloads": 13402,
+    "likes": 4536,
+    "prints": 10445,
+    "saves": 17116,
+    "comments": 543,
+    "picked": false,
+    "published": "2026-01-03",
+    "tags": [
+      "flower",
+      "flowers",
+      "flower 2d",
+      "flower 2d art",
+      "wire",
+      "modern",
+      "homedecor",
+      "vase",
+      "vasedecoration",
+      "wallart",
+      "office decor",
+      "desk decor",
+      "motherday",
+      "valentine",
+      "valentinesday",
+      "valentine 's day",
+      "valentine 's day decor",
+      "blumen",
+      "blumen deko",
+      "valentinestag",
+      "bloom",
+      "spring decor",
+      "interior",
+      "living room decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2195270": {
+    "downloads": 4710,
+    "likes": 1228,
+    "prints": 4280,
+    "saves": 3166,
+    "comments": 189,
+    "picked": false,
+    "published": "2026-01-03",
+    "tags": [
+      "fidget",
+      "fidget",
+      "toy",
+      "fidget toy",
+      "cool",
+      "spring",
+      "spiral",
+      "spiral spring",
+      "gear",
+      "flicker",
+      "lever",
+      "flick",
+      "coil",
+      "coil spring",
+      "print in place",
+      "best",
+      "the best",
+      "ultimate",
+      "spiral spring clicker",
+      "low cost",
+      "quick",
+      "adhd",
+      "anxiety",
+      "stress"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2196193": {
-    "downloads": 32093,
-    "likes": 7521,
-    "prints": 35576,
-    "saves": 23182,
-    "comments": 1937,
+    "downloads": 48690,
+    "likes": 10988,
+    "prints": 50357,
+    "saves": 35755,
+    "comments": 2667,
     "picked": false,
     "published": "2026-01-03",
     "tags": [
@@ -7301,11 +15438,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2205355": {
-    "downloads": 2416,
-    "likes": 1665,
-    "prints": 1645,
-    "saves": 5098,
-    "comments": 168,
+    "downloads": 4586,
+    "likes": 2551,
+    "prints": 3037,
+    "saves": 7993,
+    "comments": 258,
     "picked": false,
     "published": "2026-01-05",
     "tags": [
@@ -7323,11 +15460,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2207601": {
-    "downloads": 35684,
-    "likes": 6563,
-    "prints": 30182,
-    "saves": 20049,
-    "comments": 1858,
+    "downloads": 52904,
+    "likes": 8060,
+    "prints": 42120,
+    "saves": 25664,
+    "comments": 2511,
     "picked": false,
     "published": "2026-01-06",
     "tags": [
@@ -7349,11 +15486,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2211015": {
-    "downloads": 8364,
-    "likes": 6278,
-    "prints": 4933,
-    "saves": 18447,
-    "comments": 541,
+    "downloads": 11652,
+    "likes": 7965,
+    "prints": 6637,
+    "saves": 24501,
+    "comments": 669,
     "picked": false,
     "published": "2026-01-07",
     "tags": [
@@ -7377,11 +15514,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2217842": {
-    "downloads": 4244,
-    "likes": 1651,
-    "prints": 2810,
-    "saves": 4742,
-    "comments": 134,
+    "downloads": 6120,
+    "likes": 2185,
+    "prints": 3853,
+    "saves": 6388,
+    "comments": 181,
     "picked": false,
     "published": "2026-01-08",
     "tags": [
@@ -7412,11 +15549,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2227274": {
-    "downloads": 10003,
-    "likes": 1816,
-    "prints": 8171,
-    "saves": 5037,
-    "comments": 528,
+    "downloads": 11598,
+    "likes": 2062,
+    "prints": 9301,
+    "saves": 5668,
+    "comments": 591,
     "picked": false,
     "published": "2026-01-10",
     "tags": [
@@ -7450,12 +15587,115 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2229191": {
+    "downloads": 11457,
+    "likes": 4393,
+    "prints": 9493,
+    "saves": 13996,
+    "comments": 552,
+    "picked": false,
+    "published": "2026-01-11",
+    "tags": [
+      "clicker",
+      "clicker button fidget",
+      "minecraft",
+      "minecraft",
+      "creeper",
+      "minecraft3d"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "2232026": {
+    "downloads": 55603,
+    "likes": 12655,
+    "prints": 36946,
+    "saves": 32079,
+    "comments": 3292,
+    "picked": false,
+    "published": "2026-01-11",
+    "tags": [
+      "skull",
+      "twist",
+      "fidget",
+      "toy",
+      "fun",
+      "anxiety"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2239694": {
+    "downloads": 9017,
+    "likes": 9257,
+    "prints": 3087,
+    "saves": 33708,
+    "comments": 296,
+    "picked": true,
+    "published": "2026-01-13",
+    "tags": [
+      "planter",
+      "pot",
+      "vase",
+      "flowerpot",
+      "self-watering",
+      "drip irrigation",
+      "slow release water",
+      "gravity fed",
+      "water reservoir",
+      "drainage system",
+      "hexagon",
+      "hexagonal",
+      "geometric",
+      "modern design",
+      "minimalist",
+      "luxury",
+      "zen",
+      "home decor",
+      "wall mount",
+      "wall planter",
+      "desktop",
+      "shelf decor",
+      "indoor garden",
+      "succulent"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2243965": {
+    "downloads": 5900,
+    "likes": 3681,
+    "prints": 5343,
+    "saves": 11587,
+    "comments": 406,
+    "picked": false,
+    "published": "2026-01-14",
+    "tags": [
+      "charger",
+      "plug",
+      "cable",
+      "wall",
+      "socket",
+      "save",
+      "guard"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
   "2249212": {
-    "downloads": 5212,
-    "likes": 2005,
-    "prints": 3094,
-    "saves": 5229,
-    "comments": 249,
+    "downloads": 7850,
+    "likes": 2950,
+    "prints": 4626,
+    "saves": 8385,
+    "comments": 326,
     "picked": false,
     "published": "2026-01-15",
     "tags": [
@@ -7475,11 +15715,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2253620": {
-    "downloads": 2652,
-    "likes": 5712,
-    "prints": 1254,
-    "saves": 15351,
-    "comments": 517,
+    "downloads": 2831,
+    "likes": 5836,
+    "prints": 1338,
+    "saves": 15838,
+    "comments": 543,
     "picked": true,
     "published": "2026-01-16",
     "tags": [
@@ -7512,11 +15752,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2254330": {
+    "downloads": 40273,
+    "likes": 12998,
+    "prints": 25892,
+    "saves": 39490,
+    "comments": 1764,
+    "picked": false,
+    "published": "2026-01-16",
+    "tags": [
+      "ninja",
+      "ninja",
+      "ninja pen holder",
+      "pen",
+      "pen holder",
+      "penholder",
+      "pen holder 3d model",
+      "pen holder 3d print",
+      "pen holder 3d design",
+      "custom pen holder",
+      "fun",
+      "awesome",
+      "cool",
+      "stealth",
+      "unique",
+      "unique pen holder",
+      "office decor",
+      "office",
+      "office 3d accessories",
+      "office acccessories",
+      "office accents",
+      "desk",
+      "desk acceressories",
+      "desk accessories"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2254413": {
-    "downloads": 24,
-    "likes": 9,
-    "prints": 16,
-    "saves": 27,
+    "downloads": 29,
+    "likes": 20,
+    "prints": 19,
+    "saves": 46,
     "comments": 9,
     "picked": false,
     "published": "2026-01-16",
@@ -7541,11 +15820,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2257373": {
-    "downloads": 1438,
-    "likes": 709,
-    "prints": 1007,
-    "saves": 1869,
-    "comments": 73,
+    "downloads": 1831,
+    "likes": 819,
+    "prints": 1256,
+    "saves": 2286,
+    "comments": 88,
     "picked": false,
     "published": "2026-01-17",
     "tags": [
@@ -7563,12 +15842,37 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2264961": {
+    "downloads": 2105,
+    "likes": 3185,
+    "prints": 532,
+    "saves": 7756,
+    "comments": 184,
+    "picked": false,
+    "published": "2026-01-18",
+    "tags": [
+      "free",
+      "buddy",
+      "buddy maker",
+      "maker world",
+      "remixable",
+      "toy",
+      "toy",
+      "fidget",
+      "fidget",
+      "decor"
+    ],
+    "cats": [
+      "Test Models",
+      "3D Printer"
+    ]
+  },
   "2268549": {
-    "downloads": 36449,
-    "likes": 17564,
-    "prints": 27286,
-    "saves": 69532,
-    "comments": 2981,
+    "downloads": 59894,
+    "likes": 25494,
+    "prints": 41568,
+    "saves": 106268,
+    "comments": 4326,
     "picked": false,
     "published": "2026-01-19",
     "tags": [
@@ -7586,28 +15890,114 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "usb cable charger mount",
       "usb cable clip",
       "charger",
-      "charger",
       "organization",
       "organization accessory",
       "usb charger",
       "usb charger case",
       "box",
-      "box",
       "usb ladekabel halter",
       "ladekabel",
-      "kabel"
+      "kabel",
+      "iphone",
+      "ipad"
     ],
     "cats": [
       "Electronics",
       "Hobby & DIY"
     ]
   },
+  "2278724": {
+    "downloads": 6252,
+    "likes": 3501,
+    "prints": 6051,
+    "saves": 8606,
+    "comments": 273,
+    "picked": false,
+    "published": "2026-01-21",
+    "tags": [
+      "chop stick",
+      "chopstick",
+      "gaming",
+      "gaming accesories",
+      "tinyhands",
+      "video game",
+      "game",
+      "finger chopsticks",
+      "hand chopstick",
+      "hand",
+      "tiny hands",
+      "gaming chopstick",
+      "hand accessories"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "2282012": {
+    "downloads": 42382,
+    "likes": 12778,
+    "prints": 27798,
+    "saves": 37569,
+    "comments": 2093,
+    "picked": false,
+    "published": "2026-01-22",
+    "tags": [
+      "rose",
+      "heart",
+      "valentine",
+      "love",
+      "gift",
+      "3dprinting",
+      "makerworld",
+      "bambulab",
+      "decoration",
+      "home",
+      "design",
+      "valentinesday",
+      "art",
+      "sculpture",
+      "romantic",
+      "geschenkidee",
+      "valentinstag",
+      "herz",
+      "blume",
+      "flower",
+      "deko",
+      "interior",
+      "modernart",
+      "wedding"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2284644": {
+    "downloads": 54,
+    "likes": 31,
+    "prints": 95,
+    "saves": 78,
+    "comments": 10,
+    "picked": false,
+    "published": "2026-01-22",
+    "tags": [
+      "napkin",
+      "ring",
+      "apple",
+      "holday"
+    ],
+    "cats": [
+      "3D Printer Accessories",
+      "3D Printer"
+    ]
+  },
   "2286601": {
-    "downloads": 4107,
-    "likes": 2860,
-    "prints": 2397,
-    "saves": 9441,
-    "comments": 222,
+    "downloads": 8041,
+    "likes": 4288,
+    "prints": 4397,
+    "saves": 14583,
+    "comments": 350,
     "picked": false,
     "published": "2026-01-23",
     "tags": [
@@ -7626,11 +16016,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2291285": {
-    "downloads": 13667,
-    "likes": 4960,
-    "prints": 14550,
-    "saves": 19032,
-    "comments": 658,
+    "downloads": 27602,
+    "likes": 7592,
+    "prints": 26159,
+    "saves": 30695,
+    "comments": 1109,
     "picked": false,
     "published": "2026-01-24",
     "tags": [
@@ -7664,12 +16054,128 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2294582": {
+    "downloads": 45095,
+    "likes": 7573,
+    "prints": 40436,
+    "saves": 20387,
+    "comments": 1561,
+    "picked": false,
+    "published": "2026-01-24",
+    "tags": [
+      "fidget",
+      "toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2300360": {
+    "downloads": 255,
+    "likes": 213,
+    "prints": 159,
+    "saves": 675,
+    "comments": 7,
+    "picked": false,
+    "published": "2026-01-25",
+    "tags": [
+      "organize",
+      "organizer",
+      "clipper",
+      "accendino",
+      "lighter",
+      "lighter accessories",
+      "lighter accessory",
+      "cigarette",
+      "cigarette accesory",
+      "cigarette accessories",
+      "porta  chave",
+      "portachiave",
+      "spirale",
+      "keychain",
+      "keychain 2026",
+      "keychain 2025",
+      "key acc",
+      "key accecsery",
+      "key accesery",
+      "key ac",
+      "spiral",
+      "clipper",
+      "clipper 3d model",
+      "clipper accessory"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "2305648": {
+    "downloads": 23553,
+    "likes": 5957,
+    "prints": 22632,
+    "saves": 20633,
+    "comments": 900,
+    "picked": false,
+    "published": "2026-01-26",
+    "tags": [
+      "fidget",
+      "toy",
+      "heart",
+      "valentines",
+      "fun",
+      "concentric"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2312272": {
+    "downloads": 20177,
+    "likes": 10029,
+    "prints": 16235,
+    "saves": 36921,
+    "comments": 646,
+    "picked": false,
+    "published": "2026-01-27",
+    "tags": [
+      "tray",
+      "jewelry",
+      "storage",
+      "earring",
+      "earrings",
+      "necklace",
+      "makeup storage",
+      "girl",
+      "bubble",
+      "woman",
+      "women",
+      "cozy",
+      "aestehetic",
+      "cute",
+      "'cute",
+      "fashion",
+      "girl room",
+      "jewelry accessory",
+      "jewelry 3d print",
+      "jewelry accessory box",
+      "trinket",
+      "trinket bowl",
+      "trinket box",
+      "dish"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "2325060": {
-    "downloads": 18109,
-    "likes": 6326,
-    "prints": 15462,
-    "saves": 17591,
-    "comments": 1247,
+    "downloads": 22790,
+    "likes": 7462,
+    "prints": 18836,
+    "saves": 21430,
+    "comments": 1459,
     "picked": false,
     "published": "2026-01-30",
     "tags": [
@@ -7704,11 +16210,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2335039": {
-    "downloads": 1173,
-    "likes": 568,
-    "prints": 619,
-    "saves": 1606,
-    "comments": 47,
+    "downloads": 1815,
+    "likes": 695,
+    "prints": 899,
+    "saves": 2054,
+    "comments": 64,
     "picked": false,
     "published": "2026-02-01",
     "tags": [
@@ -7732,11 +16238,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2336776": {
-    "downloads": 11154,
-    "likes": 2007,
-    "prints": 11858,
-    "saves": 7007,
-    "comments": 684,
+    "downloads": 17011,
+    "likes": 2586,
+    "prints": 16785,
+    "saves": 9553,
+    "comments": 892,
     "picked": false,
     "published": "2026-02-02",
     "tags": [
@@ -7770,12 +16276,42 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2339931": {
+    "downloads": 4532,
+    "likes": 4882,
+    "prints": 2504,
+    "saves": 17753,
+    "comments": 212,
+    "picked": false,
+    "published": "2026-02-02",
+    "tags": [
+      "bed shelf",
+      "bedside shelf",
+      "bedside table",
+      "bed organizer",
+      "no drilling",
+      "easy install",
+      "space saving",
+      "minimal design",
+      "3d print",
+      "fdm",
+      "printable",
+      "makerworld",
+      "phone holder",
+      "book holder",
+      "small"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2341542": {
-    "downloads": 3476,
-    "likes": 4717,
-    "prints": 2535,
-    "saves": 16749,
-    "comments": 230,
+    "downloads": 5347,
+    "likes": 6254,
+    "prints": 3757,
+    "saves": 23745,
+    "comments": 310,
     "picked": false,
     "published": "2026-02-02",
     "tags": [
@@ -7802,12 +16338,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2346947": {
+    "downloads": 4853,
+    "likes": 4740,
+    "prints": 3178,
+    "saves": 16661,
+    "comments": 243,
+    "picked": false,
+    "published": "2026-02-03",
+    "tags": [
+      "door closer",
+      "door",
+      "household",
+      "office",
+      "nosupport",
+      "door accessory",
+      "door hinge",
+      "hinge",
+      "functional",
+      "garage",
+      "self closing door",
+      "hinge door closer",
+      "automatic door closer",
+      "bambu"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "2358777": {
-    "downloads": 14793,
-    "likes": 11439,
-    "prints": 7825,
-    "saves": 35536,
-    "comments": 1487,
+    "downloads": 21095,
+    "likes": 14200,
+    "prints": 10772,
+    "saves": 46254,
+    "comments": 1894,
     "picked": false,
     "published": "2026-02-06",
     "tags": [],
@@ -7816,12 +16381,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2371807": {
+    "downloads": 54217,
+    "likes": 11613,
+    "prints": 37730,
+    "saves": 31247,
+    "comments": 2178,
+    "picked": true,
+    "published": "2026-02-09",
+    "tags": [
+      "bottle",
+      "bottleopener",
+      "cool",
+      "gadget",
+      "men",
+      "boyfriend",
+      "beer",
+      "beer accesory",
+      "tiktok",
+      "trend",
+      "shoot",
+      "shooting"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2373430": {
-    "downloads": 7324,
-    "likes": 2756,
-    "prints": 7109,
-    "saves": 6605,
-    "comments": 293,
+    "downloads": 13458,
+    "likes": 4147,
+    "prints": 11563,
+    "saves": 10444,
+    "comments": 462,
     "picked": false,
     "published": "2026-02-09",
     "tags": [
@@ -7840,11 +16432,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2375134": {
-    "downloads": 1334,
-    "likes": 1615,
-    "prints": 386,
-    "saves": 4743,
-    "comments": 95,
+    "downloads": 1611,
+    "likes": 2238,
+    "prints": 472,
+    "saves": 6889,
+    "comments": 111,
     "picked": false,
     "published": "2026-02-09",
     "tags": [
@@ -7872,12 +16464,93 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2377940": {
+    "downloads": 5633,
+    "likes": 3442,
+    "prints": 5036,
+    "saves": 7985,
+    "comments": 238,
+    "picked": false,
+    "published": "2026-02-10",
+    "tags": [
+      "剥瓜子",
+      "向日葵",
+      "瓜子",
+      "玩具",
+      "机械",
+      "收纳",
+      "人体工学",
+      "开壳器",
+      "脱壳",
+      "夹子",
+      "钳子"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "2392117": {
+    "downloads": 12362,
+    "likes": 7845,
+    "prints": 9891,
+    "saves": 21513,
+    "comments": 600,
+    "picked": false,
+    "published": "2026-02-13",
+    "tags": [
+      "spongebob",
+      "spongeholder",
+      "holder",
+      "holder",
+      "sink",
+      "sponge",
+      "cute",
+      "funny",
+      "decor",
+      "home",
+      "sinkorganizer"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2398910": {
+    "downloads": 271,
+    "likes": 248,
+    "prints": 236,
+    "saves": 669,
+    "comments": 15,
+    "picked": false,
+    "published": "2026-02-15",
+    "tags": [
+      "crocs",
+      "quick",
+      "quickprint",
+      "fun",
+      "quirky",
+      "funny",
+      "cute",
+      "decor",
+      "tabledecoration",
+      "table",
+      "smoking",
+      "smoking accessories",
+      "smoke",
+      "ashtray"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2401127": {
-    "downloads": 5770,
-    "likes": 1771,
-    "prints": 5083,
-    "saves": 3860,
-    "comments": 322,
+    "downloads": 10543,
+    "likes": 2672,
+    "prints": 8518,
+    "saves": 5839,
+    "comments": 520,
     "picked": false,
     "published": "2026-02-15",
     "tags": [
@@ -7900,11 +16573,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2402555": {
-    "downloads": 8237,
-    "likes": 7640,
-    "prints": 4795,
-    "saves": 23483,
-    "comments": 453,
+    "downloads": 9235,
+    "likes": 8031,
+    "prints": 5380,
+    "saves": 25090,
+    "comments": 499,
     "picked": true,
     "published": "2026-02-15",
     "tags": [
@@ -7939,11 +16612,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2403804": {
-    "downloads": 4098,
-    "likes": 2746,
-    "prints": 1972,
-    "saves": 7831,
-    "comments": 291,
+    "downloads": 4557,
+    "likes": 2995,
+    "prints": 2179,
+    "saves": 8727,
+    "comments": 329,
     "picked": false,
     "published": "2026-02-15",
     "tags": [
@@ -7975,12 +16648,40 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2408229": {
+    "downloads": 432,
+    "likes": 934,
+    "prints": 276,
+    "saves": 2908,
+    "comments": 28,
+    "picked": false,
+    "published": "2026-02-16",
+    "tags": [
+      "shot",
+      "beer",
+      "alcohol",
+      "beverage",
+      "bar",
+      "home bar",
+      "drinking game",
+      "roulette",
+      "whiskey",
+      "vodka",
+      "gin",
+      "tequila",
+      "608 bearing"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2409022": {
-    "downloads": 70535,
-    "likes": 25761,
-    "prints": 69104,
-    "saves": 66693,
-    "comments": 3021,
+    "downloads": 107992,
+    "likes": 33042,
+    "prints": 97609,
+    "saves": 90818,
+    "comments": 4159,
     "picked": false,
     "published": "2026-02-17",
     "tags": [
@@ -8009,11 +16710,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2426234": {
-    "downloads": 3848,
-    "likes": 2604,
-    "prints": 2651,
-    "saves": 7234,
-    "comments": 220,
+    "downloads": 5377,
+    "likes": 3112,
+    "prints": 3590,
+    "saves": 8967,
+    "comments": 274,
     "picked": false,
     "published": "2026-02-21",
     "tags": [
@@ -8037,11 +16738,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2433278": {
-    "downloads": 75125,
-    "likes": 15706,
-    "prints": 57973,
-    "saves": 45984,
-    "comments": 4137,
+    "downloads": 88091,
+    "likes": 18188,
+    "prints": 67426,
+    "saves": 55011,
+    "comments": 4795,
     "picked": false,
     "published": "2026-02-22",
     "tags": [
@@ -8066,12 +16767,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2434946": {
+    "downloads": 23211,
+    "likes": 6484,
+    "prints": 16680,
+    "saves": 17642,
+    "comments": 927,
+    "picked": false,
+    "published": "2026-02-22",
+    "tags": [
+      "beer",
+      "bottle",
+      "cap",
+      "bottle opener",
+      "opener",
+      "beer opener"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2454367": {
-    "downloads": 15172,
-    "likes": 4216,
-    "prints": 14067,
-    "saves": 12800,
-    "comments": 709,
+    "downloads": 25862,
+    "likes": 6196,
+    "prints": 21618,
+    "saves": 19283,
+    "comments": 1083,
     "picked": false,
     "published": "2026-02-27",
     "tags": [
@@ -8105,12 +16827,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Education"
     ]
   },
+  "2457875": {
+    "downloads": 17604,
+    "likes": 7846,
+    "prints": 14560,
+    "saves": 29824,
+    "comments": 790,
+    "picked": false,
+    "published": "2026-02-28",
+    "tags": [
+      "planter",
+      "pot",
+      "plantpot",
+      "pottery",
+      "plantpots",
+      "cute pot",
+      "coffe",
+      "barista",
+      "tea",
+      "cute",
+      "kawaii",
+      "cute gift",
+      "coffe decor",
+      "blumentopf",
+      "topf",
+      "cup",
+      "tasse",
+      "japandi",
+      "scandi",
+      "minimalistic decor",
+      "cute decoration",
+      "deco",
+      "decor",
+      "decoration"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2459711": {
-    "downloads": 47311,
-    "likes": 19422,
-    "prints": 36078,
-    "saves": 56794,
-    "comments": 2314,
+    "downloads": 74889,
+    "likes": 26447,
+    "prints": 52761,
+    "saves": 80699,
+    "comments": 3079,
     "picked": false,
     "published": "2026-02-28",
     "tags": [
@@ -8137,11 +16898,89 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2462393": {
+    "downloads": 42789,
+    "likes": 14673,
+    "prints": 35734,
+    "saves": 53749,
+    "comments": 2290,
+    "picked": false,
+    "published": "2026-03-01",
+    "tags": [
+      "pot",
+      "heart",
+      "plant",
+      "planter",
+      "plantpot",
+      "herz",
+      "hearth",
+      "cute pot",
+      "small pot",
+      "cactus pot",
+      "cactus planter",
+      "succulent pot",
+      "succulent planter",
+      "blumentopf",
+      "topf",
+      "pflanzentopf",
+      "deko",
+      "dekoration",
+      "decoration",
+      "deco",
+      "decor",
+      "decorate",
+      "decorative",
+      "cute"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2465460": {
+    "downloads": 13844,
+    "likes": 5844,
+    "prints": 12049,
+    "saves": 21791,
+    "comments": 680,
+    "picked": false,
+    "published": "2026-03-01",
+    "tags": [
+      "deko",
+      "deco",
+      "decor",
+      "planter",
+      "plantpot",
+      "pot",
+      "pottery",
+      "small pot",
+      "cute pot",
+      "book lover",
+      "book decor",
+      "book",
+      "coffee",
+      "decoracion",
+      "topf",
+      "blumentopf",
+      "cute gift",
+      "gift idea",
+      "gift",
+      "birthday gift",
+      "kitchen decor",
+      "kitchen gift idea",
+      "kitchen",
+      "small decoration"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2467622": {
-    "downloads": 107,
-    "likes": 93,
-    "prints": 54,
-    "saves": 304,
+    "downloads": 120,
+    "likes": 102,
+    "prints": 63,
+    "saves": 326,
     "comments": 2,
     "picked": false,
     "published": "2026-03-02",
@@ -8162,11 +17001,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2469109": {
-    "downloads": 7856,
-    "likes": 5241,
-    "prints": 5785,
-    "saves": 18284,
-    "comments": 375,
+    "downloads": 12218,
+    "likes": 6908,
+    "prints": 8452,
+    "saves": 25210,
+    "comments": 519,
     "picked": false,
     "published": "2026-03-02",
     "tags": [
@@ -8187,11 +17026,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2472655": {
-    "downloads": 4136,
-    "likes": 1069,
-    "prints": 3634,
-    "saves": 3257,
-    "comments": 222,
+    "downloads": 4331,
+    "likes": 1112,
+    "prints": 3805,
+    "saves": 3394,
+    "comments": 232,
     "picked": false,
     "published": "2026-03-03",
     "tags": [
@@ -8206,35 +17045,129 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2478456": {
+    "downloads": 25100,
+    "likes": 4666,
+    "prints": 10011,
+    "saves": 15113,
+    "comments": 159,
+    "picked": false,
+    "published": "2026-03-04",
+    "tags": [
+      "nome do lapis",
+      "nome lapis",
+      "laps name",
+      "pencil name",
+      "personalizado",
+      "marcador escolar",
+      "nome personalizado",
+      "material escolar"
+    ],
+    "cats": [
+      "Image to Keychain",
+      "Generative 3D Model"
+    ]
+  },
   "2478859": {
-    "downloads": 2083,
-    "likes": 1411,
-    "prints": 1884,
-    "saves": 4305,
-    "comments": 110,
+    "downloads": 2843,
+    "likes": 1790,
+    "prints": 2437,
+    "saves": 5611,
+    "comments": 138,
     "picked": false,
     "published": "2026-03-04",
     "tags": [
       "hellokitty",
       "oktopus",
       "fidget",
-      "fidget",
       "toy",
       "decor",
       "pink",
-      "rosa"
+      "rosa",
+      "clicker",
+      "flexi",
+      "keychain",
+      "articulated",
+      "cat",
+      "octopus",
+      "kitty",
+      "animal",
+      "sanrio",
+      "kawaii",
+      "fidget toy",
+      "flexible",
+      "articulated octopus",
+      "flexi octopus"
     ],
     "cats": [
       "Other Toys & Games",
       "Toys & Games"
     ]
   },
+  "2479943": {
+    "downloads": 108,
+    "likes": 62,
+    "prints": 27,
+    "saves": 249,
+    "comments": 0,
+    "picked": false,
+    "published": "2026-03-04",
+    "tags": [
+      "llavero",
+      "spotify",
+      "personalizable",
+      "musica"
+    ],
+    "cats": [
+      "Image to Keychain",
+      "Generative 3D Model"
+    ]
+  },
+  "2506323": {
+    "downloads": 7350,
+    "likes": 5770,
+    "prints": 4195,
+    "saves": 16327,
+    "comments": 422,
+    "picked": false,
+    "published": "2026-03-10",
+    "tags": [
+      "mask",
+      "cyberpunk",
+      "cosplay",
+      "scifi",
+      "futuristic",
+      "prop",
+      "armour",
+      "ninja",
+      "mecha",
+      "modular",
+      "fit",
+      "costume",
+      "halloween",
+      "streetwear",
+      "dark",
+      "war",
+      "wearable",
+      "noglue",
+      "interchangeable",
+      "anime",
+      "robot",
+      "cyborg",
+      "3dprint",
+      "printing"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
   "2506482": {
-    "downloads": 18755,
-    "likes": 9482,
-    "prints": 13614,
-    "saves": 24454,
-    "comments": 799,
+    "downloads": 27178,
+    "likes": 12133,
+    "prints": 18984,
+    "saves": 32389,
+    "comments": 1028,
     "picked": true,
     "published": "2026-03-10",
     "tags": [
@@ -8260,11 +17193,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2506630": {
-    "downloads": 97444,
-    "likes": 20023,
-    "prints": 82679,
-    "saves": 58794,
-    "comments": 4571,
+    "downloads": 134087,
+    "likes": 25350,
+    "prints": 107876,
+    "saves": 78981,
+    "comments": 5858,
     "picked": false,
     "published": "2026-03-10",
     "tags": [
@@ -8287,12 +17220,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2509940": {
+    "downloads": 2378,
+    "likes": 1052,
+    "prints": 2037,
+    "saves": 2930,
+    "comments": 126,
+    "picked": false,
+    "published": "2026-03-11",
+    "tags": [
+      "ps5 controller",
+      "dualsense stand",
+      "controller stand",
+      "gamepad holder",
+      "joystick stand",
+      "ps5 holder",
+      "dualsense holder",
+      "controller holder",
+      "gaming desk",
+      "desk display",
+      "controller dock",
+      "ps5 accessory",
+      "gaming accessory",
+      "console setup",
+      "controller display",
+      "desk organizer",
+      "gamer decor",
+      "gaming decor",
+      "controller rest",
+      "controller mount",
+      "dual sense",
+      "ps5 dualsense",
+      "playstation stand",
+      "playstation holder"
+    ],
+    "cats": [
+      "Other Tools",
+      "Tools"
+    ]
+  },
   "2513782": {
-    "downloads": 1089,
-    "likes": 1512,
-    "prints": 562,
-    "saves": 4025,
-    "comments": 136,
+    "downloads": 1328,
+    "likes": 1937,
+    "prints": 668,
+    "saves": 5185,
+    "comments": 177,
     "picked": false,
     "published": "2026-03-12",
     "tags": [],
@@ -8301,12 +17273,38 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "3D Printer"
     ]
   },
+  "2516693": {
+    "downloads": 1130,
+    "likes": 1605,
+    "prints": 613,
+    "saves": 5589,
+    "comments": 47,
+    "picked": false,
+    "published": "2026-03-13",
+    "tags": [
+      "mask",
+      "medusa",
+      "baroque",
+      "mythology",
+      "snake",
+      "greek",
+      "cosplay",
+      "costume",
+      "venetian",
+      "sculpture",
+      "ornament"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2520704": {
-    "downloads": 1943,
-    "likes": 1895,
-    "prints": 2113,
-    "saves": 5972,
-    "comments": 72,
+    "downloads": 5774,
+    "likes": 3237,
+    "prints": 5114,
+    "saves": 10509,
+    "comments": 162,
     "picked": false,
     "published": "2026-03-14",
     "tags": [
@@ -8321,12 +17319,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2521914": {
+    "downloads": 2487,
+    "likes": 655,
+    "prints": 2151,
+    "saves": 1561,
+    "comments": 196,
+    "picked": false,
+    "published": "2026-03-14",
+    "tags": [
+      "fidget",
+      "fidget",
+      "fidget toy",
+      "cool",
+      "best",
+      "the best",
+      "lever",
+      "lever fidget",
+      "extreme",
+      "ultimate",
+      "lever switch",
+      "switch",
+      "swich",
+      "spring",
+      "mechanism",
+      "torsion",
+      "torsion spring",
+      "fidgeting",
+      "satisfying",
+      "click",
+      "snap",
+      "clicky",
+      "adhd",
+      "austism"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2525116": {
-    "downloads": 3171,
-    "likes": 3019,
-    "prints": 2383,
-    "saves": 8291,
-    "comments": 134,
+    "downloads": 3248,
+    "likes": 3085,
+    "prints": 2454,
+    "saves": 8542,
+    "comments": 140,
     "picked": false,
     "published": "2026-03-15",
     "tags": [
@@ -8361,11 +17398,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2530037": {
-    "downloads": 493,
-    "likes": 702,
-    "prints": 692,
-    "saves": 2258,
-    "comments": 40,
+    "downloads": 764,
+    "likes": 873,
+    "prints": 956,
+    "saves": 2751,
+    "comments": 44,
     "picked": false,
     "published": "2026-03-16",
     "tags": [
@@ -8384,11 +17421,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2531853": {
-    "downloads": 753,
-    "likes": 766,
-    "prints": 409,
-    "saves": 2458,
-    "comments": 18,
+    "downloads": 822,
+    "likes": 758,
+    "prints": 428,
+    "saves": 2475,
+    "comments": 19,
     "picked": false,
     "published": "2026-03-16",
     "tags": [
@@ -8416,11 +17453,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2532701": {
-    "downloads": 1374,
-    "likes": 391,
-    "prints": 980,
-    "saves": 1140,
-    "comments": 70,
+    "downloads": 1998,
+    "likes": 492,
+    "prints": 1326,
+    "saves": 1514,
+    "comments": 86,
     "picked": false,
     "published": "2026-03-16",
     "tags": [
@@ -8454,12 +17491,101 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2537315": {
+    "downloads": 1013,
+    "likes": 1898,
+    "prints": 585,
+    "saves": 6562,
+    "comments": 53,
+    "picked": false,
+    "published": "2026-03-17",
+    "tags": [
+      "bonsai",
+      "contest",
+      "coaster",
+      "art",
+      "art",
+      "decor",
+      "elegant",
+      "contest winner",
+      "household",
+      "functional",
+      "aesthetic",
+      "unique",
+      "no ams",
+      "no ams",
+      "multicolor",
+      "customizable",
+      "assembly",
+      "set",
+      "tree",
+      "japanese",
+      "leaves"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "2540699": {
+    "downloads": 2563,
+    "likes": 2023,
+    "prints": 2456,
+    "saves": 3757,
+    "comments": 253,
+    "picked": false,
+    "published": "2026-03-18",
+    "tags": [
+      "toy",
+      "toy",
+      "walking",
+      "crank",
+      "hand crank",
+      "kinetic",
+      "moving",
+      "motion",
+      "mechanical",
+      "desk toy",
+      "fidget",
+      "fidget",
+      "mechanism toy",
+      "gadget",
+      "funko"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2542521": {
+    "downloads": 9943,
+    "likes": 2825,
+    "prints": 10642,
+    "saves": 8955,
+    "comments": 373,
+    "picked": false,
+    "published": "2026-03-18",
+    "tags": [
+      "fidget slider",
+      "fidget slider toy",
+      "stress relief toy",
+      "relaxation",
+      "focus tool",
+      "slider",
+      "fidget",
+      "ctrln3d"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2544759": {
-    "downloads": 7809,
-    "likes": 4060,
-    "prints": 6082,
-    "saves": 11976,
-    "comments": 512,
+    "downloads": 12147,
+    "likes": 5686,
+    "prints": 8833,
+    "saves": 17623,
+    "comments": 732,
     "picked": false,
     "published": "2026-03-19",
     "tags": [
@@ -8490,11 +17616,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2547003": {
-    "downloads": 12761,
-    "likes": 4855,
-    "prints": 11489,
-    "saves": 18745,
-    "comments": 1651,
+    "downloads": 17933,
+    "likes": 6378,
+    "prints": 15545,
+    "saves": 26158,
+    "comments": 2226,
     "picked": false,
     "published": "2026-03-19",
     "tags": [
@@ -8528,12 +17654,34 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2550080": {
+    "downloads": 516,
+    "likes": 374,
+    "prints": 519,
+    "saves": 680,
+    "comments": 43,
+    "picked": false,
+    "published": "2026-03-20",
+    "tags": [
+      "gum",
+      "dispenser",
+      "box",
+      "container",
+      "fidget",
+      "edc",
+      "tactile"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "2554479": {
-    "downloads": 3751,
-    "likes": 1876,
-    "prints": 3004,
-    "saves": 5162,
-    "comments": 134,
+    "downloads": 6924,
+    "likes": 2518,
+    "prints": 4881,
+    "saves": 7029,
+    "comments": 211,
     "picked": false,
     "published": "2026-03-21",
     "tags": [
@@ -8563,11 +17711,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2560145": {
-    "downloads": 6349,
-    "likes": 3633,
-    "prints": 4216,
-    "saves": 11418,
-    "comments": 267,
+    "downloads": 10122,
+    "likes": 4640,
+    "prints": 6228,
+    "saves": 15178,
+    "comments": 368,
     "picked": false,
     "published": "2026-03-22",
     "tags": [
@@ -8585,12 +17733,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2563335": {
+    "downloads": 4837,
+    "likes": 4358,
+    "prints": 3847,
+    "saves": 14067,
+    "comments": 283,
+    "picked": false,
+    "published": "2026-03-23",
+    "tags": [
+      "phone holder",
+      "support telephone",
+      "wall mount",
+      "charging station",
+      "charging station accessory",
+      "outlet shelf",
+      "etagere",
+      "charger stand",
+      "cable management",
+      "organization",
+      "space saving",
+      "rangement",
+      "office",
+      "kitchen",
+      "bedroom",
+      "no tools",
+      "functional",
+      "minimalist",
+      "easy print",
+      "no support",
+      "home office",
+      "smart home",
+      "gift",
+      "practical"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2563578": {
-    "downloads": 24420,
-    "likes": 6351,
-    "prints": 21236,
-    "saves": 14679,
-    "comments": 1320,
+    "downloads": 33142,
+    "likes": 7801,
+    "prints": 27611,
+    "saves": 18611,
+    "comments": 1605,
     "picked": false,
     "published": "2026-03-23",
     "tags": [
@@ -8612,11 +17799,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2565168": {
-    "downloads": 35332,
-    "likes": 11904,
-    "prints": 30595,
-    "saves": 34794,
-    "comments": 2580,
+    "downloads": 37609,
+    "likes": 12272,
+    "prints": 31923,
+    "saves": 36134,
+    "comments": 2742,
     "picked": false,
     "published": "2026-03-23",
     "tags": [
@@ -8642,12 +17829,26 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2573637": {
+    "downloads": 1248,
+    "likes": 461,
+    "prints": 773,
+    "saves": 1466,
+    "comments": 38,
+    "picked": false,
+    "published": "2026-03-26",
+    "tags": [],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2578419": {
-    "downloads": 131,
-    "likes": 106,
-    "prints": 96,
-    "saves": 272,
-    "comments": 12,
+    "downloads": 197,
+    "likes": 126,
+    "prints": 129,
+    "saves": 324,
+    "comments": 15,
     "picked": false,
     "published": "2026-03-27",
     "tags": [
@@ -8664,12 +17865,219 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2585524": {
+    "downloads": 414,
+    "likes": 39,
+    "prints": 321,
+    "saves": 110,
+    "comments": 11,
+    "picked": false,
+    "published": "2026-03-28",
+    "tags": [
+      "jew",
+      "dreidel",
+      "jewish",
+      "top",
+      "spin",
+      "spinning",
+      "spinning top"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2587255": {
+    "downloads": 1351,
+    "likes": 1458,
+    "prints": 535,
+    "saves": 5806,
+    "comments": 56,
+    "picked": false,
+    "published": "2026-03-29",
+    "tags": [
+      "skull",
+      "mask",
+      "baroque",
+      "mementomori",
+      "sculpture",
+      "gothic",
+      "masquerade",
+      "costume",
+      "ornament",
+      "anatomy",
+      "ornate",
+      "skeleton"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2587390": {
+    "downloads": 1399,
+    "likes": 905,
+    "prints": 803,
+    "saves": 2743,
+    "comments": 51,
+    "picked": false,
+    "published": "2026-03-29",
+    "tags": [
+      "sisyphus",
+      "controller",
+      "controlllerhodler",
+      "holder",
+      "stand",
+      "ps5",
+      "playstation",
+      "dualsense",
+      "cool",
+      "trend",
+      "greek",
+      "greek aesthetics",
+      "mythology",
+      "greekmythology"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2587858": {
+    "downloads": 8963,
+    "likes": 8551,
+    "prints": 5942,
+    "saves": 27497,
+    "comments": 494,
+    "picked": false,
+    "published": "2026-03-29",
+    "tags": [
+      "vase mode",
+      "vasemode",
+      "house accesories",
+      "hearts",
+      "heart",
+      "pink",
+      "storage",
+      "mothers day",
+      "mother",
+      "mothers",
+      "mothersdaygift",
+      "mothers day gift",
+      "gift",
+      "gift idea",
+      "valentin 2026",
+      "valentin",
+      "valentine 's day",
+      "valentines 2026",
+      "valentin day"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2596744": {
+    "downloads": 1705,
+    "likes": 273,
+    "prints": 1137,
+    "saves": 486,
+    "comments": 107,
+    "picked": false,
+    "published": "2026-03-31",
+    "tags": [
+      "matzah",
+      "matzo",
+      "passover",
+      "pesach",
+      "jewish",
+      "kitchen",
+      "tool",
+      "breaker",
+      "seder",
+      "holiday",
+      "kosher"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "2598742": {
+    "downloads": 6773,
+    "likes": 3447,
+    "prints": 5751,
+    "saves": 9231,
+    "comments": 213,
+    "picked": false,
+    "published": "2026-03-31",
+    "tags": [
+      "keychain",
+      "clicker",
+      "secretstash",
+      "moneygift"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2598827": {
+    "downloads": 16300,
+    "likes": 9482,
+    "prints": 12969,
+    "saves": 33620,
+    "comments": 663,
+    "picked": false,
+    "published": "2026-03-31",
+    "tags": [
+      "pen holder",
+      "pen",
+      "pencil holder",
+      "pencil",
+      "holder",
+      "organizer",
+      "desk",
+      "deks organizer",
+      "office",
+      "illusion",
+      "paper",
+      "bag",
+      "paper bag",
+      "crumpled"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "2600033": {
+    "downloads": 767,
+    "likes": 532,
+    "prints": 643,
+    "saves": 2089,
+    "comments": 35,
+    "picked": false,
+    "published": "2026-03-31",
+    "tags": [
+      "dog hook",
+      "dog poop",
+      "dog toy",
+      "dog supplies",
+      "dog accessories",
+      "dog leash"
+    ],
+    "cats": [
+      "Pets",
+      "Household"
+    ]
+  },
   "2602664": {
-    "downloads": 3910,
-    "likes": 2208,
-    "prints": 3194,
-    "saves": 8244,
-    "comments": 534,
+    "downloads": 5325,
+    "likes": 2699,
+    "prints": 4110,
+    "saves": 10325,
+    "comments": 628,
     "picked": false,
     "published": "2026-04-01",
     "tags": [
@@ -8690,11 +18098,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2606112": {
-    "downloads": 9790,
-    "likes": 4053,
-    "prints": 8936,
-    "saves": 12438,
-    "comments": 621,
+    "downloads": 15033,
+    "likes": 5093,
+    "prints": 12838,
+    "saves": 16015,
+    "comments": 917,
     "picked": false,
     "published": "2026-04-02",
     "tags": [
@@ -8729,11 +18137,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2608825": {
-    "downloads": 14792,
-    "likes": 4640,
-    "prints": 14203,
-    "saves": 15066,
-    "comments": 492,
+    "downloads": 24824,
+    "likes": 6393,
+    "prints": 21457,
+    "saves": 21063,
+    "comments": 700,
     "picked": false,
     "published": "2026-04-02",
     "tags": [
@@ -8753,11 +18161,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2614414": {
-    "downloads": 17306,
-    "likes": 4262,
-    "prints": 14363,
-    "saves": 12243,
-    "comments": 794,
+    "downloads": 21993,
+    "likes": 5155,
+    "prints": 17588,
+    "saves": 15168,
+    "comments": 949,
     "picked": false,
     "published": "2026-04-04",
     "tags": [
@@ -8780,11 +18188,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2615261": {
-    "downloads": 5272,
-    "likes": 5350,
-    "prints": 3568,
-    "saves": 17698,
-    "comments": 470,
+    "downloads": 5916,
+    "likes": 5606,
+    "prints": 3964,
+    "saves": 18727,
+    "comments": 504,
     "picked": true,
     "published": "2026-04-04",
     "tags": [
@@ -8806,11 +18214,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2616913": {
-    "downloads": 917,
-    "likes": 269,
-    "prints": 892,
-    "saves": 687,
-    "comments": 77,
+    "downloads": 1210,
+    "likes": 339,
+    "prints": 1106,
+    "saves": 900,
+    "comments": 86,
     "picked": false,
     "published": "2026-04-04",
     "tags": [
@@ -8844,12 +18252,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2617226": {
+    "downloads": 757,
+    "likes": 529,
+    "prints": 549,
+    "saves": 1924,
+    "comments": 33,
+    "picked": false,
+    "published": "2026-04-04",
+    "tags": [
+      "lighter",
+      "fire",
+      "bic",
+      "sleeve",
+      "case",
+      "holder",
+      "flame",
+      "smooth",
+      "easy",
+      "fast",
+      "color",
+      "cute"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "2619092": {
-    "downloads": 2166,
-    "likes": 2218,
-    "prints": 834,
-    "saves": 6210,
-    "comments": 120,
+    "downloads": 3311,
+    "likes": 2922,
+    "prints": 1329,
+    "saves": 8535,
+    "comments": 152,
     "picked": false,
     "published": "2026-04-05",
     "tags": [
@@ -8884,11 +18319,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2624902": {
-    "downloads": 27321,
-    "likes": 20368,
-    "prints": 17775,
-    "saves": 63055,
-    "comments": 1380,
+    "downloads": 40805,
+    "likes": 27235,
+    "prints": 25218,
+    "saves": 87584,
+    "comments": 1904,
     "picked": false,
     "published": "2026-04-06",
     "tags": [
@@ -8923,11 +18358,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2630368": {
-    "downloads": 5710,
-    "likes": 3872,
-    "prints": 5127,
-    "saves": 12705,
-    "comments": 419,
+    "downloads": 8431,
+    "likes": 4891,
+    "prints": 7010,
+    "saves": 16634,
+    "comments": 515,
     "picked": false,
     "published": "2026-04-07",
     "tags": [
@@ -8962,11 +18397,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2630726": {
-    "downloads": 1416,
-    "likes": 2965,
-    "prints": 919,
-    "saves": 6559,
-    "comments": 119,
+    "downloads": 2101,
+    "likes": 4062,
+    "prints": 1286,
+    "saves": 9253,
+    "comments": 152,
     "picked": false,
     "published": "2026-04-07",
     "tags": [
@@ -9000,12 +18435,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2632684": {
+    "downloads": 3571,
+    "likes": 807,
+    "prints": 3774,
+    "saves": 1556,
+    "comments": 286,
+    "picked": false,
+    "published": "2026-04-08",
+    "tags": [
+      "fidget",
+      "fidget",
+      "fun",
+      "print",
+      "passthrough",
+      "2 hour print",
+      "kid",
+      "friendly",
+      "tags",
+      "quantum",
+      "layered",
+      "see through",
+      "seed",
+      "through",
+      "toy brick",
+      "multicolour",
+      "multicolor",
+      "3d print",
+      "fun 2026",
+      "3d print",
+      "3mf",
+      "stl",
+      "stl",
+      "winner"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2633270": {
-    "downloads": 3610,
-    "likes": 3849,
-    "prints": 3152,
-    "saves": 13474,
-    "comments": 155,
+    "downloads": 4565,
+    "likes": 4475,
+    "prints": 3867,
+    "saves": 15699,
+    "comments": 177,
     "picked": false,
     "published": "2026-04-08",
     "tags": [
@@ -9027,11 +18501,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2634318": {
-    "downloads": 1761,
-    "likes": 2006,
-    "prints": 1033,
-    "saves": 5052,
-    "comments": 100,
+    "downloads": 2011,
+    "likes": 2171,
+    "prints": 1145,
+    "saves": 5549,
+    "comments": 111,
     "picked": true,
     "published": "2026-04-08",
     "tags": [
@@ -9055,10 +18529,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2639040": {
-    "downloads": 316,
-    "likes": 462,
-    "prints": 156,
-    "saves": 1054,
+    "downloads": 330,
+    "likes": 467,
+    "prints": 158,
+    "saves": 1075,
     "comments": 53,
     "picked": false,
     "published": "2026-04-09",
@@ -9080,12 +18554,38 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2643020": {
+    "downloads": 10798,
+    "likes": 6355,
+    "prints": 8424,
+    "saves": 15912,
+    "comments": 690,
+    "picked": false,
+    "published": "2026-04-10",
+    "tags": [
+      "banana",
+      "katana",
+      "sword",
+      "bananakatana",
+      "nanakatana",
+      "twist",
+      "gear",
+      "huge",
+      "giant",
+      "toy",
+      "children toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2647425": {
-    "downloads": 1975,
-    "likes": 2704,
-    "prints": 362,
-    "saves": 7979,
-    "comments": 49,
+    "downloads": 3234,
+    "likes": 3908,
+    "prints": 584,
+    "saves": 11861,
+    "comments": 68,
     "picked": false,
     "published": "2026-04-11",
     "tags": [
@@ -9102,12 +18602,59 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "2653518": {
+    "downloads": 45189,
+    "likes": 13478,
+    "prints": 37084,
+    "saves": 44151,
+    "comments": 1544,
+    "picked": false,
+    "published": "2026-04-12",
+    "tags": [
+      "fidget",
+      "spring",
+      "cat",
+      "springy",
+      "kitty",
+      "kitten",
+      "stretch",
+      "flexi",
+      "toy",
+      "slinky",
+      "nukddd",
+      "articulated"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2656863": {
+    "downloads": 5363,
+    "likes": 3340,
+    "prints": 4438,
+    "saves": 8905,
+    "comments": 334,
+    "picked": false,
+    "published": "2026-04-13",
+    "tags": [
+      "moai",
+      "moai face",
+      "the rock",
+      "zen",
+      "spiritual"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "2660713": {
-    "downloads": 2425,
-    "likes": 1915,
-    "prints": 1949,
-    "saves": 5842,
-    "comments": 171,
+    "downloads": 4162,
+    "likes": 2615,
+    "prints": 2944,
+    "saves": 8308,
+    "comments": 220,
     "picked": false,
     "published": "2026-04-14",
     "tags": [
@@ -9142,11 +18689,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2661039": {
-    "downloads": 38881,
-    "likes": 15352,
-    "prints": 33848,
-    "saves": 36353,
-    "comments": 2555,
+    "downloads": 46812,
+    "likes": 17541,
+    "prints": 39779,
+    "saves": 43922,
+    "comments": 2874,
     "picked": true,
     "published": "2026-04-14",
     "tags": [
@@ -9163,12 +18710,40 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2665242": {
+    "downloads": 3354,
+    "likes": 2320,
+    "prints": 2225,
+    "saves": 7787,
+    "comments": 283,
+    "picked": false,
+    "published": "2026-04-15",
+    "tags": [
+      "art",
+      "design",
+      "monkey",
+      "moden art",
+      "sculpture",
+      "digital",
+      "smartphone",
+      "statement",
+      "fourth monkey",
+      "thefourthmonkey",
+      "digitalsilence",
+      "minimal",
+      "art piece"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "2667491": {
-    "downloads": 4346,
-    "likes": 1927,
-    "prints": 4546,
-    "saves": 4845,
-    "comments": 191,
+    "downloads": 10847,
+    "likes": 3661,
+    "prints": 9601,
+    "saves": 9463,
+    "comments": 353,
     "picked": false,
     "published": "2026-04-16",
     "tags": [
@@ -9191,11 +18766,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2673148": {
-    "downloads": 3871,
-    "likes": 4470,
-    "prints": 2077,
-    "saves": 17284,
-    "comments": 183,
+    "downloads": 5898,
+    "likes": 5558,
+    "prints": 2957,
+    "saves": 22406,
+    "comments": 254,
     "picked": false,
     "published": "2026-04-17",
     "tags": [
@@ -9222,11 +18797,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2681824": {
-    "downloads": 13670,
-    "likes": 8191,
-    "prints": 10357,
-    "saves": 23957,
-    "comments": 540,
+    "downloads": 24669,
+    "likes": 11400,
+    "prints": 16993,
+    "saves": 36062,
+    "comments": 831,
     "picked": false,
     "published": "2026-04-19",
     "tags": [
@@ -9248,11 +18823,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2688702": {
-    "downloads": 2359,
-    "likes": 1714,
-    "prints": 1953,
-    "saves": 5069,
-    "comments": 99,
+    "downloads": 3620,
+    "likes": 2088,
+    "prints": 2711,
+    "saves": 6337,
+    "comments": 133,
     "picked": false,
     "published": "2026-04-20",
     "tags": [
@@ -9271,11 +18846,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2690429": {
-    "downloads": 78,
-    "likes": 66,
-    "prints": 63,
-    "saves": 197,
-    "comments": 11,
+    "downloads": 144,
+    "likes": 78,
+    "prints": 105,
+    "saves": 254,
+    "comments": 12,
     "picked": false,
     "published": "2026-04-20",
     "tags": [
@@ -9310,11 +18885,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2692124": {
-    "downloads": 69,
-    "likes": 27,
-    "prints": 71,
-    "saves": 67,
-    "comments": 4,
+    "downloads": 134,
+    "likes": 44,
+    "prints": 104,
+    "saves": 120,
+    "comments": 10,
     "picked": false,
     "published": "2026-04-21",
     "tags": [
@@ -9329,11 +18904,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2693476": {
-    "downloads": 98,
-    "likes": 57,
-    "prints": 70,
-    "saves": 164,
-    "comments": 1,
+    "downloads": 142,
+    "likes": 90,
+    "prints": 91,
+    "saves": 233,
+    "comments": 4,
     "picked": false,
     "published": "2026-04-21",
     "tags": [
@@ -9357,11 +18932,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2694968": {
-    "downloads": 1966,
-    "likes": 866,
-    "prints": 1705,
-    "saves": 2619,
-    "comments": 92,
+    "downloads": 2188,
+    "likes": 933,
+    "prints": 1879,
+    "saves": 2869,
+    "comments": 99,
     "picked": false,
     "published": "2026-04-21",
     "tags": [
@@ -9380,11 +18955,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2695546": {
-    "downloads": 117,
-    "likes": 79,
-    "prints": 109,
-    "saves": 210,
-    "comments": 6,
+    "downloads": 326,
+    "likes": 144,
+    "prints": 230,
+    "saves": 411,
+    "comments": 11,
     "picked": false,
     "published": "2026-04-21",
     "tags": [
@@ -9419,11 +18994,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2695931": {
-    "downloads": 753,
-    "likes": 746,
-    "prints": 926,
-    "saves": 2570,
-    "comments": 90,
+    "downloads": 3331,
+    "likes": 1352,
+    "prints": 2735,
+    "saves": 4988,
+    "comments": 243,
     "picked": false,
     "published": "2026-04-21",
     "tags": [
@@ -9443,11 +19018,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2700974": {
-    "downloads": 25,
-    "likes": 39,
-    "prints": 27,
-    "saves": 108,
-    "comments": 2,
+    "downloads": 54,
+    "likes": 54,
+    "prints": 44,
+    "saves": 144,
+    "comments": 3,
     "picked": false,
     "published": "2026-04-23",
     "tags": [
@@ -9482,11 +19057,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2700993": {
-    "downloads": 67,
-    "likes": 76,
-    "prints": 56,
-    "saves": 197,
-    "comments": 7,
+    "downloads": 128,
+    "likes": 99,
+    "prints": 91,
+    "saves": 288,
+    "comments": 11,
     "picked": false,
     "published": "2026-04-23",
     "tags": [
@@ -9521,11 +19096,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2701014": {
-    "downloads": 389,
-    "likes": 227,
-    "prints": 279,
-    "saves": 684,
-    "comments": 32,
+    "downloads": 656,
+    "likes": 296,
+    "prints": 454,
+    "saves": 941,
+    "comments": 43,
     "picked": false,
     "published": "2026-04-23",
     "tags": [
@@ -9559,12 +19134,134 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2701031": {
+    "downloads": 1375,
+    "likes": 703,
+    "prints": 1061,
+    "saves": 2606,
+    "comments": 65,
+    "picked": false,
+    "published": "2026-04-23",
+    "tags": [
+      "3d",
+      "3d",
+      "3dprint",
+      "3dprinting",
+      "3d print",
+      "3d printing",
+      "3d print",
+      "figure",
+      "figures",
+      "figurines",
+      "figurine",
+      "figure 2026",
+      "figure 3d",
+      "figurine",
+      "figurine 3d",
+      "figurine 3d model",
+      "figurine 3d print",
+      "starwars",
+      "starwars accessories",
+      "star wars",
+      "star wars",
+      "star wars 3d",
+      "star wars 3d print",
+      "storm trooper"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "2702211": {
+    "downloads": 1245,
+    "likes": 1446,
+    "prints": 694,
+    "saves": 4433,
+    "comments": 83,
+    "picked": false,
+    "published": "2026-04-23",
+    "tags": [
+      "basketball",
+      "ball",
+      "wallmount",
+      "wallholder",
+      "ballholder"
+    ],
+    "cats": [
+      "Sport & Outdoors",
+      "Hobby & DIY"
+    ]
+  },
+  "2702442": {
+    "downloads": 2503,
+    "likes": 1225,
+    "prints": 1856,
+    "saves": 3205,
+    "comments": 56,
+    "picked": false,
+    "published": "2026-04-23",
+    "tags": [
+      "bearbrick",
+      "style",
+      "streetwear",
+      "urban",
+      "yeezy",
+      "slides",
+      "yeezyboost",
+      "sculpture",
+      "art"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "2711058": {
+    "downloads": 44,
+    "likes": 46,
+    "prints": 24,
+    "saves": 129,
+    "comments": 1,
+    "picked": false,
+    "published": "2026-04-24",
+    "tags": [
+      "art",
+      "art",
+      "sculpture",
+      "3d",
+      "3d",
+      "3dprint",
+      "3dprinting",
+      "3d print",
+      "3d printing",
+      "3d print",
+      "figure",
+      "figures",
+      "figurines",
+      "figurine",
+      "figure 16",
+      "figure 2026",
+      "figure 3d",
+      "figurine",
+      "figurine 3d",
+      "figurine 3d model",
+      "figurine 3d print",
+      "character",
+      "marvel",
+      "marvel"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "2711074": {
-    "downloads": 323,
-    "likes": 231,
-    "prints": 301,
-    "saves": 759,
-    "comments": 27,
+    "downloads": 818,
+    "likes": 355,
+    "prints": 666,
+    "saves": 1239,
+    "comments": 42,
     "picked": false,
     "published": "2026-04-24",
     "tags": [
@@ -9598,12 +19295,49 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2711760": {
+    "downloads": 57733,
+    "likes": 15725,
+    "prints": 63136,
+    "saves": 70266,
+    "comments": 3234,
+    "picked": true,
+    "published": "2026-04-24",
+    "tags": [
+      "fruit fly",
+      "fruitfly",
+      "trap",
+      "catch",
+      "fruitfly trap",
+      "fruitfly catcher",
+      "falle",
+      "modern",
+      "minimalistic",
+      "design",
+      "fly",
+      "fly trap",
+      "kitchen",
+      "janberrydesign",
+      "stylish",
+      "flytrap",
+      "lid",
+      "screw",
+      "cap",
+      "container",
+      "case",
+      "thread"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2714054": {
-    "downloads": 3263,
-    "likes": 5538,
-    "prints": 3147,
-    "saves": 11627,
-    "comments": 799,
+    "downloads": 5529,
+    "likes": 7370,
+    "prints": 4912,
+    "saves": 15676,
+    "comments": 1005,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -9628,11 +19362,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2715471": {
-    "downloads": 2240,
-    "likes": 2187,
-    "prints": 1656,
-    "saves": 8370,
-    "comments": 112,
+    "downloads": 2882,
+    "likes": 2413,
+    "prints": 2070,
+    "saves": 9391,
+    "comments": 123,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -9667,11 +19401,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2716073": {
-    "downloads": 294,
-    "likes": 366,
-    "prints": 217,
-    "saves": 1029,
-    "comments": 25,
+    "downloads": 325,
+    "likes": 384,
+    "prints": 237,
+    "saves": 1098,
+    "comments": 28,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -9706,11 +19440,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2716330": {
-    "downloads": 33489,
-    "likes": 11037,
-    "prints": 37574,
-    "saves": 35391,
-    "comments": 2012,
+    "downloads": 59496,
+    "likes": 15389,
+    "prints": 58930,
+    "saves": 51404,
+    "comments": 3161,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -9724,12 +19458,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2717491": {
+    "downloads": 39427,
+    "likes": 13321,
+    "prints": 33936,
+    "saves": 40742,
+    "comments": 3104,
+    "picked": false,
+    "published": "2026-04-25",
+    "tags": [
+      "cat",
+      "batman",
+      "dc",
+      "kitty",
+      "helm",
+      "cowl",
+      "mask",
+      "helmet"
+    ],
+    "cats": [
+      "Pets",
+      "Household"
+    ]
+  },
   "2722217": {
-    "downloads": 2773,
-    "likes": 1697,
-    "prints": 2402,
-    "saves": 5843,
-    "comments": 150,
+    "downloads": 3776,
+    "likes": 1912,
+    "prints": 3066,
+    "saves": 6642,
+    "comments": 183,
     "picked": false,
     "published": "2026-04-26",
     "tags": [
@@ -9758,11 +19515,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2734706": {
-    "downloads": 12829,
-    "likes": 3789,
-    "prints": 14401,
-    "saves": 10874,
-    "comments": 537,
+    "downloads": 25418,
+    "likes": 6050,
+    "prints": 24813,
+    "saves": 17959,
+    "comments": 863,
     "picked": false,
     "published": "2026-04-29",
     "tags": [
@@ -9776,12 +19533,45 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2734775": {
+    "downloads": 20402,
+    "likes": 3050,
+    "prints": 10421,
+    "saves": 9924,
+    "comments": 125,
+    "picked": false,
+    "published": "2026-04-29",
+    "tags": [
+      "custom keychain",
+      "name keychain",
+      "personalized keychain",
+      "customizable model",
+      "parametric keychain",
+      "flower keychain",
+      "star keychain",
+      "heart keychain",
+      "makerworld customizer",
+      "easy print",
+      "gift idea",
+      "gift",
+      "text keychain",
+      "3d printed keychain",
+      "custom name tag",
+      "custom name",
+      "keychain",
+      "parametric model"
+    ],
+    "cats": [
+      "Jewelry",
+      "Fashion"
+    ]
+  },
   "2735060": {
-    "downloads": 390,
-    "likes": 198,
-    "prints": 353,
-    "saves": 669,
-    "comments": 17,
+    "downloads": 924,
+    "likes": 383,
+    "prints": 668,
+    "saves": 1386,
+    "comments": 31,
     "picked": false,
     "published": "2026-04-29",
     "tags": [
@@ -9794,12 +19584,34 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2740187": {
+    "downloads": 351,
+    "likes": 265,
+    "prints": 220,
+    "saves": 715,
+    "comments": 23,
+    "picked": false,
+    "published": "2026-04-30",
+    "tags": [
+      "monkey",
+      "4 monkeys",
+      "fourth monkey",
+      "skulptur",
+      "affen",
+      "babymonkey",
+      "3d"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "2745579": {
-    "downloads": 6734,
-    "likes": 2053,
-    "prints": 5818,
-    "saves": 5916,
-    "comments": 289,
+    "downloads": 10773,
+    "likes": 2683,
+    "prints": 8281,
+    "saves": 7850,
+    "comments": 386,
     "picked": false,
     "published": "2026-05-02",
     "tags": [
@@ -9817,11 +19629,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "2747133": {
+    "downloads": 6648,
+    "likes": 1837,
+    "prints": 6737,
+    "saves": 5642,
+    "comments": 426,
+    "picked": false,
+    "published": "2026-05-02",
+    "tags": [
+      "fidget",
+      "fidget",
+      "fidget toy",
+      "toy",
+      "kids",
+      "kid",
+      "satisfying",
+      "mesmerizing",
+      "cool",
+      "fun",
+      "best",
+      "the best",
+      "ultimate",
+      "abyssalcactus",
+      "green",
+      "bambu",
+      "print in place",
+      "pip",
+      "pip",
+      "gear",
+      "nautilus",
+      "mechanism",
+      "mechanical",
+      "gears"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2748570": {
-    "downloads": 36,
-    "likes": 53,
-    "prints": 16,
-    "saves": 112,
+    "downloads": 44,
+    "likes": 57,
+    "prints": 19,
+    "saves": 130,
     "comments": 7,
     "picked": false,
     "published": "2026-05-02",
@@ -9845,11 +19696,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2759820": {
-    "downloads": 1904,
-    "likes": 616,
-    "prints": 1628,
-    "saves": 1897,
-    "comments": 72,
+    "downloads": 2281,
+    "likes": 689,
+    "prints": 1920,
+    "saves": 2160,
+    "comments": 93,
     "picked": false,
     "published": "2026-05-05",
     "tags": [
@@ -9865,11 +19716,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2760237": {
-    "downloads": 1734,
-    "likes": 3552,
-    "prints": 1397,
-    "saves": 11270,
-    "comments": 114,
+    "downloads": 5054,
+    "likes": 6353,
+    "prints": 3173,
+    "saves": 21160,
+    "comments": 209,
     "picked": false,
     "published": "2026-05-05",
     "tags": [
@@ -9890,11 +19741,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2760406": {
-    "downloads": 11158,
-    "likes": 5044,
-    "prints": 13164,
-    "saves": 13862,
-    "comments": 474,
+    "downloads": 19349,
+    "likes": 6890,
+    "prints": 20301,
+    "saves": 19976,
+    "comments": 742,
     "picked": false,
     "published": "2026-05-05",
     "tags": [
@@ -9916,11 +19767,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2760721": {
-    "downloads": 9334,
-    "likes": 5634,
-    "prints": 5753,
-    "saves": 17192,
-    "comments": 389,
+    "downloads": 13939,
+    "likes": 7053,
+    "prints": 8110,
+    "saves": 22369,
+    "comments": 527,
     "picked": false,
     "published": "2026-05-05",
     "tags": [
@@ -9942,11 +19793,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2765603": {
-    "downloads": 8789,
-    "likes": 3501,
-    "prints": 6557,
-    "saves": 11919,
-    "comments": 343,
+    "downloads": 14395,
+    "likes": 4859,
+    "prints": 9828,
+    "saves": 17391,
+    "comments": 529,
     "picked": false,
     "published": "2026-05-06",
     "tags": [
@@ -9967,11 +19818,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2768774": {
-    "downloads": 3814,
-    "likes": 4210,
-    "prints": 2635,
-    "saves": 13230,
-    "comments": 184,
+    "downloads": 5769,
+    "likes": 5352,
+    "prints": 3649,
+    "saves": 17358,
+    "comments": 235,
     "picked": false,
     "published": "2026-05-07",
     "tags": [
@@ -9990,12 +19841,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2769549": {
+    "downloads": 2765,
+    "likes": 2523,
+    "prints": 1595,
+    "saves": 7769,
+    "comments": 114,
+    "picked": false,
+    "published": "2026-05-07",
+    "tags": [
+      "phone holder",
+      "cat 40",
+      "chill",
+      "gift",
+      "cute"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2771293": {
-    "downloads": 6396,
-    "likes": 2430,
-    "prints": 5575,
-    "saves": 7371,
-    "comments": 250,
+    "downloads": 9879,
+    "likes": 3307,
+    "prints": 7898,
+    "saves": 10132,
+    "comments": 340,
     "picked": false,
     "published": "2026-05-08",
     "tags": [
@@ -10030,11 +19901,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2772314": {
-    "downloads": 4396,
-    "likes": 1873,
-    "prints": 3379,
-    "saves": 5760,
-    "comments": 268,
+    "downloads": 7373,
+    "likes": 2532,
+    "prints": 4893,
+    "saves": 8144,
+    "comments": 398,
     "picked": false,
     "published": "2026-05-08",
     "tags": [
@@ -10107,12 +19978,82 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2775505": {
+    "downloads": 15537,
+    "likes": 3521,
+    "prints": 9877,
+    "saves": 8929,
+    "comments": 555,
+    "picked": false,
+    "published": "2026-05-09",
+    "tags": [
+      "copa do mundo",
+      "wc",
+      "fifa",
+      "panini",
+      "presente",
+      "gift",
+      "sticker",
+      "figurinha",
+      "2026",
+      "world cup",
+      "soccer",
+      "box",
+      "hobby",
+      "acessori",
+      "acessory",
+      "organizer",
+      "storage",
+      "toys",
+      "games",
+      "'collectible art",
+      "american"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2777068": {
+    "downloads": 39672,
+    "likes": 17173,
+    "prints": 30071,
+    "saves": 52880,
+    "comments": 1750,
+    "picked": false,
+    "published": "2026-05-09",
+    "tags": [
+      "bottle",
+      "opener",
+      "beer",
+      "bottle opener",
+      "household",
+      "useful",
+      "cap",
+      "beer opener",
+      "bottle cap",
+      "shooter",
+      "gun",
+      "loud",
+      "fun",
+      "toy",
+      "toy",
+      "funny",
+      "lefthanded",
+      "vatertag",
+      "fathers day"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2783407": {
-    "downloads": 7731,
-    "likes": 8655,
-    "prints": 6581,
-    "saves": 32464,
-    "comments": 352,
+    "downloads": 19153,
+    "likes": 14844,
+    "prints": 13548,
+    "saves": 60027,
+    "comments": 727,
     "picked": false,
     "published": "2026-05-10",
     "tags": [
@@ -10145,11 +20086,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2783835": {
-    "downloads": 19720,
-    "likes": 6334,
-    "prints": 20410,
-    "saves": 20210,
-    "comments": 1488,
+    "downloads": 32673,
+    "likes": 8584,
+    "prints": 30128,
+    "saves": 28597,
+    "comments": 1923,
     "picked": false,
     "published": "2026-05-10",
     "tags": [
@@ -10167,11 +20108,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2786539": {
-    "downloads": 5548,
-    "likes": 3350,
-    "prints": 3146,
-    "saves": 11159,
-    "comments": 129,
+    "downloads": 9256,
+    "likes": 4660,
+    "prints": 4630,
+    "saves": 15609,
+    "comments": 165,
     "picked": false,
     "published": "2026-05-11",
     "tags": [
@@ -10193,11 +20134,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2787704": {
-    "downloads": 9215,
-    "likes": 8189,
-    "prints": 11851,
-    "saves": 24004,
-    "comments": 643,
+    "downloads": 22783,
+    "likes": 12917,
+    "prints": 22294,
+    "saves": 39066,
+    "comments": 1287,
     "picked": false,
     "published": "2026-05-11",
     "tags": [
@@ -10212,7 +20153,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "phone accessory",
       "phone",
       "iphone",
-      "cable"
+      "cable",
+      "protector",
+      "home",
+      "decor"
     ],
     "cats": [
       "Other Tools",
@@ -10220,11 +20164,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2787968": {
-    "downloads": 1900,
-    "likes": 2420,
-    "prints": 1409,
-    "saves": 7641,
-    "comments": 157,
+    "downloads": 3427,
+    "likes": 3423,
+    "prints": 2193,
+    "saves": 11215,
+    "comments": 224,
     "picked": false,
     "published": "2026-05-11",
     "tags": [
@@ -10258,12 +20202,107 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2797512": {
+    "downloads": 2950,
+    "likes": 2945,
+    "prints": 3097,
+    "saves": 6974,
+    "comments": 179,
+    "picked": false,
+    "published": "2026-05-14",
+    "tags": [
+      "father",
+      "hero",
+      "illusion",
+      "father's day",
+      "gift card",
+      "gift card holder",
+      "present",
+      "father's day present",
+      "ambigram",
+      "rotational ambigram",
+      "heterogram",
+      "dad",
+      "daddy",
+      "fathersday",
+      "best dad",
+      "dada",
+      "papa",
+      "gift"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2798524": {
+    "downloads": 901,
+    "likes": 1258,
+    "prints": 473,
+    "saves": 3515,
+    "comments": 30,
+    "picked": false,
+    "published": "2026-05-14",
+    "tags": [
+      "baki",
+      "calisthenics",
+      "fitness",
+      "ultradetailed",
+      "anime",
+      "manga",
+      "anatomy",
+      "gym"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "2801530": {
+    "downloads": 3294,
+    "likes": 3406,
+    "prints": 1829,
+    "saves": 10727,
+    "comments": 299,
+    "picked": false,
+    "published": "2026-05-14",
+    "tags": [
+      "scultura",
+      "moderno",
+      "scultura astratta moderna",
+      "scultura astratta",
+      "arte del viso",
+      "minimalista",
+      "minimal",
+      "scultura emotiva",
+      "persone",
+      "facce",
+      "face",
+      "arte",
+      "art",
+      "art",
+      "arte astratta",
+      "scultura 3d",
+      "arte 3d",
+      "decorazione",
+      "'decor",
+      "decor",
+      "arredamento",
+      "arredamento per la casa",
+      "volto astratto",
+      "arte contemporanea"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "2801921": {
-    "downloads": 1654,
-    "likes": 823,
-    "prints": 1692,
-    "saves": 2382,
-    "comments": 112,
+    "downloads": 2465,
+    "likes": 1067,
+    "prints": 2276,
+    "saves": 3247,
+    "comments": 167,
     "picked": false,
     "published": "2026-05-14",
     "tags": [
@@ -10277,8 +20316,6 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "spiral 3d print",
       "spiral ball",
       "fidget",
-      "fidget",
-      "toy",
       "toy",
       "fidget toy",
       "spike",
@@ -10290,7 +20327,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "sensory",
       "sense",
       "sensory activities",
-      "sensory aid"
+      "sensory aid",
+      "mini",
+      "small"
     ],
     "cats": [
       "Other Toys & Games",
@@ -10298,11 +20337,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2802730": {
-    "downloads": 7784,
-    "likes": 8910,
-    "prints": 3979,
-    "saves": 26538,
-    "comments": 271,
+    "downloads": 12727,
+    "likes": 11680,
+    "prints": 6261,
+    "saves": 35983,
+    "comments": 398,
     "picked": true,
     "published": "2026-05-15",
     "tags": [
@@ -10324,11 +20363,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2810709": {
-    "downloads": 248,
-    "likes": 278,
-    "prints": 150,
-    "saves": 702,
-    "comments": 18,
+    "downloads": 306,
+    "likes": 313,
+    "prints": 181,
+    "saves": 827,
+    "comments": 21,
     "picked": false,
     "published": "2026-05-17",
     "tags": [
@@ -10363,11 +20402,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2811814": {
-    "downloads": 6371,
-    "likes": 3929,
-    "prints": 2619,
-    "saves": 11738,
-    "comments": 67,
+    "downloads": 11039,
+    "likes": 5294,
+    "prints": 4645,
+    "saves": 16688,
+    "comments": 91,
     "picked": false,
     "published": "2026-05-17",
     "tags": [
@@ -10394,12 +20433,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2812978": {
+    "downloads": 9915,
+    "likes": 3263,
+    "prints": 2741,
+    "saves": 10505,
+    "comments": 182,
+    "picked": false,
+    "published": "2026-05-17",
+    "tags": [
+      "desk organizer",
+      "pen holder",
+      "pen",
+      "holder",
+      "custom name",
+      "customizable",
+      "name",
+      "personalized",
+      "gift",
+      "personalized gift",
+      "gift idea",
+      "office decor",
+      "desk storage",
+      "organizer",
+      "pencil holder",
+      "3d text",
+      "desk",
+      "teacher gift",
+      "dad gift",
+      "mom gift",
+      "gadget",
+      "pen stand",
+      "personalized name"
+    ],
+    "cats": [
+      "Make My Desk Organizer",
+      "Generative 3D Model"
+    ]
+  },
   "2814241": {
-    "downloads": 13171,
-    "likes": 7975,
-    "prints": 12225,
-    "saves": 14240,
-    "comments": 573,
+    "downloads": 22842,
+    "likes": 11830,
+    "prints": 18749,
+    "saves": 21444,
+    "comments": 796,
     "picked": false,
     "published": "2026-05-17",
     "tags": [
@@ -10416,12 +20493,42 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2815671": {
+    "downloads": 9873,
+    "likes": 3701,
+    "prints": 8240,
+    "saves": 12486,
+    "comments": 401,
+    "picked": false,
+    "published": "2026-05-18",
+    "tags": [
+      "fidget clicker",
+      "fidget clicker button",
+      "fidget clicker customisable",
+      "fidget clicker de rueda",
+      "fidget clicker fidgettoy clicky antistress mechani",
+      "fidget",
+      "fidget",
+      "fidget 12",
+      "fidget 2 click",
+      "fidget 2 double gear",
+      "clicker",
+      "clicker bar",
+      "clicker base",
+      "clicker button",
+      "clicker button fidget"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2815953": {
-    "downloads": 3673,
-    "likes": 1764,
-    "prints": 2608,
-    "saves": 6273,
-    "comments": 182,
+    "downloads": 6137,
+    "likes": 2371,
+    "prints": 4060,
+    "saves": 8985,
+    "comments": 253,
     "picked": false,
     "published": "2026-05-18",
     "tags": [
@@ -10456,11 +20563,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2821771": {
-    "downloads": 3762,
-    "likes": 501,
-    "prints": 2609,
-    "saves": 1088,
-    "comments": 98,
+    "downloads": 4660,
+    "likes": 545,
+    "prints": 3109,
+    "saves": 1239,
+    "comments": 119,
     "picked": false,
     "published": "2026-05-19",
     "tags": [
@@ -10475,11 +20582,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2822595": {
-    "downloads": 5647,
-    "likes": 4772,
-    "prints": 4644,
-    "saves": 16072,
-    "comments": 337,
+    "downloads": 8065,
+    "likes": 5421,
+    "prints": 6260,
+    "saves": 18686,
+    "comments": 413,
     "picked": false,
     "published": "2026-05-19",
     "tags": [
@@ -10513,12 +20620,86 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2830160": {
+    "downloads": 2605,
+    "likes": 2542,
+    "prints": 1674,
+    "saves": 6083,
+    "comments": 222,
+    "picked": false,
+    "published": "2026-05-21",
+    "tags": [
+      "basket",
+      "basket ball",
+      "chain",
+      "ball",
+      "printinplace"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "2830492": {
+    "downloads": 5321,
+    "likes": 3570,
+    "prints": 2128,
+    "saves": 13005,
+    "comments": 215,
+    "picked": false,
+    "published": "2026-05-21",
+    "tags": [
+      "dog",
+      "bowl",
+      "tigela",
+      "cachorro",
+      "gato",
+      "pet",
+      "pets",
+      "animais",
+      "comedouro",
+      "feeder",
+      "feed",
+      "food",
+      "water",
+      "nome",
+      "personalizado",
+      "custom",
+      "name",
+      "parametrico",
+      "parametric"
+    ],
+    "cats": [
+      "Pets",
+      "Household"
+    ]
+  },
+  "2833249": {
+    "downloads": 235,
+    "likes": 184,
+    "prints": 164,
+    "saves": 583,
+    "comments": 23,
+    "picked": false,
+    "published": "2026-05-22",
+    "tags": [
+      "jerusalem",
+      "ancient 3d model",
+      "diorama",
+      "miniature",
+      "history"
+    ],
+    "cats": [
+      "Geography",
+      "Education"
+    ]
+  },
   "2833854": {
-    "downloads": 1886,
-    "likes": 1956,
-    "prints": 958,
-    "saves": 5535,
-    "comments": 133,
+    "downloads": 2121,
+    "likes": 2077,
+    "prints": 1081,
+    "saves": 6007,
+    "comments": 146,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -10552,11 +20733,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2835386": {
-    "downloads": 2179,
-    "likes": 1174,
-    "prints": 2767,
-    "saves": 3113,
-    "comments": 124,
+    "downloads": 10450,
+    "likes": 3291,
+    "prints": 9383,
+    "saves": 9129,
+    "comments": 346,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -10589,11 +20770,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2835851": {
-    "downloads": 568,
-    "likes": 728,
-    "prints": 191,
-    "saves": 2217,
-    "comments": 19,
+    "downloads": 1213,
+    "likes": 1171,
+    "prints": 367,
+    "saves": 3641,
+    "comments": 46,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -10612,12 +20793,110 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2837551": {
+    "downloads": 1027,
+    "likes": 703,
+    "prints": 856,
+    "saves": 2043,
+    "comments": 30,
+    "picked": false,
+    "published": "2026-05-23",
+    "tags": [
+      "烟灰缸",
+      "克罗心",
+      "暗黑",
+      "十字架",
+      "哥特",
+      "奢侈品",
+      "lv",
+      "louis vuitton",
+      "摆件",
+      "桌面",
+      "装饰",
+      "实用",
+      "烟",
+      "烟灰",
+      "高级",
+      "小众",
+      "工位",
+      "精致"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2839540": {
+    "downloads": 10176,
+    "likes": 3498,
+    "prints": 6947,
+    "saves": 7986,
+    "comments": 645,
+    "picked": false,
+    "published": "2026-05-23",
+    "tags": [
+      "airless basketball",
+      "mini",
+      "airless",
+      "ball",
+      "basketball"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "2841083": {
+    "downloads": 393,
+    "likes": 424,
+    "prints": 196,
+    "saves": 1027,
+    "comments": 13,
+    "picked": false,
+    "published": "2026-05-24",
+    "tags": [
+      "kaws",
+      "kaws",
+      "kaws companion",
+      "hype beast",
+      "hypebeast accessory",
+      "hypebeast",
+      "bearbrick"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "2842526": {
+    "downloads": 3480,
+    "likes": 1014,
+    "prints": 3406,
+    "saves": 3773,
+    "comments": 112,
+    "picked": false,
+    "published": "2026-05-24",
+    "tags": [
+      "zyn",
+      "zyn accessory",
+      "snus",
+      "snus accessory",
+      "organizer",
+      "card",
+      "compact",
+      "wallet"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "2844257": {
-    "downloads": 1928,
-    "likes": 1679,
-    "prints": 1503,
-    "saves": 6145,
-    "comments": 145,
+    "downloads": 3093,
+    "likes": 2239,
+    "prints": 2238,
+    "saves": 8518,
+    "comments": 179,
     "picked": false,
     "published": "2026-05-24",
     "tags": [
@@ -10652,11 +20931,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2845609": {
-    "downloads": 11890,
-    "likes": 10117,
-    "prints": 5429,
-    "saves": 29882,
-    "comments": 929,
+    "downloads": 17479,
+    "likes": 13234,
+    "prints": 7936,
+    "saves": 41094,
+    "comments": 1311,
     "picked": true,
     "published": "2026-05-25",
     "tags": [
@@ -10691,11 +20970,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2845840": {
-    "downloads": 8806,
-    "likes": 4835,
-    "prints": 9464,
-    "saves": 14473,
-    "comments": 695,
+    "downloads": 13807,
+    "likes": 6452,
+    "prints": 13580,
+    "saves": 20977,
+    "comments": 956,
     "picked": false,
     "published": "2026-05-25",
     "tags": [
@@ -10714,12 +20993,81 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2851979": {
+    "downloads": 17365,
+    "likes": 12002,
+    "prints": 15825,
+    "saves": 42814,
+    "comments": 786,
+    "picked": false,
+    "published": "2026-05-26",
+    "tags": [
+      "olive oil",
+      "olive",
+      "oil",
+      "passthrough",
+      "play",
+      "toy",
+      "fun"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "2856174": {
+    "downloads": 93288,
+    "likes": 26904,
+    "prints": 80599,
+    "saves": 86103,
+    "comments": 3488,
+    "picked": false,
+    "published": "2026-05-27",
+    "tags": [
+      "fidget",
+      "toy",
+      "dumpling",
+      "tiny",
+      "kawaii",
+      "keychain",
+      "keyring",
+      "gift",
+      "cute"
+    ],
+    "cats": [
+      "Other Miniatures",
+      "Miniatures"
+    ]
+  },
+  "2859103": {
+    "downloads": 9651,
+    "likes": 3563,
+    "prints": 5352,
+    "saves": 9449,
+    "comments": 421,
+    "picked": false,
+    "published": "2026-05-28",
+    "tags": [
+      "cristianoronaldo",
+      "ronaldo",
+      "cr7",
+      "legend",
+      "football",
+      "figurine",
+      "toys",
+      "portugal"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2861823": {
-    "downloads": 4184,
-    "likes": 1521,
-    "prints": 4968,
-    "saves": 3704,
-    "comments": 228,
+    "downloads": 8089,
+    "likes": 2189,
+    "prints": 8185,
+    "saves": 5563,
+    "comments": 355,
     "picked": false,
     "published": "2026-05-29",
     "tags": [
@@ -10753,11 +21101,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2862015": {
+    "downloads": 454,
+    "likes": 572,
+    "prints": 358,
+    "saves": 1855,
+    "comments": 39,
+    "picked": false,
+    "published": "2026-05-29",
+    "tags": [
+      "magnetic box",
+      "sliding box",
+      "modular box",
+      "modular organizer",
+      "pill case",
+      "travel organizer",
+      "edc box",
+      "edc organizer",
+      "small parts box",
+      "screw organizer",
+      "electronics organizer",
+      "component box",
+      "storage box",
+      "pocket box",
+      "magnet closure",
+      "press fit magnets",
+      "drop safe",
+      "customizable insert",
+      "grid organizer",
+      "3d printed box",
+      "zyn box",
+      "zyn",
+      "snus",
+      "quit snus"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2863365": {
-    "downloads": 49,
-    "likes": 145,
-    "prints": 25,
-    "saves": 454,
+    "downloads": 111,
+    "likes": 204,
+    "prints": 50,
+    "saves": 621,
     "comments": 1,
     "picked": false,
     "published": "2026-05-29",
@@ -10786,12 +21173,56 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2863505": {
+    "downloads": 2831,
+    "likes": 1617,
+    "prints": 1997,
+    "saves": 5515,
+    "comments": 68,
+    "picked": false,
+    "published": "2026-05-29",
+    "tags": [
+      "bic",
+      "lighter",
+      "case",
+      "sleeve",
+      "keychain",
+      "pattern"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "2864475": {
+    "downloads": 12281,
+    "likes": 6495,
+    "prints": 9359,
+    "saves": 20372,
+    "comments": 438,
+    "picked": false,
+    "published": "2026-05-29",
+    "tags": [
+      "fidget",
+      "fidget",
+      "mechanical",
+      "keyboard",
+      "switch",
+      "fun",
+      "toy",
+      "handheld"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2864973": {
-    "downloads": 2631,
-    "likes": 2199,
-    "prints": 1608,
-    "saves": 5823,
-    "comments": 198,
+    "downloads": 2833,
+    "likes": 2286,
+    "prints": 1712,
+    "saves": 6077,
+    "comments": 214,
     "picked": false,
     "published": "2026-05-30",
     "tags": [
@@ -10817,12 +21248,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2865905": {
+    "downloads": 267,
+    "likes": 214,
+    "prints": 134,
+    "saves": 574,
+    "comments": 13,
+    "picked": false,
+    "published": "2026-05-30",
+    "tags": [
+      "kaws",
+      "kaws",
+      "kaws ams",
+      "kaws art",
+      "kaws bearbrick",
+      "bearbrick",
+      "bearbrickremix",
+      "kaws companion",
+      "hype",
+      "hypebeast",
+      "hypebeast accessory",
+      "hypebeast decor",
+      "figure",
+      "sculpture",
+      "easy 3d print",
+      "supreme",
+      "palace",
+      "bape",
+      "sneaker",
+      "sneaker accessories",
+      "sneakerhead",
+      "sneakerhead decor",
+      "chromehearts",
+      "designertoy"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "2868512": {
-    "downloads": 1919,
-    "likes": 3040,
-    "prints": 1497,
-    "saves": 8937,
-    "comments": 119,
+    "downloads": 2764,
+    "likes": 3768,
+    "prints": 2102,
+    "saves": 11227,
+    "comments": 163,
     "picked": false,
     "published": "2026-05-30",
     "tags": [
@@ -10857,11 +21327,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2868647": {
-    "downloads": 6612,
-    "likes": 2825,
-    "prints": 3321,
-    "saves": 9902,
-    "comments": 49,
+    "downloads": 10052,
+    "likes": 3509,
+    "prints": 4935,
+    "saves": 12412,
+    "comments": 63,
     "picked": false,
     "published": "2026-05-30",
     "tags": [
@@ -10887,12 +21357,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2868977": {
+    "downloads": 1047,
+    "likes": 858,
+    "prints": 710,
+    "saves": 3177,
+    "comments": 33,
+    "picked": false,
+    "published": "2026-05-31",
+    "tags": [
+      "容器",
+      "桌面",
+      "罐子",
+      "花盆",
+      "储物",
+      "容器储物盒",
+      "有趣",
+      "笔筒",
+      "收纳"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2869418": {
-    "downloads": 7135,
-    "likes": 3435,
-    "prints": 6867,
-    "saves": 9181,
-    "comments": 436,
+    "downloads": 10825,
+    "likes": 4564,
+    "prints": 9674,
+    "saves": 12735,
+    "comments": 622,
     "picked": false,
     "published": "2026-05-31",
     "tags": [
@@ -10914,11 +21408,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2870508": {
-    "downloads": 1035,
-    "likes": 1571,
-    "prints": 644,
-    "saves": 4483,
-    "comments": 75,
+    "downloads": 1446,
+    "likes": 1711,
+    "prints": 844,
+    "saves": 5040,
+    "comments": 86,
     "picked": false,
     "published": "2026-05-31",
     "tags": [
@@ -10941,12 +21435,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "2872552": {
+    "downloads": 8427,
+    "likes": 5106,
+    "prints": 5249,
+    "saves": 15986,
+    "comments": 258,
+    "picked": false,
+    "published": "2026-05-31",
+    "tags": [
+      "art",
+      "art",
+      "sculpture",
+      "car",
+      "carmodel",
+      "racecar",
+      "f1",
+      "f1",
+      "f1 covered",
+      "covered",
+      "unveiling",
+      "covered car",
+      "car model",
+      "modelcar",
+      "model car",
+      "racing",
+      "automotive",
+      "auto",
+      "automotive 3d",
+      "automotive accesories",
+      "automotive art",
+      "garage art",
+      "gearhead",
+      "racing art"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "2872917": {
-    "downloads": 215,
-    "likes": 310,
-    "prints": 82,
-    "saves": 817,
-    "comments": 19,
+    "downloads": 354,
+    "likes": 408,
+    "prints": 138,
+    "saves": 1116,
+    "comments": 27,
     "picked": false,
     "published": "2026-05-31",
     "tags": [
@@ -10980,12 +21513,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2873592": {
+    "downloads": 3282,
+    "likes": 4697,
+    "prints": 2508,
+    "saves": 13505,
+    "comments": 293,
+    "picked": false,
+    "published": "2026-06-01",
+    "tags": [
+      "loki",
+      "cat",
+      "kitty",
+      "mask",
+      "costume",
+      "helmet",
+      "asgard",
+      "thor",
+      "marvel"
+    ],
+    "cats": [
+      "Pets",
+      "Household"
+    ]
+  },
   "2875932": {
-    "downloads": 9289,
-    "likes": 2182,
-    "prints": 11627,
-    "saves": 6209,
-    "comments": 639,
+    "downloads": 20293,
+    "likes": 3608,
+    "prints": 20647,
+    "saves": 10803,
+    "comments": 1081,
     "picked": false,
     "published": "2026-06-01",
     "tags": [
@@ -11019,12 +21576,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2876412": {
+    "downloads": 3945,
+    "likes": 1684,
+    "prints": 2925,
+    "saves": 5688,
+    "comments": 338,
+    "picked": false,
+    "published": "2026-06-01",
+    "tags": [
+      "fidget",
+      "keyboard switch",
+      "mechanical switch",
+      "mx switch",
+      "mechanical keyboard",
+      "key switch",
+      "clicky switch",
+      "dodecahedron",
+      "dodecahedral",
+      "geometric",
+      "geometry",
+      "12 sided",
+      "sphere",
+      "pocket toy",
+      "palm toy",
+      "tactile ball",
+      "assembly",
+      "modular",
+      "geek",
+      "fun",
+      "relaxing",
+      "focus toy",
+      "stress relief",
+      "stress toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2876996": {
-    "downloads": 11316,
-    "likes": 5280,
-    "prints": 5489,
-    "saves": 20425,
-    "comments": 239,
+    "downloads": 28625,
+    "likes": 11123,
+    "prints": 12057,
+    "saves": 44390,
+    "comments": 390,
     "picked": false,
     "published": "2026-06-01",
     "tags": [
@@ -11059,11 +21655,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2885863": {
-    "downloads": 21632,
-    "likes": 7448,
-    "prints": 24835,
-    "saves": 21114,
-    "comments": 1265,
+    "downloads": 51544,
+    "likes": 12277,
+    "prints": 44928,
+    "saves": 36970,
+    "comments": 2442,
     "picked": false,
     "published": "2026-06-03",
     "tags": [
@@ -11087,12 +21683,90 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2892860": {
+    "downloads": 643,
+    "likes": 509,
+    "prints": 249,
+    "saves": 1392,
+    "comments": 9,
+    "picked": false,
+    "published": "2026-06-05",
+    "tags": [
+      "kaws",
+      "designer-spielzeug",
+      "kunstspielzeug",
+      "sammlerstueck",
+      "moderne kunst",
+      "skulptur",
+      "figur",
+      "charakter",
+      "stilisiert",
+      "aesthetisch",
+      "minimalistisch",
+      "premiumfigurine",
+      "graue figur",
+      "gekreuzte augen",
+      "spielfigur",
+      "anzeige",
+      "ausstellungsstueck",
+      "schreibtisch-deko",
+      "heimeinrichtung",
+      "zimmerdekoration",
+      "regal-deko",
+      "wanddekoration",
+      "sammlerfigur",
+      "vinyl-spielzeug-stil"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "2902493": {
+    "downloads": 1894,
+    "likes": 2291,
+    "prints": 1355,
+    "saves": 7361,
+    "comments": 171,
+    "picked": false,
+    "published": "2026-06-07",
+    "tags": [
+      "nike",
+      "nike",
+      "nike sock pot",
+      "nike socks",
+      "socks",
+      "vase",
+      "vase mode",
+      "vases",
+      "pots",
+      "nike vase",
+      "nike decor",
+      "nike decoration",
+      "nike pot",
+      "bases",
+      "jordan",
+      "room decoration",
+      "nike sock",
+      "pot",
+      "nike shoes",
+      "home decoration",
+      "room",
+      "streetwear decoration",
+      "air force",
+      "home furnishings"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2909692": {
-    "downloads": 14845,
-    "likes": 9508,
-    "prints": 13660,
-    "saves": 32303,
-    "comments": 1226,
+    "downloads": 15558,
+    "likes": 9904,
+    "prints": 14111,
+    "saves": 34466,
+    "comments": 1312,
     "picked": true,
     "published": "2026-06-09",
     "tags": [
@@ -11122,11 +21796,43 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2914435": {
+    "downloads": 565,
+    "likes": 421,
+    "prints": 419,
+    "saves": 1190,
+    "comments": 8,
+    "picked": false,
+    "published": "2026-06-10",
+    "tags": [
+      "clipper",
+      "clipper",
+      "clipper accessories",
+      "chrome hearts",
+      "chrome",
+      "cross",
+      "lighter",
+      "lighter accessories",
+      "lighter accessory",
+      "smoker",
+      "smoker accessories",
+      "smoker accessory",
+      "tuff",
+      "fashion",
+      "fashion 2026",
+      "fashion accent",
+      "fashion accesories"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
   "2914835": {
-    "downloads": 3,
-    "likes": 2,
-    "prints": 4,
-    "saves": 8,
+    "downloads": 12,
+    "likes": 5,
+    "prints": 11,
+    "saves": 20,
     "comments": 0,
     "picked": false,
     "published": "2026-06-10",
@@ -11161,12 +21867,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2919430": {
+    "downloads": 3750,
+    "likes": 2435,
+    "prints": 2749,
+    "saves": 7679,
+    "comments": 216,
+    "picked": false,
+    "published": "2026-06-11",
+    "tags": [
+      "3d printed gift",
+      "fathers day",
+      "father's day gift",
+      "dad gift",
+      "father daughter",
+      "father son decor",
+      "family sculpture",
+      "family decoration",
+      "heart-sculpture",
+      "statue",
+      "gift for dad",
+      "desk decor",
+      "a special gift for mom and father",
+      "a special gift for father",
+      "a special gift for father and daughter - father and son",
+      "a special gift",
+      "regalo",
+      "geschenk auto fan",
+      "family",
+      "families",
+      "father gift",
+      "dad days",
+      "dads",
+      "dads day"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2919882": {
-    "downloads": 6215,
-    "likes": 2488,
-    "prints": 5383,
-    "saves": 7685,
-    "comments": 176,
+    "downloads": 13480,
+    "likes": 3892,
+    "prints": 9927,
+    "saves": 12570,
+    "comments": 359,
     "picked": false,
     "published": "2026-06-11",
     "tags": [
@@ -11189,12 +21934,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "2926008": {
+    "downloads": 8898,
+    "likes": 7639,
+    "prints": 8760,
+    "saves": 22478,
+    "comments": 401,
+    "picked": false,
+    "published": "2026-06-13",
+    "tags": [
+      "stand",
+      "wall",
+      "wallphone",
+      "charger",
+      "cable management",
+      "cable management 16mm"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2927155": {
-    "downloads": 733,
-    "likes": 501,
-    "prints": 900,
-    "saves": 1867,
-    "comments": 49,
+    "downloads": 1969,
+    "likes": 843,
+    "prints": 1905,
+    "saves": 3412,
+    "comments": 89,
     "picked": false,
     "published": "2026-06-13",
     "tags": [
@@ -11219,12 +21985,106 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2927689": {
+    "downloads": 2895,
+    "likes": 3428,
+    "prints": 2066,
+    "saves": 11168,
+    "comments": 61,
+    "picked": false,
+    "published": "2026-06-13",
+    "tags": [
+      "car",
+      "car hook",
+      "car phone holder"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "2928245": {
+    "downloads": 3863,
+    "likes": 3085,
+    "prints": 3364,
+    "saves": 6557,
+    "comments": 282,
+    "picked": false,
+    "published": "2026-06-13",
+    "tags": [
+      "keychain",
+      "dad",
+      "car",
+      "father",
+      "present",
+      "decoration",
+      "gift",
+      "mum",
+      "mom",
+      "family",
+      "fathersday",
+      "birthday",
+      "mothersday",
+      "names"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "2934729": {
+    "downloads": 9437,
+    "likes": 3897,
+    "prints": 4455,
+    "saves": 15682,
+    "comments": 198,
+    "picked": false,
+    "published": "2026-06-15",
+    "tags": [
+      "laptop stand",
+      "laptop",
+      "macbook",
+      "laptop holder",
+      "macbook holder",
+      "macbook stand",
+      "macbook",
+      "office",
+      "office 3d accessories"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "2944469": {
+    "downloads": 811,
+    "likes": 911,
+    "prints": 333,
+    "saves": 2798,
+    "comments": 31,
+    "picked": false,
+    "published": "2026-06-17",
+    "tags": [
+      "japan",
+      "mask",
+      "oni",
+      "serpente",
+      "snake",
+      "quadro",
+      "bassorilievo",
+      "wall"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "2944726": {
-    "downloads": 11087,
-    "likes": 6484,
-    "prints": 9352,
-    "saves": 17235,
-    "comments": 388,
+    "downloads": 21086,
+    "likes": 9400,
+    "prints": 14608,
+    "saves": 25909,
+    "comments": 600,
     "picked": false,
     "published": "2026-06-17",
     "tags": [
@@ -11242,12 +22102,68 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2945633": {
+    "downloads": 125,
+    "likes": 445,
+    "prints": 47,
+    "saves": 949,
+    "comments": 39,
+    "picked": false,
+    "published": "2026-06-17",
+    "tags": [
+      "cheat",
+      "cheat sheet",
+      "eduacation",
+      "retactable",
+      "help",
+      "acsesiories",
+      "a1 a1 mini",
+      "no ams",
+      "no supports",
+      "edc",
+      "student"
+    ],
+    "cats": [
+      "Other Education Models",
+      "Education"
+    ]
+  },
+  "2953328": {
+    "downloads": 1708,
+    "likes": 2119,
+    "prints": 1339,
+    "saves": 6141,
+    "comments": 83,
+    "picked": false,
+    "published": "2026-06-19",
+    "tags": [
+      "bic",
+      "lighter",
+      "fight",
+      "fight club",
+      "fincher",
+      "movie",
+      "prop",
+      "sleeve",
+      "cool",
+      "smoke",
+      "smoker",
+      "gadget",
+      "fire",
+      "stoner",
+      "case"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2955037": {
-    "downloads": 6255,
-    "likes": 6753,
-    "prints": 5643,
-    "saves": 25984,
-    "comments": 430,
+    "downloads": 9466,
+    "likes": 8092,
+    "prints": 7653,
+    "saves": 32953,
+    "comments": 614,
     "picked": false,
     "published": "2026-06-20",
     "tags": [
@@ -11265,7 +22181,16 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "colors",
       "watercolor",
       "tempera",
-      "accessories"
+      "accessories",
+      "box",
+      "storage",
+      "tool",
+      "organization",
+      "container",
+      "desk",
+      "workshop",
+      "stackable",
+      "modular"
     ],
     "cats": [
       "Organizers",
@@ -11273,11 +22198,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2956325": {
-    "downloads": 1311,
-    "likes": 365,
-    "prints": 1194,
-    "saves": 968,
-    "comments": 86,
+    "downloads": 1848,
+    "likes": 441,
+    "prints": 1623,
+    "saves": 1191,
+    "comments": 110,
     "picked": false,
     "published": "2026-06-20",
     "tags": [
@@ -11311,12 +22236,94 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2968430": {
+    "downloads": 17550,
+    "likes": 5140,
+    "prints": 14139,
+    "saves": 18426,
+    "comments": 508,
+    "picked": false,
+    "published": "2026-06-23",
+    "tags": [
+      "bottle opener",
+      "can opener",
+      "nail saver",
+      "soda",
+      "can",
+      "bottle",
+      "beer",
+      "opener",
+      "bottle cap opener",
+      "cap opener"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "2968905": {
+    "downloads": 4614,
+    "likes": 3000,
+    "prints": 3525,
+    "saves": 11818,
+    "comments": 214,
+    "picked": false,
+    "published": "2026-06-23",
+    "tags": [
+      "japandi",
+      "japandi art",
+      "erdmaennchen"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "2970159": {
+    "downloads": 69,
+    "likes": 112,
+    "prints": 70,
+    "saves": 428,
+    "comments": 6,
+    "picked": false,
+    "published": "2026-06-24",
+    "tags": [
+      "apple",
+      "napkin",
+      "ring",
+      "apple napkin ring",
+      "napkin ring",
+      "napkin rings",
+      "napkin holder",
+      "napkin ring holder",
+      "table decor",
+      "table setting",
+      "place setting",
+      "dining decor",
+      "dinner table",
+      "table accessory",
+      "elegant decor",
+      "modern decor",
+      "home decor",
+      "kitchen decor",
+      "apple decor",
+      "storage container",
+      "woven container",
+      "hostess gift",
+      "wedding table",
+      "formal dining"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2983933": {
-    "downloads": 2853,
-    "likes": 1510,
-    "prints": 2752,
-    "saves": 3416,
-    "comments": 121,
+    "downloads": 4165,
+    "likes": 1954,
+    "prints": 3603,
+    "saves": 4468,
+    "comments": 178,
     "picked": false,
     "published": "2026-06-27",
     "tags": [
@@ -11351,11 +22358,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2984861": {
-    "downloads": 12966,
-    "likes": 3302,
-    "prints": 15282,
-    "saves": 9517,
-    "comments": 803,
+    "downloads": 22190,
+    "likes": 4674,
+    "prints": 23217,
+    "saves": 14110,
+    "comments": 1187,
     "picked": false,
     "published": "2026-06-28",
     "tags": [
@@ -11390,11 +22397,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2989019": {
-    "downloads": 1132,
-    "likes": 280,
-    "prints": 1144,
-    "saves": 652,
-    "comments": 82,
+    "downloads": 1768,
+    "likes": 366,
+    "prints": 1614,
+    "saves": 903,
+    "comments": 104,
     "picked": false,
     "published": "2026-06-29",
     "tags": [
@@ -11428,12 +22435,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2989492": {
+    "downloads": 20805,
+    "likes": 11527,
+    "prints": 21978,
+    "saves": 37213,
+    "comments": 2564,
+    "picked": false,
+    "published": "2026-06-29",
+    "tags": [
+      "ghost",
+      "can sleeve",
+      "can holder",
+      "8oz",
+      "12oz",
+      "12oz can",
+      "16oz can",
+      "can koozie",
+      "can coozie",
+      "halloween",
+      "halloween",
+      "can holder 12oz",
+      "can cooler",
+      "spooky",
+      "spooky 3d model",
+      "spooky 3d file",
+      "drinkware",
+      "drinkware accessories",
+      "drinkware accessory",
+      "can",
+      "coozie",
+      "coozie can holder",
+      "koozie",
+      "koozie accessories"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2991458": {
-    "downloads": 4807,
-    "likes": 3210,
-    "prints": 5055,
-    "saves": 12388,
-    "comments": 180,
+    "downloads": 16317,
+    "likes": 6494,
+    "prints": 12418,
+    "saves": 26928,
+    "comments": 460,
     "picked": false,
     "published": "2026-06-29",
     "tags": [
@@ -11468,11 +22514,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2992041": {
-    "downloads": 141,
-    "likes": 89,
-    "prints": 165,
-    "saves": 254,
-    "comments": 14,
+    "downloads": 169,
+    "likes": 101,
+    "prints": 186,
+    "saves": 305,
+    "comments": 16,
     "picked": false,
     "published": "2026-06-29",
     "tags": [
@@ -11506,12 +22552,139 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2999228": {
+    "downloads": 66097,
+    "likes": 12440,
+    "prints": 54209,
+    "saves": 43788,
+    "comments": 2671,
+    "picked": false,
+    "published": "2026-07-01",
+    "tags": [
+      "whistle",
+      "whistle 125db",
+      "outdoor",
+      "funny",
+      "funny 2025",
+      "strong",
+      "loud",
+      "power",
+      "power",
+      "design",
+      "design",
+      "gadget",
+      "3d",
+      "3d 3d艺术",
+      "3d print",
+      "3d",
+      "print",
+      "print 3d",
+      "child",
+      "children",
+      "emergency",
+      "emergency"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3000181": {
+    "downloads": 15538,
+    "likes": 7926,
+    "prints": 14336,
+    "saves": 25413,
+    "comments": 475,
+    "picked": false,
+    "published": "2026-07-01",
+    "tags": [
+      "monkey",
+      "banana",
+      "holder",
+      "funny",
+      "fastprint",
+      "fruit",
+      "hook",
+      "hanger",
+      "kitchen",
+      "storage",
+      "home",
+      "fruit holder",
+      "3d print",
+      "funny2026",
+      "monkeybanana",
+      "superfastprint",
+      "supports"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3002104": {
+    "downloads": 675,
+    "likes": 718,
+    "prints": 325,
+    "saves": 2149,
+    "comments": 57,
+    "picked": false,
+    "published": "2026-07-02",
+    "tags": [
+      "levi",
+      "ackerman",
+      "leviackerman",
+      "beasttitan",
+      "bestia",
+      "titan",
+      "titanbestia",
+      "attackontitan",
+      "shingekinokyojin",
+      "shingeki no kiojin",
+      "snk",
+      "diorama",
+      "statue",
+      "anime",
+      "manga",
+      "collectible",
+      "actionfigure",
+      "levi-vs-beast-titan",
+      "geekdecor",
+      "miniature",
+      "pirus"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3002583": {
+    "downloads": 109,
+    "likes": 209,
+    "prints": 27,
+    "saves": 648,
+    "comments": 2,
+    "picked": false,
+    "published": "2026-07-02",
+    "tags": [
+      "kaws",
+      "kaws",
+      "kaws art",
+      "deco",
+      "sujetalibros",
+      "estetic",
+      "art"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3003734": {
-    "downloads": 5462,
-    "likes": 2223,
-    "prints": 6817,
-    "saves": 7093,
-    "comments": 300,
+    "downloads": 21060,
+    "likes": 5107,
+    "prints": 18183,
+    "saves": 17468,
+    "comments": 859,
     "picked": false,
     "published": "2026-07-02",
     "tags": [
@@ -11540,11 +22713,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3003957": {
-    "downloads": 3782,
-    "likes": 3609,
-    "prints": 3700,
-    "saves": 9543,
-    "comments": 135,
+    "downloads": 15286,
+    "likes": 9940,
+    "prints": 10685,
+    "saves": 28326,
+    "comments": 387,
     "picked": false,
     "published": "2026-07-02",
     "tags": [
@@ -11567,11 +22740,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3005569": {
-    "downloads": 380,
-    "likes": 263,
-    "prints": 416,
-    "saves": 630,
-    "comments": 11,
+    "downloads": 1233,
+    "likes": 552,
+    "prints": 926,
+    "saves": 1370,
+    "comments": 45,
     "picked": false,
     "published": "2026-07-03",
     "tags": [
@@ -11594,12 +22767,44 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3005631": {
+    "downloads": 21606,
+    "likes": 9138,
+    "prints": 19104,
+    "saves": 27465,
+    "comments": 1349,
+    "picked": false,
+    "published": "2026-07-03",
+    "tags": [
+      "glasses stand",
+      "glasses stand holder",
+      "eyeglass",
+      "holder",
+      "sunglasses",
+      "sunglasses accessories",
+      "desk organize",
+      "art",
+      "home decor",
+      "home decor",
+      "home decor 2026",
+      "home decor 2027",
+      "decor",
+      "office decor",
+      "office decor accessories",
+      "glasses display",
+      "glasses display mount"
+    ],
+    "cats": [
+      "Glasses",
+      "Fashion"
+    ]
+  },
   "3017754": {
-    "downloads": 2567,
-    "likes": 3886,
-    "prints": 3716,
-    "saves": 10598,
-    "comments": 347,
+    "downloads": 7493,
+    "likes": 6081,
+    "prints": 7474,
+    "saves": 17447,
+    "comments": 595,
     "picked": false,
     "published": "2026-07-06",
     "tags": [
@@ -11613,12 +22818,46 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3017967": {
+    "downloads": 496,
+    "likes": 381,
+    "prints": 272,
+    "saves": 1181,
+    "comments": 31,
+    "picked": false,
+    "published": "2026-07-06",
+    "tags": [
+      "kaws",
+      "banksy",
+      "art",
+      "flower",
+      "throwing",
+      "bomber",
+      "graffiti",
+      "minimalistic",
+      "kawz",
+      "statue",
+      "girl",
+      "with",
+      "balloon",
+      "satirical",
+      "iconic",
+      "politic",
+      "political",
+      "activist",
+      "painter"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3025314": {
-    "downloads": 5816,
-    "likes": 4570,
-    "prints": 5575,
-    "saves": 18439,
-    "comments": 440,
+    "downloads": 8780,
+    "likes": 5841,
+    "prints": 7553,
+    "saves": 26707,
+    "comments": 601,
     "picked": false,
     "published": "2026-07-08",
     "tags": [
@@ -11637,12 +22876,44 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3025327": {
+    "downloads": 2789,
+    "likes": 3037,
+    "prints": 1982,
+    "saves": 11024,
+    "comments": 233,
+    "picked": false,
+    "published": "2026-07-08",
+    "tags": [
+      "iphone",
+      "charger",
+      "wireless charger",
+      "desk setup",
+      "home office",
+      "apple",
+      "decor",
+      "home decor",
+      "design",
+      "design",
+      "magsafe",
+      "dock",
+      "phone stand",
+      "office desk organizer",
+      "desk",
+      "magsafe",
+      "wireless"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "3037751": {
-    "downloads": 3371,
-    "likes": 1527,
-    "prints": 4187,
-    "saves": 5395,
-    "comments": 290,
+    "downloads": 6753,
+    "likes": 2288,
+    "prints": 6791,
+    "saves": 8146,
+    "comments": 455,
     "picked": false,
     "published": "2026-07-11",
     "tags": [
@@ -11677,11 +22948,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3057768": {
-    "downloads": 6891,
-    "likes": 3154,
-    "prints": 7696,
-    "saves": 9648,
-    "comments": 273,
+    "downloads": 29673,
+    "likes": 7128,
+    "prints": 24891,
+    "saves": 22140,
+    "comments": 958,
     "picked": false,
     "published": "2026-07-16",
     "tags": [
@@ -11695,26 +22966,152 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "halloween",
       "bones",
       "skull",
-      "toy",
       "fun",
       "printinplace",
       "no ams",
       "noams",
       "white",
       "scary",
-      "monster"
+      "monster",
+      "dragon",
+      "halloween fidget",
+      "flexible",
+      "animal"
     ],
     "cats": [
       "Other Toys & Games",
       "Toys & Games"
     ]
   },
+  "3064326": {
+    "downloads": 1505,
+    "likes": 1442,
+    "prints": 989,
+    "saves": 5768,
+    "comments": 65,
+    "picked": false,
+    "published": "2026-07-18",
+    "tags": [
+      "面具",
+      "化装舞会",
+      "威尼斯",
+      "服装",
+      "时尚",
+      "镂空",
+      "装饰",
+      "服装配饰",
+      "女性",
+      "狂欢节",
+      "头盔",
+      "cosplay",
+      "派对",
+      "仙侠",
+      "古风",
+      "艺术",
+      "潮玩",
+      "摆件",
+      "复古",
+      "中世纪"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
+  "3065690": {
+    "downloads": 4511,
+    "likes": 2283,
+    "prints": 2562,
+    "saves": 7150,
+    "comments": 153,
+    "picked": false,
+    "published": "2026-07-18",
+    "tags": [],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3066088": {
+    "downloads": 29910,
+    "likes": 19255,
+    "prints": 21406,
+    "saves": 71231,
+    "comments": 1477,
+    "picked": false,
+    "published": "2026-07-18",
+    "tags": [
+      "paper towel holder",
+      "paper towel",
+      "paper towel stand",
+      "paper",
+      "towel",
+      "holder",
+      "stand",
+      "dispenser",
+      "papertowel",
+      "papertowel holder",
+      "japandi"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3070580": {
+    "downloads": 513,
+    "likes": 555,
+    "prints": 220,
+    "saves": 1691,
+    "comments": 11,
+    "picked": false,
+    "published": "2026-07-19",
+    "tags": [
+      "ps5",
+      "controllerstand",
+      "guyfawkes",
+      "anonymous",
+      "vforvendetta",
+      "gamer",
+      "gaimingsetup",
+      "deskorganiser",
+      "ams",
+      "playstation",
+      "desktop"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "3072296": {
+    "downloads": 713,
+    "likes": 466,
+    "prints": 258,
+    "saves": 985,
+    "comments": 158,
+    "picked": false,
+    "published": "2026-07-20",
+    "tags": [
+      "tung",
+      "sahur",
+      "triple",
+      "triple t",
+      "tel aviv",
+      "israel",
+      "tung tung sahur"
+    ],
+    "cats": [
+      "Other Miniatures",
+      "Miniatures"
+    ]
+  },
   "3073391": {
-    "downloads": 549,
-    "likes": 517,
-    "prints": 509,
-    "saves": 1865,
-    "comments": 23,
+    "downloads": 2819,
+    "likes": 1433,
+    "prints": 1791,
+    "saves": 5483,
+    "comments": 70,
     "picked": false,
     "published": "2026-07-20",
     "tags": [
@@ -11735,11 +23132,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3075445": {
-    "downloads": 2684,
-    "likes": 2446,
-    "prints": 3048,
-    "saves": 5967,
-    "comments": 183,
+    "downloads": 8179,
+    "likes": 4139,
+    "prints": 6406,
+    "saves": 10714,
+    "comments": 390,
     "picked": false,
     "published": "2026-07-21",
     "tags": [
@@ -11757,11 +23154,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3076607": {
-    "downloads": 12317,
-    "likes": 8341,
-    "prints": 15620,
-    "saves": 21246,
-    "comments": 1729,
+    "downloads": 33606,
+    "likes": 12836,
+    "prints": 31308,
+    "saves": 34625,
+    "comments": 3047,
     "picked": false,
     "published": "2026-07-21",
     "tags": [
@@ -11779,12 +23176,72 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3103361": {
+    "downloads": 498,
+    "likes": 396,
+    "prints": 364,
+    "saves": 936,
+    "comments": 17,
+    "picked": false,
+    "published": "2026-07-28",
+    "tags": [
+      "bape",
+      "hypebeast",
+      "streetwear",
+      "catch all",
+      "desk organizer",
+      "tray"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3113716": {
+    "downloads": 9694,
+    "likes": 4211,
+    "prints": 9054,
+    "saves": 17904,
+    "comments": 288,
+    "picked": false,
+    "published": "2026-07-30",
+    "tags": [
+      "razor holder",
+      "razor holder for wall",
+      "razor holder shower",
+      "modern razor holder",
+      "razor holder design",
+      "shower",
+      "shower accessories",
+      "shower accessory",
+      "bathroom",
+      "bathroom 2026",
+      "bathroom accesoiries",
+      "bathroom accesories",
+      "bathroom utility",
+      "bathroom oranizer",
+      "body care",
+      "shave",
+      "shaving",
+      "shaving accesories",
+      "shaving accesory",
+      "shaving accessories",
+      "shaving accessory",
+      "girls",
+      "razor hanger",
+      "beard"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "3127131": {
-    "downloads": 17722,
-    "likes": 7696,
-    "prints": 20612,
-    "saves": 25885,
-    "comments": 713,
+    "downloads": 60041,
+    "likes": 13944,
+    "prints": 49037,
+    "saves": 46320,
+    "comments": 2120,
     "picked": false,
     "published": "2026-08-03",
     "tags": [
@@ -11800,12 +23257,65 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3129294": {
+    "downloads": 266,
+    "likes": 595,
+    "prints": 254,
+    "saves": 1405,
+    "comments": 88,
+    "picked": false,
+    "published": "2026-08-03",
+    "tags": [
+      "cyclops",
+      "giant",
+      "the odyssey",
+      "odyssey",
+      "homer",
+      "pen",
+      "holder",
+      "pen holder",
+      "mythic",
+      "detailed",
+      "statue"
+    ],
+    "cats": [
+      "Creatures",
+      "Miniatures"
+    ]
+  },
+  "3134058": {
+    "downloads": 8246,
+    "likes": 5094,
+    "prints": 8397,
+    "saves": 20868,
+    "comments": 859,
+    "picked": false,
+    "published": "2026-08-04",
+    "tags": [
+      "kitchen",
+      "holder",
+      "kitchengadget",
+      "cutlery",
+      "knife",
+      "breakfast",
+      "breakfast accessory",
+      "butter and knife holder",
+      "butter",
+      "phonestand",
+      "kitchenaccesories",
+      "pen"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "3138323": {
-    "downloads": 1167,
-    "likes": 1931,
-    "prints": 1311,
-    "saves": 6544,
-    "comments": 154,
+    "downloads": 1774,
+    "likes": 2231,
+    "prints": 1756,
+    "saves": 7638,
+    "comments": 205,
     "picked": false,
     "published": "2026-08-05",
     "tags": [
@@ -11826,11 +23336,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3146829": {
-    "downloads": 4049,
-    "likes": 3694,
-    "prints": 5749,
-    "saves": 14518,
-    "comments": 546,
+    "downloads": 15558,
+    "likes": 6957,
+    "prints": 14125,
+    "saves": 30241,
+    "comments": 1469,
     "picked": false,
     "published": "2026-08-08",
     "tags": [
@@ -11854,19 +23364,131 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "phillips",
       "toilket organizer",
       "toilet organiser",
-      "&amp;amp;amp;amp;amp;#39;modern"
+      "&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;#39;modern",
+      "toothbrush holder",
+      "sonic",
+      "tooth"
     ],
     "cats": [
       "Other House Models",
       "Household"
     ]
   },
+  "3147182": {
+    "downloads": 3006,
+    "likes": 1517,
+    "prints": 2010,
+    "saves": 4562,
+    "comments": 117,
+    "picked": false,
+    "published": "2026-08-08",
+    "tags": [
+      "oni",
+      "oni mask",
+      "keychain",
+      "mask keychain",
+      "demon mask",
+      "japanese mask",
+      "japanese demon",
+      "japanese folklore",
+      "demon",
+      "key ring",
+      "key fob",
+      "no -supports",
+      "no supports",
+      "support free",
+      "easy print",
+      "edc"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
+  "3149184": {
+    "downloads": 2758,
+    "likes": 3387,
+    "prints": 1762,
+    "saves": 10378,
+    "comments": 116,
+    "picked": false,
+    "published": "2026-08-08",
+    "tags": [
+      "catch",
+      "catch all",
+      "catch all tray",
+      "key tray",
+      "bowl",
+      "modern",
+      "art",
+      "tray",
+      "snack",
+      "snack bowl",
+      "decor",
+      "home decor",
+      "key",
+      "soft",
+      "living room",
+      "room",
+      "bedroom",
+      "smooth",
+      "trays",
+      "catchall",
+      "'home",
+      "home accent",
+      "ring tray",
+      "jewlery"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3155070": {
+    "downloads": 11251,
+    "likes": 4880,
+    "prints": 11248,
+    "saves": 22246,
+    "comments": 623,
+    "picked": false,
+    "published": "2026-08-10",
+    "tags": [
+      "japandi",
+      "bathroom",
+      "organizer",
+      "storage",
+      "cotton pads",
+      "q tips",
+      "minimalist",
+      "ribbed",
+      "texture",
+      "home decor",
+      "cotton swabs",
+      "makeup",
+      "decor",
+      "modern",
+      "qtip",
+      "dispenser",
+      "vanity",
+      "home decor",
+      "modern home",
+      "luxury",
+      "washroom",
+      "pla",
+      "beauty",
+      "easy print"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3157560": {
-    "downloads": 1084,
-    "likes": 1434,
-    "prints": 1585,
-    "saves": 5392,
-    "comments": 76,
+    "downloads": 4346,
+    "likes": 2693,
+    "prints": 4425,
+    "saves": 9984,
+    "comments": 247,
     "picked": false,
     "published": "2026-08-10",
     "tags": [
@@ -11900,12 +23522,152 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3168927": {
+    "downloads": 7989,
+    "likes": 2937,
+    "prints": 6759,
+    "saves": 11678,
+    "comments": 358,
+    "picked": false,
+    "published": "2026-08-13",
+    "tags": [
+      "toothbrush",
+      "toothbrush accessory",
+      "toothbrush holder",
+      "toothbrush organizer",
+      "tooth paste",
+      "bathroom",
+      "kien",
+      "designs",
+      "kien desgins",
+      "tooth",
+      "brush",
+      "holder",
+      "organizer",
+      "toothpaste holder"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3170797": {
+    "downloads": 68,
+    "likes": 67,
+    "prints": 65,
+    "saves": 137,
+    "comments": 23,
+    "picked": false,
+    "published": "2026-08-14",
+    "tags": [
+      "'decor",
+      "decor",
+      "holiday decorations",
+      "decorations",
+      "pomegranate",
+      "coaster",
+      "drink coaster",
+      "drink coaster collection",
+      "rosh hashanah",
+      "jewish holiday",
+      "jewish decor",
+      "hebrew",
+      "holiday table",
+      "holiday table decor",
+      "coffee coaster",
+      "coffee coaster set",
+      "tea coaster",
+      "wine coaster",
+      "coaster holder",
+      "table decoration",
+      "no -supports",
+      "no supports",
+      "gift",
+      "host"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3173391": {
+    "downloads": 1058,
+    "likes": 670,
+    "prints": 359,
+    "saves": 2399,
+    "comments": 21,
+    "picked": false,
+    "published": "2026-08-14",
+    "tags": [
+      "aot",
+      "shingeki no kyojin",
+      "escultura",
+      "busto",
+      "sculpture",
+      "art",
+      "fractal",
+      "voronoi",
+      "miniatura",
+      "eren",
+      "titan",
+      "manga",
+      "japon",
+      "comic",
+      "serie",
+      "series",
+      "anime",
+      "進撃巨人"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3174389": {
+    "downloads": 6848,
+    "likes": 3137,
+    "prints": 5000,
+    "saves": 12345,
+    "comments": 228,
+    "picked": false,
+    "published": "2026-08-15",
+    "tags": [
+      "cap holder",
+      "hat holder",
+      "horse hat holder",
+      "wall mount",
+      "hat organizer",
+      "cap organizer",
+      "baseball hat",
+      "storage",
+      "storage 1kg",
+      "closet",
+      "3d print",
+      "minimalist",
+      "clothes",
+      "clothes accesories",
+      "hats",
+      "hatrack",
+      "cap",
+      "hat",
+      "ams",
+      "print",
+      "holder",
+      "organizer",
+      "organise",
+      "hang"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "3174552": {
-    "downloads": 5892,
-    "likes": 4088,
-    "prints": 7331,
-    "saves": 11822,
-    "comments": 297,
+    "downloads": 25026,
+    "likes": 9048,
+    "prints": 17955,
+    "saves": 26943,
+    "comments": 782,
     "picked": false,
     "published": "2026-08-15",
     "tags": [
@@ -11924,12 +23686,115 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "3175278": {
+    "downloads": 12438,
+    "likes": 2598,
+    "prints": 11861,
+    "saves": 7531,
+    "comments": 642,
+    "picked": false,
+    "published": "2026-08-15",
+    "tags": [
+      "fidget",
+      "fidget toy",
+      "figet",
+      "fidget",
+      "tank",
+      "tread",
+      "treads",
+      "tank treads",
+      "track",
+      "roller",
+      "roll",
+      "tread fidget",
+      "links",
+      "link",
+      "ultimate",
+      "satisfying",
+      "mesmerizing",
+      "fun",
+      "cool",
+      "kids",
+      "children",
+      "toy",
+      "best",
+      "the best"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3176140": {
+    "downloads": 57620,
+    "likes": 18311,
+    "prints": 44434,
+    "saves": 78476,
+    "comments": 1759,
+    "picked": false,
+    "published": "2026-08-15",
+    "tags": [
+      "christmas",
+      "tree",
+      "garden",
+      "art",
+      "art",
+      "'decor",
+      "decor",
+      "decoration",
+      "pumpkin",
+      "autumn",
+      "deer",
+      "japandi",
+      "3d",
+      "3dprint",
+      "print",
+      "printed",
+      "model",
+      "minimalistic",
+      "minimalism",
+      "moderndecor",
+      "christmasdecor",
+      "test",
+      "tray",
+      "benchy"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3179023": {
+    "downloads": 1299,
+    "likes": 1260,
+    "prints": 872,
+    "saves": 2677,
+    "comments": 865,
+    "picked": false,
+    "published": "2026-08-16",
+    "tags": [
+      "israel",
+      "israeli",
+      "israel flag",
+      "israeli flag",
+      "flag glasses",
+      "glasses",
+      "eyewear",
+      "independence day",
+      "yom haatzmaut",
+      "costume"
+    ],
+    "cats": [
+      "Glasses",
+      "Fashion"
+    ]
+  },
   "3186647": {
-    "downloads": 4083,
-    "likes": 2613,
-    "prints": 4739,
-    "saves": 8888,
-    "comments": 168,
+    "downloads": 15826,
+    "likes": 5671,
+    "prints": 11918,
+    "saves": 21003,
+    "comments": 458,
     "picked": false,
     "published": "2026-08-18",
     "tags": [
@@ -11945,12 +23810,176 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3200015": {
+    "downloads": 23,
+    "likes": 25,
+    "prints": 31,
+    "saves": 48,
+    "comments": 11,
+    "picked": false,
+    "published": "2026-08-21",
+    "tags": [
+      "jewish",
+      "israel",
+      "religious",
+      "holiday",
+      "fridge magnet",
+      "kosher",
+      "rosh hashanah",
+      "magnet",
+      "shana tova",
+      "kitchen decor",
+      "apple",
+      "honey",
+      "shofar",
+      "gift",
+      "gift idea"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3207428": {
+    "downloads": 662,
+    "likes": 1101,
+    "prints": 336,
+    "saves": 4595,
+    "comments": 28,
+    "picked": false,
+    "published": "2026-08-23",
+    "tags": [
+      "mattress",
+      "bed",
+      "bedside",
+      "bedroom",
+      "pla",
+      "pla",
+      "table",
+      "tray",
+      "media",
+      "ipad",
+      "tablet"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3207975": {
+    "downloads": 329,
+    "likes": 234,
+    "prints": 238,
+    "saves": 637,
+    "comments": 15,
+    "picked": false,
+    "published": "2026-08-23",
+    "tags": [
+      "supreme",
+      "ashtray",
+      "smoke",
+      "houshold"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3213589": {
+    "downloads": 1425,
+    "likes": 1631,
+    "prints": 976,
+    "saves": 3673,
+    "comments": 252,
+    "picked": false,
+    "published": "2026-08-24",
+    "tags": [
+      "pettine",
+      "comb",
+      "bald",
+      "joke",
+      "prank"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3214426": {
+    "downloads": 27,
+    "likes": 16,
+    "prints": 21,
+    "saves": 46,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-08-24",
+    "tags": [
+      "riparare",
+      "fix",
+      "infradito",
+      "ciabatte",
+      "mare",
+      "scarpe",
+      "tofix",
+      "flip",
+      "flop",
+      "fidget",
+      "spiaggia",
+      "calzatura",
+      "moda"
+    ],
+    "cats": [
+      "Clothes",
+      "Fashion"
+    ]
+  },
+  "3216555": {
+    "downloads": 240,
+    "likes": 345,
+    "prints": 133,
+    "saves": 956,
+    "comments": 14,
+    "picked": false,
+    "published": "2026-08-25",
+    "tags": [
+      "kaws",
+      "marble",
+      "sheet",
+      "toy",
+      "colecccionable",
+      "scultura"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3217694": {
+    "downloads": 669,
+    "likes": 659,
+    "prints": 293,
+    "saves": 1819,
+    "comments": 32,
+    "picked": false,
+    "published": "2026-08-25",
+    "tags": [
+      "claude code",
+      "nfc",
+      "sculpture",
+      "pixel",
+      "voxel"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
   "3219173": {
-    "downloads": 415,
-    "likes": 828,
-    "prints": 398,
-    "saves": 2831,
-    "comments": 22,
+    "downloads": 923,
+    "likes": 1320,
+    "prints": 723,
+    "saves": 4948,
+    "comments": 41,
     "picked": false,
     "published": "2026-08-25",
     "tags": [],
@@ -11959,12 +23988,62 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "3226850": {
+    "downloads": 33,
+    "likes": 28,
+    "prints": 37,
+    "saves": 61,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-08-27",
+    "tags": [
+      "rimon",
+      "pomegranate",
+      "rosh hashanah",
+      "holiday",
+      "clicker",
+      "fidget"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3228250": {
+    "downloads": 57,
+    "likes": 34,
+    "prints": 65,
+    "saves": 69,
+    "comments": 15,
+    "picked": false,
+    "published": "2026-08-27",
+    "tags": [
+      "shana tova",
+      "pomegranate",
+      "keychain",
+      "rosh hashanah",
+      "jewish holiday",
+      "hebrew",
+      "happy new year",
+      "holiday gift",
+      "bag tag",
+      "gift tag",
+      "easy print",
+      "no -supports",
+      "fast print",
+      "judaica"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3229032": {
-    "downloads": 2906,
-    "likes": 2029,
-    "prints": 3480,
-    "saves": 6640,
-    "comments": 431,
+    "downloads": 5467,
+    "likes": 2849,
+    "prints": 5827,
+    "saves": 9454,
+    "comments": 790,
     "picked": false,
     "published": "2026-08-28",
     "tags": [
@@ -11984,12 +24063,107 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3229973": {
+    "downloads": 677,
+    "likes": 463,
+    "prints": 338,
+    "saves": 1457,
+    "comments": 8,
+    "picked": false,
+    "published": "2026-08-28",
+    "tags": [
+      "lighter case",
+      "edc",
+      "tactical",
+      "grip",
+      "lighter holder",
+      "gadget"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3231753": {
+    "downloads": 14934,
+    "likes": 8612,
+    "prints": 9255,
+    "saves": 29165,
+    "comments": 561,
+    "picked": false,
+    "published": "2026-08-28",
+    "tags": [
+      "dachshund",
+      "wienerdog",
+      "doxie",
+      "catchall",
+      "valettray",
+      "organizer",
+      "deskorganizer",
+      "keyholder"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3233606": {
+    "downloads": 101,
+    "likes": 424,
+    "prints": 63,
+    "saves": 1396,
+    "comments": 7,
+    "picked": false,
+    "published": "2026-08-29",
+    "tags": [
+      "pokemon",
+      "charmander",
+      "shadow box",
+      "layered art",
+      "ams",
+      "ornament",
+      "multi color",
+      "desktop"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "3235008": {
+    "downloads": 773,
+    "likes": 272,
+    "prints": 461,
+    "saves": 862,
+    "comments": 13,
+    "picked": false,
+    "published": "2026-08-29",
+    "tags": [
+      "parametric",
+      "customizable",
+      "mascot",
+      "logo",
+      "openscad",
+      "claude",
+      "claude code",
+      "clawd",
+      "figure",
+      "figurine",
+      "desk",
+      "toy",
+      "desk toy"
+    ],
+    "cats": [
+      "Signs & Logos",
+      "Art"
+    ]
+  },
   "3237023": {
-    "downloads": 1346,
-    "likes": 580,
-    "prints": 1718,
-    "saves": 1412,
-    "comments": 108,
+    "downloads": 3357,
+    "likes": 1036,
+    "prints": 3198,
+    "saves": 2468,
+    "comments": 210,
     "picked": false,
     "published": "2026-08-30",
     "tags": [
@@ -12023,12 +24197,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3238682": {
+    "downloads": 6359,
+    "likes": 2703,
+    "prints": 3998,
+    "saves": 7960,
+    "comments": 92,
+    "picked": false,
+    "published": "2026-08-30",
+    "tags": [
+      "porsche",
+      "porsche 911",
+      "3d model",
+      "3d",
+      "print",
+      "supports",
+      "test model",
+      "free",
+      "desk",
+      "car",
+      "hyper car",
+      "super car",
+      "display",
+      "exclusive model"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
   "3239344": {
-    "downloads": 1545,
-    "likes": 1476,
-    "prints": 2040,
-    "saves": 4331,
-    "comments": 95,
+    "downloads": 5117,
+    "likes": 3028,
+    "prints": 4695,
+    "saves": 9286,
+    "comments": 292,
     "picked": false,
     "published": "2026-08-30",
     "tags": [
@@ -12055,11 +24258,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3242119": {
-    "downloads": 500,
-    "likes": 1395,
-    "prints": 506,
-    "saves": 3592,
-    "comments": 96,
+    "downloads": 979,
+    "likes": 1808,
+    "prints": 810,
+    "saves": 4815,
+    "comments": 155,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12077,11 +24280,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3242523": {
-    "downloads": 165,
-    "likes": 429,
-    "prints": 234,
-    "saves": 1471,
-    "comments": 13,
+    "downloads": 1093,
+    "likes": 1408,
+    "prints": 1050,
+    "saves": 5719,
+    "comments": 50,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12110,11 +24313,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3242912": {
-    "downloads": 1092,
-    "likes": 865,
-    "prints": 1082,
-    "saves": 2625,
-    "comments": 34,
+    "downloads": 5013,
+    "likes": 2241,
+    "prints": 3385,
+    "saves": 7361,
+    "comments": 144,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12134,11 +24337,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3243295": {
-    "downloads": 549,
-    "likes": 550,
-    "prints": 550,
-    "saves": 1787,
-    "comments": 43,
+    "downloads": 2209,
+    "likes": 1080,
+    "prints": 1649,
+    "saves": 3909,
+    "comments": 113,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12163,11 +24366,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3243522": {
-    "downloads": 4637,
-    "likes": 7182,
-    "prints": 4905,
-    "saves": 21403,
-    "comments": 388,
+    "downloads": 18656,
+    "likes": 12841,
+    "prints": 16173,
+    "saves": 37904,
+    "comments": 1453,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12185,11 +24388,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3244067": {
-    "downloads": 419,
-    "likes": 571,
-    "prints": 140,
-    "saves": 2588,
-    "comments": 6,
+    "downloads": 5590,
+    "likes": 3586,
+    "prints": 2060,
+    "saves": 16070,
+    "comments": 62,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12206,12 +24409,46 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "3244949": {
+    "downloads": 247,
+    "likes": 296,
+    "prints": 185,
+    "saves": 799,
+    "comments": 24,
+    "picked": false,
+    "published": "2026-08-31",
+    "tags": [
+      "pomegranate",
+      "twisty",
+      "fidget",
+      "fidget",
+      "print in place",
+      "desk toy",
+      "&amp;#39;decor",
+      "decor",
+      "fruit",
+      "fruit 3d print ideas",
+      "toy",
+      "toy",
+      "articulated",
+      "satisfying",
+      "single color",
+      "easy print",
+      "rosh hashanah",
+      "holiday decor",
+      "desktop"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "3245583": {
-    "downloads": 1385,
-    "likes": 612,
-    "prints": 2151,
-    "saves": 1792,
-    "comments": 106,
+    "downloads": 4510,
+    "likes": 1238,
+    "prints": 5071,
+    "saves": 3673,
+    "comments": 263,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12230,11 +24467,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3245667": {
-    "downloads": 1577,
-    "likes": 3291,
-    "prints": 2385,
-    "saves": 8710,
-    "comments": 188,
+    "downloads": 6658,
+    "likes": 7158,
+    "prints": 6702,
+    "saves": 20239,
+    "comments": 375,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -12262,11 +24499,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3246572": {
-    "downloads": 1336,
-    "likes": 1003,
-    "prints": 1859,
-    "saves": 3164,
-    "comments": 60,
+    "downloads": 10010,
+    "likes": 2745,
+    "prints": 8315,
+    "saves": 8960,
+    "comments": 317,
     "picked": false,
     "published": "2026-09-01",
     "tags": [
@@ -12288,11 +24525,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3246596": {
-    "downloads": 1177,
-    "likes": 990,
-    "prints": 1664,
-    "saves": 2585,
-    "comments": 65,
+    "downloads": 3192,
+    "likes": 1572,
+    "prints": 3393,
+    "saves": 4573,
+    "comments": 153,
     "picked": false,
     "published": "2026-09-01",
     "tags": [
@@ -12316,11 +24553,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3247731": {
-    "downloads": 182,
-    "likes": 708,
-    "prints": 198,
-    "saves": 2657,
-    "comments": 7,
+    "downloads": 1265,
+    "likes": 2023,
+    "prints": 963,
+    "saves": 8259,
+    "comments": 37,
     "picked": false,
     "published": "2026-09-01",
     "tags": [
@@ -12355,11 +24592,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3248460": {
-    "downloads": 330,
-    "likes": 702,
-    "prints": 130,
-    "saves": 2072,
-    "comments": 35,
+    "downloads": 519,
+    "likes": 886,
+    "prints": 229,
+    "saves": 2712,
+    "comments": 46,
     "picked": false,
     "published": "2026-09-01",
     "tags": [
@@ -12372,11 +24609,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3249292": {
-    "downloads": 215,
-    "likes": 519,
-    "prints": 269,
-    "saves": 1555,
-    "comments": 19,
+    "downloads": 2162,
+    "likes": 1652,
+    "prints": 1700,
+    "saves": 6265,
+    "comments": 91,
     "picked": false,
     "published": "2026-09-01",
     "tags": [
@@ -12411,11 +24648,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3251767": {
-    "downloads": 475,
-    "likes": 638,
-    "prints": 650,
-    "saves": 2302,
-    "comments": 22,
+    "downloads": 2214,
+    "likes": 1460,
+    "prints": 2062,
+    "saves": 5399,
+    "comments": 86,
     "picked": false,
     "published": "2026-09-02",
     "tags": [
@@ -12496,11 +24733,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3252367": {
-    "downloads": 382,
-    "likes": 805,
-    "prints": 416,
-    "saves": 2244,
-    "comments": 47,
+    "downloads": 1148,
+    "likes": 1342,
+    "prints": 1081,
+    "saves": 3829,
+    "comments": 91,
     "picked": false,
     "published": "2026-09-02",
     "tags": [
@@ -12535,11 +24772,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3253910": {
-    "downloads": 1795,
-    "likes": 1604,
-    "prints": 2217,
-    "saves": 5244,
-    "comments": 263,
+    "downloads": 6880,
+    "likes": 3472,
+    "prints": 6950,
+    "saves": 10935,
+    "comments": 983,
     "picked": false,
     "published": "2026-09-02",
     "tags": [
@@ -12573,12 +24810,69 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3256235": {
+    "downloads": 2165,
+    "likes": 415,
+    "prints": 1681,
+    "saves": 1401,
+    "comments": 76,
+    "picked": false,
+    "published": "2026-09-03",
+    "tags": [
+      "iphone",
+      "iphone17promax",
+      "iphone 17",
+      "iphone 17 pro",
+      "iphone 17 pro max",
+      "iphone 17 pro max case",
+      "iphone 18",
+      "iphone 18 pro",
+      "iphone 18 pro max case",
+      "iphone 18 pro max",
+      "case",
+      "case",
+      "phone case",
+      "smartphone",
+      "modular case"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "3256984": {
+    "downloads": 64,
+    "likes": 35,
+    "prints": 113,
+    "saves": 84,
+    "comments": 6,
+    "picked": false,
+    "published": "2026-09-03",
+    "tags": [
+      "rosh hashanah",
+      "pomegranate",
+      "shana tova",
+      "hebrew",
+      "judaica",
+      "jewish new year",
+      "jewish",
+      "holiday decor",
+      "health",
+      "table decoration",
+      "gift",
+      "home decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3258291": {
-    "downloads": 596,
-    "likes": 1507,
-    "prints": 318,
-    "saves": 4765,
-    "comments": 45,
+    "downloads": 1728,
+    "likes": 3036,
+    "prints": 896,
+    "saves": 9713,
+    "comments": 125,
     "picked": false,
     "published": "2026-09-03",
     "tags": [
@@ -12598,12 +24892,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Education"
     ]
   },
+  "3258480": {
+    "downloads": 34,
+    "likes": 16,
+    "prints": 34,
+    "saves": 36,
+    "comments": 1,
+    "picked": false,
+    "published": "2026-09-03",
+    "tags": [
+      "rosh hashanah",
+      "pomegranate",
+      "shana tova",
+      "hebrew",
+      "judaica",
+      "jewish new year",
+      "jewish",
+      "happiness",
+      "holiday decor",
+      "table decoration",
+      "gift",
+      "home decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3258601": {
-    "downloads": 346,
-    "likes": 797,
-    "prints": 451,
-    "saves": 2919,
-    "comments": 32,
+    "downloads": 4079,
+    "likes": 3336,
+    "prints": 2870,
+    "saves": 13138,
+    "comments": 181,
     "picked": false,
     "published": "2026-09-03",
     "tags": [
@@ -12622,14 +24943,68 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "sunflower",
       "cosmos",
       "monstera",
-      "monstera",
-      "tulip",
       "animal",
       "rabbit",
       "cat",
       "bear",
       "gift",
       "present",
+      "home decor",
+      "table decor",
+      "spring decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3258606": {
+    "downloads": 33,
+    "likes": 18,
+    "prints": 38,
+    "saves": 33,
+    "comments": 2,
+    "picked": false,
+    "published": "2026-09-03",
+    "tags": [
+      "rosh hashanah",
+      "apple",
+      "shana tova",
+      "hebrew",
+      "judaica",
+      "jewish new year",
+      "jewish",
+      "holiday decor",
+      "new year",
+      "table decoration",
+      "gift",
+      "home decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3258720": {
+    "downloads": 99,
+    "likes": 32,
+    "prints": 136,
+    "saves": 82,
+    "comments": 10,
+    "picked": false,
+    "published": "2026-09-04",
+    "tags": [
+      "rosh hashanah",
+      "pomegranate",
+      "shana tova",
+      "hebrew",
+      "judaica",
+      "jewish new year",
+      "jewish",
+      "happy new year",
+      "holiday decor",
+      "table decoration",
+      "gift",
       "home decor"
     ],
     "cats": [
@@ -12638,11 +25013,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3258776": {
-    "downloads": 1413,
-    "likes": 793,
-    "prints": 2303,
-    "saves": 2268,
-    "comments": 110,
+    "downloads": 7385,
+    "likes": 2232,
+    "prints": 7544,
+    "saves": 6473,
+    "comments": 438,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -12677,11 +25052,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3258780": {
-    "downloads": 1563,
-    "likes": 910,
-    "prints": 2075,
-    "saves": 2428,
-    "comments": 99,
+    "downloads": 7868,
+    "likes": 2545,
+    "prints": 6551,
+    "saves": 7099,
+    "comments": 314,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -12716,11 +25091,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3260310": {
-    "downloads": 509,
-    "likes": 1012,
-    "prints": 444,
-    "saves": 2960,
-    "comments": 171,
+    "downloads": 2434,
+    "likes": 2432,
+    "prints": 1708,
+    "saves": 7930,
+    "comments": 520,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -12743,11 +25118,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3262485": {
-    "downloads": 1089,
-    "likes": 1022,
-    "prints": 1315,
-    "saves": 3339,
-    "comments": 129,
+    "downloads": 3492,
+    "likes": 1955,
+    "prints": 3392,
+    "saves": 6492,
+    "comments": 375,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -12781,12 +25156,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "3264287": {
+    "downloads": 25,
+    "likes": 29,
+    "prints": 53,
+    "saves": 60,
+    "comments": 5,
+    "picked": false,
+    "published": "2026-09-05",
+    "tags": [
+      "roshhashanah",
+      "israel",
+      "jewish",
+      "jewishdecor",
+      "newyear",
+      "holiday",
+      "jew",
+      "jewishholiday"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3265508": {
-    "downloads": 671,
-    "likes": 664,
-    "prints": 867,
-    "saves": 2625,
-    "comments": 15,
+    "downloads": 7451,
+    "likes": 3586,
+    "prints": 6093,
+    "saves": 15542,
+    "comments": 193,
     "picked": false,
     "published": "2026-09-05",
     "tags": [
@@ -12814,17 +25212,17 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3266486": {
-    "downloads": 803,
-    "likes": 380,
-    "prints": 1290,
-    "saves": 1079,
-    "comments": 65,
+    "downloads": 4240,
+    "likes": 1018,
+    "prints": 3903,
+    "saves": 3065,
+    "comments": 208,
     "picked": false,
     "published": "2026-09-05",
     "tags": [
       "snake",
       "cute",
-      "&amp;#39;cute",
+      "&amp;amp;amp;#39;cute",
       "snek",
       "cute snake",
       "reptile",
@@ -12843,11 +25241,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3267283": {
-    "downloads": 749,
-    "likes": 1113,
-    "prints": 487,
-    "saves": 3360,
-    "comments": 22,
+    "downloads": 3741,
+    "likes": 2864,
+    "prints": 1940,
+    "saves": 9867,
+    "comments": 85,
     "picked": false,
     "published": "2026-09-05",
     "tags": [
@@ -12882,11 +25280,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3267559": {
-    "downloads": 540,
-    "likes": 170,
-    "prints": 752,
-    "saves": 435,
-    "comments": 83,
+    "downloads": 1587,
+    "likes": 319,
+    "prints": 1695,
+    "saves": 837,
+    "comments": 161,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -12942,11 +25340,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3268477": {
-    "downloads": 471,
-    "likes": 748,
-    "prints": 385,
-    "saves": 2243,
-    "comments": 37,
+    "downloads": 1797,
+    "likes": 1799,
+    "prints": 1305,
+    "saves": 5834,
+    "comments": 141,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -12977,11 +25375,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3268920": {
-    "downloads": 920,
-    "likes": 1257,
-    "prints": 1070,
-    "saves": 3822,
-    "comments": 49,
+    "downloads": 2664,
+    "likes": 2459,
+    "prints": 2517,
+    "saves": 7769,
+    "comments": 183,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13012,11 +25410,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3269395": {
-    "downloads": 851,
-    "likes": 622,
-    "prints": 1150,
-    "saves": 1430,
-    "comments": 223,
+    "downloads": 10573,
+    "likes": 2829,
+    "prints": 7757,
+    "saves": 7086,
+    "comments": 923,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13051,11 +25449,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3270009": {
-    "downloads": 378,
-    "likes": 731,
-    "prints": 312,
-    "saves": 2313,
-    "comments": 35,
+    "downloads": 1475,
+    "likes": 1424,
+    "prints": 943,
+    "saves": 4736,
+    "comments": 121,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13090,11 +25488,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3270647": {
-    "downloads": 639,
-    "likes": 710,
-    "prints": 680,
-    "saves": 2615,
-    "comments": 33,
+    "downloads": 2146,
+    "likes": 1513,
+    "prints": 2068,
+    "saves": 5416,
+    "comments": 156,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13121,11 +25519,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271298": {
-    "downloads": 1086,
-    "likes": 705,
-    "prints": 911,
-    "saves": 1901,
-    "comments": 86,
+    "downloads": 1823,
+    "likes": 907,
+    "prints": 1459,
+    "saves": 2509,
+    "comments": 133,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13141,11 +25539,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271358": {
-    "downloads": 646,
-    "likes": 1085,
-    "prints": 503,
-    "saves": 3719,
-    "comments": 19,
+    "downloads": 2184,
+    "likes": 1941,
+    "prints": 1410,
+    "saves": 7015,
+    "comments": 64,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13164,11 +25562,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271500": {
-    "downloads": 430,
-    "likes": 556,
-    "prints": 573,
-    "saves": 1594,
-    "comments": 74,
+    "downloads": 1228,
+    "likes": 1002,
+    "prints": 1422,
+    "saves": 3022,
+    "comments": 183,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13203,11 +25601,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271827": {
-    "downloads": 993,
-    "likes": 1620,
-    "prints": 798,
-    "saves": 4748,
-    "comments": 44,
+    "downloads": 4362,
+    "likes": 3908,
+    "prints": 3091,
+    "saves": 12021,
+    "comments": 198,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -13225,38 +25623,24 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271845": {
-    "downloads": 426,
-    "likes": 980,
-    "prints": 324,
-    "saves": 2944,
-    "comments": 18,
+    "downloads": 18767,
+    "likes": 9207,
+    "prints": 7899,
+    "saves": 28562,
+    "comments": 641,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
-      "art",
-      "art",
-      "sculpture",
-      "sculpture 2026",
-      "sculpture 3d",
-      "atlas",
-      "greek",
-      "god",
-      "greekgod",
-      "greek mythology",
-      "mythology",
-      "greek god",
-      "gaming",
       "gamer",
-      "game",
-      "character",
+      "gaming",
       "controller",
-      "stand",
+      "game controller stand",
       "controller stand",
+      "playstation",
+      "xbox",
+      "figure",
       "gaming controller stand",
-      "custom controller stand",
-      "gamer 3d model",
-      "video game",
-      "video game controller"
+      "ps5"
     ],
     "cats": [
       "Gadgets",
@@ -13264,11 +25648,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3272219": {
-    "downloads": 121,
-    "likes": 326,
-    "prints": 118,
-    "saves": 1051,
-    "comments": 4,
+    "downloads": 1667,
+    "likes": 1704,
+    "prints": 1108,
+    "saves": 6827,
+    "comments": 81,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -13284,11 +25668,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3272331": {
-    "downloads": 303,
-    "likes": 733,
-    "prints": 106,
-    "saves": 1828,
-    "comments": 26,
+    "downloads": 2472,
+    "likes": 2545,
+    "prints": 818,
+    "saves": 7047,
+    "comments": 98,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -13312,11 +25696,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3273571": {
-    "downloads": 1273,
-    "likes": 1373,
-    "prints": 1107,
-    "saves": 5636,
-    "comments": 37,
+    "downloads": 8970,
+    "likes": 5107,
+    "prints": 6379,
+    "saves": 21924,
+    "comments": 282,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -13349,11 +25733,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3273702": {
-    "downloads": 265,
-    "likes": 359,
-    "prints": 294,
-    "saves": 1169,
-    "comments": 29,
+    "downloads": 542,
+    "likes": 530,
+    "prints": 552,
+    "saves": 1713,
+    "comments": 77,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -13388,11 +25772,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3275036": {
-    "downloads": 120,
-    "likes": 398,
-    "prints": 91,
-    "saves": 979,
-    "comments": 31,
+    "downloads": 449,
+    "likes": 906,
+    "prints": 294,
+    "saves": 2378,
+    "comments": 77,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -13414,11 +25798,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3275194": {
-    "downloads": 614,
-    "likes": 886,
-    "prints": 590,
-    "saves": 2382,
-    "comments": 46,
+    "downloads": 4313,
+    "likes": 2721,
+    "prints": 2623,
+    "saves": 8414,
+    "comments": 136,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -13438,11 +25822,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3279889": {
-    "downloads": 194,
-    "likes": 170,
-    "prints": 156,
-    "saves": 557,
-    "comments": 10,
+    "downloads": 211,
+    "likes": 163,
+    "prints": 170,
+    "saves": 542,
+    "comments": 16,
     "picked": false,
     "published": "2026-09-08",
     "tags": [
@@ -13458,12 +25842,99 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3280107": {
+    "downloads": 242,
+    "likes": 124,
+    "prints": 48,
+    "saves": 599,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-09-08",
+    "tags": [],
+    "cats": [
+      "Pets",
+      "Household"
+    ]
+  },
+  "3282467": {
+    "downloads": 39278,
+    "likes": 8302,
+    "prints": 15013,
+    "saves": 29865,
+    "comments": 174,
+    "picked": false,
+    "published": "2026-09-09",
+    "tags": [
+      "organizers",
+      "custom name pen holder personalized desk organizer",
+      "pen pencil holder",
+      "stationary",
+      "custom name name pen holder pen holder pencil holder personalized personalized gift desk",
+      "organizer desk tidy stationery organizer stationery holder office organizer school organizer",
+      "kids desk student gift teacher gift name organizer custom organizer desktop organizer pen",
+      "organizer pencil organizer marker holder scissor holder art supply organizer craft organizer",
+      "name",
+      "kids",
+      "xmas gift",
+      "birthday gift",
+      "desk storage office storage school supplies home office 3d printed fdm pla makerworld",
+      "custom name name pen holder pen holder pencil holder personalized personalized",
+      "gift desk organizer desk name",
+      "xmas christmas gift etsy",
+      "stationery organizer stationery holder office organizer school organizer kids",
+      "desk student gift teacher gift name organizer custom organizer desktop organizer pen organizer",
+      "storage school supplies home office 3d printed fdm pla makerworld"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "3283346": {
+    "downloads": 1248,
+    "likes": 1182,
+    "prints": 848,
+    "saves": 3015,
+    "comments": 40,
+    "picked": false,
+    "published": "2026-09-09",
+    "tags": [
+      "deko",
+      "deko 2026",
+      "deko 2d",
+      "deko 3d",
+      "deko 67",
+      "dekor",
+      "dekor 2026",
+      "dekor 3d",
+      "ballon",
+      "tier",
+      "animal",
+      "animal 2025",
+      "animal 2026",
+      "animal 2027",
+      "animal 2d",
+      "3d",
+      "3d 3d艺术",
+      "3d print",
+      "3d printer",
+      "fyp",
+      "viral",
+      "ballon animal",
+      "maker",
+      "maker world"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "3286307": {
-    "downloads": 165,
-    "likes": 263,
-    "prints": 124,
-    "saves": 755,
-    "comments": 14,
+    "downloads": 2054,
+    "likes": 1484,
+    "prints": 1295,
+    "saves": 4572,
+    "comments": 106,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -13485,11 +25956,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3286365": {
-    "downloads": 82,
-    "likes": 123,
-    "prints": 81,
-    "saves": 345,
-    "comments": 11,
+    "downloads": 326,
+    "likes": 214,
+    "prints": 226,
+    "saves": 778,
+    "comments": 34,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -13524,11 +25995,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3286439": {
-    "downloads": 7,
-    "likes": 29,
-    "prints": 9,
-    "saves": 62,
-    "comments": 2,
+    "downloads": 30,
+    "likes": 45,
+    "prints": 23,
+    "saves": 107,
+    "comments": 3,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -13562,11 +26033,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3286545": {
-    "downloads": 87,
-    "likes": 191,
-    "prints": 73,
-    "saves": 464,
-    "comments": 25,
+    "downloads": 2440,
+    "likes": 1634,
+    "prints": 1352,
+    "saves": 4252,
+    "comments": 98,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -13601,11 +26072,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3287399": {
-    "downloads": 117,
-    "likes": 160,
-    "prints": 108,
-    "saves": 573,
-    "comments": 25,
+    "downloads": 219,
+    "likes": 195,
+    "prints": 181,
+    "saves": 697,
+    "comments": 48,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -13635,12 +26106,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3288378": {
+    "downloads": 28294,
+    "likes": 8399,
+    "prints": 18515,
+    "saves": 24349,
+    "comments": 742,
+    "picked": false,
+    "published": "2026-09-10",
+    "tags": [
+      "fidget",
+      "clicker",
+      "spinner",
+      "press to spin",
+      "click to spin"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "3290052": {
-    "downloads": 830,
-    "likes": 1897,
-    "prints": 878,
-    "saves": 6604,
-    "comments": 75,
+    "downloads": 14845,
+    "likes": 7333,
+    "prints": 9140,
+    "saves": 27404,
+    "comments": 874,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -13670,11 +26161,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3290414": {
-    "downloads": 81,
-    "likes": 154,
-    "prints": 53,
-    "saves": 352,
-    "comments": 19,
+    "downloads": 1557,
+    "likes": 1083,
+    "prints": 784,
+    "saves": 3228,
+    "comments": 83,
     "picked": false,
     "published": "2026-09-11",
     "tags": [
@@ -13708,12 +26199,60 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3291422": {
+    "downloads": 240,
+    "likes": 521,
+    "prints": 118,
+    "saves": 1209,
+    "comments": 101,
+    "picked": false,
+    "published": "2026-09-11",
+    "tags": [
+      "specchio",
+      "mirror",
+      "decorativo",
+      "like",
+      "tiktok",
+      "instagram",
+      "share"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3295988": {
+    "downloads": 690,
+    "likes": 211,
+    "prints": 423,
+    "saves": 593,
+    "comments": 21,
+    "picked": false,
+    "published": "2026-09-12",
+    "tags": [
+      "airpods4",
+      "保护壳",
+      "保护套",
+      "耳机",
+      "apple",
+      "airpods4case",
+      "赛博朋克",
+      "机械风格",
+      "镂空",
+      "airpods5",
+      "airpod pro"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "3297872": {
-    "downloads": 29,
-    "likes": 15,
-    "prints": 39,
-    "saves": 38,
-    "comments": 0,
+    "downloads": 72,
+    "likes": 23,
+    "prints": 75,
+    "saves": 52,
+    "comments": 4,
     "picked": false,
     "published": "2026-09-12",
     "tags": [
@@ -13727,7 +26266,2792 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Other Toys & Games",
       "Toys & Games"
     ]
+  },
+  "3306812": {
+    "downloads": 190,
+    "likes": 224,
+    "prints": 94,
+    "saves": 735,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-09-14",
+    "tags": [
+      "planter",
+      "nike planter",
+      "nike vase",
+      "vase",
+      "flower pot",
+      "desk decor",
+      "decor",
+      "home decor",
+      "home decor",
+      "nike",
+      "nike",
+      "minimalist",
+      "plant pot",
+      "nike inspired"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3318458": {
+    "downloads": 581,
+    "likes": 819,
+    "prints": 345,
+    "saves": 2791,
+    "comments": 40,
+    "picked": false,
+    "published": "2026-09-17",
+    "tags": [
+      "roman",
+      "ancient rome",
+      "roman bust",
+      "roman statue",
+      "roman emperor",
+      "ancient statue",
+      "history",
+      "brick man",
+      "brickman",
+      "minifigure",
+      "brick figure",
+      "bust",
+      "toga",
+      "roman toga",
+      "marble statue",
+      "classical",
+      "ancient",
+      "roman art",
+      "historical",
+      "decoration",
+      "desk decor",
+      "display",
+      "collectible",
+      "3d print"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3321922": {
+    "downloads": 299,
+    "likes": 282,
+    "prints": 216,
+    "saves": 1040,
+    "comments": 18,
+    "picked": false,
+    "published": "2026-09-18",
+    "tags": [
+      "pokemon",
+      "pokemon",
+      "kit card",
+      "kit",
+      "card",
+      "toy",
+      "gift",
+      "no support",
+      "a1 mini"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3336323": {
+    "downloads": 2799,
+    "likes": 655,
+    "prints": 2510,
+    "saves": 1540,
+    "comments": 165,
+    "picked": false,
+    "published": "2026-09-21",
+    "tags": [
+      "fidget",
+      "fidget toy",
+      "fun",
+      "cool",
+      "kids",
+      "satisfying",
+      "click",
+      "clicking",
+      "clicky",
+      "clicker",
+      "flick",
+      "lever",
+      "multi",
+      "noise",
+      "tactile",
+      "best",
+      "the best",
+      "rotating",
+      "rotate",
+      "spin",
+      "spring",
+      "print in place",
+      "pip",
+      "switch"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3337730": {
+    "downloads": 55261,
+    "likes": 15582,
+    "prints": 32011,
+    "saves": 64300,
+    "comments": 1885,
+    "picked": false,
+    "published": "2026-09-21",
+    "tags": [
+      "christmas",
+      "christmas",
+      "christmas2026",
+      "xmas",
+      "xmas2026",
+      "weihnachten",
+      "weihnachten2026",
+      "advent",
+      "christmas decor",
+      "christmas decoration",
+      "reindeer",
+      "christmas reindeer",
+      "crochet",
+      "crochet reindeer",
+      "crochet decor",
+      "deco",
+      "decor",
+      "decoration",
+      "deko",
+      "dekor",
+      "dekoration",
+      "knitted",
+      "knitted christmas",
+      "cozy decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3338545": {
+    "downloads": 91133,
+    "likes": 25959,
+    "prints": 58454,
+    "saves": 110852,
+    "comments": 2249,
+    "picked": false,
+    "published": "2026-09-21",
+    "tags": [
+      "christmas",
+      "christmas\\",
+      "christmas",
+      "art",
+      "art",
+      "art 20",
+      "&amp;#39;decor",
+      "decor",
+      "decoration",
+      "decoration 2026",
+      "pumpkin",
+      "autumn",
+      "deer",
+      "japandi",
+      "3d",
+      "3d 3d艺术",
+      "3d print",
+      "3d printer",
+      "3d",
+      "print",
+      "3dprint",
+      "printed",
+      "model",
+      "model 3"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3339689": {
+    "downloads": 16689,
+    "likes": 7039,
+    "prints": 11039,
+    "saves": 22806,
+    "comments": 496,
+    "picked": false,
+    "published": "2026-09-21",
+    "tags": [
+      "bone cat",
+      "bone",
+      "cat",
+      "skeleton cat",
+      "halloween",
+      "halloween decoration",
+      "spooky",
+      "gothic",
+      "fantasy",
+      "skull",
+      "animal",
+      "cat decor",
+      "deko",
+      "dekoration",
+      "figur",
+      "figurine",
+      "skulptur",
+      "skulpt",
+      "trend",
+      "2027",
+      "2028"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3340792": {
+    "downloads": 1206,
+    "likes": 875,
+    "prints": 731,
+    "saves": 2395,
+    "comments": 24,
+    "picked": false,
+    "published": "2026-09-22",
+    "tags": [
+      "keycap",
+      "key",
+      "cap",
+      "mechanical",
+      "keyboard",
+      "computer",
+      "pc",
+      "accessory",
+      "decoration",
+      "cherry",
+      "mx",
+      "r4",
+      "desk",
+      "decor",
+      "fidget",
+      "clicker",
+      "gta",
+      "gta vi",
+      "gtavi",
+      "vi",
+      "gta v",
+      "gtav",
+      "v",
+      "vice city"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "3346591": {
+    "downloads": 339,
+    "likes": 235,
+    "prints": 236,
+    "saves": 761,
+    "comments": 53,
+    "picked": false,
+    "published": "2026-09-23",
+    "tags": [
+      "tobacco",
+      "tobacco case",
+      "pocket",
+      "pocketorganizer",
+      "pocket organizer",
+      "edc",
+      "edc",
+      "edc accessory",
+      "tobacco pouches",
+      "rolling accessories",
+      "rolling papers",
+      "compact",
+      "ultra compact",
+      "functional",
+      "functional print",
+      "smoker",
+      "smoker accessories",
+      "travel case",
+      "travel",
+      "travel organizer",
+      "ryo",
+      "cigarette",
+      "cigarette accesory",
+      "optimized"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "3354693": {
+    "downloads": 50818,
+    "likes": 8543,
+    "prints": 13080,
+    "saves": 37419,
+    "comments": 552,
+    "picked": false,
+    "published": "2026-09-25",
+    "tags": [
+      "christmas",
+      "ornaments",
+      "decor",
+      "deco",
+      "sapin",
+      "cadeau",
+      "girf",
+      "present",
+      "noel",
+      "new year"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3366025": {
+    "downloads": 22184,
+    "likes": 4525,
+    "prints": 15945,
+    "saves": 16858,
+    "comments": 1810,
+    "picked": false,
+    "published": "2026-09-28",
+    "tags": [
+      "halloween",
+      "halloween2026",
+      "decor",
+      "home decor",
+      "shy ghost",
+      "ghost",
+      "spooky",
+      "cute",
+      "scary",
+      "fall",
+      "autumn",
+      "ghostz",
+      "cozy",
+      "adorable",
+      "halloween2027",
+      "halloween2028",
+      "halloween2029",
+      "season",
+      "xmas",
+      "christmas",
+      "winter",
+      "boo",
+      "cute ghost",
+      "halloween decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3368242": {
+    "downloads": 9197,
+    "likes": 2540,
+    "prints": 5232,
+    "saves": 7684,
+    "comments": 1042,
+    "picked": false,
+    "published": "2026-09-28",
+    "tags": [
+      "santa",
+      "bumble",
+      "abominable snowman",
+      "bumble rudolph",
+      "rudolph",
+      "claymation",
+      "clay mation",
+      "christmas",
+      "snow monster",
+      "stop motion",
+      "stop-motion",
+      "stopmotion",
+      "multipart",
+      "multi-part",
+      "multi part",
+      "noams",
+      "no ams",
+      "no-ams"
+    ],
+    "cats": [
+      "Other Miniatures",
+      "Miniatures"
+    ]
+  },
+  "3371309": {
+    "downloads": 850,
+    "likes": 273,
+    "prints": 603,
+    "saves": 804,
+    "comments": 87,
+    "picked": false,
+    "published": "2026-09-29",
+    "tags": [
+      "toy",
+      "holiday",
+      "holiday",
+      "jewish",
+      "print in place",
+      "fidget",
+      "spinner",
+      "star of david",
+      "hanukkah",
+      "dreidel"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3382219": {
+    "downloads": 2493,
+    "likes": 680,
+    "prints": 1670,
+    "saves": 2009,
+    "comments": 75,
+    "picked": false,
+    "published": "2026-10-01",
+    "tags": [
+      "fidget",
+      "fidget",
+      "clicker",
+      "edc",
+      "fidgettoy",
+      "keyboard",
+      "stressrelief",
+      "adhd"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3387623": {
+    "downloads": 218,
+    "likes": 199,
+    "prints": 110,
+    "saves": 610,
+    "comments": 10,
+    "picked": false,
+    "published": "2026-10-03",
+    "tags": [
+      "cricket",
+      "cricket lighter",
+      "lighter sleeve",
+      "lighter case",
+      "topo",
+      "topographic",
+      "accessory"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3388903": {
+    "downloads": 444,
+    "likes": 639,
+    "prints": 211,
+    "saves": 2108,
+    "comments": 8,
+    "picked": false,
+    "published": "2026-10-03",
+    "tags": [
+      "rayquaza",
+      "pokemon",
+      "skull",
+      "pokemonskull",
+      "legendarypokemon"
+    ],
+    "cats": [
+      "Other Miniatures",
+      "Miniatures"
+    ]
+  },
+  "3391530": {
+    "downloads": 12126,
+    "likes": 6644,
+    "prints": 6363,
+    "saves": 22426,
+    "comments": 370,
+    "picked": false,
+    "published": "2026-10-04",
+    "tags": [
+      "art",
+      "art",
+      "sculpture",
+      "sculpture 2026",
+      "display",
+      "character",
+      "army",
+      "soldier",
+      "soldiers",
+      "monitor",
+      "topper",
+      "monitor topper",
+      "ledge",
+      "edge",
+      "climbing",
+      "edge hanger",
+      "hanging",
+      "special ops",
+      "toy",
+      "toys",
+      "office decor",
+      "office accessories",
+      "home decor",
+      "desk decor"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "3392025": {
+    "downloads": 578,
+    "likes": 178,
+    "prints": 374,
+    "saves": 592,
+    "comments": 32,
+    "picked": false,
+    "published": "2026-10-04",
+    "tags": [
+      "hanukkah",
+      "hanukkiah",
+      "menorah",
+      "jewish",
+      "holiday",
+      "interactive",
+      "decoration",
+      "candle",
+      "festival of lights",
+      "printable gift"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3393639": {
+    "downloads": 1839,
+    "likes": 1222,
+    "prints": 664,
+    "saves": 6225,
+    "comments": 34,
+    "picked": false,
+    "published": "2026-10-04",
+    "tags": [
+      "snowman",
+      "snow",
+      "schneemann",
+      "schnee",
+      "winter",
+      "weihnachten",
+      "christmas",
+      "deko",
+      "&amp;amp;amp;#39;decor",
+      "decoration",
+      "dekoration",
+      "japandi",
+      "&amp;amp;amp;#39;modern",
+      "modern",
+      "gerippt",
+      "niedlich",
+      "suess",
+      "accessoires",
+      "minimalistisch",
+      "set",
+      "ripped",
+      "santa"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3393687": {
+    "downloads": 1871,
+    "likes": 607,
+    "prints": 1032,
+    "saves": 1810,
+    "comments": 29,
+    "picked": false,
+    "published": "2026-10-04",
+    "tags": [
+      "&amp;amp;amp;amp;amp;#39;modern",
+      "moder",
+      "moder art",
+      "moder birdhouse",
+      "moder bunny",
+      "decoracion",
+      "decoracion 3d",
+      "decoracion a1",
+      "decoracion 2d",
+      "escultura",
+      "escultura 3d",
+      "escultura abstracta",
+      "escultura abstrata minimalista",
+      "moderno",
+      "art",
+      "art",
+      "art3d",
+      "art3d sculpture",
+      "art3d2d",
+      "art3dchoix",
+      "art3design"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3403077": {
+    "downloads": 293,
+    "likes": 167,
+    "prints": 134,
+    "saves": 456,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-10-06",
+    "tags": [
+      "&amp;amp;amp;#39;modern",
+      "modern",
+      "modern 2025",
+      "modern 2026",
+      "modern 2027",
+      "aw man",
+      "kaws",
+      "kaws",
+      "kaws ams",
+      "kaws art",
+      "kaws art toy",
+      "art",
+      "at",
+      "art",
+      "art 2",
+      "art 2 d",
+      "art 20",
+      "ka",
+      "escultura 3d",
+      "cabeza",
+      "face",
+      "face art",
+      "facedown print"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3404781": {
+    "downloads": 4342,
+    "likes": 2608,
+    "prints": 2312,
+    "saves": 7565,
+    "comments": 182,
+    "picked": false,
+    "published": "2026-10-07",
+    "tags": [
+      "gaming",
+      "gaming",
+      "gaming controller",
+      "controller",
+      "controller stand",
+      "custom",
+      "stand",
+      "gaming controller stand",
+      "gamers",
+      "xbox"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3414427": {
+    "downloads": 8779,
+    "likes": 2787,
+    "prints": 5326,
+    "saves": 11099,
+    "comments": 209,
+    "picked": false,
+    "published": "2026-10-09",
+    "tags": [
+      "christmas",
+      "christmas",
+      "christmas decor",
+      "gnome",
+      "snowman",
+      "reindeer",
+      "xmas",
+      "holiday decor",
+      "winter decor",
+      "festive",
+      "decoration",
+      "figurine",
+      "ribbed",
+      "minimal",
+      "christmas gift",
+      "seasonal",
+      "noel",
+      "natal",
+      "navidad",
+      "santa"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3426002": {
+    "downloads": 963,
+    "likes": 383,
+    "prints": 664,
+    "saves": 1575,
+    "comments": 31,
+    "picked": false,
+    "published": "2026-10-11",
+    "tags": [
+      "drink",
+      "drink accesory",
+      "drink accessories",
+      "drink cap",
+      "can",
+      "can lid",
+      "can lid cover",
+      "cover",
+      "lid",
+      "bug"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3442709": {
+    "downloads": 95547,
+    "likes": 15554,
+    "prints": 63261,
+    "saves": 49303,
+    "comments": 1931,
+    "picked": false,
+    "published": "2026-10-15",
+    "tags": [
+      "flexy ring",
+      "flexy donut",
+      "squishy donut",
+      "squishy ring",
+      "fidget",
+      "fidget toy",
+      "fidget ring",
+      "fidget flex",
+      "fidget squishy",
+      "squishy fidget",
+      "print in place",
+      "easy print"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3444960": {
+    "downloads": 24467,
+    "likes": 9273,
+    "prints": 10466,
+    "saves": 34931,
+    "comments": 196,
+    "picked": false,
+    "published": "2026-10-15",
+    "tags": [
+      "custom stamp",
+      "text stamp",
+      "embossing stamp",
+      "paper embosser",
+      "custom embosser",
+      "personalized stamp",
+      "parametric stamp",
+      "hinged stamp",
+      "print in place",
+      "print in place hinge",
+      "custom text",
+      "personalized text",
+      "embossed text",
+      "paper embossing",
+      "stationery",
+      "card making",
+      "gift tags",
+      "invitations",
+      "personalized invitations",
+      "name stamp",
+      "logo stamp",
+      "parametric model",
+      "embossing tool",
+      "craft tool"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3453140": {
+    "downloads": 456,
+    "likes": 214,
+    "prints": 132,
+    "saves": 643,
+    "comments": 15,
+    "picked": false,
+    "published": "2026-10-17",
+    "tags": [
+      "claude",
+      "claude code",
+      "claudecode",
+      "clawd",
+      "clawd mascot",
+      "anthropic",
+      "ai mini",
+      "ai mascot",
+      "chatbot",
+      "mascot",
+      "fan art",
+      "pixel art 3d",
+      "voxel",
+      "cute",
+      "kawaii 3d model",
+      "character",
+      "figurine",
+      "collectible 3d car",
+      "desk budd",
+      "toy",
+      "gift",
+      "desk decor 3d",
+      "office decor",
+      "desk setup 3d print"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3454057": {
+    "downloads": 499,
+    "likes": 121,
+    "prints": 337,
+    "saves": 399,
+    "comments": 27,
+    "picked": false,
+    "published": "2026-10-17",
+    "tags": [
+      "hanukkah",
+      "dreidel",
+      "fidget",
+      "spiral passthrough",
+      "candle",
+      "chanukah"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3468642": {
+    "downloads": 1246,
+    "likes": 174,
+    "prints": 831,
+    "saves": 596,
+    "comments": 81,
+    "picked": false,
+    "published": "2026-10-20",
+    "tags": [
+      "hanukkah",
+      "dreidel",
+      "spinning top",
+      "fidget toy",
+      "chanukah",
+      "judaica",
+      "jewish holiday",
+      "hanukkah gift",
+      "party favor",
+      "classroom activity"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3471374": {
+    "downloads": 216,
+    "likes": 186,
+    "prints": 97,
+    "saves": 597,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-10-21",
+    "tags": [
+      "edc",
+      "bic",
+      "bic lighter",
+      "outdoor lighter"
+    ],
+    "cats": [
+      "Sport & Outdoors",
+      "Hobby & DIY"
+    ]
+  },
+  "3471652": {
+    "downloads": 406,
+    "likes": 1246,
+    "prints": 94,
+    "saves": 2728,
+    "comments": 92,
+    "picked": false,
+    "published": "2026-10-21",
+    "tags": [],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3475961": {
+    "downloads": 2685,
+    "likes": 1160,
+    "prints": 1657,
+    "saves": 3112,
+    "comments": 110,
+    "picked": false,
+    "published": "2026-10-22",
+    "tags": [
+      "fidget",
+      "fidget",
+      "spin",
+      "spinning",
+      "toy",
+      "fidget toy",
+      "pen",
+      "pen",
+      "wand",
+      "spinner",
+      "school",
+      "desk"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3477680": {
+    "downloads": 31677,
+    "likes": 12386,
+    "prints": 17268,
+    "saves": 43689,
+    "comments": 604,
+    "picked": false,
+    "published": "2026-10-22",
+    "tags": [
+      "monitor accessory",
+      "monitor",
+      "holder",
+      "phone holder",
+      "phone stand",
+      "iphone mount",
+      "desk setup",
+      "office accessories",
+      "phone mount",
+      "phone stand",
+      "screen mount"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "3477869": {
+    "downloads": 9067,
+    "likes": 2434,
+    "prints": 4578,
+    "saves": 9107,
+    "comments": 180,
+    "picked": false,
+    "published": "2026-10-22",
+    "tags": [
+      "laptop riser",
+      "laptop stand",
+      "laptop support",
+      "notebook stand",
+      "notebook riser",
+      "notebook accessories",
+      "laptop accessories",
+      "desk acessories",
+      "office accessories",
+      "office",
+      "workspace",
+      "home office",
+      "travel",
+      "ergonomic",
+      "cooling",
+      "airflow",
+      "portable",
+      "macbook",
+      "macbook accessories",
+      "organic",
+      "organic shape",
+      "minimalist",
+      "lightweight",
+      "easy print"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "3482295": {
+    "downloads": 4556,
+    "likes": 1555,
+    "prints": 3063,
+    "saves": 3496,
+    "comments": 165,
+    "picked": false,
+    "published": "2026-10-23",
+    "tags": [
+      "onewheel",
+      "mini onewheel",
+      "one wheel",
+      "fidget toy",
+      "desk toys",
+      "miniature",
+      "electric board",
+      "board",
+      "fender"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3483882": {
+    "downloads": 3578,
+    "likes": 1258,
+    "prints": 2817,
+    "saves": 3018,
+    "comments": 480,
+    "picked": false,
+    "published": "2026-10-23",
+    "tags": [
+      "fidget",
+      "clicker",
+      "fidget clicker",
+      "fidget toy",
+      "quiet fidget",
+      "silent clicker",
+      "desk toy",
+      "stress relief",
+      "tactile",
+      "adhd",
+      "no supports",
+      "ams",
+      "multicolor",
+      "printed spring",
+      "edc",
+      "office toy",
+      "gift",
+      "stocking stuffer",
+      "twist"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3526572": {
+    "downloads": 69,
+    "likes": 74,
+    "prints": 34,
+    "saves": 272,
+    "comments": 0,
+    "picked": false,
+    "published": "2026-11-01",
+    "tags": [
+      "kaws",
+      "brick",
+      "supreme",
+      "hypebeast",
+      "bear brick"
+    ],
+    "cats": [
+      "2D Art",
+      "Art"
+    ]
+  },
+  "3538400": {
+    "downloads": 162,
+    "likes": 137,
+    "prints": 70,
+    "saves": 458,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-11-03",
+    "tags": [
+      "zyn",
+      "zynaccessory",
+      "spinner",
+      "fidget",
+      "fidget"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3546757": {
+    "downloads": 12900,
+    "likes": 4435,
+    "prints": 5660,
+    "saves": 16458,
+    "comments": 264,
+    "picked": false,
+    "published": "2026-11-04",
+    "tags": [
+      "pupazzodineve",
+      "snowman",
+      "christmassnowman",
+      "natale",
+      "christmas",
+      "christmasdecor",
+      "winterdecor",
+      "holidaydecor",
+      "knitstyle",
+      "knitted",
+      "cozy",
+      "noams",
+      "noams"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3550791": {
+    "downloads": 9189,
+    "likes": 5225,
+    "prints": 5399,
+    "saves": 17352,
+    "comments": 308,
+    "picked": false,
+    "published": "2026-11-05",
+    "tags": [
+      "photo album",
+      "sliding photo book",
+      "keychain",
+      "photo keychain",
+      "photo book",
+      "photo holder",
+      "memory book"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3557918": {
+    "downloads": 405,
+    "likes": 308,
+    "prints": 214,
+    "saves": 930,
+    "comments": 5,
+    "picked": false,
+    "published": "2026-11-06",
+    "tags": [
+      "lighter",
+      "sleeve",
+      "case",
+      "case",
+      "holder",
+      "holder",
+      "lighter holder",
+      "cover",
+      "organic",
+      "minimalist"
+    ],
+    "cats": [
+      "Other Fashion Models",
+      "Fashion"
+    ]
+  },
+  "3561864": {
+    "downloads": 10716,
+    "likes": 3697,
+    "prints": 5937,
+    "saves": 10530,
+    "comments": 453,
+    "picked": false,
+    "published": "2026-11-07",
+    "tags": [
+      "flexi",
+      "flexi",
+      "flexible",
+      "skeleton",
+      "rex",
+      "t rex",
+      "dinosaur",
+      "dino",
+      "cute",
+      "dragon",
+      "dragon",
+      "fantasy",
+      "toy",
+      "toy",
+      "toys",
+      "toys",
+      "kid",
+      "kids",
+      "kids",
+      "easyprint",
+      "easy",
+      "articulate",
+      "articulated",
+      "pinkywings"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
+  "3562941": {
+    "downloads": 8119,
+    "likes": 1481,
+    "prints": 5397,
+    "saves": 5623,
+    "comments": 211,
+    "picked": false,
+    "published": "2026-11-07",
+    "tags": [
+      "flexi",
+      "starfish",
+      "flexi toy",
+      "fidget",
+      "fidget toy",
+      "print in place",
+      "honeycomb",
+      "hexagon",
+      "articulated",
+      "no ams",
+      "ams",
+      "nosupport",
+      "pla",
+      "flexymaker",
+      "3d",
+      "kids",
+      "ultra",
+      "flexible",
+      "articulated toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3563841": {
+    "downloads": 2968,
+    "likes": 1132,
+    "prints": 1484,
+    "saves": 3931,
+    "comments": 79,
+    "picked": false,
+    "published": "2026-11-07",
+    "tags": [
+      "mirror",
+      "optical illusion",
+      "illusion",
+      "full bird reflection",
+      "swallow",
+      "swallow bird",
+      "mirror decor",
+      "miror decoration",
+      "mirror art",
+      "flying bird",
+      "animal decor",
+      "mirror ornament",
+      "creative design"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3565620": {
+    "downloads": 307,
+    "likes": 755,
+    "prints": 89,
+    "saves": 2352,
+    "comments": 10,
+    "picked": false,
+    "published": "2026-11-07",
+    "tags": [
+      "umbreon",
+      "pokemon",
+      "escultura",
+      "eevee",
+      "schrodinger",
+      "cat 40",
+      "cat",
+      "cat",
+      "desk art",
+      "skeleton",
+      "modern art",
+      "statue",
+      "anatomy",
+      "anime",
+      "anime figure",
+      "manga"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3566476": {
+    "downloads": 6211,
+    "likes": 1299,
+    "prints": 3978,
+    "saves": 2771,
+    "comments": 189,
+    "picked": false,
+    "published": "2026-11-07",
+    "tags": [
+      "one piece",
+      "token",
+      "fortnite",
+      "luffy",
+      "onepiece",
+      "zoro",
+      "nami",
+      "usopp",
+      "chopper",
+      "tonytonychopper",
+      "robin",
+      "brook",
+      "gaming",
+      "juego",
+      "tiendapirata",
+      "tiendafortnite",
+      "vbucks",
+      "espiritus",
+      "spirit",
+      "fortnitetoken",
+      "tokenpirate",
+      "piratetoken",
+      "pirate",
+      "anime"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3567384": {
+    "downloads": 10146,
+    "likes": 1616,
+    "prints": 6798,
+    "saves": 5150,
+    "comments": 430,
+    "picked": false,
+    "published": "2026-11-08",
+    "tags": [
+      "fidget",
+      "fidget toy",
+      "toy",
+      "kids",
+      "fun",
+      "cool",
+      "satisfying",
+      "flip",
+      "slide",
+      "slip",
+      "print in place",
+      "pip",
+      "flipper",
+      "best",
+      "the best",
+      "ultimate",
+      "abyssalcactus",
+      "circle",
+      "round",
+      "abyssal",
+      "cactus",
+      "green",
+      "bambu green",
+      "quality"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3569385": {
+    "downloads": 408,
+    "likes": 475,
+    "prints": 89,
+    "saves": 1391,
+    "comments": 4,
+    "picked": false,
+    "published": "2026-11-08",
+    "tags": [
+      "fidget",
+      "fidget",
+      "fidget 12",
+      "fidget 2 click",
+      "fidgettoy",
+      "clicker",
+      "clicker 2026",
+      "click",
+      "desk",
+      "design",
+      "desk",
+      "desk 3d print",
+      "3d",
+      "3d 3d艺术",
+      "3d print",
+      "3d printer",
+      "3d",
+      "model",
+      "model",
+      "modell",
+      "design",
+      "print",
+      "key",
+      "keychain"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3569394": {
+    "downloads": 6000,
+    "likes": 1711,
+    "prints": 4122,
+    "saves": 6089,
+    "comments": 143,
+    "picked": false,
+    "published": "2026-11-08",
+    "tags": [
+      "cable management",
+      "cableprotector",
+      "cable clips",
+      "cablemanagement",
+      "iphone",
+      "charging",
+      "charging accessories",
+      "usb",
+      "usbc",
+      "apple",
+      "cable guard",
+      "cable saver",
+      "charging cable",
+      "phone",
+      "phone accesories",
+      "useful",
+      "easyprint",
+      "pla",
+      "fastprint"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "3583443": {
+    "downloads": 18945,
+    "likes": 4326,
+    "prints": 11586,
+    "saves": 12954,
+    "comments": 565,
+    "picked": false,
+    "published": "2026-11-10",
+    "tags": [
+      "gta 6",
+      "gta vi",
+      "ps5",
+      "dualsense",
+      "controller stand"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3584021": {
+    "downloads": 1137,
+    "likes": 720,
+    "prints": 655,
+    "saves": 2288,
+    "comments": 18,
+    "picked": false,
+    "published": "2026-11-10",
+    "tags": [
+      "venom",
+      "bic lighter",
+      "bic",
+      "lighter case",
+      "lighter holder",
+      "lighter",
+      "organic design",
+      "biomorphic design",
+      "biomorphic",
+      "organic",
+      "sculptural",
+      "lighter accessory",
+      "keychain accessory",
+      "edc",
+      "futuristic design",
+      "organic structure"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3584873": {
+    "downloads": 419,
+    "likes": 233,
+    "prints": 274,
+    "saves": 679,
+    "comments": 11,
+    "picked": false,
+    "published": "2026-11-10",
+    "tags": [
+      "kaws",
+      "kaws",
+      "kaws",
+      "kaws 2d",
+      "kaws ams",
+      "kaws art",
+      "kaws art toy",
+      "kaws decor",
+      "kaws deco",
+      "kaws decoration",
+      "kaws figure",
+      "kaws style",
+      "gucci",
+      "stree",
+      "streetart",
+      "streetartinspired",
+      "streetartmagnets",
+      "funko",
+      "no ams",
+      "no - ams",
+      "no ams",
+      "no ams 3d model",
+      "no ams 3d print",
+      "urban"
+    ],
+    "cats": [
+      "Bags",
+      "Fashion"
+    ]
+  },
+  "3596405": {
+    "downloads": 339,
+    "likes": 125,
+    "prints": 243,
+    "saves": 331,
+    "comments": 26,
+    "picked": false,
+    "published": "2026-11-12",
+    "tags": [
+      "hanukkah",
+      "chanukah",
+      "fidget",
+      "fidget toy",
+      "print in place",
+      "dreidel",
+      "menorah",
+      "star of david",
+      "sufganiyah",
+      "jewish",
+      "gift",
+      "multicolor",
+      "no supports"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3611483": {
+    "downloads": 631,
+    "likes": 688,
+    "prints": 305,
+    "saves": 1844,
+    "comments": 60,
+    "picked": false,
+    "published": "2026-11-14",
+    "tags": [
+      "skull",
+      "zkull",
+      "figurine",
+      "tokyo",
+      "character",
+      "workwear",
+      "streetwear",
+      "multipart",
+      "no ams",
+      "designer toy",
+      "art toy",
+      "urban",
+      "modular"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3613203": {
+    "downloads": 278,
+    "likes": 322,
+    "prints": 87,
+    "saves": 976,
+    "comments": 5,
+    "picked": false,
+    "published": "2026-11-14",
+    "tags": [
+      "mr monopoly",
+      "monopoly",
+      "kaws",
+      "kaws",
+      "easyprint",
+      "ams",
+      "no ams",
+      "multicolor",
+      "escultura",
+      "figure"
+    ],
+    "cats": [
+      "Sculptures",
+      "Art"
+    ]
+  },
+  "3634206": {
+    "downloads": 280,
+    "likes": 307,
+    "prints": 163,
+    "saves": 812,
+    "comments": 16,
+    "picked": false,
+    "published": "2026-11-17",
+    "tags": [
+      "art",
+      "figure",
+      "toy",
+      "heimeinrichtung",
+      "modern",
+      "kunst",
+      "spielzeug",
+      "joint",
+      "blunt",
+      "kaws"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "3654993": {
+    "downloads": 1548,
+    "likes": 1199,
+    "prints": 794,
+    "saves": 3623,
+    "comments": 61,
+    "picked": false,
+    "published": "2026-11-21",
+    "tags": [
+      "pokeball",
+      "pokemon",
+      "gengar",
+      "pikachu",
+      "pokemon go",
+      "pokemon"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3666044": {
+    "downloads": 2316,
+    "likes": 979,
+    "prints": 1183,
+    "saves": 3086,
+    "comments": 102,
+    "picked": false,
+    "published": "2026-11-22",
+    "tags": [
+      "gta6",
+      "3d",
+      "sign",
+      "gta"
+    ],
+    "cats": [
+      "Signs & Logos",
+      "Art"
+    ]
+  },
+  "3666206": {
+    "downloads": 2361,
+    "likes": 1644,
+    "prints": 820,
+    "saves": 5175,
+    "comments": 67,
+    "picked": false,
+    "published": "2026-11-22",
+    "tags": [],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3666810": {
+    "downloads": 865,
+    "likes": 673,
+    "prints": 454,
+    "saves": 1731,
+    "comments": 70,
+    "picked": false,
+    "published": "2026-11-22",
+    "tags": [
+      "dinosaur",
+      "model kit",
+      "kit crafters",
+      "robot",
+      "mech",
+      "h3c",
+      "dino",
+      "toy",
+      "gift"
+    ],
+    "cats": [
+      "Construction Sets",
+      "Toys & Games"
+    ]
+  },
+  "3666845": {
+    "downloads": 1606,
+    "likes": 4029,
+    "prints": 192,
+    "saves": 9551,
+    "comments": 171,
+    "picked": false,
+    "published": "2026-11-22",
+    "tags": [
+      "mask",
+      "helmet",
+      "scifi",
+      "soldier",
+      "music",
+      "deejay",
+      "dj",
+      "nothing",
+      "headphones",
+      "wearable",
+      "head",
+      "display",
+      "stand",
+      "separated",
+      "multicolor",
+      "futuristic",
+      "future",
+      "concept",
+      "robot",
+      "cyborg",
+      "tactical",
+      "industrial",
+      "design",
+      "minimal"
+    ],
+    "cats": [
+      "Masks & Helmets",
+      "Props & Cosplays"
+    ]
+  },
+  "3666905": {
+    "downloads": 2366,
+    "likes": 672,
+    "prints": 1075,
+    "saves": 1995,
+    "comments": 109,
+    "picked": false,
+    "published": "2026-11-23",
+    "tags": [
+      "cerveza",
+      "refrescos",
+      "botellas",
+      "abrelatas",
+      "guirassy",
+      "guiro",
+      "makerlab",
+      "musica",
+      "can holder",
+      "percusion"
+    ],
+    "cats": [
+      "Festivities",
+      "Household"
+    ]
+  },
+  "3669951": {
+    "downloads": 1008,
+    "likes": 1126,
+    "prints": 511,
+    "saves": 3537,
+    "comments": 45,
+    "picked": false,
+    "published": "2026-11-23",
+    "tags": [
+      "game",
+      "bottle",
+      "bottle match",
+      "games",
+      "toy",
+      "games, kids toy, travel, fun",
+      "games"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3670209": {
+    "downloads": 1567,
+    "likes": 771,
+    "prints": 624,
+    "saves": 2562,
+    "comments": 41,
+    "picked": false,
+    "published": "2026-11-23",
+    "tags": [
+      "gaming",
+      "gamer",
+      "controller",
+      "controller stand",
+      "controllerstand",
+      "gaming",
+      "gaming 3d model",
+      "gaming 3d design",
+      "ps5",
+      "xbox"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3671210": {
+    "downloads": 2214,
+    "likes": 1683,
+    "prints": 717,
+    "saves": 5126,
+    "comments": 42,
+    "picked": false,
+    "published": "2026-11-23",
+    "tags": [
+      "gta6",
+      "grand theft auto",
+      "leonida",
+      "gta license plate",
+      "license plate",
+      "personalized plate",
+      "custom plate",
+      "parametric model",
+      "gaming decor",
+      "wall decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3671729": {
+    "downloads": 151,
+    "likes": 240,
+    "prints": 83,
+    "saves": 649,
+    "comments": 13,
+    "picked": false,
+    "published": "2026-11-23",
+    "tags": [
+      "grand theft auto",
+      "gta",
+      "lucia",
+      "jason",
+      "6",
+      "vi",
+      "rockstar",
+      "games",
+      "game",
+      "gaming",
+      "gamer",
+      "playstation",
+      "pc",
+      "ps5",
+      "pro",
+      "xbox",
+      "vice",
+      "city",
+      "miami",
+      "here we go again",
+      "keychain",
+      "keyring",
+      "key",
+      "ring"
+    ],
+    "cats": [
+      "Signs & Logos",
+      "Art"
+    ]
+  },
+  "3673350": {
+    "downloads": 819,
+    "likes": 675,
+    "prints": 383,
+    "saves": 2151,
+    "comments": 47,
+    "picked": false,
+    "published": "2026-11-24",
+    "tags": [
+      "poinsettia",
+      "christmas star",
+      "christmas flower",
+      "flor de pascua",
+      "christmas",
+      "christmas decor",
+      "holiday decor",
+      "xmas",
+      "winter decor",
+      "red flower",
+      "flexi",
+      "flexi plant",
+      "plant",
+      "fiornova",
+      "coaster",
+      "coaster set",
+      "leaf coaster",
+      "flexible",
+      "articulated",
+      "posable",
+      "decorative plant",
+      "house plant",
+      "potted plant",
+      "artificial plant"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3683343": {
+    "downloads": 2574,
+    "likes": 2379,
+    "prints": 1098,
+    "saves": 7244,
+    "comments": 96,
+    "picked": false,
+    "published": "2026-11-25",
+    "tags": [
+      "speedometer",
+      "tachometer",
+      "key holder",
+      "car key holder",
+      "wall mount",
+      "automotive",
+      "car guy gift",
+      "moving needle",
+      "mechanical",
+      "garage decor",
+      "functional print"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3683887": {
+    "downloads": 3204,
+    "likes": 1127,
+    "prints": 1687,
+    "saves": 3589,
+    "comments": 72,
+    "picked": false,
+    "published": "2026-11-25",
+    "tags": [
+      "gta vi",
+      "gta 6",
+      "grand theft auto",
+      "grand theft auto 6",
+      "grand theft auto vi",
+      "rockstar games",
+      "lucia",
+      "jason",
+      "ps5",
+      "playstation 5",
+      "playstation",
+      "ps5 front plate",
+      "ps5 faceplate",
+      "ps5 accessories",
+      "gaming",
+      "console mod",
+      "ams"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3694852": {
+    "downloads": 4582,
+    "likes": 687,
+    "prints": 2006,
+    "saves": 2430,
+    "comments": 103,
+    "picked": false,
+    "published": "2026-11-27",
+    "tags": [
+      "makeup organizer",
+      "makeup holder",
+      "name",
+      "personalized",
+      "custom name",
+      "brush holder",
+      "desk organizer",
+      "vanity",
+      "gift for her",
+      "cosmetic organizer",
+      "lipstick holder",
+      "parametric",
+      "organizer",
+      "bathroom",
+      "teen room"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "3701698": {
+    "downloads": 1807,
+    "likes": 866,
+    "prints": 1228,
+    "saves": 2709,
+    "comments": 41,
+    "picked": false,
+    "published": "2026-11-28",
+    "tags": [
+      "buckme",
+      "buck",
+      "me",
+      "buck me",
+      "ec",
+      "karte",
+      "ec-card",
+      "ec karte",
+      "kreditkarte",
+      "zahlung",
+      "gta",
+      "gta 6",
+      "gta vi",
+      "vice city",
+      "ammunation",
+      "kreditkartenhalter",
+      "credit card",
+      "credit",
+      "card",
+      "party",
+      "druckfertig",
+      "leicht zu drucken",
+      "easy to print"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3704083": {
+    "downloads": 3145,
+    "likes": 1544,
+    "prints": 1493,
+    "saves": 4690,
+    "comments": 90,
+    "picked": false,
+    "published": "2026-11-28",
+    "tags": [
+      "gta",
+      "gta",
+      "gta vi",
+      "gta vi",
+      "gta 6",
+      "gta6",
+      "jason",
+      "duval",
+      "lucia",
+      "caminos",
+      "gta characters",
+      "characters",
+      "ledge",
+      "edge",
+      "shelf",
+      "sitter",
+      "shelf sitter",
+      "ledge sitter",
+      "edge sitter",
+      "figure",
+      "figures",
+      "figure",
+      "figurine",
+      "figurines"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
+  "3705991": {
+    "downloads": 2358,
+    "likes": 1038,
+    "prints": 1186,
+    "saves": 3073,
+    "comments": 40,
+    "picked": false,
+    "published": "2026-11-29",
+    "tags": [
+      "avengers",
+      "vingadores",
+      "drdoom",
+      "doom",
+      "marvel",
+      "marvel",
+      "marvel 2025"
+    ],
+    "cats": [
+      "Image to Keychain",
+      "Generative 3D Model"
+    ]
+  },
+  "3706934": {
+    "downloads": 2938,
+    "likes": 1398,
+    "prints": 1789,
+    "saves": 4620,
+    "comments": 142,
+    "picked": false,
+    "published": "2026-11-29",
+    "tags": [
+      "clicky ball",
+      "clicker ball",
+      "clicky",
+      "clicker",
+      "clicker",
+      "toy",
+      "toy",
+      "clicker fidget",
+      "fidget toy",
+      "fidget",
+      "fidget",
+      "game",
+      "kid",
+      "fun",
+      "relax",
+      "spiky ball",
+      "spiky clicker ball",
+      "spiky clicky ball",
+      "sensory ball",
+      "sensory fidget"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3708680": {
+    "downloads": 1327,
+    "likes": 1069,
+    "prints": 770,
+    "saves": 4609,
+    "comments": 40,
+    "picked": false,
+    "published": "2026-11-29",
+    "tags": [
+      "cotton",
+      "pad",
+      "holder",
+      "dispenser",
+      "japandi",
+      "ribbed",
+      "bathroom",
+      "organizer"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3712366": {
+    "downloads": 5580,
+    "likes": 1162,
+    "prints": 3650,
+    "saves": 4098,
+    "comments": 122,
+    "picked": false,
+    "published": "2026-11-29",
+    "tags": [
+      "infinity",
+      "infinitytoy",
+      "infinity cube",
+      "infinitycube",
+      "infinity toy",
+      "cubetoy",
+      "cube toy",
+      "cube",
+      "cube",
+      "cube",
+      "toy",
+      "toy",
+      "toys",
+      "toys",
+      "fidget",
+      "fidget",
+      "fidgets",
+      "sensory",
+      "sensory activities",
+      "sensory toy",
+      "sensory fidget",
+      "sensory texture",
+      "texture",
+      "texture art"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3714143": {
+    "downloads": 2337,
+    "likes": 384,
+    "prints": 1743,
+    "saves": 1377,
+    "comments": 110,
+    "picked": false,
+    "published": "2026-11-30",
+    "tags": [
+      "fidget",
+      "fidget toy",
+      "toy",
+      "fidget",
+      "fun",
+      "cool",
+      "kids",
+      "gyro",
+      "satisfying",
+      "arc",
+      "spin",
+      "rotation",
+      "kinetic",
+      "gyroscope",
+      "gimbal",
+      "spinner",
+      "fidget spinner",
+      "rings",
+      "print in place",
+      "pip",
+      "green",
+      "bambu green",
+      "abyssalcactus",
+      "abyssal"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3715440": {
+    "downloads": 2310,
+    "likes": 735,
+    "prints": 1217,
+    "saves": 1935,
+    "comments": 35,
+    "picked": false,
+    "published": "2026-11-30",
+    "tags": [
+      "martelo",
+      "hammer",
+      "fidget",
+      "no ams"
+    ],
+    "cats": [
+      "Outdoor Toys",
+      "Toys & Games"
+    ]
+  },
+  "3724109": {
+    "downloads": 1779,
+    "likes": 2887,
+    "prints": 552,
+    "saves": 12219,
+    "comments": 15,
+    "picked": false,
+    "published": "2026-12-01",
+    "tags": [
+      "book organizer",
+      "book holder",
+      "scandinavian decor",
+      "nordic design",
+      "minimalist",
+      "modern bookshelf",
+      "desk organizer",
+      "functional decor"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3730553": {
+    "downloads": 619,
+    "likes": 449,
+    "prints": 306,
+    "saves": 1029,
+    "comments": 90,
+    "picked": false,
+    "published": "2026-12-02",
+    "tags": [
+      "dog",
+      "animal",
+      "animal 2025",
+      "animal 2026",
+      "pug",
+      "noams",
+      "noams animal",
+      "multicolor",
+      "multipart",
+      "coffee"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
+  "3737054": {
+    "downloads": 1867,
+    "likes": 585,
+    "prints": 687,
+    "saves": 1715,
+    "comments": 78,
+    "picked": false,
+    "published": "2026-12-03",
+    "tags": [
+      "ps5",
+      "ps5",
+      "accessoires",
+      "dualsense",
+      "support manette",
+      "gta",
+      "gta 6",
+      "gta vi",
+      "grand theft auto 6"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
+  "3738357": {
+    "downloads": 1471,
+    "likes": 1019,
+    "prints": 665,
+    "saves": 3604,
+    "comments": 14,
+    "picked": false,
+    "published": "2026-12-03",
+    "tags": [
+      "organizer"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3740151": {
+    "downloads": 1225,
+    "likes": 569,
+    "prints": 670,
+    "saves": 2014,
+    "comments": 59,
+    "picked": false,
+    "published": "2026-12-03",
+    "tags": [
+      "starbucks",
+      "bear cup",
+      "car seat",
+      "cup holder",
+      "green"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3740936": {
+    "downloads": 3141,
+    "likes": 936,
+    "prints": 2109,
+    "saves": 2728,
+    "comments": 116,
+    "picked": false,
+    "published": "2026-12-03",
+    "tags": [
+      "buckme",
+      "card sleeve",
+      "debit card",
+      "credit card",
+      "gta6",
+      "vice city",
+      "fan art",
+      "wallet",
+      "gta vi",
+      "buck me"
+    ],
+    "cats": [
+      "Other Tools",
+      "Tools"
+    ]
+  },
+  "3741721": {
+    "downloads": 767,
+    "likes": 1257,
+    "prints": 348,
+    "saves": 4499,
+    "comments": 98,
+    "picked": false,
+    "published": "2026-12-04",
+    "tags": [
+      "car cup holder",
+      "car food tray",
+      "backseat organizer",
+      "fast food holder",
+      "car snack tray",
+      "car seat tray",
+      "drink holder",
+      "christmas",
+      "gift",
+      "organizer"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
+  "3743009": {
+    "downloads": 2090,
+    "likes": 735,
+    "prints": 1213,
+    "saves": 2808,
+    "comments": 55,
+    "picked": false,
+    "published": "2026-12-04",
+    "tags": [
+      "phone stand",
+      "phone holder",
+      "smartphone stand",
+      "smartphone holder",
+      "phone",
+      "stand",
+      "holder",
+      "smartphone",
+      "cable",
+      "cable management",
+      "cable holder",
+      "cable clip",
+      "charging stand",
+      "charging dock",
+      "phone dock",
+      "desk",
+      "desk phone stand",
+      "desk setup",
+      "desk accessories",
+      "desk organizer",
+      "office",
+      "office accessories",
+      "organizer",
+      "smartphone accessory"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
+  "3746677": {
+    "downloads": 2186,
+    "likes": 1601,
+    "prints": 851,
+    "saves": 4128,
+    "comments": 70,
+    "picked": false,
+    "published": "2026-12-04",
+    "tags": [
+      "articulated cat",
+      "cat",
+      "articulated",
+      "fidget toy",
+      "articulated animal",
+      "sphynx",
+      "sphynx cat",
+      "flexi",
+      "flexible toy",
+      "desk toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3748231": {
+    "downloads": 406,
+    "likes": 363,
+    "prints": 43,
+    "saves": 877,
+    "comments": 48,
+    "picked": false,
+    "published": "2026-12-05",
+    "tags": [
+      "ken masters",
+      "capcom",
+      "capcom games",
+      "street fighter",
+      "street fighter",
+      "street fighter 1994",
+      "street fighter 2",
+      "street fighter 2026",
+      "multicolor",
+      "multicolor 3d",
+      "multicolor 3d model",
+      "multicolor 3d print",
+      "multi color",
+      "multi part",
+      "multi part color",
+      "multi parts",
+      "multiparts",
+      "multipart",
+      "multi piece",
+      "multi pieces",
+      "multipieces",
+      "multipiece"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3748874": {
+    "downloads": 1349,
+    "likes": 986,
+    "prints": 639,
+    "saves": 2610,
+    "comments": 69,
+    "picked": false,
+    "published": "2026-12-05",
+    "tags": [
+      "毁灭博士",
+      "复仇者联盟5",
+      "复仇者联盟",
+      "复联",
+      "漫威",
+      "漫威 2026",
+      "手办",
+      "雕像",
+      "玩具",
+      "博士",
+      "钢铁侠",
+      "神奇四侠"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
+  "3749214": {
+    "downloads": 1501,
+    "likes": 553,
+    "prints": 942,
+    "saves": 1733,
+    "comments": 27,
+    "picked": false,
+    "published": "2026-12-05",
+    "tags": [
+      "fidget",
+      "fidget toy",
+      "toy",
+      "telescopic",
+      "hammer",
+      "shake hammer",
+      "noisemaker",
+      "sensory toy",
+      "stress relief",
+      "desk toy",
+      "cute",
+      "kawaii",
+      "animal",
+      "animals",
+      "chibi",
+      "pastel",
+      "gift",
+      "kids",
+      "cat",
+      "dog",
+      "panda",
+      "hamster",
+      "monkey",
+      "rabbit"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3751116": {
+    "downloads": 2534,
+    "likes": 565,
+    "prints": 1605,
+    "saves": 2076,
+    "comments": 58,
+    "picked": false,
+    "published": "2026-12-05",
+    "tags": [
+      "axolotl",
+      "articulated axolotl",
+      "flexi axolotl",
+      "axolotl fidget",
+      "axolotl toy",
+      "cute axolotl",
+      "articulated",
+      "flexi",
+      "flexible",
+      "fidget",
+      "fidget toy",
+      "desk fidget",
+      "animal fidget",
+      "articulated animal",
+      "flexi animal",
+      "flexible animal",
+      "animal toy",
+      "articulated toy",
+      "flexible toy",
+      "no ams",
+      "single color",
+      "single colour",
+      "single color print",
+      "pla"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3758988": {
+    "downloads": 6028,
+    "likes": 1515,
+    "prints": 3254,
+    "saves": 4254,
+    "comments": 89,
+    "picked": false,
+    "published": "2026-12-06",
+    "tags": [
+      "fidget",
+      "hummer",
+      "spiral",
+      "toy hammer",
+      "thor",
+      "spring hammer",
+      "spring",
+      "stress relief toy",
+      "fidget toy",
+      "tool",
+      "tool",
+      "a1mini",
+      "gift",
+      "fun",
+      "viral",
+      "no ams",
+      "noams",
+      "flexible",
+      "shake",
+      "shake hammer",
+      "toy",
+      "hammer",
+      "satisfying",
+      "desk toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
+  "3764662": {
+    "downloads": 855,
+    "likes": 880,
+    "prints": 210,
+    "saves": 3649,
+    "comments": 23,
+    "picked": false,
+    "published": "2026-12-07",
+    "tags": [
+      "tray",
+      "tray",
+      "holder",
+      "holder",
+      "key chain",
+      "key",
+      "key tray",
+      "catchall",
+      "valet tray",
+      "entryway organizer"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
+  "3768047": {
+    "downloads": 2376,
+    "likes": 1054,
+    "prints": 891,
+    "saves": 3290,
+    "comments": 17,
+    "picked": false,
+    "published": "2026-12-07",
+    "tags": [
+      "alligator",
+      "flexi alligator",
+      "articulated alligator",
+      "flexi",
+      "reptile",
+      "crocodilian",
+      "albino alligator",
+      "reptile figurine",
+      "flexi",
+      "flexi toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
   }
 };
 
-export const SIGNALS_AT = "2026-09-21T16:32:20.557Z";
+export const SIGNALS_AT = "2026-12-17T06:02:30.656Z";
