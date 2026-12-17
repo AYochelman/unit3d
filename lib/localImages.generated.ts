@@ -2,7 +2,7 @@
 //
 // Remote photo URL → the copy of it stored in public/. Run
 // `npm run fetch:images` after adding models.
-// Images: 10846
+// Images: 10841
 
 export const LOCAL_IMAGES: Record<string, string> = {
   "https://dl2.myminifactory.com/object-assets/5992b909866ea/images/720X720-imgp5831.jpg": "img/catalog/f4da1d23d4d5c008.webp",
@@ -210,7 +210,6 @@ export const LOCAL_IMAGES: Record<string, string> = {
   "https://makerworld.bblmw.com/makerworld/model/DSM00000003471652/design/a0f756f3c7f43480.jpg": "img/catalog/8f061f2b6e1eea46.webp",
   "https://makerworld.bblmw.com/makerworld/model/DSM00000003471652/design/ec02b98adfef885a.jpg": "img/catalog/5cd607ddffba7b25.webp",
   "https://makerworld.bblmw.com/makerworld/model/US100be4ddb1bfc7/design/2023-11-07_8bbc8e6fa24f9.png": "img/catalog/65965dd0268c0cca.webp",
-  "https://makerworld.bblmw.com/makerworld/model/US1015053729c85a/design/2025-07-29_01a67eea013488.jpg?x-oss-process=image/resize,w_400/format,webp": "img/catalog/6475d2f9a78a8782.webp",
   "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/1050214177/instance/d47736cabd6d37f5.jpg": "img/catalog/a5c6d721acaf8812.webp",
   "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/1121220983/instance/2025-12-11_d0a797a815d6a.jpg": "img/catalog/5469973bb3f3d0cd.webp",
   "https://makerworld.bblmw.com/makerworld/model/US1055211aa4ec0e/1121898646/instance/ca277d31641e14d4.jpg": "img/catalog/b37decd6338511f3.webp",
@@ -352,7 +351,6 @@ export const LOCAL_IMAGES: Record<string, string> = {
   "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_9af84dd34602f8.jpg": "img/catalog/6a05d2a78a7d8ddf.webp",
   "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_c113c7640ada38.jpg": "img/catalog/31e1e844bcc75303.webp",
   "https://makerworld.bblmw.com/makerworld/model/US13c3abd336ede7/design/2025-09-18_ff8eef48ca907.jpg": "img/catalog/a72cba38fb68fb83.webp",
-  "https://makerworld.bblmw.com/makerworld/model/US13d96684d711c3/design/69d0d5be052912e3.png?x-oss-process=image/resize,w_400/format,webp": "img/catalog/4479a5b8f6d950c1.webp",
   "https://makerworld.bblmw.com/makerworld/model/US13d99307c112ba/124754431/instance/2024-09-15_44fbd99700ef5.jpg": "img/catalog/4830178c9d3cdbc3.webp",
   "https://makerworld.bblmw.com/makerworld/model/US13d99307c112ba/132000395/instance/2024-04-18_ed41cb58eeb9d.png": "img/catalog/80ed30384eeefb8d.webp",
   "https://makerworld.bblmw.com/makerworld/model/US13d99307c112ba/132000740/instance/2024-04-18_9fa582f4c6175.png": "img/catalog/966589eb03327b26.webp",
@@ -448,7 +446,6 @@ export const LOCAL_IMAGES: Record<string, string> = {
   "https://makerworld.bblmw.com/makerworld/model/US155eacf013e2d7/design/2024-03-14_7683c1db6b2db.jpg": "img/catalog/630eb2bd141a689c.webp",
   "https://makerworld.bblmw.com/makerworld/model/US155eacf013e2d7/design/2024-03-14_7683c1db6b2db.jpg?x-oss-process=image/resize,w_400/format,webp": "img/catalog/ef956797bce31c3c.webp",
   "https://makerworld.bblmw.com/makerworld/model/US155eacf013e2d7/design/2024-03-16_1668911418339.gif": "img/catalog/602ac24b2c3e3fb8.anim.webp",
-  "https://makerworld.bblmw.com/makerworld/model/US1565b383695e39/design/d2d8dcc14f658e93.png?x-oss-process=image/resize,w_400/format,webp": "img/catalog/5edd37005217b19d.webp",
   "https://makerworld.bblmw.com/makerworld/model/US156c19237a770e/1104333538/instance/e2f9fe8319b5f67e.jpg": "img/catalog/125f8372a5bb4bc8.webp",
   "https://makerworld.bblmw.com/makerworld/model/US156c19237a770e/1108689099/instance/4c4e6990fe706493.jpg": "img/catalog/42e0b4dd8b098c21.webp",
   "https://makerworld.bblmw.com/makerworld/model/US156c19237a770e/262830694/instance/2025-03-29_50cce78617dec.jpg": "img/catalog/8f12585ac2084f38.webp",
@@ -5180,7 +5177,6 @@ export const LOCAL_IMAGES: Record<string, string> = {
   "https://makerworld.bblmw.com/makerworld/model/US80464f4441f573/825711206/instance/83631be974d718cc.png": "img/catalog/f5480c8194c79df6.webp",
   "https://makerworld.bblmw.com/makerworld/model/US80464f4441f573/design/2025-01-11_5ff1fa7f5c7e8.jpg": "img/catalog/77880adf34b58ab3.webp",
   "https://makerworld.bblmw.com/makerworld/model/US80464f4441f573/design/2025-01-11_5ff1fa7f5c7e8.jpg?x-oss-process=image/resize,w_400/format,webp": "img/catalog/03de513fde803414.webp",
-  "https://makerworld.bblmw.com/makerworld/model/US8056e5dbc00fe1/design/e56a093c6f0ce6d5.png?x-oss-process=image/resize,w_400/format,webp": "img/catalog/0b7c2167a0ba36fc.webp",
   "https://makerworld.bblmw.com/makerworld/model/US80715dab3da84a/design/3924b5005d6cf78c.jpeg": "img/catalog/592b7886409c0ec0.webp",
   "https://makerworld.bblmw.com/makerworld/model/US80715dab3da84a/design/3d9c3b28f88aa0f1.jpeg": "img/catalog/3595d15ef65abb5b.webp",
   "https://makerworld.bblmw.com/makerworld/model/US80715dab3da84a/design/4839b09016c24c11.jpg": "img/catalog/ed4adb857bc9b3b4.webp",
@@ -9516,7 +9512,6 @@ export const LOCAL_IMAGES: Record<string, string> = {
   "https://makerworld.bblmw.com/makerworld/model/USe477593c566547/design/2025-10-18_aff032a9925c28.png": "img/catalog/b7fe80c6f442dc9c.webp",
   "https://makerworld.bblmw.com/makerworld/model/USe477593c566547/design/2025-10-18_aff032a9925c28.png?x-oss-process=image/resize,w_400/format,webp": "img/catalog/9a747e0c488e6ab5.webp",
   "https://makerworld.bblmw.com/makerworld/model/USe477593c566547/design/2025-10-20_a502f7a5cd6fe8.png": "img/catalog/299c92c4f2695e74.webp",
-  "https://makerworld.bblmw.com/makerworld/model/USe49831d601069f/design/2025-10-21_f5e180b76030c8.png?x-oss-process=image/resize,w_400/format,webp": "img/catalog/504d563f01e20d29.webp",
   "https://makerworld.bblmw.com/makerworld/model/USe4b0c0d1a93466/design/0039d20d1dcdeb1e.jpg": "img/catalog/19ddddd43f26dbcd.webp",
   "https://makerworld.bblmw.com/makerworld/model/USe4b0c0d1a93466/design/25d0f07912a5f5c0.jpeg": "img/catalog/d06fd89aba00aa2d.webp",
   "https://makerworld.bblmw.com/makerworld/model/USe4b0c0d1a93466/design/3885a4b4ed52534f.jpeg": "img/catalog/8a91eff8bdd2b9d6.webp",
