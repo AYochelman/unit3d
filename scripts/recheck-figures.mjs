@@ -148,6 +148,8 @@ async function main() {
       `//\n// Re-run \`npm run import:makerworld\` to refresh.\n` +
       `// Weights and times last rechecked: ${new Date().toISOString()}\n` +
       `// Items: ${rows.length}\n\n` +
+      `// eslint-disable-next-line @typescript-eslint/ban-ts-comment\n` +
+      `// @ts-nocheck -- past ~1000 rows tsc cannot type the array literal (TS2590); the declared type still types every use.\n` +
       `import type { ImportedModel } from "./imported";\n\n` +
       `export const IMPORTED_GENERATED: ImportedModel[] = ${JSON.stringify(rows, null, 2)};\n\n` +
       `export const IMPORTED_AT: string | null = ${at};\n`,

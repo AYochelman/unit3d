@@ -106,7 +106,10 @@ export function append(rows) {
   let s = fs.readFileSync(OUT, "utf8");
   const before = [...s.matchAll(/"id": "mw-(\d+)"/g)].length;
   const block = rows.map((r) => "  " + JSON.stringify(r, null, 2).split("\n").join("\n  ")).join(",\n");
-  s = s.replace(/\n\];\n\nexport const IMPORTED_AT/, ",\n" + block + "\n];\n\nexport const IMPORTED_AT");
+  const end = /\r?\n\];\r?\n\r?\nexport const IMPORTED_AT/;
+  // A Windows checkout has CRLF: the LF-only pattern matched nothing and the rows were silently dropped.
+  if (!end.test(s)) throw new Error("lib/imported.generated.ts: end of the list not found, nothing appended");
+  s = s.replace(end, ",\n" + block + "\n];\n\nexport const IMPORTED_AT");
   s = s.replace(/\/\/ Items: \d+/, `// Items: ${before + rows.length}`);
   fs.writeFileSync(OUT, s, "utf8");
 

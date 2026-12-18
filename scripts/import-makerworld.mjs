@@ -250,6 +250,8 @@ async function main() {
 // Generated: ${new Date().toISOString()}
 // Items: ${rows.length}
 
+// eslint-disable-next-line @typescript-eslint/ban-ts-comment
+// @ts-nocheck -- past ~1000 rows tsc cannot type the array literal (TS2590); the declared type still types every use.
 import type { ImportedModel } from "./imported";
 
 export const IMPORTED_GENERATED: ImportedModel[] = ${JSON.stringify(rows, null, 2)};
