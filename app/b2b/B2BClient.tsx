@@ -11,6 +11,7 @@ import { photoMix } from "@/lib/photos";
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
+import { CONTACT } from "@/lib/contact";
 
 const USE_CASES = [
   {
@@ -78,6 +79,7 @@ export default function B2BClient() {
 
   const [submitted, setSubmitted] = useState(false);
   const [refCode, setRefCode] = useState("");
+  const [logoName, setLogoName] = useState("");
 
   return (
     <div>
@@ -262,30 +264,42 @@ export default function B2BClient() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                setRefCode(String(Math.floor(Math.random() * 9000 + 1000)));
+                // This form used to send nothing: the thank-you showed and the
+                // lead was gone. It now goes out the way every order does, as a
+                // WhatsApp message (no form server), with the logo sent in that chat.
+                const ref = String(Math.floor(Math.random() * 9000 + 1000));
+                const fd = new FormData(e.currentTarget);
+                const logo = (fd.get("לוגו") as File | null)?.name ?? "";
+                const lines = [...fd.entries()]
+                  .filter(([k, v]) => k !== "לוגו" && String(v).trim())
+                  .map(([k, v]) => `${k}: ${String(v).trim()}`);
+                const text = [`בקשת הצעת מחיר לעסקים · B2B-${ref}`, "", ...lines, ...(logo ? [`לוגו: ${logo} (מצורף בהודעה הבאה בצ׳אט)`] : [])].join("\n");
+                window.open(`${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+                setLogoName(logo);
+                setRefCode(ref);
                 setSubmitted(true);
               }}
               className="p-6 md:p-8 rounded-2xl bg-ink-900 border border-ink-800 space-y-5"
             >
               <div className="grid md:grid-cols-2 gap-4">
                 <Field label="שם החברה" required>
-                  <Input placeholder="Acme Industries" required />
+                  <Input name="שם החברה" placeholder="Acme Industries" required />
                 </Field>
                 <Field label="איש קשר" required>
-                  <Input placeholder="שם פרטי + שם משפחה" required />
+                  <Input name="איש קשר" placeholder="שם פרטי + שם משפחה" required />
                 </Field>
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 <Field label="טלפון" required>
-                  <Input type="tel" placeholder="050-0000000" dir="ltr" required />
+                  <Input name="טלפון" type="tel" placeholder="050-0000000" dir="ltr" required />
                 </Field>
                 <Field label="מייל" required>
-                  <Input type="email" placeholder="you@company.com" dir="ltr" required />
+                  <Input name="מייל" type="email" placeholder="you@company.com" dir="ltr" required />
                 </Field>
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 <Field label="מספר עובדים בחברה">
-                  <Select defaultValue="">
+                  <Select name="עובדים" defaultValue="">
                     <option value="">בחר…</option>
                     <option>1-10</option>
                     <option>11-50</option>
@@ -295,7 +309,7 @@ export default function B2BClient() {
                   </Select>
                 </Field>
                 <Field label="סוג המוצר" required>
-                  <Select required defaultValue="">
+                  <Select name="סוג המוצר" required defaultValue="">
                     <option value="">בחר…</option>
                     <option>מחזיקי מפתחות</option>
                     <option>כרטיסי ביקור</option>
@@ -309,10 +323,10 @@ export default function B2BClient() {
               </div>
               <div className="grid md:grid-cols-2 gap-4">
                 <Field label="כמות משוערת" required>
-                  <Input type="number" min={10} placeholder="25" dir="ltr" required />
+                  <Input name="כמות" type="number" min={10} placeholder="25" dir="ltr" required />
                 </Field>
                 <Field label="תקציב משוער">
-                  <Select defaultValue="">
+                  <Select name="תקציב" defaultValue="">
                     <option value="">בחר…</option>
                     <option>עד ₪1,000</option>
                     <option>₪1,000–₪5,000</option>
@@ -322,13 +336,13 @@ export default function B2BClient() {
                 </Field>
               </div>
               <Field label="דד-ליין">
-                <Input type="date" />
+                <Input name="דד-ליין" type="date" />
               </Field>
-              <Field label="העלאת לוגו" hint="SVG/PNG, עד 10MB" optional>
-                <Input type="file" accept=".svg,.png,.jpg" />
+              <Field label="לוגו" hint="SVG/PNG · נשלח בצ׳אט הוואטסאפ שנפתח עם הבקשה" optional>
+                <Input name="לוגו" type="file" accept=".svg,.png,.jpg" />
               </Field>
               <Field label="פרטים נוספים" optional>
-                <Textarea placeholder="פרטים נוספים, אילוצים, השראה, או דוגמאות שראית באתר…" />
+                <Textarea name="פרטים" placeholder="פרטים נוספים, אילוצים, השראה, או דוגמאות שראית באתר…" />
               </Field>
               <Btn type="submit" size="lg" className="w-full">
                 שלח בקשה להצעת מחיר
@@ -344,6 +358,13 @@ export default function B2BClient() {
                 נחזור אליך תוך 24 שעות עם הצעת מחיר מפורטת, mock-up דיגיטלי,
                 ולוז ייצור.
               </p>
+              {logoName && (
+                <p className="text-sm font-semibold text-ink-100 mb-5">
+                  עוד צעד: בצ׳אט הוואטסאפ שנפתח, לצרף את הלוגו{" "}
+                  <bdi dir="ltr" className="font-mono">{logoName}</bdi>.{" "}
+                  <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="text-flame underline">פתיחת הצ׳אט</a>
+                </p>
+              )}
               <div className="font-mono text-[11px] text-ink-500" dir="ltr">
                 REF · B2B-{refCode}
               </div>
