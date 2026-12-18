@@ -160,10 +160,11 @@ async function main() {
   log(c.b(`\n  ${approved.length} לאישור · ${rejected.length} נדחו\n`));
 
   const rows = [];
+  const unanswered = [];
   for (const d of approved) {
     const details = await fetchDetails(String(d.id));
     await sleep(200);
-    if (!details) { log(c.y(`  ${d.id}: ה-API לא ענה, מדולג`)); continue; }
+    if (!details) { log(c.y(`  ${d.id}: ה-API לא ענה, נשאר לפעם הבאה`)); unanswered.push(d); continue; }
     const row = buildRow(String(d.id), details, d.shelf || "trendy", d.also ?? []);
     if (row) { rows.push(row); log(c.g(`  ✓ ${row.name} → ${[row.shelf, ...(row.also ?? [])].join(" + ")}`)); }
   }
@@ -177,8 +178,9 @@ async function main() {
   for (const d of rejected) set.add(String(d.id));
   fs.writeFileSync(SEEN, JSON.stringify({ version: 1, rejected: [...set] }, null, 2) + "\n", "utf8");
 
-  // The queue is answered; clear it so the tab is not full of old decisions.
-  fs.writeFileSync(DECISIONS, JSON.stringify({ version: 1, decisions: [] }, null, 2) + "\n", "utf8");
+  // The queue is answered; clear it, but keep approvals the API did not answer
+  // (18.12: 29 approvals were cleared on a morning MakerWorld refused, and lost).
+  fs.writeFileSync(DECISIONS, JSON.stringify({ version: 1, decisions: unanswered }, null, 2) + "\n", "utf8");
 
   summary(rows, rejected.length);
   patchStatus("decisions", { appliedAt: new Date().toISOString(), approved: rows.length, rejected: rejected.length });

@@ -93,11 +93,19 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          BASE=$(git rev-parse HEAD)
           git commit -m "Holiday queue: apply answers and top up"
           for i in 1 2 3 4 5; do
             if git push; then break; fi
             # A clash on a generated file: this run's version wins, it is the newer one.
             git pull --rebase -X theirs origin main || exit 1
+            # Except the answers files: what the owner saved while this run worked
+            # is newer than its emptied copy (17.12: that wiped 56 holiday answers).
+            # The run his save queued starts from main and applies them.
+            for f in public/event-decisions.json public/model-decisions.json; do
+              if ! git diff --quiet "$BASE" origin/main -- "$f"; then git checkout origin/main -- "$f"; fi
+            done
+            git diff --cached --quiet || git commit -m "Keep the answers saved during the run"
             sleep $((i * 3))
           done
           echo "changed=true" >> "$GITHUB_OUTPUT"
