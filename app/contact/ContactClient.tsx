@@ -116,6 +116,15 @@ export default function ContactClient() {
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  // There is no file server: a file picked here never left the browser, and the
+  // customer thought it was sent. It travels in the WhatsApp chat the order
+  // opens instead, so the order names it and the thank-you asks for it.
+  const [attachName, setAttachName] = useState("");
+  const [sentFiles, setSentFiles] = useState<string[]>([]);
+  const fileNames = [
+    ...items.map((it) => (it.meta?.file as { name?: string } | undefined)?.name).filter((n): n is string => !!n),
+    ...(attachName ? [attachName] : []),
+  ];
   const [unitName, setUnitName] = useState("");
   const [company, setCompany] = useState("");
   const [vat, setVat] = useState("");
@@ -247,7 +256,9 @@ export default function ContactClient() {
               },
               inquiry: inquiries.find((q) => q.id === inquiry)?.label ?? "",
               delivery,
-              ...(message.trim() ? { note: message.trim() } : {}),
+              ...(message.trim() || fileNames.length
+                ? { note: [message.trim(), ...fileNames.map((n) => `קובץ: ${n} (מצורף בהודעה הבאה בצ'אט)`)].filter(Boolean).join("\n") }
+                : {}),
               marketing,
               lines: items.map((it) => {
                 // Each page writes its own key into meta; this normalises them
@@ -303,6 +314,7 @@ export default function ContactClient() {
               setCoupon(makeCoupon());
               clearCart();
             }
+            setSentFiles(fileNames);
             setReview(false);
             setSubmitted(true);
   };
@@ -351,6 +363,18 @@ export default function ContactClient() {
             </ol>
           )}
         </div>
+
+        {sentFiles.length > 0 && (
+          <div className="max-w-xl mx-auto mb-10 rounded-2xl border-2 border-flame bg-flame/10 p-5 text-center">
+            <div className="font-bold text-lg mb-1">עוד צעד אחד: לשלוח את הקובץ</div>
+            <p className="text-sm text-ink-300 mb-4">
+              בצ&apos;אט הוואטסאפ שנפתח, לוחצים על סמל האטב ומצרפים את{" "}
+              {sentFiles.map((n, i) => <bdi key={i} dir="ltr" className="font-mono">{i ? ", " : ""}{n}</bdi>)}.
+              בלי הקובץ אין לנו מה להדפיס.
+            </p>
+            <Btn as="a" href={CONTACT.whatsapp} icon="whatsapp">פתיחת הצ&apos;אט</Btn>
+          </div>
+        )}
 
         {bought && coupon && (
           <div className="max-w-xl mx-auto mb-10 rounded-2xl border border-flame/40 bg-flame/5 p-5 text-center">
@@ -880,8 +904,12 @@ export default function ContactClient() {
                 }
               />
             </Field>
-            <Field label="העלאת קובץ" hint="STL/OBJ/3MF/PNG · עד 50MB" optional>
-              <Input type="file" accept=".stl,.obj,.3mf,.png,.jpg,.svg,.pdf" />
+            <Field label="קובץ להדפסה" hint="STL/OBJ/3MF/PNG/PDF · נשלח בצ'אט הוואטסאפ שנפתח עם ההזמנה" optional>
+              <Input
+                type="file"
+                accept=".stl,.obj,.3mf,.png,.jpg,.svg,.pdf"
+                onChange={(e) => setAttachName(e.target.files?.[0]?.name ?? "")}
+              />
             </Field>
           </section>
 
