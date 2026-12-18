@@ -5,9 +5,9 @@
 export const HD_IMAGES: Record<string, string> = {
   "mw-1002706": "img/hd/mw-1002706.webp",
   "mw-1101226": "img/hd/mw-1101226.webp",
+  "mw-1159739": "img/hd/mw-1159739.webp",
   "mw-1160355": "img/hd/mw-1160355.webp",
   "mw-119995": "img/hd/mw-119995.webp",
-  "mw-1261408": "img/hd/mw-1261408.webp",
   "mw-13849": "img/hd/mw-13849.webp",
   "mw-151111": "img/hd/mw-151111.webp",
   "mw-154218": "img/hd/mw-154218.webp",
