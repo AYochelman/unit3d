@@ -74,7 +74,7 @@ export default function UploadClient() {
           יש קובץ. תעלה.
         </ProximityH1>
         <p className="text-ink-300 max-w-2xl">
-          STL, OBJ, או 3MF — עד 50MB. נסתכל ונחזור אליך עם הצעת מחיר תוך 24 שעות.
+          STL, OBJ, או 3MF. בוחרים כאן את ההגדרות, ואת הקובץ עצמו שולחים בצ&apos;אט הוואטסאפ שנפתח עם ההזמנה. נחזור אליך עם הצעת מחיר תוך 24 שעות.
         </p>
       </header>
 
