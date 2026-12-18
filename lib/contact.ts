@@ -15,6 +15,8 @@ export const CONTACT = {
   whatsapp: "https://wa.me/972509300990",
   instagram: "https://www.instagram.com/unit3design/",
   instagramHandle: "@unit3design",
+  /** Opens the "write a review" box of the Google Business Profile. Stars cannot be pre-set. */
+  googleReview: "https://g.page/r/CWSDMQ3LDLKYEBM/review",
   email: "unit3designow@gmail.com",
   /**
    * Where a reply to one of our letters goes.

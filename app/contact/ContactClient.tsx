@@ -67,6 +67,9 @@ const THANKS_BITS = Array.from({ length: 36 }, (_, i) => {
   return { dx: Math.cos(a) * d, dy: Math.sin(a) * d - 60, r: (i * 47) % 720, c: ["#089a47", "#5FE39A", "#ffd23d", "#ffffff", "#2ee88a"][i % 5], w: 6 + (i % 4) * 2, h: 8 + ((i * 7) % 4) * 3, delay: (i % 8) * 14 };
 });
 
+const IG_TAG_CODE = "INSTAGRAM";
+const IG_TAG_PERCENT = 5;
+
 export default function ContactClient() {
   const { items, removeItem, clearCart, setQty, addItem } = useOrderStore();
 
@@ -152,6 +155,12 @@ export default function ContactClient() {
     setCodeErr(hit ? "" : error ?? "");
   };
   const dropCode = () => { setApplied(null); setCodeInput(""); setCodeErr(""); };
+  // Instagram tag: the customer attaches the screenshot in the WhatsApp chat the
+  // order opens, and Erez checks it before confirming. Not for Google reviews:
+  // Google forbids any reward for a review (owner's choice, 18.12).
+  const tagDiscount = (total: number): AppliedDiscount =>
+    ({ code: IG_TAG_CODE, label: `${IG_TAG_PERCENT}% על תיוג ${CONTACT.instagramHandle} · צילום מסך מצורף בוואטסאפ`, off: Math.round(total * IG_TAG_PERCENT) / 100 });
+  const applyTag = () => { if (itemsTotal != null) { setApplied(tagDiscount(itemsTotal)); setCodeErr(""); } };
 
   const inquiries = useMemo(() => INQUIRY_FOR[cust], [cust]);
   const [refCode, setRefCode] = useState("");
@@ -258,7 +267,9 @@ export default function ContactClient() {
               // the page sat open must not travel with the order.
               ...(applied
                 ? (() => {
-                    const fresh = discountFor(codes, applied.code, itemsTotal, new Date(), codeLines).applied;
+                    const fresh = applied.code === IG_TAG_CODE
+                      ? (itemsTotal != null ? tagDiscount(itemsTotal) : null)
+                      : discountFor(codes, applied.code, itemsTotal, new Date(), codeLines).applied;
                     return fresh ? { discount: fresh } : {};
                   })()
                 : {}),
@@ -380,6 +391,15 @@ export default function ContactClient() {
             פתח וואטסאפ
           </Btn>
         </div>
+
+        {bought && (
+          <p className="text-center text-sm text-ink-400 mb-10">
+            כשההזמנה תגיע, נשמח לשמוע מה חשבת:{" "}
+            <a href={CONTACT.googleReview} target="_blank" rel="noopener noreferrer" className="text-flame underline">
+              ביקורת בגוגל
+            </a>
+          </p>
+        )}
 
         {bought && similar.length > 0 && (
           <section className="mb-10">
@@ -732,6 +752,15 @@ export default function ContactClient() {
                   </div>
                 )}
                 {codeErr && <div className="text-[11px] text-bad mt-1.5">{codeErr}</div>}
+                {!applied && itemsTotal != null && (
+                  <button
+                    type="button"
+                    onClick={applyTag}
+                    className="mt-2 w-full text-start text-xs text-ink-300 hover:text-flame transition-colors"
+                  >
+                    תייגת את <bdi dir="ltr">{CONTACT.instagramHandle}</bdi> בסטורי או בפוסט? {IG_TAG_PERCENT}% הנחה. את צילום המסך שולחים בוואטסאפ עם ההזמנה, ואנחנו מאשרים לפני ההדפסה.
+                  </button>
+                )}
               </div>
 
               {/* Cart total */}
