@@ -44,6 +44,7 @@ async function main() {
 
   const inShop = new Set([...fs.readFileSync(CATALOGUE, "utf8").matchAll(/"id": "mw-(\d+)"/g)].map((m) => m[1]));
   const rows = [];
+  const unanswered = [];
   for (const d of decisions) {
     const id = String(d.id);
     if (!d.event) continue;
@@ -55,7 +56,7 @@ async function main() {
     if (!inShop.has(id)) {
       const details = await fetchDetails(id);
       await sleep(200);
-      if (!details) { log(c.y(`  ${id}: ה-API לא ענה, נשאר לפעם הבאה`)); continue; }
+      if (!details) { log(c.y(`  ${id}: ה-API לא ענה, נשאר לפעם הבאה`)); unanswered.push(d); continue; }
       const row = buildRow(id, details, d.shelf || "trendy");
       if (!row) continue;
       rows.push(row);
@@ -69,7 +70,7 @@ async function main() {
   write(APPROVED, approved);
   write(REJECTED, rejected);
   writeItems(approved);
-  write(DECISIONS, { version: 1, decisions: [] });
+  write(DECISIONS, { version: 1, decisions: unanswered });
   log(c.g(`\n  נוספו ${rows.length} מודלים לחגים\n`));
 }
 
