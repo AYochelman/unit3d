@@ -2,7 +2,7 @@
 import { useMemo } from "react";
 import { useAdminStore } from "./admin-store";
 import { useNow } from "@/components/bf/BlackFridayBar";
-import { EVENTS, EVENT_BY_ID, EVENT_ITEMS, EVENT_ONLY_STATIC, currentEvent, eventOpen, type EventId, type EventPicks, type ShopEvent } from "./events";
+import { EVENTS, EVENT_BY_ID, EVENT_ALSO_ON_SHELVES, EVENT_ITEMS, EVENT_ONLY_STATIC, currentEvent, eventOpen, type EventId, type EventPicks, type ShopEvent } from "./events";
 
 /** `?event=<id>` previews an event's strip and popup outside its dates. */
 let forced: string | null | undefined;
@@ -25,7 +25,8 @@ export function useEventPicks(id: EventId): EventPicks {
     const base = saved ?? { ids: EVENT_BY_ID[id].seed, only: [] };
     const queued = EVENT_ITEMS[id] ?? [];
     // Holiday-queue models first: they were chosen for exactly this.
-    return { ids: [...new Set([...queued, ...base.ids])], only: [...new Set([...queued, ...base.only])] };
+    const onlyQueued = queued.filter((q) => !EVENT_ALSO_ON_SHELVES.has(q));
+    return { ids: [...new Set([...queued, ...base.ids])], only: [...new Set([...onlyQueued, ...base.only])] };
   }, [saved, id]);
 }
 
@@ -45,7 +46,8 @@ export function useEventLock(id: string): ShopEvent | null {
   if (now == null) return null;
   const f = eventForced();
   for (const e of EVENTS) {
-    if (!events[e.id]?.only.includes(id) && !(EVENT_ITEMS[e.id] ?? []).includes(id)) continue;
+    const queued = (EVENT_ITEMS[e.id] ?? []).includes(id) && !EVENT_ALSO_ON_SHELVES.has(id);
+    if (!events[e.id]?.only.includes(id) && !queued) continue;
     if (f === e.id || eventOpen(e, now)) return null;
     return e;
   }
