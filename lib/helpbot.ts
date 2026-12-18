@@ -7,6 +7,7 @@ import { allProducts, catalogueSize, findProducts, findShelf, fold as foldHe, sh
 export * as catalog from "./helpbot-catalog";
 import type { ImportedShelf } from "./imported";
 import { BF, GIFT } from "./promos";
+import { TRENDING } from "./trending";
 
 /** "27.11" in Israel time, whatever zone the build machine runs in. */
 const ilDay = (d: Date) => d.toLocaleDateString("he-IL", { timeZone: "Asia/Jerusalem", day: "numeric", month: "numeric" });
@@ -126,7 +127,7 @@ export const BOT_ANSWERS: BotAnswer[] = [
   {
     id: "designer",
     chip: "לעצב משהו בעצמי",
-    keys: ["לעצב", "מעצב", "עיצוב אישי", "טקסט", "פונט", "לחרוט", "חריטה", "שם על"],
+    keys: ["לעצב", "מעצב", "עיצוב אישי", "טקסט", "פונט", "לחרוט", "חריטה", "שם על", "עם השם של", "עם שם", "עם השם"],
     text:
       "במעצב האישי בוחרים מוצר (מחזיק מפתחות, קייס לטלפון, קייס למצית, תג למזוודה, שלט שם, תחתית, סימנייה ועוד), ואז מוסיפים טקסט בעברית או באנגלית, צורות וצבעים — כמו בפאוור פוינט. מה שאתה מצייר זה מה שיודפס.",
     links: [{ label: "פתח את המעצב", href: "/configurator" }],
@@ -198,13 +199,28 @@ export const BOT_ANSWERS: BotAnswer[] = [
   {
     id: "gift",
     chip: "רעיון למתנה",
-    keys: ["מתנה", "מתנות", "יום הולדת", "יומולדת", "להפתיע", "הפתעה", "יום נישואין", "לחבר", "לחברה", "לאבא", "לאמא", "לילד"],
+    keys: ["מתנה", "מתנות", "יום הולדת", "יומולדת", "להפתיע", "הפתעה", "יום נישואין", "לחבר", "לחברה", "לאבא", "לאמא", "לילד", "משתחרר", "לשחרור", "שחרור"],
     text: "",
     next: ["designer", "price"],
   },
   {
+    id: "popular",
+    chip: "מה הכי נמכר?",
+    keys: ["הכי נמכר", "נמכרים", "הכי פופולרי", "פופולרי", "להיטים", "להיט", "מה מומלץ", "מה כדאי", "הכי שווה", "הכי אוהבים", "רבי מכר"],
+    text: "",
+    next: ["gift", "price"],
+  },
+  {
+    id: "size",
+    keys: ["בגדול", "כמה גדול", "גודל מקסימלי", "מטר", "ענק", "גדול במיוחד", "מידות", "באיזה גודל"],
+    text:
+      "את רוב המוצרים אפשר להזמין בכמה גדלים, והגודל מופיע בעמוד המוצר. לפריט גדול במיוחד או במידה מסוימת — שלחו לנו בוואטסאפ את המידות שאתם צריכים, ונגיד אם זה יוצא בחלק אחד או בכמה חלקים, ובכמה.",
+    links: [{ label: "וואטסאפ", href: CONTACT.whatsapp }],
+    next: ["file", "price"],
+  },
+  {
     id: "discount",
-    keys: ["הנחה", "כמות", "זול יותר", "קופון"],
+    keys: ["הנחה", "כמות", "זול יותר", "קופון", "הנחה לחיילים", "הנחה לסטודנטים", "קוד הנחה"],
     text:
       "מ-5 יחידות של אותו פריט יש 10% הנחה אוטומטית בסל. להזמנות עסקיות גדולות אפשר לדבר על מחיר נפרד.",
     next: ["b2b", "price"],
@@ -252,7 +268,7 @@ export const BOT_ANSWERS: BotAnswer[] = [
   },
   {
     id: "track",
-    keys: ["מעקב", "איפה ההזמנה", "סטטוס", "מספר הזמנה"],
+    keys: ["מעקב", "איפה ההזמנה", "סטטוס", "מספר הזמנה", "לא הגיע", "לא קיבלתי", "עוד לא הגיע", "הזמנתי לפני"],
     text: "בעמוד מעקב ההזמנה אפשר לראות באיזה שלב אתה. אם אין שם עדכון — תכתוב לנו בוואטסאפ ונבדוק ידנית.",
     links: [{ label: "מעקב הזמנה", href: "/tracking" }],
     next: ["time", "contact"],
@@ -260,7 +276,7 @@ export const BOT_ANSWERS: BotAnswer[] = [
   {
     id: "contact",
     chip: "לדבר עם בן אדם",
-    keys: ["בן אדם", "לדבר", "טלפון", "וואטסאפ", "whatsapp", "נציג", "ארז"],
+    keys: ["בן אדם", "לדבר", "מספר טלפון", "הטלפון שלכם", "טלפון שלכם", "להתקשר", "וואטסאפ", "whatsapp", "נציג", "ארז"],
     text: "בשמחה. הכי מהר זה וואטסאפ, ואפשר גם דרך טופס יצירת הקשר.",
     links: [
       { label: "וואטסאפ", href: CONTACT.whatsapp },
@@ -335,6 +351,21 @@ function shelfAnswer(shelf: { shelf: ImportedShelf; label: string }, examples: F
  * name on it is what turns an object into a present. Prices come from the
  * same catalogue the shelves price from.
  */
+/** "מה הכי נמכר" — the trending shelf's own picks, in its order, at today's price. */
+function popularAnswer(): BotAnswer {
+  const all = allProducts();
+  const picks = TRENDING.map((t) => all.find((f) => f.id === t.id || f.id === `cfg-${t.id}`))
+    .filter((f): f is Found => !!f && f.price > 0)
+    .slice(0, 4);
+  return {
+    id: "popular",
+    keys: [],
+    text: `הכי מבוקשים אצלנו עכשיו: ${picks.map((f) => `${f.name} — ${ils(f.price)}`).join(" · ")}. כל השאר במדף הטרנדי.`,
+    links: [...picks.slice(0, 3).map((f) => ({ label: f.name, href: f.href })), { label: "טרנדי כרגע", href: "/trendy" }],
+    next: ["gift", "shipping"],
+  };
+}
+
 const GIFT_IDS = ["cfg-name_keychain", "home-door-sign-custom", "mystery-box", "cfg-keychain"];
 function giftAnswer(): BotAnswer {
   const all = allProducts();
@@ -424,7 +455,7 @@ export function matchAnswer(input: string): BotAnswer | null {
 
   // A topic word always beats a bare question wrapper.
   const picked = best((a) => a.keys);
-  const topic = picked?.id === "gift" ? giftAnswer() : picked;
+  const topic = picked?.id === "gift" ? giftAnswer() : picked?.id === "popular" ? popularAnswer() : picked;
 
   /**
    * A named product beats a prepared answer.

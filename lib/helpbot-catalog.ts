@@ -63,6 +63,8 @@ const STOP = new Set(
    // Words about the transaction rather than the thing: matching them turns a
    // policy question ("אפשר להחזיר מוצר?") into a product search.
    "מוצר מוצרים דגם דגמים פריט להזמין הזמנה לקנות קונה למכור מכירה " +
+   // Occasion words: "מתנה ליום הולדת" matched every "...ליום האהבה" product.
+   "מתנה מתנות יום ליום הולדת יומולדת לילד לילדה בן בת " +
    "a an the is are do you have i want need looking for me my")
     // Folded like everything else, or "לכם" here would never meet the "לכמ"
     // a folded question produces.
