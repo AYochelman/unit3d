@@ -243,7 +243,15 @@ export const eventOpen = (e: ShopEvent, now: number) => now >= e.showFrom.getTim
 export { EVENT_ITEMS } from "./event-items.generated";
 import { EVENT_ITEMS } from "./event-items.generated";
 /** Every holiday-queue product id — kept out of shelves, search, "new", the daily pick. */
-export const EVENT_ONLY_STATIC: ReadonlySet<string> = new Set(Object.values(EVENT_ITEMS).flat());
+/**
+ * Holiday-queue models the owner ALSO approved for a regular shelf: on the
+ * holiday page and on their shelves all year, never locked (owner, 18.12).
+ */
+export const EVENT_ALSO_ON_SHELVES: ReadonlySet<string> = new Set(["mw-3151786"]);
+
+export const EVENT_ONLY_STATIC: ReadonlySet<string> = new Set(
+  Object.values(EVENT_ITEMS).flat().filter((id) => !EVENT_ALSO_ON_SHELVES.has(id)),
+);
 
 /** The owner's picks for one event: on the event page, and which of those are event-only. */
 export type EventPicks = { ids: string[]; only: string[] };
