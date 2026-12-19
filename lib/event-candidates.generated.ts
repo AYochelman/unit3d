@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-18T11:11:19.316Z
+// Collected: 2026-12-19T10:40:05.601Z
 
 import type { Candidate } from "./candidates";
 
