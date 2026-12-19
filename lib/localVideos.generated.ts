@@ -2,7 +2,7 @@
 //
 // The designer's clip for a model, served from this site. Product id → path.
 // Items: 65
-// Updated: 2026-12-18T10:38:19.873Z
+// Updated: 2026-12-19T10:06:12.374Z
 
 export const LOCAL_VIDEOS: Record<string, string> = {
   "mw-1271221": "img/catalog-video/1271221.mp4",
