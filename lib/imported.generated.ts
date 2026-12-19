@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 1094
+// Items: 1097
 
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck -- shortcut: past ~1000 rows tsc cannot type the array literal (TS2590); the declared type still types every use. Split the file if checking the rows matters.
@@ -35702,6 +35702,66 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "sourceUrl": "https://makerworld.com/en/models/3289342-magen-david-with-base",
     "license": "MakerWorld Exclusive License",
     "downloads": 53,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3813923",
+    "name": "Spotify regalo parametrico",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 1.72,
+    "grams": 72,
+    "size": "~100mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/3511960607/USab272629eddaa7/fplb2iqp53/design/d8860415f7c9ce26.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Darkelyed",
+    "sourceUrl": "https://makerworld.com/en/models/3813923-spotify-parametric-gift",
+    "license": "Standard Digital File License",
+    "downloads": 400,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3814653",
+    "name": "Mini Flexi Dragon – Print in Place – No AMS – 11gr",
+    "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
+    "shelf": "flexi",
+    "hours": 0.84,
+    "grams": 11,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/2208364095/US918d5d5013a4bf/6woqfcirq5/design/a9aa07673bcebc15.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Abdelbach",
+    "sourceUrl": "https://makerworld.com/en/models/3814653-mini-flexi-dragon-print-in-place-no-ams-11gr",
+    "license": "Standard Digital File License",
+    "downloads": 2694,
+    "hue": 90,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3823539",
+    "name": "Wrapping Paper Cutter With Tape Holder V2",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 4.2,
+    "grams": 123,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/1727788013/US6c486ceed9869f/g9achy8dxq/design/ab524cd9259f267e.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Muten",
+    "sourceUrl": "https://makerworld.com/en/models/3823539-wrapping-paper-cutter-with-tape-holder-v2",
+    "license": "Standard Digital File License",
+    "downloads": 762,
     "hue": 260,
     "art": "planter",
     "status": "live",
