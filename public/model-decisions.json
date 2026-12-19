@@ -1,4 +1,58 @@
 {
   "version": 1,
-  "decisions": []
+  "decisions": [
+    {
+      "id": "3802805",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3806370",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3807805",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3808691",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3809541",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3810321",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3813923",
+      "decision": "approved",
+      "shelf": "trendy",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3814653",
+      "decision": "approved",
+      "shelf": "flexi",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3817349",
+      "decision": "rejected",
+      "at": "2026-12-19T16:54:10.916Z"
+    },
+    {
+      "id": "3823539",
+      "decision": "approved",
+      "shelf": "home",
+      "at": "2026-12-19T16:54:10.916Z"
+    }
+  ]
 }
