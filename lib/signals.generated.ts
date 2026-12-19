@@ -24,10 +24,10 @@ export type ModelSignals = {
 
 export const SIGNALS: Record<string, ModelSignals> = {
   "13122": {
-    "downloads": 3342,
-    "likes": 1206,
-    "prints": 1868,
-    "saves": 2865,
+    "downloads": 3343,
+    "likes": 1207,
+    "prints": 1869,
+    "saves": 2866,
     "comments": 299,
     "picked": false,
     "published": "2023-08-14",
@@ -54,10 +54,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "13127": {
-    "downloads": 3998,
+    "downloads": 4002,
     "likes": 2222,
     "prints": 2724,
-    "saves": 5661,
+    "saves": 5665,
     "comments": 382,
     "picked": true,
     "published": "2023-08-14",
@@ -96,7 +96,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 7983,
     "likes": 2310,
     "prints": 6589,
-    "saves": 4639,
+    "saves": 4640,
     "comments": 1099,
     "picked": true,
     "published": "2023-08-27",
@@ -123,11 +123,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "13849": {
-    "downloads": 115633,
-    "likes": 25138,
-    "prints": 97091,
-    "saves": 76267,
-    "comments": 16477,
+    "downloads": 115713,
+    "likes": 25153,
+    "prints": 97145,
+    "saves": 76318,
+    "comments": 16488,
     "picked": true,
     "published": "2023-08-28",
     "tags": [
@@ -150,11 +150,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "13859": {
-    "downloads": 140675,
-    "likes": 20319,
-    "prints": 113387,
-    "saves": 50701,
-    "comments": 17680,
+    "downloads": 140812,
+    "likes": 20336,
+    "prints": 113475,
+    "saves": 50740,
+    "comments": 17684,
     "picked": true,
     "published": "2023-08-29",
     "tags": [
@@ -173,9 +173,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "14913": {
-    "downloads": 3549,
+    "downloads": 3550,
     "likes": 788,
-    "prints": 2448,
+    "prints": 2449,
     "saves": 1825,
     "comments": 326,
     "picked": false,
@@ -187,9 +187,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "15083": {
-    "downloads": 9116,
+    "downloads": 9124,
     "likes": 1606,
-    "prints": 7777,
+    "prints": 7781,
     "saves": 4071,
     "comments": 1177,
     "picked": false,
@@ -219,10 +219,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "16357": {
-    "downloads": 36254,
-    "likes": 8468,
-    "prints": 20347,
-    "saves": 22423,
+    "downloads": 36266,
+    "likes": 8471,
+    "prints": 20354,
+    "saves": 22425,
     "comments": 2873,
     "picked": true,
     "published": "2023-09-22",
@@ -237,10 +237,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "16632": {
-    "downloads": 3395,
-    "likes": 521,
-    "prints": 2723,
-    "saves": 1501,
+    "downloads": 3398,
+    "likes": 524,
+    "prints": 2725,
+    "saves": 1503,
     "comments": 274,
     "picked": false,
     "published": "2023-09-22",
@@ -255,9 +255,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "17927": {
-    "downloads": 973,
+    "downloads": 977,
     "likes": 127,
-    "prints": 761,
+    "prints": 763,
     "saves": 393,
     "comments": 61,
     "picked": false,
@@ -278,8 +278,8 @@ export const SIGNALS: Record<string, ModelSignals> = {
   "18145": {
     "downloads": 3033,
     "likes": 803,
-    "prints": 2345,
-    "saves": 1582,
+    "prints": 2346,
+    "saves": 1583,
     "comments": 342,
     "picked": false,
     "published": "2023-09-23",
@@ -313,10 +313,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "18624": {
-    "downloads": 16524,
+    "downloads": 16526,
     "likes": 4667,
-    "prints": 10333,
-    "saves": 14544,
+    "prints": 10334,
+    "saves": 14545,
     "comments": 1329,
     "picked": false,
     "published": "2023-09-24",
@@ -335,9 +335,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "18687": {
     "downloads": 3421,
-    "likes": 2414,
+    "likes": 2415,
     "prints": 1589,
-    "saves": 5483,
+    "saves": 5485,
     "comments": 163,
     "picked": true,
     "published": "2023-09-24",
@@ -375,7 +375,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "19006": {
-    "downloads": 760,
+    "downloads": 761,
     "likes": 258,
     "prints": 112,
     "saves": 365,
@@ -436,9 +436,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "23508": {
     "downloads": 808,
-    "likes": 332,
+    "likes": 333,
     "prints": 465,
-    "saves": 877,
+    "saves": 878,
     "comments": 50,
     "picked": false,
     "published": "2023-09-26",
@@ -461,11 +461,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "26009": {
-    "downloads": 2411,
+    "downloads": 2412,
     "likes": 720,
     "prints": 2079,
-    "saves": 1881,
-    "comments": 208,
+    "saves": 1883,
+    "comments": 209,
     "picked": false,
     "published": "2023-09-27",
     "tags": [
@@ -481,7 +481,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 2418,
     "likes": 342,
     "prints": 1835,
-    "saves": 1079,
+    "saves": 1080,
     "comments": 195,
     "picked": false,
     "published": "2023-09-27",
@@ -497,10 +497,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "26806": {
-    "downloads": 1731,
+    "downloads": 1734,
     "likes": 664,
-    "prints": 1281,
-    "saves": 1648,
+    "prints": 1283,
+    "saves": 1653,
     "comments": 119,
     "picked": false,
     "published": "2023-09-28",
@@ -558,11 +558,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "30246": {
-    "downloads": 99385,
-    "likes": 14670,
-    "prints": 87665,
-    "saves": 48404,
-    "comments": 7392,
+    "downloads": 99569,
+    "likes": 14687,
+    "prints": 87787,
+    "saves": 48500,
+    "comments": 7398,
     "picked": false,
     "published": "2023-10-01",
     "tags": [
@@ -597,11 +597,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "30385": {
-    "downloads": 31014,
-    "likes": 7871,
-    "prints": 22366,
-    "saves": 22000,
-    "comments": 2367,
+    "downloads": 31124,
+    "likes": 7879,
+    "prints": 22436,
+    "saves": 22058,
+    "comments": 2368,
     "picked": false,
     "published": "2023-10-01",
     "tags": [
@@ -626,7 +626,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 13833,
     "likes": 5309,
     "prints": 7321,
-    "saves": 14169,
+    "saves": 14172,
     "comments": 737,
     "picked": false,
     "published": "2023-10-01",
@@ -652,10 +652,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "31430": {
-    "downloads": 4782,
-    "likes": 1706,
-    "prints": 2337,
-    "saves": 6246,
+    "downloads": 4790,
+    "likes": 1707,
+    "prints": 2340,
+    "saves": 6255,
     "comments": 151,
     "picked": false,
     "published": "2023-10-02",
@@ -672,10 +672,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "32077": {
-    "downloads": 41569,
-    "likes": 10832,
-    "prints": 35190,
-    "saves": 32416,
+    "downloads": 41607,
+    "likes": 10834,
+    "prints": 35220,
+    "saves": 32432,
     "comments": 2942,
     "picked": false,
     "published": "2023-10-02",
@@ -699,10 +699,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "35620": {
-    "downloads": 1320,
+    "downloads": 1324,
     "likes": 236,
-    "prints": 527,
-    "saves": 758,
+    "prints": 528,
+    "saves": 760,
     "comments": 41,
     "picked": false,
     "published": "2023-10-06",
@@ -726,10 +726,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "35697": {
-    "downloads": 13745,
-    "likes": 2666,
-    "prints": 11930,
-    "saves": 8146,
+    "downloads": 13750,
+    "likes": 2669,
+    "prints": 11933,
+    "saves": 8149,
     "comments": 1495,
     "picked": false,
     "published": "2023-10-06",
@@ -766,9 +766,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "36762": {
     "downloads": 18763,
-    "likes": 8780,
+    "likes": 8781,
     "prints": 11950,
-    "saves": 22498,
+    "saves": 22500,
     "comments": 1892,
     "picked": true,
     "published": "2023-10-08",
@@ -784,11 +784,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "38255": {
-    "downloads": 92576,
-    "likes": 19347,
-    "prints": 50173,
-    "saves": 56878,
-    "comments": 5099,
+    "downloads": 92633,
+    "likes": 19356,
+    "prints": 50201,
+    "saves": 56917,
+    "comments": 5103,
     "picked": false,
     "published": "2023-10-10",
     "tags": [
@@ -801,10 +801,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "38661": {
-    "downloads": 1552,
+    "downloads": 1553,
     "likes": 313,
     "prints": 955,
-    "saves": 692,
+    "saves": 691,
     "comments": 93,
     "picked": false,
     "published": "2023-10-11",
@@ -844,11 +844,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "40146": {
-    "downloads": 513726,
-    "likes": 15576,
-    "prints": 377613,
-    "saves": 35112,
-    "comments": 34877,
+    "downloads": 515300,
+    "likes": 15611,
+    "prints": 378597,
+    "saves": 35221,
+    "comments": 34938,
     "picked": false,
     "published": "2023-10-13",
     "tags": [
@@ -860,10 +860,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "40644": {
-    "downloads": 1786,
-    "likes": 374,
-    "prints": 1458,
-    "saves": 1408,
+    "downloads": 1789,
+    "likes": 376,
+    "prints": 1460,
+    "saves": 1409,
     "comments": 78,
     "picked": false,
     "published": "2023-10-13",
@@ -1036,10 +1036,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "50369": {
-    "downloads": 988,
+    "downloads": 991,
     "likes": 181,
-    "prints": 654,
-    "saves": 542,
+    "prints": 655,
+    "saves": 544,
     "comments": 58,
     "picked": false,
     "published": "2023-10-26",
@@ -1064,11 +1064,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "50835": {
-    "downloads": 78244,
-    "likes": 12777,
-    "prints": 38328,
-    "saves": 29344,
-    "comments": 5557,
+    "downloads": 78276,
+    "likes": 12782,
+    "prints": 38342,
+    "saves": 29349,
+    "comments": 5558,
     "picked": false,
     "published": "2023-10-27",
     "tags": [
@@ -1086,11 +1086,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "55289": {
-    "downloads": 241894,
-    "likes": 38410,
-    "prints": 152752,
-    "saves": 92725,
-    "comments": 23212,
+    "downloads": 242211,
+    "likes": 38437,
+    "prints": 152923,
+    "saves": 92852,
+    "comments": 23226,
     "picked": true,
     "published": "2023-11-01",
     "tags": [
@@ -1116,10 +1116,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "57149": {
-    "downloads": 3457,
+    "downloads": 3472,
     "likes": 1196,
-    "prints": 2167,
-    "saves": 3417,
+    "prints": 2174,
+    "saves": 3422,
     "comments": 216,
     "picked": false,
     "published": "2023-11-04",
@@ -1150,10 +1150,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "59470": {
-    "downloads": 12906,
+    "downloads": 12921,
     "likes": 5602,
-    "prints": 10889,
-    "saves": 13376,
+    "prints": 10900,
+    "saves": 13386,
     "comments": 1359,
     "picked": false,
     "published": "2023-11-07",
@@ -1189,11 +1189,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "59737": {
-    "downloads": 42761,
-    "likes": 7423,
-    "prints": 28276,
-    "saves": 18229,
-    "comments": 3567,
+    "downloads": 42803,
+    "likes": 7427,
+    "prints": 28291,
+    "saves": 18250,
+    "comments": 3568,
     "picked": false,
     "published": "2023-11-08",
     "tags": [
@@ -1224,10 +1224,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "60457": {
-    "downloads": 19329,
-    "likes": 6498,
-    "prints": 16353,
-    "saves": 20392,
+    "downloads": 19350,
+    "likes": 6501,
+    "prints": 16369,
+    "saves": 20405,
     "comments": 1587,
     "picked": false,
     "published": "2023-11-09",
@@ -1248,11 +1248,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "62388": {
-    "downloads": 107795,
-    "likes": 24765,
-    "prints": 81677,
-    "saves": 79453,
-    "comments": 9580,
+    "downloads": 108022,
+    "likes": 24799,
+    "prints": 81816,
+    "saves": 79611,
+    "comments": 9592,
     "picked": false,
     "published": "2023-11-11",
     "tags": [
@@ -1287,11 +1287,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "64384": {
-    "downloads": 4804,
+    "downloads": 4805,
     "likes": 741,
-    "prints": 3009,
-    "saves": 1944,
-    "comments": 340,
+    "prints": 3011,
+    "saves": 1945,
+    "comments": 341,
     "picked": false,
     "published": "2023-11-14",
     "tags": [
@@ -1321,11 +1321,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "64414": {
-    "downloads": 12958,
-    "likes": 7206,
-    "prints": 9876,
-    "saves": 25552,
-    "comments": 1186,
+    "downloads": 12984,
+    "likes": 7212,
+    "prints": 9889,
+    "saves": 25588,
+    "comments": 1189,
     "picked": false,
     "published": "2023-11-14",
     "tags": [
@@ -1360,11 +1360,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "65426": {
-    "downloads": 217594,
-    "likes": 35496,
-    "prints": 189908,
-    "saves": 98747,
-    "comments": 22677,
+    "downloads": 218178,
+    "likes": 35564,
+    "prints": 190336,
+    "saves": 98990,
+    "comments": 22719,
     "picked": false,
     "published": "2023-11-15",
     "tags": [
@@ -1396,7 +1396,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "69865": {
-    "downloads": 639,
+    "downloads": 640,
     "likes": 214,
     "prints": 522,
     "saves": 774,
@@ -1458,11 +1458,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "78331": {
-    "downloads": 18767,
-    "likes": 6886,
-    "prints": 12942,
-    "saves": 16594,
-    "comments": 2851,
+    "downloads": 18788,
+    "likes": 6889,
+    "prints": 12951,
+    "saves": 16601,
+    "comments": 2853,
     "picked": false,
     "published": "2023-11-29",
     "tags": [
@@ -1497,11 +1497,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "80875": {
-    "downloads": 1436,
-    "likes": 676,
-    "prints": 442,
-    "saves": 1778,
-    "comments": 31,
+    "downloads": 1437,
+    "likes": 677,
+    "prints": 444,
+    "saves": 1780,
+    "comments": 32,
     "picked": false,
     "published": "2023-12-02",
     "tags": [
@@ -1518,7 +1518,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   "82891": {
     "downloads": 726,
     "likes": 82,
-    "prints": 456,
+    "prints": 457,
     "saves": 210,
     "comments": 32,
     "picked": false,
@@ -1535,11 +1535,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "84366": {
-    "downloads": 5808,
-    "likes": 1364,
-    "prints": 4157,
-    "saves": 3366,
-    "comments": 499,
+    "downloads": 5812,
+    "likes": 1363,
+    "prints": 4159,
+    "saves": 3368,
+    "comments": 500,
     "picked": false,
     "published": "2023-12-05",
     "tags": [
@@ -1564,11 +1564,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "89698": {
-    "downloads": 40907,
-    "likes": 12116,
-    "prints": 31970,
-    "saves": 28248,
-    "comments": 5711,
+    "downloads": 40918,
+    "likes": 12115,
+    "prints": 31977,
+    "saves": 28257,
+    "comments": 5712,
     "picked": false,
     "published": "2023-12-11",
     "tags": [
@@ -1603,10 +1603,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "89774": {
-    "downloads": 10708,
-    "likes": 6305,
-    "prints": 6208,
-    "saves": 15676,
+    "downloads": 10713,
+    "likes": 6307,
+    "prints": 6212,
+    "saves": 15696,
     "comments": 982,
     "picked": false,
     "published": "2023-12-11",
@@ -1626,11 +1626,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "90174": {
-    "downloads": 34646,
-    "likes": 5300,
-    "prints": 28565,
-    "saves": 12873,
-    "comments": 3208,
+    "downloads": 34676,
+    "likes": 5302,
+    "prints": 28583,
+    "saves": 12886,
+    "comments": 3209,
     "picked": false,
     "published": "2023-12-11",
     "tags": [
@@ -1646,11 +1646,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "95207": {
-    "downloads": 26736,
-    "likes": 8329,
-    "prints": 21012,
-    "saves": 30099,
-    "comments": 2308,
+    "downloads": 26778,
+    "likes": 8333,
+    "prints": 21040,
+    "saves": 30146,
+    "comments": 2309,
     "picked": false,
     "published": "2023-12-16",
     "tags": [
@@ -1662,10 +1662,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "96585": {
-    "downloads": 8040,
+    "downloads": 8060,
     "likes": 2095,
-    "prints": 3788,
-    "saves": 5580,
+    "prints": 3795,
+    "saves": 5596,
     "comments": 408,
     "picked": false,
     "published": "2023-12-17",
@@ -1696,11 +1696,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "97134": {
-    "downloads": 20815,
-    "likes": 7994,
-    "prints": 15940,
-    "saves": 21069,
-    "comments": 1955,
+    "downloads": 20839,
+    "likes": 7995,
+    "prints": 15955,
+    "saves": 21098,
+    "comments": 1956,
     "picked": false,
     "published": "2023-12-17",
     "tags": [
@@ -1721,11 +1721,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "103266": {
-    "downloads": 72926,
-    "likes": 24716,
-    "prints": 49009,
-    "saves": 73731,
-    "comments": 5723,
+    "downloads": 72987,
+    "likes": 24728,
+    "prints": 49037,
+    "saves": 73777,
+    "comments": 5724,
     "picked": false,
     "published": "2023-12-22",
     "tags": [
@@ -1744,11 +1744,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "114898": {
-    "downloads": 30051,
-    "likes": 5050,
-    "prints": 19318,
-    "saves": 13960,
-    "comments": 2105,
+    "downloads": 30072,
+    "likes": 5049,
+    "prints": 19329,
+    "saves": 13964,
+    "comments": 2106,
     "picked": false,
     "published": "2023-12-30",
     "tags": [
@@ -1760,10 +1760,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "115260": {
-    "downloads": 16295,
-    "likes": 9423,
-    "prints": 12242,
-    "saves": 22095,
+    "downloads": 16306,
+    "likes": 9424,
+    "prints": 12246,
+    "saves": 22110,
     "comments": 1567,
     "picked": true,
     "published": "2023-12-30",
@@ -1802,11 +1802,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "119995": {
-    "downloads": 102964,
-    "likes": 14304,
-    "prints": 89588,
-    "saves": 36554,
-    "comments": 11126,
+    "downloads": 103097,
+    "likes": 14315,
+    "prints": 89679,
+    "saves": 36600,
+    "comments": 11132,
     "picked": false,
     "published": "2024-01-02",
     "tags": [
@@ -1836,10 +1836,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "128570": {
-    "downloads": 11632,
-    "likes": 6276,
-    "prints": 10480,
-    "saves": 15363,
+    "downloads": 11636,
+    "likes": 6280,
+    "prints": 10482,
+    "saves": 15360,
     "comments": 1570,
     "picked": true,
     "published": "2024-01-07",
@@ -1862,11 +1862,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "129872": {
-    "downloads": 86850,
-    "likes": 20208,
-    "prints": 61857,
-    "saves": 48315,
-    "comments": 7584,
+    "downloads": 86907,
+    "likes": 20214,
+    "prints": 61893,
+    "saves": 48351,
+    "comments": 7587,
     "picked": false,
     "published": "2024-01-08",
     "tags": [
@@ -1891,10 +1891,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "134349": {
-    "downloads": 6744,
-    "likes": 3046,
-    "prints": 3838,
-    "saves": 6903,
+    "downloads": 6749,
+    "likes": 3047,
+    "prints": 3842,
+    "saves": 6914,
     "comments": 526,
     "picked": false,
     "published": "2024-01-11",
@@ -1919,11 +1919,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "136793": {
-    "downloads": 26495,
-    "likes": 5799,
-    "prints": 21099,
-    "saves": 14768,
-    "comments": 2181,
+    "downloads": 26513,
+    "likes": 5804,
+    "prints": 21109,
+    "saves": 14780,
+    "comments": 2182,
     "picked": false,
     "published": "2024-01-13",
     "tags": [
@@ -1964,11 +1964,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "141620": {
-    "downloads": 19503,
-    "likes": 9970,
-    "prints": 6090,
-    "saves": 27448,
-    "comments": 814,
+    "downloads": 19567,
+    "likes": 10012,
+    "prints": 6105,
+    "saves": 27566,
+    "comments": 818,
     "picked": false,
     "published": "2024-01-16",
     "tags": [
@@ -1995,10 +1995,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "143736": {
-    "downloads": 20826,
-    "likes": 6946,
-    "prints": 14832,
-    "saves": 15360,
+    "downloads": 20839,
+    "likes": 6951,
+    "prints": 14841,
+    "saves": 15378,
     "comments": 2440,
     "picked": false,
     "published": "2024-01-17",
@@ -2034,11 +2034,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "144297": {
-    "downloads": 38163,
-    "likes": 12328,
-    "prints": 35283,
-    "saves": 33360,
-    "comments": 4590,
+    "downloads": 38190,
+    "likes": 12337,
+    "prints": 35301,
+    "saves": 33391,
+    "comments": 4591,
     "picked": true,
     "published": "2024-01-17",
     "tags": [
@@ -2061,10 +2061,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "145956": {
-    "downloads": 1741,
+    "downloads": 1743,
     "likes": 526,
-    "prints": 1107,
-    "saves": 1261,
+    "prints": 1108,
+    "saves": 1264,
     "comments": 97,
     "picked": false,
     "published": "2024-01-18",
@@ -2078,9 +2078,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "150302": {
     "downloads": 1411,
-    "likes": 708,
+    "likes": 709,
     "prints": 704,
-    "saves": 1558,
+    "saves": 1560,
     "comments": 88,
     "picked": false,
     "published": "2024-01-21",
@@ -2099,11 +2099,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "151111": {
-    "downloads": 23428,
-    "likes": 3143,
-    "prints": 20405,
-    "saves": 9148,
-    "comments": 1527,
+    "downloads": 23488,
+    "likes": 3151,
+    "prints": 20433,
+    "saves": 9173,
+    "comments": 1532,
     "picked": false,
     "published": "2024-01-21",
     "tags": [
@@ -2136,7 +2136,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 22136,
     "likes": 4388,
     "prints": 17017,
-    "saves": 10826,
+    "saves": 10827,
     "comments": 1904,
     "picked": false,
     "published": "2024-01-22",
@@ -2154,11 +2154,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "152175": {
-    "downloads": 33669,
-    "likes": 9172,
-    "prints": 18487,
-    "saves": 18631,
-    "comments": 2855,
+    "downloads": 33679,
+    "likes": 9175,
+    "prints": 18488,
+    "saves": 18649,
+    "comments": 2856,
     "picked": true,
     "published": "2024-01-22",
     "tags": [
@@ -2177,11 +2177,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "154218": {
-    "downloads": 94679,
-    "likes": 21566,
-    "prints": 43577,
-    "saves": 69380,
-    "comments": 5091,
+    "downloads": 94759,
+    "likes": 21576,
+    "prints": 43610,
+    "saves": 69411,
+    "comments": 5094,
     "picked": false,
     "published": "2024-01-23",
     "tags": [
@@ -2198,10 +2198,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "163275": {
-    "downloads": 23078,
-    "likes": 6798,
-    "prints": 13520,
-    "saves": 15294,
+    "downloads": 23096,
+    "likes": 6799,
+    "prints": 13527,
+    "saves": 15305,
     "comments": 1784,
     "picked": false,
     "published": "2024-01-30",
@@ -2254,11 +2254,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "171580": {
-    "downloads": 71199,
-    "likes": 20348,
-    "prints": 57539,
-    "saves": 60637,
-    "comments": 5800,
+    "downloads": 71264,
+    "likes": 20354,
+    "prints": 57591,
+    "saves": 60678,
+    "comments": 5803,
     "picked": false,
     "published": "2024-02-04",
     "tags": [
@@ -2281,10 +2281,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "173209": {
-    "downloads": 1745,
-    "likes": 1322,
-    "prints": 875,
-    "saves": 3435,
+    "downloads": 1747,
+    "likes": 1323,
+    "prints": 876,
+    "saves": 3443,
     "comments": 95,
     "picked": false,
     "published": "2024-02-05",
@@ -2306,10 +2306,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "185771": {
-    "downloads": 9695,
-    "likes": 3558,
-    "prints": 6603,
-    "saves": 9314,
+    "downloads": 9722,
+    "likes": 3569,
+    "prints": 6622,
+    "saves": 9340,
     "comments": 575,
     "picked": false,
     "published": "2024-02-14",
@@ -2330,9 +2330,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "186199": {
-    "downloads": 25351,
-    "likes": 4558,
-    "prints": 14697,
+    "downloads": 25356,
+    "likes": 4556,
+    "prints": 14699,
     "saves": 10563,
     "comments": 1705,
     "picked": false,
@@ -2364,11 +2364,43 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Props & Cosplays"
     ]
   },
+  "192275": {
+    "downloads": 37087,
+    "likes": 13516,
+    "prints": 28088,
+    "saves": 39329,
+    "comments": 2670,
+    "picked": false,
+    "published": "2024-02-18",
+    "tags": [
+      "bookmark",
+      "zipper",
+      "marque page",
+      "lesezeichen",
+      "reissverschluss",
+      "livre",
+      "book",
+      "buch",
+      "mark",
+      "books",
+      "reading",
+      "fun",
+      "bookmarker",
+      "reading accessory",
+      "gift",
+      "creative",
+      "extraordinary"
+    ],
+    "cats": [
+      "Other Hobby & DIY",
+      "Hobby & DIY"
+    ]
+  },
   "197240": {
-    "downloads": 2590,
+    "downloads": 2591,
     "likes": 2269,
     "prints": 1654,
-    "saves": 4873,
+    "saves": 4877,
     "comments": 502,
     "picked": false,
     "published": "2024-02-21",
@@ -2398,11 +2430,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "198362": {
-    "downloads": 86096,
-    "likes": 20694,
-    "prints": 69844,
-    "saves": 66831,
-    "comments": 7849,
+    "downloads": 86253,
+    "likes": 20701,
+    "prints": 69963,
+    "saves": 66890,
+    "comments": 7853,
     "picked": true,
     "published": "2024-02-22",
     "tags": [
@@ -2437,11 +2469,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "206888": {
-    "downloads": 17919,
-    "likes": 5358,
-    "prints": 13765,
-    "saves": 15788,
-    "comments": 1431,
+    "downloads": 17929,
+    "likes": 5362,
+    "prints": 13780,
+    "saves": 15804,
+    "comments": 1434,
     "picked": false,
     "published": "2024-02-26",
     "tags": [
@@ -2460,11 +2492,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "208309": {
-    "downloads": 28898,
-    "likes": 9310,
-    "prints": 19342,
-    "saves": 25235,
-    "comments": 1243,
+    "downloads": 28910,
+    "likes": 9313,
+    "prints": 19347,
+    "saves": 25239,
+    "comments": 1244,
     "picked": false,
     "published": "2024-02-27",
     "tags": [
@@ -2484,11 +2516,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "219200": {
-    "downloads": 82959,
-    "likes": 14264,
-    "prints": 67231,
-    "saves": 42064,
-    "comments": 9840,
+    "downloads": 82979,
+    "likes": 14267,
+    "prints": 67242,
+    "saves": 42105,
+    "comments": 9841,
     "picked": false,
     "published": "2024-03-02",
     "tags": [
@@ -2515,11 +2547,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "239395": {
-    "downloads": 27281,
-    "likes": 7878,
-    "prints": 13351,
-    "saves": 17948,
-    "comments": 1656,
+    "downloads": 27298,
+    "likes": 7883,
+    "prints": 13354,
+    "saves": 17968,
+    "comments": 1657,
     "picked": false,
     "published": "2024-03-09",
     "tags": [
@@ -2549,11 +2581,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "253687": {
-    "downloads": 104194,
-    "likes": 21135,
-    "prints": 69535,
-    "saves": 57385,
-    "comments": 6745,
+    "downloads": 104346,
+    "likes": 21163,
+    "prints": 69626,
+    "saves": 57487,
+    "comments": 6750,
     "picked": true,
     "published": "2024-03-14",
     "tags": [
@@ -2575,11 +2607,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "404065": {
-    "downloads": 14835,
+    "downloads": 14836,
     "likes": 2997,
-    "prints": 8667,
-    "saves": 9216,
-    "comments": 898,
+    "prints": 8668,
+    "saves": 9217,
+    "comments": 900,
     "picked": false,
     "published": "2024-03-30",
     "tags": [
@@ -2594,10 +2626,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "412923": {
-    "downloads": 8068,
-    "likes": 5866,
-    "prints": 4100,
-    "saves": 11688,
+    "downloads": 8071,
+    "likes": 5868,
+    "prints": 4102,
+    "saves": 11696,
     "comments": 894,
     "picked": true,
     "published": "2024-04-04",
@@ -2627,10 +2659,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "415825": {
-    "downloads": 9404,
+    "downloads": 9406,
     "likes": 3134,
-    "prints": 3401,
-    "saves": 7647,
+    "prints": 3402,
+    "saves": 7649,
     "comments": 830,
     "picked": false,
     "published": "2024-04-06",
@@ -2658,11 +2690,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "416844": {
-    "downloads": 28735,
-    "likes": 13377,
-    "prints": 18145,
-    "saves": 41472,
-    "comments": 1850,
+    "downloads": 28804,
+    "likes": 13401,
+    "prints": 18185,
+    "saves": 41566,
+    "comments": 1853,
     "picked": false,
     "published": "2024-04-06",
     "tags": [
@@ -2679,11 +2711,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "420924": {
-    "downloads": 84996,
-    "likes": 12855,
-    "prints": 62877,
-    "saves": 31114,
-    "comments": 4533,
+    "downloads": 85068,
+    "likes": 12863,
+    "prints": 62909,
+    "saves": 31142,
+    "comments": 4534,
     "picked": false,
     "published": "2024-04-09",
     "tags": [
@@ -2736,11 +2768,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "427080": {
-    "downloads": 45558,
-    "likes": 5841,
-    "prints": 39410,
-    "saves": 18178,
-    "comments": 3141,
+    "downloads": 45612,
+    "likes": 5848,
+    "prints": 39454,
+    "saves": 18192,
+    "comments": 3142,
     "picked": false,
     "published": "2024-04-13",
     "tags": [
@@ -2758,10 +2790,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "428498": {
-    "downloads": 27391,
-    "likes": 9998,
-    "prints": 12663,
-    "saves": 28034,
+    "downloads": 27402,
+    "likes": 10000,
+    "prints": 12666,
+    "saves": 28051,
     "comments": 1957,
     "picked": true,
     "published": "2024-04-14",
@@ -2797,11 +2829,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "432476": {
-    "downloads": 5405,
-    "likes": 2766,
-    "prints": 3582,
-    "saves": 7318,
-    "comments": 308,
+    "downloads": 5414,
+    "likes": 2773,
+    "prints": 3586,
+    "saves": 7328,
+    "comments": 310,
     "picked": false,
     "published": "2024-04-17",
     "tags": [
@@ -2822,10 +2854,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "432989": {
-    "downloads": 11803,
-    "likes": 5489,
-    "prints": 6627,
-    "saves": 14701,
+    "downloads": 11815,
+    "likes": 5492,
+    "prints": 6631,
+    "saves": 14719,
     "comments": 1283,
     "picked": false,
     "published": "2024-04-17",
@@ -2846,10 +2878,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "436531": {
-    "downloads": 107425,
-    "likes": 11376,
-    "prints": 41405,
-    "saves": 27637,
+    "downloads": 107486,
+    "likes": 11380,
+    "prints": 41431,
+    "saves": 27659,
     "comments": 962,
     "picked": false,
     "published": "2024-04-20",
@@ -2885,10 +2917,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "448592": {
-    "downloads": 13643,
-    "likes": 3805,
-    "prints": 9114,
-    "saves": 10179,
+    "downloads": 13648,
+    "likes": 3809,
+    "prints": 9117,
+    "saves": 10184,
     "comments": 872,
     "picked": false,
     "published": "2024-04-30",
@@ -2919,11 +2951,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "449445": {
-    "downloads": 20364,
+    "downloads": 20367,
     "likes": 6104,
-    "prints": 13820,
-    "saves": 13632,
-    "comments": 1950,
+    "prints": 13821,
+    "saves": 13637,
+    "comments": 1951,
     "picked": false,
     "published": "2024-04-30",
     "tags": [
@@ -2951,11 +2983,47 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "449941": {
+    "downloads": 16513,
+    "likes": 3966,
+    "prints": 12543,
+    "saves": 10690,
+    "comments": 1076,
+    "picked": false,
+    "published": "2024-05-01",
+    "tags": [
+      "book",
+      "book accessories",
+      "bookmark",
+      "orgainizer",
+      "organaizer",
+      "cat",
+      "cat art",
+      "read",
+      "reader",
+      "easy",
+      "mark",
+      "easy print",
+      "contest",
+      "animal",
+      "animal bookmark",
+      "a1",
+      "a1 a1 mini",
+      "a1mini",
+      "a1 mini",
+      "book accesories",
+      "bookmark 2d art"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "452212": {
-    "downloads": 17850,
-    "likes": 7511,
-    "prints": 9885,
-    "saves": 17948,
+    "downloads": 17859,
+    "likes": 7513,
+    "prints": 9890,
+    "saves": 17959,
     "comments": 1544,
     "picked": false,
     "published": "2024-05-03",
@@ -2991,11 +3059,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "463778": {
-    "downloads": 122972,
-    "likes": 23309,
-    "prints": 98494,
-    "saves": 58068,
-    "comments": 9450,
+    "downloads": 123153,
+    "likes": 23325,
+    "prints": 98621,
+    "saves": 58167,
+    "comments": 9455,
     "picked": true,
     "published": "2024-05-14",
     "tags": [
@@ -3012,11 +3080,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "469275": {
-    "downloads": 43959,
-    "likes": 13444,
-    "prints": 25995,
-    "saves": 32439,
-    "comments": 4006,
+    "downloads": 44009,
+    "likes": 13454,
+    "prints": 26016,
+    "saves": 32466,
+    "comments": 4009,
     "picked": false,
     "published": "2024-05-19",
     "tags": [
@@ -3042,7 +3110,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 11178,
     "likes": 2106,
     "prints": 6661,
-    "saves": 4690,
+    "saves": 4691,
     "comments": 790,
     "picked": false,
     "published": "2024-05-20",
@@ -3060,10 +3128,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "471428": {
-    "downloads": 16592,
-    "likes": 7383,
-    "prints": 7621,
-    "saves": 15463,
+    "downloads": 16621,
+    "likes": 7391,
+    "prints": 7634,
+    "saves": 15489,
     "comments": 1152,
     "picked": true,
     "published": "2024-05-21",
@@ -3091,11 +3159,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "473000": {
-    "downloads": 2616,
-    "likes": 407,
-    "prints": 1917,
-    "saves": 951,
-    "comments": 231,
+    "downloads": 2622,
+    "likes": 408,
+    "prints": 1921,
+    "saves": 954,
+    "comments": 232,
     "picked": false,
     "published": "2024-05-23",
     "tags": [
@@ -3111,10 +3179,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "474831": {
-    "downloads": 39892,
-    "likes": 13631,
-    "prints": 23161,
-    "saves": 36514,
+    "downloads": 39906,
+    "likes": 13632,
+    "prints": 23167,
+    "saves": 36521,
     "comments": 4233,
     "picked": true,
     "published": "2024-05-25",
@@ -3141,11 +3209,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "476243": {
-    "downloads": 58902,
-    "likes": 25818,
-    "prints": 40131,
-    "saves": 81813,
-    "comments": 5735,
+    "downloads": 59000,
+    "likes": 25831,
+    "prints": 40186,
+    "saves": 81932,
+    "comments": 5737,
     "picked": true,
     "published": "2024-05-27",
     "tags": [
@@ -3180,11 +3248,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "477964": {
-    "downloads": 22594,
-    "likes": 4265,
-    "prints": 13266,
-    "saves": 9812,
-    "comments": 1311,
+    "downloads": 22631,
+    "likes": 4273,
+    "prints": 13284,
+    "saves": 9840,
+    "comments": 1313,
     "picked": false,
     "published": "2024-05-28",
     "tags": [
@@ -3199,10 +3267,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "482093": {
-    "downloads": 37201,
-    "likes": 7855,
+    "downloads": 37209,
+    "likes": 7854,
     "prints": 16227,
-    "saves": 17986,
+    "saves": 17993,
     "comments": 1608,
     "picked": false,
     "published": "2024-06-02",
@@ -3225,11 +3293,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "490385": {
-    "downloads": 4477,
-    "likes": 3219,
-    "prints": 1938,
-    "saves": 9538,
-    "comments": 249,
+    "downloads": 4486,
+    "likes": 3221,
+    "prints": 1942,
+    "saves": 9554,
+    "comments": 250,
     "picked": false,
     "published": "2024-06-10",
     "tags": [
@@ -3250,9 +3318,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "491769": {
-    "downloads": 6028,
+    "downloads": 6029,
     "likes": 1113,
-    "prints": 4455,
+    "prints": 4456,
     "saves": 3202,
     "comments": 301,
     "picked": false,
@@ -3289,11 +3357,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "497342": {
-    "downloads": 15181,
-    "likes": 3952,
-    "prints": 8373,
-    "saves": 12658,
-    "comments": 896,
+    "downloads": 15194,
+    "likes": 3957,
+    "prints": 8374,
+    "saves": 12669,
+    "comments": 897,
     "picked": false,
     "published": "2024-06-15",
     "tags": [
@@ -3328,11 +3396,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "498558": {
-    "downloads": 76691,
-    "likes": 13667,
-    "prints": 56415,
-    "saves": 32892,
-    "comments": 5436,
+    "downloads": 76757,
+    "likes": 13674,
+    "prints": 56452,
+    "saves": 32916,
+    "comments": 5439,
     "picked": false,
     "published": "2024-06-16",
     "tags": [
@@ -3355,12 +3423,37 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "509459": {
+    "downloads": 14851,
+    "likes": 3123,
+    "prints": 12800,
+    "saves": 9598,
+    "comments": 698,
+    "picked": false,
+    "published": "2024-06-24",
+    "tags": [
+      "excalibur",
+      "bookmark",
+      "excalibur bookmark",
+      "thin",
+      "2d",
+      "art",
+      "2d art",
+      "household",
+      "paper",
+      "office"
+    ],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "515356": {
-    "downloads": 48559,
-    "likes": 11843,
-    "prints": 30331,
-    "saves": 35707,
-    "comments": 2341,
+    "downloads": 48624,
+    "likes": 11855,
+    "prints": 30377,
+    "saves": 35743,
+    "comments": 2345,
     "picked": false,
     "published": "2024-06-28",
     "tags": [
@@ -3388,11 +3481,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "520956": {
-    "downloads": 75678,
-    "likes": 25119,
-    "prints": 50268,
-    "saves": 81785,
-    "comments": 6999,
+    "downloads": 75791,
+    "likes": 25131,
+    "prints": 50322,
+    "saves": 81900,
+    "comments": 7000,
     "picked": false,
     "published": "2024-07-02",
     "tags": [
@@ -3427,11 +3520,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "521944": {
-    "downloads": 101108,
-    "likes": 12802,
-    "prints": 77491,
-    "saves": 30679,
-    "comments": 9068,
+    "downloads": 101128,
+    "likes": 12804,
+    "prints": 77508,
+    "saves": 30688,
+    "comments": 9071,
     "picked": false,
     "published": "2024-07-02",
     "tags": [
@@ -3445,11 +3538,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "524091": {
-    "downloads": 6473,
-    "likes": 3562,
-    "prints": 4839,
-    "saves": 10460,
-    "comments": 413,
+    "downloads": 6505,
+    "likes": 3568,
+    "prints": 4862,
+    "saves": 10495,
+    "comments": 414,
     "picked": false,
     "published": "2024-07-04",
     "tags": [
@@ -3470,11 +3563,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "541722": {
-    "downloads": 65024,
-    "likes": 24846,
-    "prints": 41634,
-    "saves": 70249,
-    "comments": 5003,
+    "downloads": 65074,
+    "likes": 24857,
+    "prints": 41673,
+    "saves": 70287,
+    "comments": 5005,
     "picked": false,
     "published": "2024-07-15",
     "tags": [
@@ -3496,10 +3589,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "550723": {
-    "downloads": 2402,
+    "downloads": 2406,
     "likes": 948,
     "prints": 605,
-    "saves": 2280,
+    "saves": 2282,
     "comments": 44,
     "picked": false,
     "published": "2024-07-21",
@@ -3520,11 +3613,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "561477": {
-    "downloads": 26611,
-    "likes": 7968,
-    "prints": 15450,
-    "saves": 27380,
-    "comments": 1947,
+    "downloads": 26630,
+    "likes": 7969,
+    "prints": 15455,
+    "saves": 27395,
+    "comments": 1948,
     "picked": false,
     "published": "2024-07-28",
     "tags": [
@@ -3547,11 +3640,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "567166": {
-    "downloads": 5929,
-    "likes": 4817,
-    "prints": 3742,
-    "saves": 9666,
-    "comments": 519,
+    "downloads": 5938,
+    "likes": 4829,
+    "prints": 3747,
+    "saves": 9714,
+    "comments": 521,
     "picked": false,
     "published": "2024-08-01",
     "tags": [
@@ -3571,11 +3664,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "568279": {
-    "downloads": 39594,
+    "downloads": 39601,
     "likes": 6747,
-    "prints": 30328,
-    "saves": 18408,
-    "comments": 4872,
+    "prints": 30332,
+    "saves": 18409,
+    "comments": 4873,
     "picked": true,
     "published": "2024-08-01",
     "tags": [
@@ -3590,10 +3683,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "570607": {
-    "downloads": 19984,
-    "likes": 5733,
-    "prints": 12169,
-    "saves": 19098,
+    "downloads": 20005,
+    "likes": 5734,
+    "prints": 12180,
+    "saves": 19110,
     "comments": 983,
     "picked": false,
     "published": "2024-08-03",
@@ -3615,11 +3708,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "574787": {
-    "downloads": 30662,
-    "likes": 6965,
-    "prints": 24242,
-    "saves": 18449,
-    "comments": 1191,
+    "downloads": 30753,
+    "likes": 6990,
+    "prints": 24302,
+    "saves": 18509,
+    "comments": 1194,
     "picked": false,
     "published": "2024-08-06",
     "tags": [
@@ -3636,12 +3729,64 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "576693": {
+    "downloads": 10858,
+    "likes": 6521,
+    "prints": 6490,
+    "saves": 16331,
+    "comments": 887,
+    "picked": false,
+    "published": "2024-08-07",
+    "tags": [
+      "pencil",
+      "pencil case",
+      "pencilcase",
+      "back to school",
+      "school",
+      "pens",
+      "office",
+      "stationary",
+      "homework",
+      "drawing",
+      "school bag",
+      "storage",
+      "pencil storage"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
+  "578035": {
+    "downloads": 11379,
+    "likes": 6097,
+    "prints": 9638,
+    "saves": 17696,
+    "comments": 1221,
+    "picked": false,
+    "published": "2024-08-08",
+    "tags": [
+      "crayon",
+      "holder",
+      "case",
+      "container",
+      "pencil",
+      "school",
+      "school accessories",
+      "kindergarten",
+      "school supplies"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "583017": {
-    "downloads": 166044,
-    "likes": 21759,
-    "prints": 114916,
-    "saves": 53399,
-    "comments": 12430,
+    "downloads": 166226,
+    "likes": 21778,
+    "prints": 115026,
+    "saves": 53457,
+    "comments": 12436,
     "picked": false,
     "published": "2024-08-11",
     "tags": [
@@ -3655,10 +3800,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "583150": {
-    "downloads": 5100,
-    "likes": 3382,
-    "prints": 4216,
-    "saves": 8021,
+    "downloads": 5109,
+    "likes": 3384,
+    "prints": 4223,
+    "saves": 8030,
     "comments": 405,
     "picked": false,
     "published": "2024-08-11",
@@ -3717,11 +3862,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "587584": {
-    "downloads": 88998,
-    "likes": 19948,
-    "prints": 63999,
-    "saves": 47975,
-    "comments": 8427,
+    "downloads": 89029,
+    "likes": 19950,
+    "prints": 64023,
+    "saves": 47988,
+    "comments": 8429,
     "picked": false,
     "published": "2024-08-14",
     "tags": [
@@ -3737,6 +3882,23 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "cats": [
       "Creatures",
       "Miniatures"
+    ]
+  },
+  "599053": {
+    "downloads": 9980,
+    "likes": 9420,
+    "prints": 3201,
+    "saves": 25140,
+    "comments": 508,
+    "picked": true,
+    "published": "2024-08-21",
+    "tags": [
+      "pencil case",
+      "case"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
     ]
   },
   "613222": {
@@ -3763,10 +3925,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "614282": {
-    "downloads": 2294,
+    "downloads": 2300,
     "likes": 699,
-    "prints": 1390,
-    "saves": 1775,
+    "prints": 1395,
+    "saves": 1778,
     "comments": 181,
     "picked": false,
     "published": "2024-08-30",
@@ -3782,10 +3944,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "615735": {
-    "downloads": 20734,
-    "likes": 1974,
-    "prints": 13885,
-    "saves": 3964,
+    "downloads": 20766,
+    "likes": 1976,
+    "prints": 13904,
+    "saves": 3971,
     "comments": 1037,
     "picked": false,
     "published": "2024-08-31",
@@ -3798,10 +3960,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "616565": {
-    "downloads": 27803,
-    "likes": 14665,
-    "prints": 13427,
-    "saves": 37587,
+    "downloads": 27842,
+    "likes": 14685,
+    "prints": 13455,
+    "saves": 37672,
     "comments": 1194,
     "picked": false,
     "published": "2024-09-01",
@@ -3821,11 +3983,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "620207": {
-    "downloads": 174002,
-    "likes": 20091,
-    "prints": 136912,
-    "saves": 46303,
-    "comments": 13326,
+    "downloads": 174158,
+    "likes": 20098,
+    "prints": 137011,
+    "saves": 46342,
+    "comments": 13333,
     "picked": false,
     "published": "2024-09-03",
     "tags": [],
@@ -3834,11 +3996,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "620642": {
+    "downloads": 18537,
+    "likes": 2206,
+    "prints": 12744,
+    "saves": 6784,
+    "comments": 838,
+    "picked": false,
+    "published": "2024-09-03",
+    "tags": [
+      "tablet accessory",
+      "tablet",
+      "ipad",
+      "tabletholder",
+      "ipadholder",
+      "tabletstand",
+      "ipadstand",
+      "tabletaccessory",
+      "tabletmount",
+      "pork3d"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "621401": {
-    "downloads": 1678,
+    "downloads": 1679,
     "likes": 605,
-    "prints": 1037,
-    "saves": 1553,
+    "prints": 1038,
+    "saves": 1554,
     "comments": 224,
     "picked": false,
     "published": "2024-09-03",
@@ -3854,10 +4041,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "624571": {
-    "downloads": 13533,
-    "likes": 3623,
-    "prints": 11189,
-    "saves": 8075,
+    "downloads": 13563,
+    "likes": 3633,
+    "prints": 11209,
+    "saves": 8106,
     "comments": 711,
     "picked": false,
     "published": "2024-09-05",
@@ -3877,10 +4064,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "635073": {
-    "downloads": 4429,
-    "likes": 3062,
-    "prints": 1468,
-    "saves": 6916,
+    "downloads": 4431,
+    "likes": 3064,
+    "prints": 1469,
+    "saves": 6932,
     "comments": 230,
     "picked": false,
     "published": "2024-09-11",
@@ -3900,11 +4087,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "638587": {
-    "downloads": 151614,
-    "likes": 40585,
-    "prints": 116964,
-    "saves": 84780,
-    "comments": 24632,
+    "downloads": 151852,
+    "likes": 40621,
+    "prints": 117107,
+    "saves": 84920,
+    "comments": 24665,
     "picked": false,
     "published": "2024-09-13",
     "tags": [
@@ -3920,10 +4107,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "641029": {
-    "downloads": 4302,
-    "likes": 2838,
-    "prints": 1334,
-    "saves": 5602,
+    "downloads": 4305,
+    "likes": 2839,
+    "prints": 1335,
+    "saves": 5605,
     "comments": 344,
     "picked": false,
     "published": "2024-09-14",
@@ -3945,11 +4132,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "642250": {
-    "downloads": 9074,
-    "likes": 8023,
-    "prints": 7948,
-    "saves": 38713,
-    "comments": 517,
+    "downloads": 9118,
+    "likes": 8052,
+    "prints": 7979,
+    "saves": 38875,
+    "comments": 520,
     "picked": false,
     "published": "2024-09-14",
     "tags": [
@@ -3974,10 +4161,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "644147": {
-    "downloads": 16454,
-    "likes": 5620,
-    "prints": 9650,
-    "saves": 16294,
+    "downloads": 16457,
+    "likes": 5619,
+    "prints": 9653,
+    "saves": 16301,
     "comments": 1062,
     "picked": false,
     "published": "2024-09-15",
@@ -4013,10 +4200,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "649049": {
-    "downloads": 3450,
-    "likes": 1521,
-    "prints": 2313,
-    "saves": 4330,
+    "downloads": 3460,
+    "likes": 1524,
+    "prints": 2318,
+    "saves": 4343,
     "comments": 153,
     "picked": false,
     "published": "2024-09-18",
@@ -4031,11 +4218,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "652863": {
-    "downloads": 24208,
-    "likes": 16362,
-    "prints": 11234,
-    "saves": 38326,
-    "comments": 2340,
+    "downloads": 24220,
+    "likes": 16368,
+    "prints": 11238,
+    "saves": 38344,
+    "comments": 2341,
     "picked": true,
     "published": "2024-09-20",
     "tags": [
@@ -4061,9 +4248,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "654460": {
     "downloads": 17031,
-    "likes": 8148,
+    "likes": 8147,
     "prints": 11829,
-    "saves": 22111,
+    "saves": 22114,
     "comments": 2559,
     "picked": false,
     "published": "2024-09-21",
@@ -4085,11 +4272,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "654785": {
-    "downloads": 184883,
-    "likes": 25592,
-    "prints": 135569,
-    "saves": 75845,
-    "comments": 13760,
+    "downloads": 185206,
+    "likes": 25622,
+    "prints": 135769,
+    "saves": 75977,
+    "comments": 13775,
     "picked": false,
     "published": "2024-09-21",
     "tags": [
@@ -4106,10 +4293,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "656865": {
-    "downloads": 37837,
-    "likes": 9712,
+    "downloads": 37838,
+    "likes": 9711,
     "prints": 29337,
-    "saves": 24582,
+    "saves": 24586,
     "comments": 3902,
     "picked": false,
     "published": "2024-09-22",
@@ -4146,9 +4333,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "657056": {
     "downloads": 559,
-    "likes": 160,
+    "likes": 161,
     "prints": 255,
-    "saves": 362,
+    "saves": 363,
     "comments": 25,
     "picked": false,
     "published": "2024-09-22",
@@ -4164,11 +4351,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "662896": {
-    "downloads": 19132,
-    "likes": 5864,
-    "prints": 11389,
-    "saves": 12100,
-    "comments": 1686,
+    "downloads": 19138,
+    "likes": 5867,
+    "prints": 11392,
+    "saves": 12103,
+    "comments": 1687,
     "picked": false,
     "published": "2024-09-25",
     "tags": [
@@ -4195,10 +4382,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "663889": {
-    "downloads": 367,
+    "downloads": 369,
     "likes": 130,
     "prints": 210,
-    "saves": 206,
+    "saves": 207,
     "comments": 48,
     "picked": false,
     "published": "2024-09-25",
@@ -4235,11 +4422,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "679352": {
-    "downloads": 132044,
-    "likes": 23043,
-    "prints": 85646,
-    "saves": 61453,
-    "comments": 10641,
+    "downloads": 132430,
+    "likes": 23082,
+    "prints": 85850,
+    "saves": 61595,
+    "comments": 10659,
     "picked": false,
     "published": "2024-10-03",
     "tags": [
@@ -4252,10 +4439,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "679857": {
-    "downloads": 21760,
+    "downloads": 21762,
     "likes": 8261,
-    "prints": 11005,
-    "saves": 25498,
+    "prints": 11006,
+    "saves": 25497,
     "comments": 1402,
     "picked": false,
     "published": "2024-10-03",
@@ -4271,11 +4458,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "681033": {
-    "downloads": 20171,
-    "likes": 5558,
-    "prints": 14546,
-    "saves": 14056,
-    "comments": 1655,
+    "downloads": 20197,
+    "likes": 5561,
+    "prints": 14558,
+    "saves": 14064,
+    "comments": 1656,
     "picked": false,
     "published": "2024-10-02",
     "tags": [
@@ -4292,10 +4479,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "685353": {
-    "downloads": 3191,
-    "likes": 1944,
-    "prints": 2458,
-    "saves": 5196,
+    "downloads": 3204,
+    "likes": 1954,
+    "prints": 2468,
+    "saves": 5219,
     "comments": 183,
     "picked": false,
     "published": "2024-10-06",
@@ -4313,11 +4500,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "692453": {
-    "downloads": 42974,
+    "downloads": 43008,
     "likes": 11059,
-    "prints": 30004,
-    "saves": 25014,
-    "comments": 2851,
+    "prints": 30028,
+    "saves": 25021,
+    "comments": 2857,
     "picked": false,
     "published": "2024-10-09",
     "tags": [
@@ -4335,10 +4522,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "692942": {
-    "downloads": 7162,
-    "likes": 4386,
-    "prints": 2804,
-    "saves": 10928,
+    "downloads": 7164,
+    "likes": 4387,
+    "prints": 2805,
+    "saves": 10935,
     "comments": 537,
     "picked": false,
     "published": "2024-10-10",
@@ -4361,10 +4548,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "697819": {
-    "downloads": 8258,
-    "likes": 973,
-    "prints": 6599,
-    "saves": 2331,
+    "downloads": 8271,
+    "likes": 975,
+    "prints": 6607,
+    "saves": 2332,
     "comments": 358,
     "picked": false,
     "published": "2024-10-12",
@@ -4399,10 +4586,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "698157": {
-    "downloads": 18126,
-    "likes": 5812,
-    "prints": 13016,
-    "saves": 15257,
+    "downloads": 18166,
+    "likes": 5813,
+    "prints": 13036,
+    "saves": 15262,
     "comments": 1334,
     "picked": false,
     "published": "2024-10-12",
@@ -4425,9 +4612,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "700296": {
-    "downloads": 23079,
-    "likes": 6174,
-    "prints": 16748,
+    "downloads": 23081,
+    "likes": 6173,
+    "prints": 16749,
     "saves": 16550,
     "comments": 2146,
     "picked": false,
@@ -4453,9 +4640,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "704813": {
     "downloads": 138,
-    "likes": 51,
+    "likes": 52,
     "prints": 92,
-    "saves": 106,
+    "saves": 108,
     "comments": 6,
     "picked": false,
     "published": "2024-10-15",
@@ -4475,10 +4662,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "707208": {
-    "downloads": 88041,
-    "likes": 13186,
-    "prints": 71360,
-    "saves": 30271,
+    "downloads": 88068,
+    "likes": 13189,
+    "prints": 71378,
+    "saves": 30279,
     "comments": 6115,
     "picked": false,
     "published": "2024-10-16",
@@ -4533,10 +4720,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "710726": {
-    "downloads": 21077,
-    "likes": 10310,
-    "prints": 10700,
-    "saves": 31709,
+    "downloads": 21103,
+    "likes": 10312,
+    "prints": 10711,
+    "saves": 31729,
     "comments": 483,
     "picked": false,
     "published": "2024-10-17",
@@ -4564,10 +4751,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "710789": {
-    "downloads": 6476,
-    "likes": 4643,
-    "prints": 3649,
-    "saves": 10789,
+    "downloads": 6481,
+    "likes": 4648,
+    "prints": 3653,
+    "saves": 10797,
     "comments": 584,
     "picked": false,
     "published": "2024-10-17",
@@ -4591,9 +4778,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "713458": {
-    "downloads": 8703,
-    "likes": 4501,
-    "prints": 4696,
+    "downloads": 8706,
+    "likes": 4503,
+    "prints": 4697,
     "saves": 10347,
     "comments": 574,
     "picked": false,
@@ -4610,10 +4797,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "713459": {
-    "downloads": 11580,
-    "likes": 7151,
-    "prints": 7325,
-    "saves": 16842,
+    "downloads": 11586,
+    "likes": 7155,
+    "prints": 7330,
+    "saves": 16847,
     "comments": 799,
     "picked": false,
     "published": "2024-10-18",
@@ -4649,10 +4836,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "713529": {
-    "downloads": 2442,
+    "downloads": 2446,
     "likes": 539,
     "prints": 922,
-    "saves": 1326,
+    "saves": 1330,
     "comments": 81,
     "picked": false,
     "published": "2024-10-19",
@@ -4683,10 +4870,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "714302": {
-    "downloads": 8034,
-    "likes": 2520,
-    "prints": 5738,
-    "saves": 5799,
+    "downloads": 8039,
+    "likes": 2521,
+    "prints": 5743,
+    "saves": 5800,
     "comments": 705,
     "picked": false,
     "published": "2024-10-19",
@@ -4725,10 +4912,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "715812": {
-    "downloads": 1730,
-    "likes": 848,
-    "prints": 656,
-    "saves": 2074,
+    "downloads": 1735,
+    "likes": 851,
+    "prints": 657,
+    "saves": 2081,
     "comments": 84,
     "picked": false,
     "published": "2024-10-19",
@@ -4745,10 +4932,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "716663": {
-    "downloads": 8888,
-    "likes": 6802,
-    "prints": 3290,
-    "saves": 23048,
+    "downloads": 8911,
+    "likes": 6811,
+    "prints": 3297,
+    "saves": 23096,
     "comments": 265,
     "picked": false,
     "published": "2024-10-20",
@@ -4770,10 +4957,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "716803": {
-    "downloads": 56769,
-    "likes": 9349,
-    "prints": 43464,
-    "saves": 24269,
+    "downloads": 56793,
+    "likes": 9352,
+    "prints": 43483,
+    "saves": 24275,
     "comments": 3498,
     "picked": false,
     "published": "2024-10-20",
@@ -4802,7 +4989,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 1355,
     "likes": 658,
     "prints": 525,
-    "saves": 1680,
+    "saves": 1681,
     "comments": 90,
     "picked": false,
     "published": "2024-10-20",
@@ -4821,11 +5008,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "719725": {
-    "downloads": 113651,
-    "likes": 17675,
-    "prints": 95920,
-    "saves": 45747,
-    "comments": 8108,
+    "downloads": 113712,
+    "likes": 17690,
+    "prints": 95961,
+    "saves": 45772,
+    "comments": 8109,
     "picked": false,
     "published": "2024-10-21",
     "tags": [
@@ -4851,10 +5038,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "719825": {
-    "downloads": 8504,
-    "likes": 4677,
-    "prints": 6081,
-    "saves": 11235,
+    "downloads": 8525,
+    "likes": 4685,
+    "prints": 6097,
+    "saves": 11267,
     "comments": 567,
     "picked": false,
     "published": "2024-10-21",
@@ -4871,10 +5058,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "731832": {
-    "downloads": 21845,
-    "likes": 5551,
-    "prints": 11029,
-    "saves": 11856,
+    "downloads": 21853,
+    "likes": 5552,
+    "prints": 11033,
+    "saves": 11862,
     "comments": 1080,
     "picked": true,
     "published": "2024-10-26",
@@ -4895,10 +5082,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "731905": {
-    "downloads": 13235,
-    "likes": 3426,
-    "prints": 9046,
-    "saves": 7336,
+    "downloads": 13242,
+    "likes": 3427,
+    "prints": 9052,
+    "saves": 7337,
     "comments": 757,
     "picked": false,
     "published": "2024-10-26",
@@ -4934,10 +5121,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "736516": {
-    "downloads": 11861,
-    "likes": 4795,
-    "prints": 7231,
-    "saves": 12415,
+    "downloads": 11862,
+    "likes": 4797,
+    "prints": 7232,
+    "saves": 12419,
     "comments": 1769,
     "picked": false,
     "published": "2024-10-27",
@@ -4958,11 +5145,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "737254": {
-    "downloads": 96352,
-    "likes": 32943,
-    "prints": 54789,
-    "saves": 96003,
-    "comments": 11463,
+    "downloads": 96540,
+    "likes": 32969,
+    "prints": 54903,
+    "saves": 96149,
+    "comments": 11471,
     "picked": false,
     "published": "2024-10-28",
     "tags": [
@@ -4986,10 +5173,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "737469": {
-    "downloads": 383,
+    "downloads": 385,
     "likes": 164,
-    "prints": 319,
-    "saves": 444,
+    "prints": 321,
+    "saves": 447,
     "comments": 18,
     "picked": false,
     "published": "2024-10-28",
@@ -5000,10 +5187,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "740269": {
-    "downloads": 2440,
-    "likes": 3772,
-    "prints": 1247,
-    "saves": 7571,
+    "downloads": 2447,
+    "likes": 3775,
+    "prints": 1250,
+    "saves": 7585,
     "comments": 157,
     "picked": false,
     "published": "2024-10-29",
@@ -5025,10 +5212,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "741443": {
-    "downloads": 5077,
-    "likes": 1191,
-    "prints": 902,
-    "saves": 3191,
+    "downloads": 5089,
+    "likes": 1193,
+    "prints": 904,
+    "saves": 3196,
     "comments": 79,
     "picked": false,
     "published": "2024-10-29",
@@ -5049,10 +5236,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "744856": {
-    "downloads": 16914,
-    "likes": 6752,
+    "downloads": 16915,
+    "likes": 6753,
     "prints": 10335,
-    "saves": 16326,
+    "saves": 16329,
     "comments": 1396,
     "picked": false,
     "published": "2024-10-31",
@@ -5082,9 +5269,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "747806": {
     "downloads": 5986,
-    "likes": 4634,
+    "likes": 4635,
     "prints": 2683,
-    "saves": 10179,
+    "saves": 10178,
     "comments": 379,
     "picked": true,
     "published": "2024-11-01",
@@ -5111,10 +5298,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "757088": {
-    "downloads": 3954,
-    "likes": 1910,
-    "prints": 1332,
-    "saves": 4555,
+    "downloads": 3958,
+    "likes": 1913,
+    "prints": 1333,
+    "saves": 4565,
     "comments": 130,
     "picked": false,
     "published": "2024-11-04",
@@ -5150,11 +5337,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "757412": {
-    "downloads": 13121,
-    "likes": 5629,
-    "prints": 9579,
-    "saves": 16280,
-    "comments": 999,
+    "downloads": 13141,
+    "likes": 5638,
+    "prints": 9593,
+    "saves": 16303,
+    "comments": 1000,
     "picked": false,
     "published": "2024-11-04",
     "tags": [
@@ -5189,10 +5376,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "757937": {
-    "downloads": 7845,
-    "likes": 4116,
-    "prints": 3795,
-    "saves": 8116,
+    "downloads": 7854,
+    "likes": 4118,
+    "prints": 3800,
+    "saves": 8121,
     "comments": 514,
     "picked": false,
     "published": "2024-11-04",
@@ -5222,11 +5409,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "762990": {
-    "downloads": 95611,
-    "likes": 16061,
-    "prints": 61534,
-    "saves": 36329,
-    "comments": 7878,
+    "downloads": 95663,
+    "likes": 16067,
+    "prints": 61562,
+    "saves": 36352,
+    "comments": 7880,
     "picked": false,
     "published": "2024-11-06",
     "tags": [
@@ -5249,11 +5436,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "765975": {
-    "downloads": 20263,
-    "likes": 5203,
-    "prints": 10462,
-    "saves": 13740,
-    "comments": 1022,
+    "downloads": 20364,
+    "likes": 5213,
+    "prints": 10512,
+    "saves": 13779,
+    "comments": 1024,
     "picked": false,
     "published": "2024-11-07",
     "tags": [
@@ -5273,11 +5460,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "766336": {
-    "downloads": 50776,
-    "likes": 10849,
-    "prints": 39299,
-    "saves": 30517,
-    "comments": 4000,
+    "downloads": 50830,
+    "likes": 10864,
+    "prints": 39339,
+    "saves": 30553,
+    "comments": 4002,
     "picked": false,
     "published": "2024-11-07",
     "tags": [
@@ -5305,11 +5492,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "771439": {
-    "downloads": 23430,
-    "likes": 8654,
-    "prints": 12634,
-    "saves": 18317,
-    "comments": 1566,
+    "downloads": 23459,
+    "likes": 8657,
+    "prints": 12651,
+    "saves": 18358,
+    "comments": 1569,
     "picked": false,
     "published": "2024-11-09",
     "tags": [
@@ -5329,11 +5516,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "775156": {
-    "downloads": 38513,
-    "likes": 14255,
-    "prints": 26111,
-    "saves": 44083,
-    "comments": 3993,
+    "downloads": 38548,
+    "likes": 14257,
+    "prints": 26126,
+    "saves": 44102,
+    "comments": 3998,
     "picked": false,
     "published": "2024-11-10",
     "tags": [
@@ -5368,11 +5555,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "779430": {
-    "downloads": 35306,
-    "likes": 13243,
-    "prints": 18716,
-    "saves": 33777,
-    "comments": 2309,
+    "downloads": 35381,
+    "likes": 13259,
+    "prints": 18749,
+    "saves": 33824,
+    "comments": 2311,
     "picked": false,
     "published": "2024-11-11",
     "tags": [
@@ -5390,10 +5577,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "787352": {
-    "downloads": 19877,
-    "likes": 4977,
-    "prints": 12131,
-    "saves": 13334,
+    "downloads": 19892,
+    "likes": 4978,
+    "prints": 12144,
+    "saves": 13345,
     "comments": 1451,
     "picked": false,
     "published": "2024-11-14",
@@ -5419,10 +5606,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "791362": {
-    "downloads": 6693,
-    "likes": 2745,
-    "prints": 3512,
-    "saves": 10944,
+    "downloads": 6705,
+    "likes": 2751,
+    "prints": 3517,
+    "saves": 10964,
     "comments": 340,
     "picked": false,
     "published": "2024-11-16",
@@ -5439,10 +5626,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "796264": {
-    "downloads": 21861,
-    "likes": 14340,
-    "prints": 12257,
-    "saves": 41729,
+    "downloads": 21876,
+    "likes": 14343,
+    "prints": 12270,
+    "saves": 41766,
     "comments": 1599,
     "picked": false,
     "published": "2024-11-17",
@@ -5478,11 +5665,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "799571": {
-    "downloads": 61751,
-    "likes": 33478,
-    "prints": 29050,
-    "saves": 128402,
-    "comments": 1621,
+    "downloads": 61863,
+    "likes": 33518,
+    "prints": 29095,
+    "saves": 128622,
+    "comments": 1624,
     "picked": true,
     "published": "2024-11-18",
     "tags": [
@@ -5516,11 +5703,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "800827": {
-    "downloads": 36733,
-    "likes": 10060,
-    "prints": 24653,
-    "saves": 30913,
-    "comments": 4269,
+    "downloads": 36815,
+    "likes": 10067,
+    "prints": 24700,
+    "saves": 30948,
+    "comments": 4271,
     "picked": false,
     "published": "2024-11-18",
     "tags": [
@@ -5555,11 +5742,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "800845": {
-    "downloads": 44124,
-    "likes": 16439,
-    "prints": 20154,
-    "saves": 43027,
-    "comments": 2321,
+    "downloads": 44275,
+    "likes": 16468,
+    "prints": 20235,
+    "saves": 43121,
+    "comments": 2325,
     "picked": false,
     "published": "2024-11-18",
     "tags": [
@@ -5587,10 +5774,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "805546": {
-    "downloads": 14241,
-    "likes": 3310,
-    "prints": 7605,
-    "saves": 7061,
+    "downloads": 14248,
+    "likes": 3309,
+    "prints": 7608,
+    "saves": 7064,
     "comments": 1025,
     "picked": false,
     "published": "2024-11-20",
@@ -5613,11 +5800,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "811403": {
-    "downloads": 6733,
-    "likes": 4446,
-    "prints": 3774,
-    "saves": 11175,
-    "comments": 406,
+    "downloads": 6741,
+    "likes": 4448,
+    "prints": 3779,
+    "saves": 11191,
+    "comments": 407,
     "picked": false,
     "published": "2024-11-22",
     "tags": [
@@ -5638,11 +5825,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "813117": {
-    "downloads": 19625,
-    "likes": 11783,
-    "prints": 16008,
-    "saves": 24863,
-    "comments": 1619,
+    "downloads": 19876,
+    "likes": 11809,
+    "prints": 16200,
+    "saves": 24947,
+    "comments": 1622,
     "picked": false,
     "published": "2024-11-23",
     "tags": [
@@ -5663,11 +5850,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "817434": {
-    "downloads": 29731,
-    "likes": 9213,
-    "prints": 15747,
-    "saves": 25443,
-    "comments": 2777,
+    "downloads": 29781,
+    "likes": 9222,
+    "prints": 15769,
+    "saves": 25487,
+    "comments": 2782,
     "picked": false,
     "published": "2024-11-24",
     "tags": [
@@ -5693,11 +5880,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "819327": {
-    "downloads": 88547,
-    "likes": 15678,
-    "prints": 64253,
-    "saves": 41178,
-    "comments": 5923,
+    "downloads": 88655,
+    "likes": 15698,
+    "prints": 64325,
+    "saves": 41235,
+    "comments": 5928,
     "picked": false,
     "published": "2024-11-24",
     "tags": [
@@ -5717,11 +5904,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "824320": {
-    "downloads": 83183,
-    "likes": 19366,
-    "prints": 57219,
-    "saves": 52327,
-    "comments": 9681,
+    "downloads": 83314,
+    "likes": 19374,
+    "prints": 57290,
+    "saves": 52374,
+    "comments": 9685,
     "picked": false,
     "published": "2024-11-26",
     "tags": [
@@ -5738,11 +5925,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "825671": {
-    "downloads": 5017,
-    "likes": 4783,
-    "prints": 1525,
-    "saves": 13627,
-    "comments": 343,
+    "downloads": 5033,
+    "likes": 4795,
+    "prints": 1530,
+    "saves": 13682,
+    "comments": 346,
     "picked": false,
     "published": "2024-11-26",
     "tags": [
@@ -5758,11 +5945,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "826488": {
-    "downloads": 33028,
-    "likes": 7888,
-    "prints": 23153,
+    "downloads": 33039,
+    "likes": 7889,
+    "prints": 23160,
     "saves": 18470,
-    "comments": 3189,
+    "comments": 3190,
     "picked": false,
     "published": "2024-11-27",
     "tags": [
@@ -5784,8 +5971,8 @@ export const SIGNALS: Record<string, ModelSignals> = {
   "827770": {
     "downloads": 535,
     "likes": 153,
-    "prints": 302,
-    "saves": 281,
+    "prints": 303,
+    "saves": 280,
     "comments": 124,
     "picked": false,
     "published": "2024-11-27",
@@ -5806,11 +5993,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "836646": {
-    "downloads": 1068,
-    "likes": 1583,
-    "prints": 545,
-    "saves": 4110,
-    "comments": 70,
+    "downloads": 1076,
+    "likes": 1593,
+    "prints": 546,
+    "saves": 4124,
+    "comments": 71,
     "picked": false,
     "published": "2024-11-30",
     "tags": [
@@ -5835,11 +6022,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "840028": {
-    "downloads": 28655,
-    "likes": 7752,
-    "prints": 15760,
-    "saves": 18580,
-    "comments": 1943,
+    "downloads": 28736,
+    "likes": 7760,
+    "prints": 15815,
+    "saves": 18606,
+    "comments": 1946,
     "picked": false,
     "published": "2024-12-01",
     "tags": [
@@ -5861,11 +6048,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "840180": {
-    "downloads": 29338,
-    "likes": 11103,
-    "prints": 19525,
-    "saves": 38144,
-    "comments": 2741,
+    "downloads": 29404,
+    "likes": 11112,
+    "prints": 19567,
+    "saves": 38183,
+    "comments": 2746,
     "picked": false,
     "published": "2024-12-01",
     "tags": [
@@ -5894,7 +6081,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "840450": {
-    "downloads": 898,
+    "downloads": 899,
     "likes": 189,
     "prints": 560,
     "saves": 548,
@@ -5918,11 +6105,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "843086": {
-    "downloads": 12213,
-    "likes": 3712,
-    "prints": 7332,
-    "saves": 9400,
-    "comments": 684,
+    "downloads": 12363,
+    "likes": 3743,
+    "prints": 7429,
+    "saves": 9462,
+    "comments": 687,
     "picked": false,
     "published": "2024-12-02",
     "tags": [
@@ -5940,11 +6127,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "844154": {
-    "downloads": 62188,
-    "likes": 25306,
-    "prints": 56339,
-    "saves": 96868,
-    "comments": 11040,
+    "downloads": 62399,
+    "likes": 25372,
+    "prints": 56514,
+    "saves": 97147,
+    "comments": 11056,
     "picked": false,
     "published": "2024-12-03",
     "tags": [
@@ -5971,10 +6158,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "844169": {
-    "downloads": 1552,
-    "likes": 925,
+    "downloads": 1554,
+    "likes": 928,
     "prints": 694,
-    "saves": 2026,
+    "saves": 2031,
     "comments": 51,
     "picked": false,
     "published": "2024-12-03",
@@ -5987,11 +6174,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "844346": {
-    "downloads": 23587,
-    "likes": 8110,
-    "prints": 20018,
-    "saves": 23074,
-    "comments": 2675,
+    "downloads": 23615,
+    "likes": 8114,
+    "prints": 20038,
+    "saves": 23084,
+    "comments": 2679,
     "picked": true,
     "published": "2024-12-03",
     "tags": [
@@ -6016,11 +6203,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "847695": {
-    "downloads": 11562,
-    "likes": 6376,
-    "prints": 9852,
-    "saves": 15949,
-    "comments": 934,
+    "downloads": 11600,
+    "likes": 6388,
+    "prints": 9874,
+    "saves": 15971,
+    "comments": 937,
     "picked": false,
     "published": "2024-12-04",
     "tags": [
@@ -6046,9 +6233,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "849620": {
-    "downloads": 14424,
-    "likes": 2835,
-    "prints": 12006,
+    "downloads": 14425,
+    "likes": 2836,
+    "prints": 12007,
     "saves": 8000,
     "comments": 988,
     "picked": false,
@@ -6081,11 +6268,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "850834": {
-    "downloads": 24623,
-    "likes": 16669,
-    "prints": 10285,
-    "saves": 39280,
-    "comments": 1253,
+    "downloads": 24676,
+    "likes": 16708,
+    "prints": 10306,
+    "saves": 39366,
+    "comments": 1256,
     "picked": false,
     "published": "2024-12-05",
     "tags": [
@@ -6106,10 +6293,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "851444": {
-    "downloads": 6560,
-    "likes": 3581,
-    "prints": 4335,
-    "saves": 7864,
+    "downloads": 6564,
+    "likes": 3585,
+    "prints": 4336,
+    "saves": 7882,
     "comments": 579,
     "picked": false,
     "published": "2024-12-05",
@@ -6126,11 +6313,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "856029": {
-    "downloads": 96694,
+    "downloads": 96716,
     "likes": 20566,
-    "prints": 68350,
-    "saves": 48906,
-    "comments": 6063,
+    "prints": 68365,
+    "saves": 48925,
+    "comments": 6065,
     "picked": false,
     "published": "2024-12-07",
     "tags": [
@@ -6165,11 +6352,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "857270": {
-    "downloads": 16693,
-    "likes": 3848,
-    "prints": 10502,
-    "saves": 9284,
-    "comments": 2233,
+    "downloads": 16737,
+    "likes": 3852,
+    "prints": 10522,
+    "saves": 9296,
+    "comments": 2236,
     "picked": false,
     "published": "2024-12-07",
     "tags": [
@@ -6204,10 +6391,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "860190": {
-    "downloads": 37854,
-    "likes": 19487,
-    "prints": 22075,
-    "saves": 52451,
+    "downloads": 37880,
+    "likes": 19494,
+    "prints": 22092,
+    "saves": 52474,
     "comments": 4088,
     "picked": false,
     "published": "2024-12-08",
@@ -6243,11 +6430,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "862583": {
-    "downloads": 21559,
-    "likes": 7944,
-    "prints": 14625,
-    "saves": 18953,
-    "comments": 1144,
+    "downloads": 21581,
+    "likes": 7951,
+    "prints": 14639,
+    "saves": 18973,
+    "comments": 1145,
     "picked": false,
     "published": "2024-12-09",
     "tags": [
@@ -6272,7 +6459,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "866974": {
-    "downloads": 205,
+    "downloads": 206,
     "likes": 20,
     "prints": 138,
     "saves": 53,
@@ -6299,11 +6486,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "878180": {
-    "downloads": 66932,
-    "likes": 23151,
-    "prints": 51848,
-    "saves": 74917,
-    "comments": 5550,
+    "downloads": 67018,
+    "likes": 23176,
+    "prints": 51917,
+    "saves": 74996,
+    "comments": 5562,
     "picked": false,
     "published": "2024-12-14",
     "tags": [
@@ -6327,11 +6514,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "881223": {
-    "downloads": 64005,
-    "likes": 15078,
-    "prints": 39219,
-    "saves": 36781,
-    "comments": 3793,
+    "downloads": 64090,
+    "likes": 15089,
+    "prints": 39262,
+    "saves": 36842,
+    "comments": 3795,
     "picked": false,
     "published": "2024-12-15",
     "tags": [
@@ -6366,9 +6553,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "883429": {
-    "downloads": 3967,
-    "likes": 1312,
-    "prints": 1795,
+    "downloads": 3970,
+    "likes": 1315,
+    "prints": 1798,
     "saves": 3742,
     "comments": 188,
     "picked": false,
@@ -6385,7 +6572,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "892160": {
-    "downloads": 271,
+    "downloads": 272,
     "likes": 66,
     "prints": 176,
     "saves": 247,
@@ -6413,11 +6600,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "892356": {
-    "downloads": 12192,
-    "likes": 9550,
-    "prints": 6109,
-    "saves": 24771,
-    "comments": 1032,
+    "downloads": 12204,
+    "likes": 9560,
+    "prints": 6113,
+    "saves": 24798,
+    "comments": 1033,
     "picked": true,
     "published": "2024-12-18",
     "tags": [
@@ -6446,11 +6633,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "893944": {
-    "downloads": 14512,
-    "likes": 3604,
-    "prints": 10625,
-    "saves": 9978,
-    "comments": 1380,
+    "downloads": 14633,
+    "likes": 3615,
+    "prints": 10700,
+    "saves": 10049,
+    "comments": 1388,
     "picked": false,
     "published": "2024-12-19",
     "tags": [
@@ -6479,11 +6666,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "895044": {
-    "downloads": 17587,
-    "likes": 10740,
-    "prints": 9852,
-    "saves": 29348,
-    "comments": 790,
+    "downloads": 17659,
+    "likes": 10761,
+    "prints": 9899,
+    "saves": 29443,
+    "comments": 793,
     "picked": false,
     "published": "2024-12-19",
     "tags": [
@@ -6514,10 +6701,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "896722": {
-    "downloads": 753,
-    "likes": 723,
-    "prints": 329,
-    "saves": 1788,
+    "downloads": 761,
+    "likes": 731,
+    "prints": 332,
+    "saves": 1799,
     "comments": 35,
     "picked": false,
     "published": "2024-12-20",
@@ -6535,10 +6722,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "898647": {
-    "downloads": 2509,
-    "likes": 1352,
-    "prints": 1552,
-    "saves": 3936,
+    "downloads": 2518,
+    "likes": 1354,
+    "prints": 1553,
+    "saves": 3947,
     "comments": 127,
     "picked": false,
     "published": "2024-12-20",
@@ -6566,11 +6753,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "899478": {
-    "downloads": 50596,
-    "likes": 24588,
-    "prints": 29815,
-    "saves": 74651,
-    "comments": 3066,
+    "downloads": 50716,
+    "likes": 24616,
+    "prints": 29880,
+    "saves": 74818,
+    "comments": 3068,
     "picked": true,
     "published": "2024-12-21",
     "tags": [
@@ -6592,11 +6779,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "899809": {
-    "downloads": 84527,
-    "likes": 26675,
-    "prints": 52556,
-    "saves": 87854,
-    "comments": 3725,
+    "downloads": 84948,
+    "likes": 26735,
+    "prints": 52805,
+    "saves": 88052,
+    "comments": 3737,
     "picked": false,
     "published": "2024-12-21",
     "tags": [
@@ -6613,11 +6800,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "900743": {
-    "downloads": 18640,
-    "likes": 8511,
-    "prints": 15464,
-    "saves": 28936,
-    "comments": 1438,
+    "downloads": 18686,
+    "likes": 8526,
+    "prints": 15492,
+    "saves": 29005,
+    "comments": 1440,
     "picked": false,
     "published": "2024-12-21",
     "tags": [
@@ -6635,11 +6822,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "900903": {
-    "downloads": 67260,
-    "likes": 19913,
-    "prints": 36746,
-    "saves": 48824,
-    "comments": 4605,
+    "downloads": 67356,
+    "likes": 19924,
+    "prints": 36790,
+    "saves": 48889,
+    "comments": 4619,
     "picked": false,
     "published": "2024-12-21",
     "tags": [
@@ -6674,10 +6861,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "906972": {
-    "downloads": 8926,
-    "likes": 3536,
-    "prints": 5553,
-    "saves": 8509,
+    "downloads": 8931,
+    "likes": 3537,
+    "prints": 5554,
+    "saves": 8511,
     "comments": 570,
     "picked": false,
     "published": "2024-12-23",
@@ -6695,10 +6882,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "907661": {
-    "downloads": 71844,
-    "likes": 13660,
-    "prints": 54514,
-    "saves": 31503,
+    "downloads": 71873,
+    "likes": 13665,
+    "prints": 54532,
+    "saves": 31533,
     "comments": 6206,
     "picked": false,
     "published": "2024-12-23",
@@ -6717,11 +6904,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "907761": {
-    "downloads": 12139,
-    "likes": 4591,
-    "prints": 7518,
-    "saves": 11056,
-    "comments": 744,
+    "downloads": 12152,
+    "likes": 4596,
+    "prints": 7525,
+    "saves": 11064,
+    "comments": 745,
     "picked": false,
     "published": "2024-12-23",
     "tags": [
@@ -6742,11 +6929,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "913492": {
-    "downloads": 17988,
-    "likes": 3530,
-    "prints": 16118,
-    "saves": 10501,
-    "comments": 1390,
+    "downloads": 18019,
+    "likes": 3542,
+    "prints": 16145,
+    "saves": 10515,
+    "comments": 1392,
     "picked": false,
     "published": "2024-12-26",
     "tags": [
@@ -6772,11 +6959,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "919124": {
-    "downloads": 91669,
-    "likes": 18902,
-    "prints": 72035,
-    "saves": 46580,
-    "comments": 8322,
+    "downloads": 91886,
+    "likes": 18924,
+    "prints": 72150,
+    "saves": 46658,
+    "comments": 8328,
     "picked": false,
     "published": "2024-12-27",
     "tags": [
@@ -6799,9 +6986,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "926328": {
-    "downloads": 1557,
-    "likes": 704,
-    "prints": 1321,
+    "downloads": 1562,
+    "likes": 705,
+    "prints": 1324,
     "saves": 1794,
     "comments": 90,
     "picked": false,
@@ -6822,11 +7009,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "927520": {
-    "downloads": 125139,
-    "likes": 17287,
-    "prints": 114121,
-    "saves": 52896,
-    "comments": 8031,
+    "downloads": 125323,
+    "likes": 17300,
+    "prints": 114263,
+    "saves": 52955,
+    "comments": 8036,
     "picked": false,
     "published": "2024-12-30",
     "tags": [
@@ -6878,11 +7065,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "935499": {
-    "downloads": 68836,
-    "likes": 17760,
-    "prints": 58330,
-    "saves": 47497,
-    "comments": 7242,
+    "downloads": 68906,
+    "likes": 17765,
+    "prints": 58377,
+    "saves": 47540,
+    "comments": 7244,
     "picked": false,
     "published": "2025-01-01",
     "tags": [
@@ -6916,12 +7103,40 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Miniatures"
     ]
   },
+  "936796": {
+    "downloads": 12522,
+    "likes": 6777,
+    "prints": 6581,
+    "saves": 15913,
+    "comments": 1021,
+    "picked": false,
+    "published": "2025-01-01",
+    "tags": [
+      "kitcard",
+      "fidget",
+      "plane",
+      "aircraft",
+      "airforce",
+      "decoration",
+      "toy",
+      "navy",
+      "fighterjet",
+      "model",
+      "desk accesories",
+      "airplane",
+      "pbbence1994"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
   "942697": {
-    "downloads": 16448,
-    "likes": 9946,
-    "prints": 8804,
-    "saves": 26908,
-    "comments": 1403,
+    "downloads": 16470,
+    "likes": 9954,
+    "prints": 8814,
+    "saves": 26962,
+    "comments": 1405,
     "picked": false,
     "published": "2025-01-02",
     "tags": [
@@ -6954,11 +7169,40 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "944895": {
+    "downloads": 8151,
+    "likes": 2320,
+    "prints": 5737,
+    "saves": 9212,
+    "comments": 473,
+    "picked": false,
+    "published": "2025-01-03",
+    "tags": [
+      "tablet",
+      "kindle",
+      "stand",
+      "ergonomic",
+      "holder",
+      "tabletholder",
+      "reading",
+      "book",
+      "ebook",
+      "bed",
+      "bed accessory",
+      "nightstand",
+      "sleep",
+      "a1 mini"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "945575": {
-    "downloads": 9898,
+    "downloads": 9902,
     "likes": 3923,
-    "prints": 6472,
-    "saves": 8947,
+    "prints": 6476,
+    "saves": 8949,
     "comments": 562,
     "picked": false,
     "published": "2025-01-03",
@@ -6994,10 +7238,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "947397": {
-    "downloads": 22733,
-    "likes": 5427,
-    "prints": 15453,
-    "saves": 11655,
+    "downloads": 22738,
+    "likes": 5428,
+    "prints": 15456,
+    "saves": 11657,
     "comments": 1919,
     "picked": false,
     "published": "2025-01-03",
@@ -7033,10 +7277,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "951493": {
-    "downloads": 8232,
-    "likes": 2633,
-    "prints": 5797,
-    "saves": 5430,
+    "downloads": 8245,
+    "likes": 2636,
+    "prints": 5803,
+    "saves": 5437,
     "comments": 482,
     "picked": false,
     "published": "2025-01-04",
@@ -7056,9 +7300,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "952087": {
-    "downloads": 504,
+    "downloads": 505,
     "likes": 119,
-    "prints": 368,
+    "prints": 369,
     "saves": 368,
     "comments": 26,
     "picked": false,
@@ -7078,10 +7322,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "953502": {
-    "downloads": 38829,
-    "likes": 20280,
-    "prints": 22611,
-    "saves": 61307,
+    "downloads": 38850,
+    "likes": 20286,
+    "prints": 22624,
+    "saves": 61339,
     "comments": 2736,
     "picked": false,
     "published": "2025-01-05",
@@ -7117,10 +7361,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "958472": {
-    "downloads": 2610,
-    "likes": 2914,
+    "downloads": 2612,
+    "likes": 2916,
     "prints": 1341,
-    "saves": 7480,
+    "saves": 7486,
     "comments": 201,
     "picked": false,
     "published": "2025-01-06",
@@ -7156,11 +7400,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "961340": {
-    "downloads": 103735,
-    "likes": 23829,
-    "prints": 73388,
-    "saves": 64674,
-    "comments": 6723,
+    "downloads": 103947,
+    "likes": 23857,
+    "prints": 73531,
+    "saves": 64765,
+    "comments": 6735,
     "picked": false,
     "published": "2025-01-07",
     "tags": [
@@ -7195,11 +7439,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "964016": {
-    "downloads": 60389,
-    "likes": 20720,
-    "prints": 33214,
-    "saves": 71160,
-    "comments": 3786,
+    "downloads": 60449,
+    "likes": 20730,
+    "prints": 33243,
+    "saves": 71219,
+    "comments": 3788,
     "picked": false,
     "published": "2025-01-07",
     "tags": [
@@ -7223,11 +7467,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "969468": {
-    "downloads": 37465,
-    "likes": 10010,
-    "prints": 31212,
-    "saves": 23714,
-    "comments": 2432,
+    "downloads": 37590,
+    "likes": 10035,
+    "prints": 31309,
+    "saves": 23780,
+    "comments": 2433,
     "picked": false,
     "published": "2025-01-09",
     "tags": [
@@ -7248,11 +7492,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "969952": {
-    "downloads": 60210,
-    "likes": 23691,
-    "prints": 52098,
-    "saves": 79634,
-    "comments": 2720,
+    "downloads": 60970,
+    "likes": 23821,
+    "prints": 52623,
+    "saves": 80190,
+    "comments": 2734,
     "picked": false,
     "published": "2025-01-09",
     "tags": [
@@ -7268,11 +7512,37 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "970150": {
+    "downloads": 15064,
+    "likes": 7010,
+    "prints": 8327,
+    "saves": 17942,
+    "comments": 1145,
+    "picked": false,
+    "published": "2025-01-09",
+    "tags": [
+      "kitcard",
+      "fidget",
+      "plane",
+      "airplane",
+      "aircraft",
+      "airforce",
+      "fighter jet",
+      "decor",
+      "toy",
+      "desk accesories",
+      "pbbence1994"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
   "972047": {
-    "downloads": 3827,
-    "likes": 1851,
-    "prints": 2301,
-    "saves": 4805,
+    "downloads": 3829,
+    "likes": 1853,
+    "prints": 2304,
+    "saves": 4816,
     "comments": 331,
     "picked": false,
     "published": "2025-01-09",
@@ -7302,11 +7572,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "973668": {
-    "downloads": 39502,
-    "likes": 16500,
-    "prints": 23522,
-    "saves": 41594,
-    "comments": 4391,
+    "downloads": 39530,
+    "likes": 16507,
+    "prints": 23534,
+    "saves": 41635,
+    "comments": 4392,
     "picked": false,
     "published": "2025-01-10",
     "tags": [
@@ -7328,10 +7598,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "978035": {
-    "downloads": 23742,
-    "likes": 5543,
-    "prints": 16734,
-    "saves": 13886,
+    "downloads": 23758,
+    "likes": 5544,
+    "prints": 16742,
+    "saves": 13897,
     "comments": 1558,
     "picked": false,
     "published": "2025-01-11",
@@ -7347,10 +7617,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "978372": {
-    "downloads": 70017,
-    "likes": 24834,
-    "prints": 36195,
-    "saves": 75055,
+    "downloads": 70054,
+    "likes": 24841,
+    "prints": 36206,
+    "saves": 75082,
     "comments": 3622,
     "picked": false,
     "published": "2025-01-11",
@@ -7369,11 +7639,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "984298": {
-    "downloads": 34796,
-    "likes": 22474,
-    "prints": 20404,
-    "saves": 76959,
-    "comments": 3545,
+    "downloads": 34893,
+    "likes": 22516,
+    "prints": 20455,
+    "saves": 77129,
+    "comments": 3558,
     "picked": false,
     "published": "2025-01-12",
     "tags": [
@@ -7407,11 +7677,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "991125": {
+    "downloads": 10754,
+    "likes": 2956,
+    "prints": 7270,
+    "saves": 9953,
+    "comments": 488,
+    "picked": false,
+    "published": "2025-01-14",
+    "tags": [
+      "apple",
+      "ipad stand",
+      "ipad",
+      "ipad pro",
+      "studio display"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
   "994069": {
-    "downloads": 26536,
-    "likes": 8862,
-    "prints": 17422,
-    "saves": 20853,
+    "downloads": 26552,
+    "likes": 8864,
+    "prints": 17427,
+    "saves": 20865,
     "comments": 1921,
     "picked": false,
     "published": "2025-01-14",
@@ -7447,9 +7737,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1000117": {
-    "downloads": 576,
+    "downloads": 579,
     "likes": 202,
-    "prints": 361,
+    "prints": 363,
     "saves": 659,
     "comments": 14,
     "picked": false,
@@ -7483,11 +7773,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1002706": {
-    "downloads": 183455,
-    "likes": 21472,
-    "prints": 144916,
-    "saves": 69282,
-    "comments": 10241,
+    "downloads": 184012,
+    "likes": 21510,
+    "prints": 145283,
+    "saves": 69429,
+    "comments": 10259,
     "picked": false,
     "published": "2025-01-17",
     "tags": [
@@ -7516,10 +7806,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1003010": {
-    "downloads": 8157,
-    "likes": 4613,
-    "prints": 5020,
-    "saves": 11212,
+    "downloads": 8173,
+    "likes": 4614,
+    "prints": 5027,
+    "saves": 11228,
     "comments": 563,
     "picked": false,
     "published": "2025-01-17",
@@ -7541,11 +7831,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1004251": {
-    "downloads": 24918,
-    "likes": 5493,
-    "prints": 19040,
-    "saves": 15359,
-    "comments": 1243,
+    "downloads": 24992,
+    "likes": 5503,
+    "prints": 19085,
+    "saves": 15402,
+    "comments": 1245,
     "picked": false,
     "published": "2025-01-17",
     "tags": [
@@ -7570,11 +7860,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1005519": {
-    "downloads": 38868,
-    "likes": 15399,
-    "prints": 20086,
-    "saves": 40367,
-    "comments": 2897,
+    "downloads": 38936,
+    "likes": 15419,
+    "prints": 20117,
+    "saves": 40451,
+    "comments": 2907,
     "picked": false,
     "published": "2025-01-17",
     "tags": [
@@ -7621,10 +7911,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1014357": {
-    "downloads": 8939,
-    "likes": 3885,
-    "prints": 3769,
-    "saves": 8768,
+    "downloads": 8948,
+    "likes": 3890,
+    "prints": 3777,
+    "saves": 8785,
     "comments": 476,
     "picked": false,
     "published": "2025-01-19",
@@ -7660,11 +7950,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1014721": {
-    "downloads": 31067,
-    "likes": 4814,
-    "prints": 20016,
-    "saves": 13087,
-    "comments": 1310,
+    "downloads": 31116,
+    "likes": 4818,
+    "prints": 20037,
+    "saves": 13110,
+    "comments": 1311,
     "picked": false,
     "published": "2025-01-19",
     "tags": [
@@ -7681,10 +7971,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1017272": {
-    "downloads": 27979,
-    "likes": 8002,
-    "prints": 19011,
-    "saves": 18723,
+    "downloads": 27981,
+    "likes": 8003,
+    "prints": 19014,
+    "saves": 18737,
     "comments": 1955,
     "picked": false,
     "published": "2025-01-20",
@@ -7705,10 +7995,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1017921": {
-    "downloads": 20768,
-    "likes": 8097,
-    "prints": 11589,
-    "saves": 18177,
+    "downloads": 20772,
+    "likes": 8098,
+    "prints": 11594,
+    "saves": 18181,
     "comments": 1373,
     "picked": false,
     "published": "2025-01-20",
@@ -7731,10 +8021,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1021047": {
-    "downloads": 14934,
+    "downloads": 14939,
     "likes": 6102,
-    "prints": 7147,
-    "saves": 12945,
+    "prints": 7148,
+    "saves": 12947,
     "comments": 851,
     "picked": false,
     "published": "2025-01-21",
@@ -7764,11 +8054,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1021815": {
-    "downloads": 31413,
+    "downloads": 31418,
     "likes": 10798,
-    "prints": 21623,
-    "saves": 26023,
-    "comments": 4116,
+    "prints": 21627,
+    "saves": 26026,
+    "comments": 4118,
     "picked": false,
     "published": "2025-01-21",
     "tags": [
@@ -7803,11 +8093,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1023430": {
-    "downloads": 6466,
-    "likes": 1229,
-    "prints": 4757,
-    "saves": 2995,
-    "comments": 409,
+    "downloads": 6483,
+    "likes": 1234,
+    "prints": 4765,
+    "saves": 3026,
+    "comments": 413,
     "picked": false,
     "published": "2025-01-22",
     "tags": [
@@ -7827,11 +8117,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1024791": {
-    "downloads": 38631,
-    "likes": 21086,
-    "prints": 29123,
-    "saves": 71457,
-    "comments": 3256,
+    "downloads": 38715,
+    "likes": 21125,
+    "prints": 29168,
+    "saves": 71625,
+    "comments": 3264,
     "picked": false,
     "published": "2025-01-22",
     "tags": [
@@ -7855,10 +8145,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1024945": {
-    "downloads": 7982,
-    "likes": 5998,
+    "downloads": 7983,
+    "likes": 6001,
     "prints": 3865,
-    "saves": 13649,
+    "saves": 13670,
     "comments": 536,
     "picked": false,
     "published": "2025-01-22",
@@ -7889,10 +8179,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1025259": {
-    "downloads": 10229,
-    "likes": 4377,
-    "prints": 5125,
-    "saves": 14715,
+    "downloads": 10260,
+    "likes": 4387,
+    "prints": 5139,
+    "saves": 14752,
     "comments": 371,
     "picked": false,
     "published": "2025-01-22",
@@ -7925,11 +8215,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1026602": {
-    "downloads": 16286,
-    "likes": 8265,
-    "prints": 9195,
-    "saves": 24721,
-    "comments": 1045,
+    "downloads": 16293,
+    "likes": 8268,
+    "prints": 9198,
+    "saves": 24741,
+    "comments": 1049,
     "picked": false,
     "published": "2025-01-22",
     "tags": [
@@ -7952,9 +8242,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1027357": {
-    "downloads": 574,
-    "likes": 117,
-    "prints": 395,
+    "downloads": 576,
+    "likes": 118,
+    "prints": 397,
     "saves": 319,
     "comments": 19,
     "picked": false,
@@ -7973,11 +8263,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1029890": {
-    "downloads": 116766,
-    "likes": 31347,
-    "prints": 83201,
-    "saves": 83904,
-    "comments": 7354,
+    "downloads": 117046,
+    "likes": 31386,
+    "prints": 83364,
+    "saves": 84051,
+    "comments": 7362,
     "picked": false,
     "published": "2025-01-23",
     "tags": [
@@ -8008,12 +8298,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1032071": {
+    "downloads": 13175,
+    "likes": 6923,
+    "prints": 6837,
+    "saves": 18787,
+    "comments": 976,
+    "picked": false,
+    "published": "2025-01-24",
+    "tags": [
+      "kitcard",
+      "fidget",
+      "plane",
+      "puzzle",
+      "airplane",
+      "aircraft",
+      "airforce",
+      "fighter jet",
+      "decor",
+      "toy",
+      "desk accessories",
+      "pbbence1994"
+    ],
+    "cats": [
+      "Vehicles",
+      "Hobby & DIY"
+    ]
+  },
   "1032328": {
-    "downloads": 28247,
-    "likes": 14137,
-    "prints": 13331,
-    "saves": 42099,
-    "comments": 1191,
+    "downloads": 28360,
+    "likes": 14171,
+    "prints": 13367,
+    "saves": 42207,
+    "comments": 1193,
     "picked": false,
     "published": "2025-01-24",
     "tags": [
@@ -8036,11 +8353,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1033319": {
-    "downloads": 171387,
-    "likes": 35426,
-    "prints": 132031,
-    "saves": 87230,
-    "comments": 11704,
+    "downloads": 171800,
+    "likes": 35466,
+    "prints": 132340,
+    "saves": 87425,
+    "comments": 11727,
     "picked": false,
     "published": "2025-01-24",
     "tags": [
@@ -8071,11 +8388,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1037541": {
-    "downloads": 45542,
-    "likes": 25905,
-    "prints": 18606,
-    "saves": 77278,
-    "comments": 1086,
+    "downloads": 45641,
+    "likes": 25928,
+    "prints": 18642,
+    "saves": 77378,
+    "comments": 1088,
     "picked": false,
     "published": "2025-01-25",
     "tags": [
@@ -8109,10 +8426,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1041258": {
-    "downloads": 2859,
-    "likes": 855,
-    "prints": 1941,
-    "saves": 2754,
+    "downloads": 2865,
+    "likes": 858,
+    "prints": 1944,
+    "saves": 2760,
     "comments": 136,
     "picked": false,
     "published": "2025-01-26",
@@ -8130,10 +8447,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1045499": {
-    "downloads": 6006,
-    "likes": 1695,
-    "prints": 3646,
-    "saves": 4470,
+    "downloads": 6021,
+    "likes": 1696,
+    "prints": 3655,
+    "saves": 4480,
     "comments": 388,
     "picked": false,
     "published": "2025-01-27",
@@ -8147,11 +8464,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1047815": {
-    "downloads": 36387,
-    "likes": 14852,
-    "prints": 32730,
-    "saves": 46674,
-    "comments": 4548,
+    "downloads": 36462,
+    "likes": 14869,
+    "prints": 32782,
+    "saves": 46756,
+    "comments": 4550,
     "picked": false,
     "published": "2025-01-28",
     "tags": [
@@ -8186,10 +8503,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1068431": {
-    "downloads": 12949,
-    "likes": 4261,
-    "prints": 8091,
-    "saves": 14469,
+    "downloads": 12962,
+    "likes": 4265,
+    "prints": 8097,
+    "saves": 14490,
     "comments": 680,
     "picked": false,
     "published": "2025-02-03",
@@ -8204,10 +8521,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1074375": {
-    "downloads": 21018,
-    "likes": 6114,
-    "prints": 14888,
-    "saves": 14575,
+    "downloads": 21031,
+    "likes": 6117,
+    "prints": 14895,
+    "saves": 14587,
     "comments": 1384,
     "picked": false,
     "published": "2025-02-04",
@@ -8229,11 +8546,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1074963": {
-    "downloads": 21454,
-    "likes": 11807,
-    "prints": 16514,
-    "saves": 29580,
-    "comments": 2248,
+    "downloads": 21477,
+    "likes": 11813,
+    "prints": 16529,
+    "saves": 29635,
+    "comments": 2249,
     "picked": false,
     "published": "2025-02-05",
     "tags": [
@@ -8267,12 +8584,42 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1075820": {
+    "downloads": 39442,
+    "likes": 13905,
+    "prints": 24107,
+    "saves": 42272,
+    "comments": 2346,
+    "picked": false,
+    "published": "2025-02-05",
+    "tags": [
+      "apple",
+      "apple watch",
+      "iphone",
+      "magsafe",
+      "applewatch",
+      "iphone",
+      "apple watch charger",
+      "iphone charger",
+      "iphone stand",
+      "apple watch stand",
+      "airpods",
+      "airpod",
+      "airpod charger",
+      "desk accesories",
+      "desk accessories"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
   "1076262": {
-    "downloads": 7551,
-    "likes": 4038,
-    "prints": 4692,
-    "saves": 11414,
-    "comments": 375,
+    "downloads": 7582,
+    "likes": 4047,
+    "prints": 4707,
+    "saves": 11433,
+    "comments": 376,
     "picked": false,
     "published": "2025-02-05",
     "tags": [
@@ -8291,10 +8638,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1085626": {
-    "downloads": 12481,
-    "likes": 7775,
-    "prints": 4579,
-    "saves": 22315,
+    "downloads": 12488,
+    "likes": 7777,
+    "prints": 4583,
+    "saves": 22337,
     "comments": 603,
     "picked": false,
     "published": "2025-02-08",
@@ -8330,38 +8677,24 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1087279": {
-    "downloads": 159474,
-    "likes": 31885,
-    "prints": 122600,
-    "saves": 95527,
-    "comments": 8817,
+    "downloads": 160465,
+    "likes": 31980,
+    "prints": 123198,
+    "saves": 95906,
+    "comments": 8860,
     "picked": false,
     "published": "2025-02-08",
     "tags": [
       "smartphone",
       "smartphone stand",
       "smartphone holder",
-      "handy halter",
       "keychain",
-      "keychain accessories",
       "print in place",
       "phone stand",
       "phone holder",
-      "foldable",
-      "foldable phone holder",
-      "mobile phone",
-      "mobile",
-      "handy stand",
-      "handy staender",
-      "smartphone accessories",
-      "smartphone accessory",
       "phone",
       "stand foldable",
-      "can",
-      "can opener",
-      "dosen oeffner",
-      "tablet stand",
-      "tablet holder"
+      "can opener"
     ],
     "cats": [
       "Other House Models",
@@ -8369,11 +8702,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1087329": {
-    "downloads": 33837,
-    "likes": 11877,
-    "prints": 19280,
-    "saves": 30364,
-    "comments": 1915,
+    "downloads": 33891,
+    "likes": 11885,
+    "prints": 19311,
+    "saves": 30406,
+    "comments": 1916,
     "picked": false,
     "published": "2025-02-08",
     "tags": [
@@ -8397,10 +8730,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1087625": {
-    "downloads": 44898,
-    "likes": 37577,
-    "prints": 12756,
-    "saves": 110919,
+    "downloads": 44997,
+    "likes": 37669,
+    "prints": 12785,
+    "saves": 111205,
     "comments": 2425,
     "picked": false,
     "published": "2025-02-08",
@@ -8424,11 +8757,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1090887": {
-    "downloads": 66573,
-    "likes": 24351,
-    "prints": 35700,
-    "saves": 61997,
-    "comments": 5101,
+    "downloads": 66611,
+    "likes": 24359,
+    "prints": 35734,
+    "saves": 62032,
+    "comments": 5103,
     "picked": false,
     "published": "2025-02-09",
     "tags": [
@@ -8448,11 +8781,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1099461": {
-    "downloads": 76974,
-    "likes": 41141,
-    "prints": 45862,
-    "saves": 131007,
-    "comments": 12797,
+    "downloads": 77127,
+    "likes": 41197,
+    "prints": 45924,
+    "saves": 131231,
+    "comments": 12805,
     "picked": false,
     "published": "2025-02-12",
     "tags": [
@@ -8470,10 +8803,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1100275": {
-    "downloads": 7186,
-    "likes": 2187,
-    "prints": 5455,
-    "saves": 6276,
+    "downloads": 7191,
+    "likes": 2188,
+    "prints": 5459,
+    "saves": 6279,
     "comments": 379,
     "picked": false,
     "published": "2025-02-12",
@@ -8488,11 +8821,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1101226": {
-    "downloads": 181423,
-    "likes": 36368,
-    "prints": 157359,
-    "saves": 119122,
-    "comments": 11954,
+    "downloads": 182299,
+    "likes": 36500,
+    "prints": 157924,
+    "saves": 119732,
+    "comments": 11979,
     "picked": false,
     "published": "2025-02-12",
     "tags": [
@@ -8544,10 +8877,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1110937": {
-    "downloads": 11664,
-    "likes": 9369,
-    "prints": 6049,
-    "saves": 25594,
+    "downloads": 11675,
+    "likes": 9380,
+    "prints": 6059,
+    "saves": 25630,
     "comments": 740,
     "picked": false,
     "published": "2025-02-15",
@@ -8575,12 +8908,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1112710": {
+    "downloads": 22978,
+    "likes": 7310,
+    "prints": 20153,
+    "saves": 18008,
+    "comments": 940,
+    "picked": false,
+    "published": "2025-02-15",
+    "tags": [
+      "fidget",
+      "toy",
+      "keychain",
+      "key",
+      "keyboard",
+      "switch",
+      "mechanical",
+      "collectible",
+      "unique",
+      "office accessories",
+      "office",
+      "office accesories",
+      "therapy",
+      "mental health",
+      "sensory",
+      "stress",
+      "stress relief",
+      "creative",
+      "diy",
+      "custom",
+      "personalized",
+      "makerlab",
+      "3d",
+      "3d print"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1122798": {
-    "downloads": 19729,
-    "likes": 5081,
-    "prints": 16066,
-    "saves": 11878,
-    "comments": 1203,
+    "downloads": 19735,
+    "likes": 5088,
+    "prints": 16072,
+    "saves": 11880,
+    "comments": 1207,
     "picked": false,
     "published": "2025-02-18",
     "tags": [
@@ -8607,11 +8979,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1125088": {
-    "downloads": 66547,
-    "likes": 23479,
-    "prints": 55707,
-    "saves": 91198,
-    "comments": 6771,
+    "downloads": 66650,
+    "likes": 23504,
+    "prints": 55789,
+    "saves": 91354,
+    "comments": 6778,
     "picked": false,
     "published": "2025-02-18",
     "tags": [
@@ -8646,10 +9018,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1132819": {
-    "downloads": 10058,
-    "likes": 2874,
-    "prints": 8187,
-    "saves": 10364,
+    "downloads": 10059,
+    "likes": 2876,
+    "prints": 8188,
+    "saves": 10366,
     "comments": 508,
     "picked": false,
     "published": "2025-02-21",
@@ -8724,10 +9096,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1149725": {
-    "downloads": 2441,
+    "downloads": 2446,
     "likes": 1483,
     "prints": 1210,
-    "saves": 5040,
+    "saves": 5042,
     "comments": 133,
     "picked": false,
     "published": "2025-02-25",
@@ -8738,11 +9110,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1154305": {
-    "downloads": 16391,
-    "likes": 12063,
-    "prints": 10850,
-    "saves": 46126,
-    "comments": 1281,
+    "downloads": 16440,
+    "likes": 12122,
+    "prints": 10884,
+    "saves": 46444,
+    "comments": 1283,
     "picked": false,
     "published": "2025-02-26",
     "tags": [
@@ -8761,11 +9133,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1156265": {
-    "downloads": 29772,
-    "likes": 14184,
-    "prints": 12809,
-    "saves": 39969,
-    "comments": 1775,
+    "downloads": 29838,
+    "likes": 14191,
+    "prints": 12840,
+    "saves": 40026,
+    "comments": 1778,
     "picked": true,
     "published": "2025-02-27",
     "tags": [
@@ -8788,11 +9160,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1157120": {
-    "downloads": 1545,
-    "likes": 944,
-    "prints": 753,
-    "saves": 3501,
-    "comments": 32,
+    "downloads": 1551,
+    "likes": 947,
+    "prints": 757,
+    "saves": 3513,
+    "comments": 33,
     "picked": false,
     "published": "2025-02-27",
     "tags": [
@@ -8812,10 +9184,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1159179": {
-    "downloads": 3446,
-    "likes": 4177,
-    "prints": 2349,
-    "saves": 16413,
+    "downloads": 3464,
+    "likes": 4194,
+    "prints": 2362,
+    "saves": 16486,
     "comments": 117,
     "picked": false,
     "published": "2025-02-28",
@@ -8845,12 +9217,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1159739": {
+    "downloads": 17132,
+    "likes": 10041,
+    "prints": 7285,
+    "saves": 21590,
+    "comments": 1238,
+    "picked": false,
+    "published": "2025-02-28",
+    "tags": [
+      "titanman",
+      "figurine",
+      "toy",
+      "dummy 13",
+      "articulated",
+      "action figure",
+      "iron man",
+      "poseable",
+      "lucky 13"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "1160355": {
-    "downloads": 11566,
-    "likes": 3280,
-    "prints": 7943,
-    "saves": 8250,
-    "comments": 931,
+    "downloads": 11594,
+    "likes": 3286,
+    "prints": 7956,
+    "saves": 8270,
+    "comments": 932,
     "picked": false,
     "published": "2025-02-28",
     "tags": [
@@ -8866,11 +9262,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1161151": {
-    "downloads": 18149,
-    "likes": 6126,
-    "prints": 13156,
-    "saves": 24823,
-    "comments": 1589,
+    "downloads": 18317,
+    "likes": 6159,
+    "prints": 13258,
+    "saves": 25021,
+    "comments": 1609,
     "picked": false,
     "published": "2025-02-28",
     "tags": [
@@ -8878,13 +9274,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "clip",
       "snacks",
       "gift",
-      "easyprint",
       "bagclip",
       "fidget",
       "toy",
       "funprint",
       "uniquegift",
-      "functionalprint",
       "bag"
     ],
     "cats": [
@@ -8893,11 +9287,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1163767": {
-    "downloads": 93249,
-    "likes": 17580,
-    "prints": 61338,
-    "saves": 46027,
-    "comments": 7249,
+    "downloads": 93327,
+    "likes": 17586,
+    "prints": 61371,
+    "saves": 46050,
+    "comments": 7253,
     "picked": false,
     "published": "2025-03-01",
     "tags": [
@@ -8922,10 +9316,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1167297": {
-    "downloads": 21672,
-    "likes": 6594,
-    "prints": 13752,
-    "saves": 15650,
+    "downloads": 21679,
+    "likes": 6596,
+    "prints": 13757,
+    "saves": 15659,
     "comments": 1449,
     "picked": false,
     "published": "2025-03-02",
@@ -8944,11 +9338,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1167542": {
-    "downloads": 24712,
-    "likes": 20457,
-    "prints": 16837,
-    "saves": 77427,
-    "comments": 971,
+    "downloads": 24854,
+    "likes": 20540,
+    "prints": 16919,
+    "saves": 77779,
+    "comments": 975,
     "picked": false,
     "published": "2025-03-02",
     "tags": [
@@ -8965,11 +9359,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1167610": {
-    "downloads": 14313,
-    "likes": 7166,
-    "prints": 9510,
-    "saves": 19669,
-    "comments": 643,
+    "downloads": 14342,
+    "likes": 7170,
+    "prints": 9522,
+    "saves": 19692,
+    "comments": 646,
     "picked": false,
     "published": "2025-03-02",
     "tags": [
@@ -9002,11 +9396,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1176767": {
-    "downloads": 11685,
-    "likes": 2786,
-    "prints": 10765,
-    "saves": 7189,
-    "comments": 777,
+    "downloads": 11731,
+    "likes": 2795,
+    "prints": 10801,
+    "saves": 7226,
+    "comments": 778,
     "picked": false,
     "published": "2025-03-05",
     "tags": [
@@ -9023,10 +9417,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1177459": {
-    "downloads": 2713,
-    "likes": 1793,
-    "prints": 1424,
-    "saves": 3822,
+    "downloads": 2716,
+    "likes": 1795,
+    "prints": 1425,
+    "saves": 3825,
     "comments": 156,
     "picked": false,
     "published": "2025-03-05",
@@ -9049,10 +9443,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1187372": {
-    "downloads": 3269,
+    "downloads": 3272,
     "likes": 2551,
-    "prints": 2389,
-    "saves": 6672,
+    "prints": 2392,
+    "saves": 6675,
     "comments": 227,
     "picked": false,
     "published": "2025-03-08",
@@ -9075,7 +9469,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 385,
     "likes": 151,
     "prints": 234,
-    "saves": 395,
+    "saves": 397,
     "comments": 32,
     "picked": false,
     "published": "2025-03-11",
@@ -9090,11 +9484,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1203450": {
-    "downloads": 26262,
-    "likes": 5527,
-    "prints": 20206,
-    "saves": 11065,
-    "comments": 1089,
+    "downloads": 26333,
+    "likes": 5536,
+    "prints": 20258,
+    "saves": 11094,
+    "comments": 1091,
     "picked": false,
     "published": "2025-03-12",
     "tags": [],
@@ -9104,11 +9498,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1209640": {
-    "downloads": 51102,
-    "likes": 14172,
-    "prints": 36481,
-    "saves": 50619,
-    "comments": 3641,
+    "downloads": 51382,
+    "likes": 14231,
+    "prints": 36658,
+    "saves": 50874,
+    "comments": 3656,
     "picked": false,
     "published": "2025-03-14",
     "tags": [
@@ -9130,11 +9524,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1209712": {
-    "downloads": 29223,
-    "likes": 10766,
-    "prints": 23218,
-    "saves": 39097,
-    "comments": 2171,
+    "downloads": 29267,
+    "likes": 10779,
+    "prints": 23241,
+    "saves": 39149,
+    "comments": 2172,
     "picked": false,
     "published": "2025-03-14",
     "tags": [
@@ -9166,11 +9560,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1212943": {
-    "downloads": 13234,
-    "likes": 7152,
-    "prints": 9570,
-    "saves": 18624,
-    "comments": 1762,
+    "downloads": 13256,
+    "likes": 7161,
+    "prints": 9584,
+    "saves": 18669,
+    "comments": 1766,
     "picked": false,
     "published": "2025-03-15",
     "tags": [
@@ -9200,10 +9594,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1217332": {
-    "downloads": 16254,
-    "likes": 3072,
-    "prints": 16826,
-    "saves": 8436,
+    "downloads": 16274,
+    "likes": 3074,
+    "prints": 16845,
+    "saves": 8444,
     "comments": 1256,
     "picked": false,
     "published": "2025-03-16",
@@ -9219,12 +9613,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1222870": {
+    "downloads": 1252,
+    "likes": 316,
+    "prints": 757,
+    "saves": 1019,
+    "comments": 83,
+    "picked": false,
+    "published": "2025-03-18",
+    "tags": [
+      "magsafe",
+      "magsafe",
+      "magsafe 16 pro",
+      "magsafe",
+      "magsafe 14 pro max",
+      "magsafe charger",
+      "magsafe charger stand",
+      "magsafe chargerstand",
+      "stand",
+      "stand",
+      "stand 13",
+      "stand for iphone",
+      "stand for iphone 15",
+      "magsafe iphone stand",
+      "magsafe iphone支架",
+      "magsafe watch",
+      "magsafe airpod",
+      "all in one",
+      "all in one charger",
+      "airpods",
+      "airpods 2 pro",
+      "airpods pro",
+      "airpods",
+      "airpods 1"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "1226214": {
-    "downloads": 2123,
-    "likes": 806,
-    "prints": 715,
-    "saves": 1849,
-    "comments": 80,
+    "downloads": 2125,
+    "likes": 807,
+    "prints": 717,
+    "saves": 1855,
+    "comments": 81,
     "picked": false,
     "published": "2025-03-19",
     "tags": [
@@ -9246,10 +9679,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1227150": {
-    "downloads": 1351,
+    "downloads": 1357,
     "likes": 718,
-    "prints": 1038,
-    "saves": 1974,
+    "prints": 1041,
+    "saves": 1980,
     "comments": 90,
     "picked": false,
     "published": "2025-03-19",
@@ -9285,10 +9718,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1227919": {
-    "downloads": 1923,
+    "downloads": 1931,
     "likes": 514,
-    "prints": 1224,
-    "saves": 1388,
+    "prints": 1227,
+    "saves": 1389,
     "comments": 106,
     "picked": false,
     "published": "2025-03-19",
@@ -9313,11 +9746,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1235407": {
-    "downloads": 8369,
-    "likes": 3678,
-    "prints": 7241,
-    "saves": 10619,
-    "comments": 378,
+    "downloads": 8389,
+    "likes": 3682,
+    "prints": 7252,
+    "saves": 10640,
+    "comments": 381,
     "picked": false,
     "published": "2025-03-22",
     "tags": [
@@ -9335,10 +9768,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1240386": {
-    "downloads": 2865,
-    "likes": 1865,
-    "prints": 1879,
-    "saves": 5140,
+    "downloads": 2871,
+    "likes": 1870,
+    "prints": 1882,
+    "saves": 5155,
     "comments": 170,
     "picked": false,
     "published": "2025-03-23",
@@ -9360,11 +9793,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1245872": {
-    "downloads": 40210,
-    "likes": 6812,
-    "prints": 31387,
-    "saves": 19005,
-    "comments": 2273,
+    "downloads": 40250,
+    "likes": 6816,
+    "prints": 31424,
+    "saves": 19015,
+    "comments": 2278,
     "picked": false,
     "published": "2025-03-25",
     "tags": [
@@ -9383,10 +9816,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1249287": {
-    "downloads": 1907,
-    "likes": 847,
-    "prints": 1014,
-    "saves": 2416,
+    "downloads": 1915,
+    "likes": 848,
+    "prints": 1018,
+    "saves": 2421,
     "comments": 93,
     "picked": false,
     "published": "2025-03-26",
@@ -9402,7 +9835,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 439,
     "likes": 224,
     "prints": 261,
-    "saves": 588,
+    "saves": 587,
     "comments": 23,
     "picked": false,
     "published": "2025-03-26",
@@ -9431,11 +9864,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1253219": {
-    "downloads": 33677,
-    "likes": 4474,
-    "prints": 22370,
-    "saves": 10467,
-    "comments": 2364,
+    "downloads": 33790,
+    "likes": 4477,
+    "prints": 22447,
+    "saves": 10488,
+    "comments": 2367,
     "picked": false,
     "published": "2025-03-27",
     "tags": [
@@ -9449,9 +9882,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "1257690": {
     "downloads": 183,
-    "likes": 316,
+    "likes": 318,
     "prints": 47,
-    "saves": 745,
+    "saves": 750,
     "comments": 7,
     "picked": false,
     "published": "2025-03-28",
@@ -9477,10 +9910,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1259184": {
-    "downloads": 4903,
-    "likes": 6924,
-    "prints": 3120,
-    "saves": 17664,
+    "downloads": 4908,
+    "likes": 6926,
+    "prints": 3125,
+    "saves": 17680,
     "comments": 618,
     "picked": false,
     "published": "2025-03-28",
@@ -9500,11 +9933,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1261340": {
-    "downloads": 32925,
-    "likes": 13239,
-    "prints": 23684,
-    "saves": 37463,
-    "comments": 1626,
+    "downloads": 33122,
+    "likes": 13281,
+    "prints": 23816,
+    "saves": 37613,
+    "comments": 1632,
     "picked": false,
     "published": "2025-03-29",
     "tags": [
@@ -9551,10 +9984,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1271221": {
-    "downloads": 6902,
+    "downloads": 6907,
     "likes": 3348,
-    "prints": 4311,
-    "saves": 9072,
+    "prints": 4315,
+    "saves": 9080,
     "comments": 433,
     "picked": false,
     "published": "2025-03-31",
@@ -9578,11 +10011,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1275973": {
-    "downloads": 27677,
-    "likes": 11657,
-    "prints": 14388,
-    "saves": 33740,
-    "comments": 2243,
+    "downloads": 27690,
+    "likes": 11658,
+    "prints": 14399,
+    "saves": 33751,
+    "comments": 2244,
     "picked": true,
     "published": "2025-04-02",
     "tags": [
@@ -9617,11 +10050,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1284791": {
-    "downloads": 10498,
-    "likes": 5523,
-    "prints": 7320,
-    "saves": 21317,
-    "comments": 1098,
+    "downloads": 10514,
+    "likes": 5524,
+    "prints": 7326,
+    "saves": 21330,
+    "comments": 1101,
     "picked": false,
     "published": "2025-04-04",
     "tags": [
@@ -9656,10 +10089,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1286913": {
-    "downloads": 7088,
-    "likes": 2376,
-    "prints": 5138,
-    "saves": 5607,
+    "downloads": 7107,
+    "likes": 2380,
+    "prints": 5150,
+    "saves": 5615,
     "comments": 327,
     "picked": false,
     "published": "2025-04-05",
@@ -9695,11 +10128,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1288965": {
-    "downloads": 15000,
-    "likes": 4371,
-    "prints": 12929,
-    "saves": 14261,
-    "comments": 932,
+    "downloads": 15055,
+    "likes": 4375,
+    "prints": 12972,
+    "saves": 14306,
+    "comments": 933,
     "picked": false,
     "published": "2025-04-05",
     "tags": [
@@ -9719,10 +10152,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1292618": {
-    "downloads": 4395,
-    "likes": 3487,
+    "downloads": 4404,
+    "likes": 3491,
     "prints": 1532,
-    "saves": 9721,
+    "saves": 9733,
     "comments": 216,
     "picked": false,
     "published": "2025-04-06",
@@ -9752,10 +10185,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1297257": {
-    "downloads": 2315,
-    "likes": 603,
-    "prints": 1484,
-    "saves": 1692,
+    "downloads": 2320,
+    "likes": 604,
+    "prints": 1488,
+    "saves": 1694,
     "comments": 83,
     "picked": false,
     "published": "2025-04-08",
@@ -9781,11 +10214,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1298742": {
-    "downloads": 3967,
-    "likes": 2602,
+    "downloads": 3970,
+    "likes": 2603,
     "prints": 2231,
-    "saves": 8384,
-    "comments": 251,
+    "saves": 8396,
+    "comments": 252,
     "picked": false,
     "published": "2025-04-08",
     "tags": [
@@ -9809,10 +10242,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1305709": {
-    "downloads": 1971,
+    "downloads": 1974,
     "likes": 619,
-    "prints": 1224,
-    "saves": 1592,
+    "prints": 1225,
+    "saves": 1593,
     "comments": 193,
     "picked": false,
     "published": "2025-04-10",
@@ -9833,10 +10266,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1326935": {
-    "downloads": 13588,
-    "likes": 5587,
-    "prints": 7199,
-    "saves": 16831,
+    "downloads": 13597,
+    "likes": 5588,
+    "prints": 7201,
+    "saves": 16848,
     "comments": 627,
     "picked": false,
     "published": "2025-04-16",
@@ -9855,11 +10288,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1331914": {
-    "downloads": 39883,
-    "likes": 13402,
-    "prints": 31384,
-    "saves": 39425,
-    "comments": 8356,
+    "downloads": 39933,
+    "likes": 13410,
+    "prints": 31408,
+    "saves": 39460,
+    "comments": 8359,
     "picked": false,
     "published": "2025-04-18",
     "tags": [
@@ -9893,11 +10326,39 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1333643": {
+    "downloads": 17601,
+    "likes": 4976,
+    "prints": 13186,
+    "saves": 17123,
+    "comments": 777,
+    "picked": false,
+    "published": "2025-04-18",
+    "tags": [
+      "post it",
+      "organizer",
+      "desk",
+      "office",
+      "minimalist",
+      "simple",
+      "notes",
+      "holder",
+      "stencil",
+      "pen",
+      "supplies",
+      "functional",
+      "design"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "1338377": {
-    "downloads": 2473,
+    "downloads": 2486,
     "likes": 717,
-    "prints": 1844,
-    "saves": 1834,
+    "prints": 1853,
+    "saves": 1846,
     "comments": 242,
     "picked": false,
     "published": "2025-04-20",
@@ -9908,11 +10369,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1341349": {
-    "downloads": 25108,
-    "likes": 5415,
-    "prints": 22376,
-    "saves": 17361,
-    "comments": 2016,
+    "downloads": 25169,
+    "likes": 5423,
+    "prints": 22423,
+    "saves": 17401,
+    "comments": 2017,
     "picked": false,
     "published": "2025-04-21",
     "tags": [
@@ -9947,10 +10408,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1341934": {
-    "downloads": 8153,
-    "likes": 2855,
-    "prints": 4989,
-    "saves": 8735,
+    "downloads": 8190,
+    "likes": 2856,
+    "prints": 5005,
+    "saves": 8749,
     "comments": 485,
     "picked": false,
     "published": "2025-04-21",
@@ -9984,10 +10445,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1343232": {
-    "downloads": 9365,
-    "likes": 4700,
-    "prints": 3567,
-    "saves": 18009,
+    "downloads": 9405,
+    "likes": 4711,
+    "prints": 3580,
+    "saves": 18062,
     "comments": 112,
     "picked": false,
     "published": "2025-04-21",
@@ -10014,10 +10475,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1369010": {
-    "downloads": 5017,
-    "likes": 2035,
-    "prints": 2619,
-    "saves": 4673,
+    "downloads": 5030,
+    "likes": 2038,
+    "prints": 2624,
+    "saves": 4689,
     "comments": 285,
     "picked": false,
     "published": "2025-04-29",
@@ -10036,10 +10497,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1370099": {
-    "downloads": 8966,
-    "likes": 4107,
-    "prints": 6070,
-    "saves": 12740,
+    "downloads": 8983,
+    "likes": 4115,
+    "prints": 6078,
+    "saves": 12765,
     "comments": 632,
     "picked": false,
     "published": "2025-04-30",
@@ -10066,10 +10527,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1372404": {
-    "downloads": 5134,
-    "likes": 2333,
-    "prints": 3685,
-    "saves": 6561,
+    "downloads": 5150,
+    "likes": 2345,
+    "prints": 3694,
+    "saves": 6592,
     "comments": 363,
     "picked": false,
     "published": "2025-04-30",
@@ -10105,11 +10566,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1373588": {
-    "downloads": 9725,
-    "likes": 6623,
-    "prints": 6982,
-    "saves": 21756,
-    "comments": 648,
+    "downloads": 9769,
+    "likes": 6640,
+    "prints": 7007,
+    "saves": 21846,
+    "comments": 650,
     "picked": false,
     "published": "2025-05-01",
     "tags": [
@@ -10133,11 +10594,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1376675": {
-    "downloads": 20903,
-    "likes": 6154,
-    "prints": 16533,
-    "saves": 22569,
-    "comments": 2283,
+    "downloads": 21006,
+    "likes": 6172,
+    "prints": 16617,
+    "saves": 22679,
+    "comments": 2288,
     "picked": false,
     "published": "2025-05-02",
     "tags": [
@@ -10168,10 +10629,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1379807": {
-    "downloads": 3958,
-    "likes": 2082,
-    "prints": 2982,
-    "saves": 5654,
+    "downloads": 3971,
+    "likes": 2085,
+    "prints": 2992,
+    "saves": 5668,
     "comments": 263,
     "picked": false,
     "published": "2025-05-03",
@@ -10207,11 +10668,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1397623": {
-    "downloads": 18025,
-    "likes": 4990,
-    "prints": 14655,
-    "saves": 15853,
-    "comments": 790,
+    "downloads": 18102,
+    "likes": 5004,
+    "prints": 14699,
+    "saves": 15903,
+    "comments": 794,
     "picked": false,
     "published": "2025-05-08",
     "tags": [
@@ -10230,11 +10691,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1399976": {
-    "downloads": 16688,
-    "likes": 6058,
-    "prints": 11415,
-    "saves": 23779,
-    "comments": 608,
+    "downloads": 16750,
+    "likes": 6084,
+    "prints": 11450,
+    "saves": 23848,
+    "comments": 615,
     "picked": false,
     "published": "2025-05-09",
     "tags": [
@@ -10269,11 +10730,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1400015": {
-    "downloads": 185,
-    "likes": 215,
+    "downloads": 186,
+    "likes": 216,
     "prints": 77,
-    "saves": 931,
-    "comments": 20,
+    "saves": 935,
+    "comments": 22,
     "picked": false,
     "published": "2025-05-09",
     "tags": [
@@ -10289,10 +10750,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1400361": {
-    "downloads": 3536,
-    "likes": 1110,
-    "prints": 1945,
-    "saves": 2915,
+    "downloads": 3544,
+    "likes": 1113,
+    "prints": 1949,
+    "saves": 2919,
     "comments": 163,
     "picked": false,
     "published": "2025-05-09",
@@ -10306,10 +10767,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1402663": {
-    "downloads": 520,
-    "likes": 700,
-    "prints": 238,
-    "saves": 1908,
+    "downloads": 524,
+    "likes": 707,
+    "prints": 239,
+    "saves": 1918,
     "comments": 26,
     "picked": false,
     "published": "2025-05-10",
@@ -10326,10 +10787,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1414821": {
-    "downloads": 22577,
-    "likes": 5857,
-    "prints": 17862,
-    "saves": 14149,
+    "downloads": 22664,
+    "likes": 5881,
+    "prints": 17915,
+    "saves": 14218,
     "comments": 929,
     "picked": false,
     "published": "2025-05-14",
@@ -10357,11 +10818,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1419031": {
-    "downloads": 3827,
-    "likes": 3480,
-    "prints": 2200,
-    "saves": 8372,
-    "comments": 234,
+    "downloads": 3834,
+    "likes": 3487,
+    "prints": 2204,
+    "saves": 8382,
+    "comments": 235,
     "picked": false,
     "published": "2025-05-15",
     "tags": [
@@ -10385,10 +10846,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1431081": {
-    "downloads": 7644,
-    "likes": 1979,
-    "prints": 6191,
-    "saves": 4650,
+    "downloads": 7658,
+    "likes": 1982,
+    "prints": 6198,
+    "saves": 4652,
     "comments": 324,
     "picked": false,
     "published": "2025-05-18",
@@ -10410,11 +10871,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1437090": {
-    "downloads": 7840,
-    "likes": 3534,
-    "prints": 4341,
-    "saves": 7363,
-    "comments": 1638,
+    "downloads": 7875,
+    "likes": 3543,
+    "prints": 4355,
+    "saves": 7405,
+    "comments": 1641,
     "picked": false,
     "published": "2025-05-20",
     "tags": [
@@ -10448,10 +10909,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1439841": {
-    "downloads": 612,
-    "likes": 410,
+    "downloads": 613,
+    "likes": 411,
     "prints": 461,
-    "saves": 1140,
+    "saves": 1144,
     "comments": 48,
     "picked": false,
     "published": "2025-05-21",
@@ -10477,10 +10938,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1440395": {
-    "downloads": 8821,
-    "likes": 2449,
-    "prints": 5316,
-    "saves": 4768,
+    "downloads": 8848,
+    "likes": 2451,
+    "prints": 5332,
+    "saves": 4772,
     "comments": 1259,
     "picked": false,
     "published": "2025-05-21",
@@ -10506,10 +10967,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1441896": {
-    "downloads": 21566,
-    "likes": 9822,
-    "prints": 17552,
-    "saves": 27059,
+    "downloads": 21586,
+    "likes": 9826,
+    "prints": 17561,
+    "saves": 27074,
     "comments": 1473,
     "picked": false,
     "published": "2025-05-22",
@@ -10536,10 +10997,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1442186": {
-    "downloads": 5101,
-    "likes": 1976,
-    "prints": 4243,
-    "saves": 5196,
+    "downloads": 5109,
+    "likes": 1978,
+    "prints": 4248,
+    "saves": 5213,
     "comments": 493,
     "picked": false,
     "published": "2025-05-22",
@@ -10560,10 +11021,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1443252": {
-    "downloads": 8420,
-    "likes": 3666,
-    "prints": 6474,
-    "saves": 11932,
+    "downloads": 8432,
+    "likes": 3668,
+    "prints": 6481,
+    "saves": 11939,
     "comments": 568,
     "picked": false,
     "published": "2025-05-22",
@@ -10582,10 +11043,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1453243": {
-    "downloads": 85480,
-    "likes": 13317,
-    "prints": 58572,
-    "saves": 32211,
+    "downloads": 85518,
+    "likes": 13320,
+    "prints": 58587,
+    "saves": 32217,
     "comments": 5718,
     "picked": false,
     "published": "2025-05-25",
@@ -10611,10 +11072,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1454198": {
-    "downloads": 1292,
-    "likes": 437,
-    "prints": 928,
-    "saves": 1555,
+    "downloads": 1329,
+    "likes": 444,
+    "prints": 958,
+    "saves": 1584,
     "comments": 29,
     "picked": false,
     "published": "2025-05-25",
@@ -10630,11 +11091,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1454252": {
-    "downloads": 4915,
-    "likes": 3135,
-    "prints": 2414,
-    "saves": 10323,
-    "comments": 193,
+    "downloads": 4936,
+    "likes": 3151,
+    "prints": 2419,
+    "saves": 10372,
+    "comments": 194,
     "picked": false,
     "published": "2025-05-25",
     "tags": [
@@ -10657,11 +11118,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1456827": {
-    "downloads": 29509,
-    "likes": 10438,
-    "prints": 22494,
-    "saves": 28729,
-    "comments": 2480,
+    "downloads": 29556,
+    "likes": 10445,
+    "prints": 22526,
+    "saves": 28753,
+    "comments": 2484,
     "picked": false,
     "published": "2025-05-26",
     "tags": [
@@ -10690,11 +11151,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1484481": {
-    "downloads": 3410,
-    "likes": 4746,
-    "prints": 1833,
-    "saves": 20761,
-    "comments": 248,
+    "downloads": 3456,
+    "likes": 4762,
+    "prints": 1851,
+    "saves": 20853,
+    "comments": 249,
     "picked": false,
     "published": "2025-06-03",
     "tags": [
@@ -10718,7 +11179,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "1487479": {
     "downloads": 322,
-    "likes": 138,
+    "likes": 139,
     "prints": 234,
     "saves": 413,
     "comments": 9,
@@ -10741,10 +11202,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1490865": {
-    "downloads": 6264,
-    "likes": 1556,
-    "prints": 5253,
-    "saves": 4426,
+    "downloads": 6317,
+    "likes": 1564,
+    "prints": 5299,
+    "saves": 4464,
     "comments": 228,
     "picked": false,
     "published": "2025-06-06",
@@ -10767,11 +11228,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1492582": {
-    "downloads": 5507,
-    "likes": 3206,
-    "prints": 4001,
-    "saves": 9341,
-    "comments": 273,
+    "downloads": 5534,
+    "likes": 3211,
+    "prints": 4019,
+    "saves": 9366,
+    "comments": 275,
     "picked": false,
     "published": "2025-06-06",
     "tags": [
@@ -10801,11 +11262,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1505332": {
-    "downloads": 16661,
-    "likes": 6689,
-    "prints": 11697,
-    "saves": 21834,
-    "comments": 889,
+    "downloads": 16702,
+    "likes": 6701,
+    "prints": 11728,
+    "saves": 21868,
+    "comments": 896,
     "picked": false,
     "published": "2025-06-10",
     "tags": [
@@ -10840,11 +11301,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1507073": {
-    "downloads": 100625,
-    "likes": 38639,
-    "prints": 46083,
-    "saves": 129688,
-    "comments": 3260,
+    "downloads": 100842,
+    "likes": 38714,
+    "prints": 46176,
+    "saves": 129988,
+    "comments": 3266,
     "picked": false,
     "published": "2025-06-10",
     "tags": [
@@ -10880,9 +11341,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "1509251": {
     "downloads": 232,
-    "likes": 144,
+    "likes": 146,
     "prints": 100,
-    "saves": 441,
+    "saves": 443,
     "comments": 11,
     "picked": false,
     "published": "2025-06-11",
@@ -10899,10 +11360,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1509282": {
-    "downloads": 1677,
-    "likes": 580,
-    "prints": 1274,
-    "saves": 1852,
+    "downloads": 1682,
+    "likes": 581,
+    "prints": 1280,
+    "saves": 1857,
     "comments": 99,
     "picked": false,
     "published": "2025-06-11",
@@ -10938,11 +11399,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1509676": {
-    "downloads": 35122,
-    "likes": 8759,
-    "prints": 25462,
-    "saves": 33276,
-    "comments": 2059,
+    "downloads": 35258,
+    "likes": 8784,
+    "prints": 25556,
+    "saves": 33433,
+    "comments": 2062,
     "picked": false,
     "published": "2025-06-11",
     "tags": [
@@ -10977,10 +11438,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1511333": {
-    "downloads": 30222,
-    "likes": 6614,
-    "prints": 14520,
-    "saves": 17069,
+    "downloads": 30266,
+    "likes": 6620,
+    "prints": 14545,
+    "saves": 17082,
     "comments": 417,
     "picked": false,
     "published": "2025-06-12",
@@ -11016,11 +11477,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1515698": {
-    "downloads": 57458,
-    "likes": 32137,
-    "prints": 9555,
-    "saves": 86514,
-    "comments": 2188,
+    "downloads": 57578,
+    "likes": 32195,
+    "prints": 9569,
+    "saves": 86691,
+    "comments": 2189,
     "picked": true,
     "published": "2025-06-13",
     "tags": [
@@ -11055,10 +11516,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1516004": {
-    "downloads": 7420,
-    "likes": 3940,
-    "prints": 3510,
-    "saves": 10972,
+    "downloads": 7432,
+    "likes": 3945,
+    "prints": 3515,
+    "saves": 10990,
     "comments": 324,
     "picked": false,
     "published": "2025-06-13",
@@ -11085,11 +11546,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1516685": {
-    "downloads": 71598,
-    "likes": 31133,
-    "prints": 58467,
-    "saves": 105785,
-    "comments": 3437,
+    "downloads": 72325,
+    "likes": 31327,
+    "prints": 58952,
+    "saves": 106465,
+    "comments": 3470,
     "picked": false,
     "published": "2025-06-14",
     "tags": [
@@ -11110,10 +11571,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1517687": {
-    "downloads": 15259,
+    "downloads": 15287,
     "likes": 4255,
-    "prints": 6537,
-    "saves": 12096,
+    "prints": 6549,
+    "saves": 12102,
     "comments": 609,
     "picked": false,
     "published": "2025-06-14",
@@ -11149,11 +11610,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1520536": {
-    "downloads": 90335,
-    "likes": 33713,
-    "prints": 71150,
-    "saves": 116408,
-    "comments": 5537,
+    "downloads": 90731,
+    "likes": 33851,
+    "prints": 71407,
+    "saves": 116898,
+    "comments": 5551,
     "picked": false,
     "published": "2025-06-15",
     "tags": [
@@ -11186,10 +11647,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1522307": {
-    "downloads": 3444,
-    "likes": 1911,
-    "prints": 2621,
-    "saves": 5485,
+    "downloads": 3453,
+    "likes": 1914,
+    "prints": 2626,
+    "saves": 5501,
     "comments": 189,
     "picked": false,
     "published": "2025-06-15",
@@ -11225,11 +11686,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1532701": {
-    "downloads": 19017,
-    "likes": 8140,
-    "prints": 12329,
-    "saves": 20024,
-    "comments": 989,
+    "downloads": 19033,
+    "likes": 8148,
+    "prints": 12338,
+    "saves": 20046,
+    "comments": 991,
     "picked": false,
     "published": "2025-06-19",
     "tags": [
@@ -11249,10 +11710,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1534265": {
-    "downloads": 2338,
-    "likes": 1897,
-    "prints": 1322,
-    "saves": 4444,
+    "downloads": 2343,
+    "likes": 1898,
+    "prints": 1325,
+    "saves": 4451,
     "comments": 123,
     "picked": false,
     "published": "2025-06-20",
@@ -11267,10 +11728,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1535220": {
-    "downloads": 42208,
-    "likes": 8990,
-    "prints": 28992,
-    "saves": 29019,
+    "downloads": 42347,
+    "likes": 9007,
+    "prints": 29068,
+    "saves": 29111,
     "comments": 1876,
     "picked": false,
     "published": "2025-06-20",
@@ -11306,10 +11767,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1535819": {
-    "downloads": 1921,
-    "likes": 1542,
-    "prints": 539,
-    "saves": 3702,
+    "downloads": 1922,
+    "likes": 1543,
+    "prints": 541,
+    "saves": 3708,
     "comments": 102,
     "picked": false,
     "published": "2025-06-20",
@@ -11334,12 +11795,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "1536241": {
+    "downloads": 78790,
+    "likes": 8304,
+    "prints": 64200,
+    "saves": 22256,
+    "comments": 3713,
+    "picked": false,
+    "published": "2025-06-20",
+    "tags": [
+      "spiral",
+      "passthrough",
+      "fidget",
+      "fidgettoy",
+      "satisfying",
+      "cone"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1543681": {
-    "downloads": 20975,
-    "likes": 5080,
-    "prints": 12597,
-    "saves": 11558,
-    "comments": 944,
+    "downloads": 20980,
+    "likes": 5081,
+    "prints": 12604,
+    "saves": 11561,
+    "comments": 946,
     "picked": false,
     "published": "2025-06-23",
     "tags": [
@@ -11362,11 +11844,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1545342": {
-    "downloads": 1575,
-    "likes": 1755,
-    "prints": 1463,
-    "saves": 3707,
-    "comments": 539,
+    "downloads": 1585,
+    "likes": 1754,
+    "prints": 1471,
+    "saves": 3714,
+    "comments": 540,
     "picked": false,
     "published": "2025-06-23",
     "tags": [
@@ -11386,11 +11868,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1553865": {
-    "downloads": 8345,
+    "downloads": 8357,
     "likes": 1144,
-    "prints": 6440,
-    "saves": 2805,
-    "comments": 208,
+    "prints": 6445,
+    "saves": 2806,
+    "comments": 209,
     "picked": false,
     "published": "2025-06-26",
     "tags": [
@@ -11452,11 +11934,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1571798": {
-    "downloads": 27523,
-    "likes": 5805,
-    "prints": 21030,
-    "saves": 18913,
-    "comments": 1175,
+    "downloads": 27571,
+    "likes": 5809,
+    "prints": 21066,
+    "saves": 18952,
+    "comments": 1178,
     "picked": false,
     "published": "2025-07-03",
     "tags": [
@@ -11491,10 +11973,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1577641": {
-    "downloads": 13608,
-    "likes": 5036,
-    "prints": 9411,
-    "saves": 13905,
+    "downloads": 13633,
+    "likes": 5040,
+    "prints": 9428,
+    "saves": 13919,
     "comments": 737,
     "picked": false,
     "published": "2025-07-05",
@@ -11544,12 +12026,112 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "1585764": {
+    "downloads": 15125,
+    "likes": 5176,
+    "prints": 8878,
+    "saves": 10661,
+    "comments": 1580,
+    "picked": false,
+    "published": "2025-07-08",
+    "tags": [
+      "卫衣",
+      "笔筒",
+      "学习",
+      "儿童",
+      "学习用品",
+      "文具",
+      "收纳",
+      "办公"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "1591163": {
+    "downloads": 16861,
+    "likes": 5751,
+    "prints": 11633,
+    "saves": 18545,
+    "comments": 1016,
+    "picked": false,
+    "published": "2025-07-09",
+    "tags": [
+      "magsafe",
+      "phone",
+      "charger",
+      "stand",
+      "holder",
+      "iphone",
+      "apple",
+      "dock",
+      "telefon",
+      "ladegeraet",
+      "ladegerat",
+      "telephone",
+      "charger",
+      "chargeur",
+      "cargador",
+      "caricatore",
+      "携帯電話充電器",
+      "充電器",
+      "充电器",
+      "lader",
+      "telefoon",
+      "stander",
+      "halter"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
+  "1596548": {
+    "downloads": 17650,
+    "likes": 5089,
+    "prints": 14967,
+    "saves": 17660,
+    "comments": 819,
+    "picked": false,
+    "published": "2025-07-11",
+    "tags": [
+      "simon",
+      "simons",
+      "simons cat",
+      "simon cat",
+      "simoncat",
+      "simonscat",
+      "simonscat wall art",
+      "simonscat wallart",
+      "simonscat bookmark",
+      "book",
+      "bookmark",
+      "wall",
+      "wallart",
+      "cat",
+      "cats",
+      "book accesories",
+      "mark",
+      "organizer",
+      "art",
+      "cat art",
+      "read",
+      "reader",
+      "easy",
+      "easy print"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "1597402": {
-    "downloads": 29044,
-    "likes": 14786,
-    "prints": 23014,
-    "saves": 49699,
-    "comments": 1205,
+    "downloads": 29333,
+    "likes": 14854,
+    "prints": 23225,
+    "saves": 50060,
+    "comments": 1212,
     "picked": false,
     "published": "2025-07-11",
     "tags": [
@@ -11578,10 +12160,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1597539": {
-    "downloads": 9991,
-    "likes": 7735,
-    "prints": 5994,
-    "saves": 23059,
+    "downloads": 9997,
+    "likes": 7740,
+    "prints": 5996,
+    "saves": 23075,
     "comments": 566,
     "picked": false,
     "published": "2025-07-11",
@@ -11596,10 +12178,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1600653": {
-    "downloads": 420,
+    "downloads": 423,
     "likes": 200,
     "prints": 266,
-    "saves": 390,
+    "saves": 394,
     "comments": 68,
     "picked": false,
     "published": "2025-07-12",
@@ -11621,11 +12203,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1600675": {
-    "downloads": 34075,
-    "likes": 5639,
-    "prints": 30287,
-    "saves": 13248,
-    "comments": 1747,
+    "downloads": 34267,
+    "likes": 5667,
+    "prints": 30426,
+    "saves": 13325,
+    "comments": 1756,
     "picked": false,
     "published": "2025-07-12",
     "tags": [
@@ -11650,11 +12232,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1602197": {
-    "downloads": 8645,
-    "likes": 7572,
-    "prints": 3390,
-    "saves": 19766,
-    "comments": 515,
+    "downloads": 8652,
+    "likes": 7577,
+    "prints": 3391,
+    "saves": 19794,
+    "comments": 517,
     "picked": false,
     "published": "2025-07-13",
     "tags": [
@@ -11676,10 +12258,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1602658": {
-    "downloads": 1470,
-    "likes": 606,
-    "prints": 622,
-    "saves": 1572,
+    "downloads": 1475,
+    "likes": 610,
+    "prints": 624,
+    "saves": 1577,
     "comments": 76,
     "picked": false,
     "published": "2025-07-13",
@@ -11700,10 +12282,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1608147": {
-    "downloads": 6250,
-    "likes": 4168,
-    "prints": 3215,
-    "saves": 10962,
+    "downloads": 6267,
+    "likes": 4176,
+    "prints": 3228,
+    "saves": 10993,
     "comments": 273,
     "picked": false,
     "published": "2025-07-15",
@@ -11720,11 +12302,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1615239": {
-    "downloads": 9188,
-    "likes": 5344,
-    "prints": 7975,
-    "saves": 21028,
-    "comments": 501,
+    "downloads": 9240,
+    "likes": 5369,
+    "prints": 8010,
+    "saves": 21152,
+    "comments": 503,
     "picked": false,
     "published": "2025-07-17",
     "tags": [
@@ -11758,12 +12340,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1615537": {
+    "downloads": 78207,
+    "likes": 19798,
+    "prints": 50949,
+    "saves": 64996,
+    "comments": 3244,
+    "picked": false,
+    "published": "2025-07-17",
+    "tags": [
+      "star",
+      "flexi star trek",
+      "flexi",
+      "articulated",
+      "toy",
+      "fidget",
+      "fidget toy",
+      "printyplay"
+    ],
+    "cats": [
+      "Board Games",
+      "Toys & Games"
+    ]
+  },
   "1616971": {
-    "downloads": 25193,
-    "likes": 5854,
-    "prints": 23901,
-    "saves": 13476,
-    "comments": 1226,
+    "downloads": 25253,
+    "likes": 5864,
+    "prints": 23954,
+    "saves": 13508,
+    "comments": 1229,
     "picked": false,
     "published": "2025-07-18",
     "tags": [
@@ -11780,11 +12385,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1623709": {
-    "downloads": 44724,
-    "likes": 10375,
-    "prints": 26115,
-    "saves": 22644,
-    "comments": 2616,
+    "downloads": 44766,
+    "likes": 10386,
+    "prints": 26136,
+    "saves": 22664,
+    "comments": 2617,
     "picked": false,
     "published": "2025-07-20",
     "tags": [
@@ -11801,11 +12406,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1627388": {
-    "downloads": 567,
-    "likes": 413,
-    "prints": 418,
-    "saves": 727,
-    "comments": 228,
+    "downloads": 570,
+    "likes": 422,
+    "prints": 419,
+    "saves": 737,
+    "comments": 232,
     "picked": false,
     "published": "2025-07-21",
     "tags": [
@@ -11826,11 +12431,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1629155": {
-    "downloads": 7380,
-    "likes": 3671,
+    "downloads": 7386,
+    "likes": 3675,
     "prints": 4548,
-    "saves": 11759,
-    "comments": 522,
+    "saves": 11762,
+    "comments": 524,
     "picked": false,
     "published": "2025-07-22",
     "tags": [
@@ -11865,11 +12470,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1634871": {
-    "downloads": 120026,
-    "likes": 25231,
-    "prints": 90978,
-    "saves": 69614,
-    "comments": 8126,
+    "downloads": 120314,
+    "likes": 25269,
+    "prints": 91165,
+    "saves": 69758,
+    "comments": 8140,
     "picked": false,
     "published": "2025-07-24",
     "tags": [
@@ -11892,11 +12497,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1636314": {
-    "downloads": 21703,
-    "likes": 15210,
-    "prints": 13355,
-    "saves": 47220,
-    "comments": 1395,
+    "downloads": 21790,
+    "likes": 15259,
+    "prints": 13404,
+    "saves": 47401,
+    "comments": 1396,
     "picked": false,
     "published": "2025-07-24",
     "tags": [
@@ -11917,11 +12522,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1639611": {
-    "downloads": 13766,
-    "likes": 7411,
-    "prints": 8738,
-    "saves": 22158,
-    "comments": 521,
+    "downloads": 13845,
+    "likes": 7435,
+    "prints": 8781,
+    "saves": 22258,
+    "comments": 525,
     "picked": false,
     "published": "2025-07-25",
     "tags": [
@@ -11954,11 +12559,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1645081": {
-    "downloads": 4846,
-    "likes": 2471,
-    "prints": 3037,
-    "saves": 6912,
-    "comments": 368,
+    "downloads": 4847,
+    "likes": 2473,
+    "prints": 3039,
+    "saves": 6920,
+    "comments": 369,
     "picked": false,
     "published": "2025-07-27",
     "tags": [
@@ -11981,10 +12586,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1645161": {
-    "downloads": 5492,
-    "likes": 1838,
-    "prints": 4062,
-    "saves": 7392,
+    "downloads": 5505,
+    "likes": 1842,
+    "prints": 4068,
+    "saves": 7424,
     "comments": 242,
     "picked": false,
     "published": "2025-07-27",
@@ -12009,8 +12614,8 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1645606": {
-    "downloads": 759,
-    "likes": 165,
+    "downloads": 761,
+    "likes": 166,
     "prints": 217,
     "saves": 381,
     "comments": 18,
@@ -12033,11 +12638,31 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Hobby & DIY"
     ]
   },
+  "1646203": {
+    "downloads": 12591,
+    "likes": 11452,
+    "prints": 8035,
+    "saves": 39931,
+    "comments": 590,
+    "picked": false,
+    "published": "2025-07-27",
+    "tags": [
+      "headphone accessory",
+      "cactus",
+      "desk organizer",
+      "gaming",
+      "headset accessory"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "1647426": {
-    "downloads": 16320,
-    "likes": 5237,
-    "prints": 14987,
-    "saves": 15665,
+    "downloads": 16397,
+    "likes": 5251,
+    "prints": 15043,
+    "saves": 15731,
     "comments": 643,
     "picked": false,
     "published": "2025-07-28",
@@ -12073,11 +12698,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1650538": {
-    "downloads": 9438,
-    "likes": 6670,
-    "prints": 5492,
-    "saves": 20321,
-    "comments": 422,
+    "downloads": 9506,
+    "likes": 6700,
+    "prints": 5526,
+    "saves": 20414,
+    "comments": 423,
     "picked": false,
     "published": "2025-07-29",
     "tags": [
@@ -12110,11 +12735,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1658083": {
-    "downloads": 13958,
-    "likes": 9945,
-    "prints": 10292,
-    "saves": 36793,
-    "comments": 654,
+    "downloads": 14047,
+    "likes": 9981,
+    "prints": 10339,
+    "saves": 36935,
+    "comments": 656,
     "picked": false,
     "published": "2025-07-31",
     "tags": [
@@ -12149,11 +12774,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1660269": {
-    "downloads": 6142,
-    "likes": 4109,
-    "prints": 2447,
-    "saves": 10626,
-    "comments": 231,
+    "downloads": 6162,
+    "likes": 4117,
+    "prints": 2457,
+    "saves": 10657,
+    "comments": 234,
     "picked": false,
     "published": "2025-08-01",
     "tags": [
@@ -12209,11 +12834,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1663289": {
-    "downloads": 32765,
-    "likes": 10071,
-    "prints": 24712,
-    "saves": 25201,
-    "comments": 2004,
+    "downloads": 32849,
+    "likes": 10078,
+    "prints": 24767,
+    "saves": 25247,
+    "comments": 2006,
     "picked": false,
     "published": "2025-08-02",
     "tags": [
@@ -12242,11 +12867,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1665014": {
-    "downloads": 26667,
-    "likes": 9064,
-    "prints": 17873,
-    "saves": 32878,
-    "comments": 1452,
+    "downloads": 26767,
+    "likes": 9084,
+    "prints": 17927,
+    "saves": 32955,
+    "comments": 1453,
     "picked": false,
     "published": "2025-08-03",
     "tags": [
@@ -12276,11 +12901,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1666352": {
-    "downloads": 23153,
-    "likes": 4964,
-    "prints": 17337,
-    "saves": 15245,
-    "comments": 1536,
+    "downloads": 23292,
+    "likes": 4974,
+    "prints": 17425,
+    "saves": 15305,
+    "comments": 1540,
     "picked": false,
     "published": "2025-08-03",
     "tags": [
@@ -12315,11 +12940,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1677551": {
-    "downloads": 13874,
-    "likes": 6327,
-    "prints": 9972,
-    "saves": 21387,
-    "comments": 555,
+    "downloads": 13896,
+    "likes": 6333,
+    "prints": 9984,
+    "saves": 21400,
+    "comments": 556,
     "picked": false,
     "published": "2025-08-07",
     "tags": [
@@ -12355,9 +12980,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "1689132": {
     "downloads": 49,
-    "likes": 184,
+    "likes": 185,
     "prints": 20,
-    "saves": 500,
+    "saves": 507,
     "comments": 8,
     "picked": false,
     "published": "2025-08-10",
@@ -12378,10 +13003,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1694714": {
-    "downloads": 525,
+    "downloads": 527,
     "likes": 170,
-    "prints": 272,
-    "saves": 426,
+    "prints": 274,
+    "saves": 424,
     "comments": 29,
     "picked": false,
     "published": "2025-08-12",
@@ -12399,10 +13024,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1702633": {
-    "downloads": 35785,
-    "likes": 21112,
-    "prints": 13821,
-    "saves": 69824,
+    "downloads": 35908,
+    "likes": 21145,
+    "prints": 13879,
+    "saves": 69981,
     "comments": 2034,
     "picked": true,
     "published": "2025-08-15",
@@ -12432,10 +13057,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1706306": {
-    "downloads": 10863,
-    "likes": 4374,
-    "prints": 8480,
-    "saves": 10291,
+    "downloads": 10891,
+    "likes": 4375,
+    "prints": 8494,
+    "saves": 10309,
     "comments": 709,
     "picked": false,
     "published": "2025-08-17",
@@ -12457,7 +13082,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1713428": {
-    "downloads": 21256,
+    "downloads": 21258,
     "likes": 5789,
     "prints": 13793,
     "saves": 18669,
@@ -12479,11 +13104,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1726397": {
-    "downloads": 29808,
-    "likes": 6550,
-    "prints": 25752,
-    "saves": 22206,
-    "comments": 1306,
+    "downloads": 29823,
+    "likes": 6558,
+    "prints": 25763,
+    "saves": 22225,
+    "comments": 1307,
     "picked": false,
     "published": "2025-08-23",
     "tags": [
@@ -12514,12 +13139,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "1735329": {
+    "downloads": 29080,
+    "likes": 4261,
+    "prints": 24762,
+    "saves": 12591,
+    "comments": 1234,
+    "picked": false,
+    "published": "2025-08-26",
+    "tags": [
+      "sensory fidget star",
+      "fidget toys",
+      "sensory",
+      "sensory activities",
+      "desk toys",
+      "fidget star",
+      "star fidget",
+      "satisfying",
+      "satisfying fidget"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "1736112": {
-    "downloads": 17147,
-    "likes": 6492,
-    "prints": 14821,
-    "saves": 20117,
-    "comments": 809,
+    "downloads": 17203,
+    "likes": 6502,
+    "prints": 14867,
+    "saves": 20179,
+    "comments": 812,
     "picked": false,
     "published": "2025-08-26",
     "tags": [
@@ -12535,11 +13184,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1752938": {
-    "downloads": 16855,
-    "likes": 10907,
-    "prints": 10347,
-    "saves": 34126,
-    "comments": 2707,
+    "downloads": 16876,
+    "likes": 10912,
+    "prints": 10365,
+    "saves": 34149,
+    "comments": 2709,
     "picked": true,
     "published": "2025-08-31",
     "tags": [
@@ -12557,11 +13206,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1755208": {
-    "downloads": 212300,
-    "likes": 32081,
-    "prints": 180633,
-    "saves": 91036,
-    "comments": 13194,
+    "downloads": 213391,
+    "likes": 32206,
+    "prints": 181385,
+    "saves": 91424,
+    "comments": 13232,
     "picked": false,
     "published": "2025-09-01",
     "tags": [
@@ -12596,10 +13245,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1759945": {
-    "downloads": 7334,
-    "likes": 1400,
-    "prints": 4717,
-    "saves": 2816,
+    "downloads": 7342,
+    "likes": 1401,
+    "prints": 4720,
+    "saves": 2815,
     "comments": 327,
     "picked": false,
     "published": "2025-09-03",
@@ -12626,10 +13275,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1761373": {
-    "downloads": 4879,
-    "likes": 5133,
-    "prints": 2823,
-    "saves": 14666,
+    "downloads": 4903,
+    "likes": 5165,
+    "prints": 2838,
+    "saves": 14752,
     "comments": 341,
     "picked": false,
     "published": "2025-09-03",
@@ -12655,11 +13304,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1762970": {
-    "downloads": 23134,
-    "likes": 10073,
-    "prints": 22401,
-    "saves": 38659,
-    "comments": 2746,
+    "downloads": 23138,
+    "likes": 10074,
+    "prints": 22402,
+    "saves": 38671,
+    "comments": 2747,
     "picked": false,
     "published": "2025-09-04",
     "tags": [
@@ -12687,10 +13336,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1764475": {
-    "downloads": 16095,
-    "likes": 5975,
-    "prints": 13707,
-    "saves": 19462,
+    "downloads": 16186,
+    "likes": 5989,
+    "prints": 13772,
+    "saves": 19522,
     "comments": 980,
     "picked": false,
     "published": "2025-09-04",
@@ -12720,10 +13369,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1764712": {
-    "downloads": 17094,
-    "likes": 9900,
-    "prints": 12669,
-    "saves": 23326,
+    "downloads": 17143,
+    "likes": 9918,
+    "prints": 12703,
+    "saves": 23375,
     "comments": 1405,
     "picked": false,
     "published": "2025-09-04",
@@ -12779,10 +13428,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1769257": {
-    "downloads": 21470,
+    "downloads": 21478,
     "likes": 4680,
-    "prints": 15687,
-    "saves": 13211,
+    "prints": 15692,
+    "saves": 13215,
     "comments": 1088,
     "picked": false,
     "published": "2025-09-06",
@@ -12803,10 +13452,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1771851": {
-    "downloads": 4409,
-    "likes": 1795,
-    "prints": 4338,
-    "saves": 3479,
+    "downloads": 4427,
+    "likes": 1803,
+    "prints": 4354,
+    "saves": 3494,
     "comments": 306,
     "picked": false,
     "published": "2025-09-07",
@@ -12824,11 +13473,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1772809": {
-    "downloads": 97118,
-    "likes": 24193,
-    "prints": 68876,
-    "saves": 58064,
-    "comments": 4943,
+    "downloads": 97336,
+    "likes": 24239,
+    "prints": 69011,
+    "saves": 58224,
+    "comments": 4945,
     "picked": false,
     "published": "2025-09-07",
     "tags": [
@@ -12877,10 +13526,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1785011": {
-    "downloads": 4384,
-    "likes": 2478,
-    "prints": 3087,
-    "saves": 7698,
+    "downloads": 4398,
+    "likes": 2480,
+    "prints": 3095,
+    "saves": 7705,
     "comments": 239,
     "picked": false,
     "published": "2025-09-11",
@@ -12916,11 +13565,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1788863": {
-    "downloads": 18036,
-    "likes": 9725,
-    "prints": 11925,
-    "saves": 35591,
-    "comments": 2246,
+    "downloads": 18094,
+    "likes": 9733,
+    "prints": 11957,
+    "saves": 35651,
+    "comments": 2255,
     "picked": false,
     "published": "2025-09-12",
     "tags": [
@@ -12946,10 +13595,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1789247": {
-    "downloads": 5191,
-    "likes": 2938,
-    "prints": 3546,
-    "saves": 7812,
+    "downloads": 5195,
+    "likes": 2939,
+    "prints": 3547,
+    "saves": 7815,
     "comments": 495,
     "picked": false,
     "published": "2025-09-12",
@@ -12974,10 +13623,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1791434": {
-    "downloads": 988,
-    "likes": 1008,
-    "prints": 554,
-    "saves": 2854,
+    "downloads": 994,
+    "likes": 1010,
+    "prints": 556,
+    "saves": 2869,
     "comments": 65,
     "picked": false,
     "published": "2025-09-13",
@@ -13025,10 +13674,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1797688": {
-    "downloads": 788,
-    "likes": 2777,
-    "prints": 238,
-    "saves": 10176,
+    "downloads": 794,
+    "likes": 2787,
+    "prints": 241,
+    "saves": 10232,
     "comments": 105,
     "picked": false,
     "published": "2025-09-15",
@@ -13049,11 +13698,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1806217": {
-    "downloads": 23182,
-    "likes": 13120,
-    "prints": 13363,
-    "saves": 33406,
-    "comments": 1544,
+    "downloads": 23226,
+    "likes": 13139,
+    "prints": 13385,
+    "saves": 33475,
+    "comments": 1548,
     "picked": false,
     "published": "2025-09-18",
     "tags": [
@@ -13103,11 +13752,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1815848": {
-    "downloads": 18084,
-    "likes": 6718,
-    "prints": 14648,
-    "saves": 24621,
-    "comments": 470,
+    "downloads": 18221,
+    "likes": 6736,
+    "prints": 14745,
+    "saves": 24733,
+    "comments": 471,
     "picked": false,
     "published": "2025-09-21",
     "tags": [
@@ -13149,10 +13798,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1823071": {
-    "downloads": 1037,
+    "downloads": 1039,
     "likes": 932,
-    "prints": 528,
-    "saves": 2266,
+    "prints": 530,
+    "saves": 2267,
     "comments": 77,
     "picked": false,
     "published": "2025-09-24",
@@ -13188,11 +13837,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1826373": {
-    "downloads": 22646,
-    "likes": 8010,
-    "prints": 18571,
-    "saves": 29146,
-    "comments": 1156,
+    "downloads": 22650,
+    "likes": 8012,
+    "prints": 18572,
+    "saves": 29154,
+    "comments": 1157,
     "picked": false,
     "published": "2025-09-25",
     "tags": [
@@ -13227,11 +13876,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1829260": {
-    "downloads": 12974,
-    "likes": 3293,
-    "prints": 10979,
-    "saves": 8588,
-    "comments": 899,
+    "downloads": 13010,
+    "likes": 3298,
+    "prints": 11007,
+    "saves": 8618,
+    "comments": 901,
     "picked": false,
     "published": "2025-09-26",
     "tags": [
@@ -13248,10 +13897,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1835046": {
-    "downloads": 8688,
-    "likes": 1896,
-    "prints": 5937,
-    "saves": 5104,
+    "downloads": 8712,
+    "likes": 1897,
+    "prints": 5950,
+    "saves": 5116,
     "comments": 306,
     "picked": false,
     "published": "2025-09-28",
@@ -13273,11 +13922,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1841781": {
-    "downloads": 27399,
-    "likes": 7450,
-    "prints": 22475,
-    "saves": 21199,
-    "comments": 1031,
+    "downloads": 27432,
+    "likes": 7460,
+    "prints": 22496,
+    "saves": 21259,
+    "comments": 1033,
     "picked": false,
     "published": "2025-09-30",
     "tags": [
@@ -13300,10 +13949,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1842008": {
-    "downloads": 18892,
-    "likes": 8985,
-    "prints": 10960,
-    "saves": 26274,
+    "downloads": 18897,
+    "likes": 8986,
+    "prints": 10964,
+    "saves": 26286,
     "comments": 1263,
     "picked": false,
     "published": "2025-09-30",
@@ -13328,11 +13977,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1842643": {
-    "downloads": 52117,
-    "likes": 11612,
-    "prints": 37988,
-    "saves": 30773,
-    "comments": 1415,
+    "downloads": 52328,
+    "likes": 11645,
+    "prints": 38129,
+    "saves": 30886,
+    "comments": 1420,
     "picked": false,
     "published": "2025-09-30",
     "tags": [
@@ -13353,11 +14002,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1844201": {
-    "downloads": 6369,
-    "likes": 8001,
-    "prints": 1412,
-    "saves": 21089,
-    "comments": 698,
+    "downloads": 6399,
+    "likes": 8015,
+    "prints": 1420,
+    "saves": 21168,
+    "comments": 701,
     "picked": true,
     "published": "2025-09-30",
     "tags": [
@@ -13392,10 +14041,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1850820": {
-    "downloads": 209,
+    "downloads": 210,
     "likes": 94,
     "prints": 140,
-    "saves": 130,
+    "saves": 129,
     "comments": 123,
     "picked": false,
     "published": "2025-10-03",
@@ -13431,11 +14080,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1859351": {
-    "downloads": 13211,
-    "likes": 7614,
-    "prints": 9298,
-    "saves": 21124,
-    "comments": 595,
+    "downloads": 13231,
+    "likes": 7618,
+    "prints": 9308,
+    "saves": 21146,
+    "comments": 597,
     "picked": false,
     "published": "2025-10-05",
     "tags": [
@@ -13465,11 +14114,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1862420": {
-    "downloads": 22435,
-    "likes": 9479,
-    "prints": 18299,
-    "saves": 29609,
-    "comments": 1131,
+    "downloads": 22473,
+    "likes": 9493,
+    "prints": 18318,
+    "saves": 29657,
+    "comments": 1133,
     "picked": false,
     "published": "2025-10-06",
     "tags": [
@@ -13496,10 +14145,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1864876": {
-    "downloads": 19029,
-    "likes": 9781,
-    "prints": 9939,
-    "saves": 27991,
+    "downloads": 19034,
+    "likes": 9785,
+    "prints": 9942,
+    "saves": 27994,
     "comments": 1234,
     "picked": false,
     "published": "2025-10-07",
@@ -13519,11 +14168,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1876976": {
-    "downloads": 23820,
-    "likes": 7206,
-    "prints": 16821,
-    "saves": 24626,
-    "comments": 1208,
+    "downloads": 24097,
+    "likes": 7251,
+    "prints": 17004,
+    "saves": 24778,
+    "comments": 1214,
     "picked": false,
     "published": "2025-10-11",
     "tags": [
@@ -13558,11 +14207,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1877116": {
-    "downloads": 2075,
-    "likes": 1714,
-    "prints": 1313,
-    "saves": 5070,
-    "comments": 116,
+    "downloads": 2099,
+    "likes": 1724,
+    "prints": 1325,
+    "saves": 5107,
+    "comments": 118,
     "picked": false,
     "published": "2025-10-11",
     "tags": [
@@ -13580,11 +14229,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1884855": {
-    "downloads": 20289,
-    "likes": 6000,
-    "prints": 15036,
-    "saves": 19869,
-    "comments": 885,
+    "downloads": 20811,
+    "likes": 6087,
+    "prints": 15434,
+    "saves": 20193,
+    "comments": 899,
     "picked": false,
     "published": "2025-10-13",
     "tags": [
@@ -13615,11 +14264,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1889932": {
-    "downloads": 16728,
-    "likes": 9501,
-    "prints": 10906,
-    "saves": 34107,
-    "comments": 748,
+    "downloads": 16793,
+    "likes": 9521,
+    "prints": 10939,
+    "saves": 34216,
+    "comments": 749,
     "picked": false,
     "published": "2025-10-15",
     "tags": [
@@ -13654,11 +14303,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1898403": {
-    "downloads": 20856,
-    "likes": 6835,
-    "prints": 19922,
-    "saves": 25690,
-    "comments": 1381,
+    "downloads": 20876,
+    "likes": 6837,
+    "prints": 19932,
+    "saves": 25709,
+    "comments": 1382,
     "picked": false,
     "published": "2025-10-17",
     "tags": [
@@ -13687,10 +14336,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1900215": {
-    "downloads": 1399,
-    "likes": 501,
-    "prints": 840,
-    "saves": 1311,
+    "downloads": 1403,
+    "likes": 503,
+    "prints": 842,
+    "saves": 1316,
     "comments": 109,
     "picked": false,
     "published": "2025-10-18",
@@ -13707,11 +14356,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1900285": {
-    "downloads": 3978,
-    "likes": 3669,
-    "prints": 1044,
-    "saves": 11614,
-    "comments": 422,
+    "downloads": 4004,
+    "likes": 3688,
+    "prints": 1050,
+    "saves": 11675,
+    "comments": 426,
     "picked": false,
     "published": "2025-10-18",
     "tags": [
@@ -13739,11 +14388,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1901078": {
-    "downloads": 1820,
-    "likes": 679,
-    "prints": 1404,
-    "saves": 2061,
-    "comments": 70,
+    "downloads": 1827,
+    "likes": 680,
+    "prints": 1408,
+    "saves": 2062,
+    "comments": 71,
     "picked": false,
     "published": "2025-10-18",
     "tags": [
@@ -13759,10 +14408,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1903673": {
-    "downloads": 1660,
+    "downloads": 1662,
     "likes": 760,
-    "prints": 1099,
-    "saves": 2040,
+    "prints": 1101,
+    "saves": 2044,
     "comments": 48,
     "picked": false,
     "published": "2025-10-19",
@@ -13776,10 +14425,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1909628": {
-    "downloads": 8317,
-    "likes": 4787,
-    "prints": 3914,
-    "saves": 12439,
+    "downloads": 8320,
+    "likes": 4789,
+    "prints": 3915,
+    "saves": 12455,
     "comments": 387,
     "picked": false,
     "published": "2025-10-21",
@@ -13815,10 +14464,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1910419": {
-    "downloads": 1517,
-    "likes": 1174,
-    "prints": 994,
-    "saves": 3095,
+    "downloads": 1524,
+    "likes": 1176,
+    "prints": 998,
+    "saves": 3104,
     "comments": 55,
     "picked": false,
     "published": "2025-10-21",
@@ -13842,11 +14491,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1914756": {
-    "downloads": 8072,
-    "likes": 2346,
-    "prints": 8137,
-    "saves": 7483,
-    "comments": 364,
+    "downloads": 8132,
+    "likes": 2359,
+    "prints": 8186,
+    "saves": 7530,
+    "comments": 367,
     "picked": false,
     "published": "2025-10-22",
     "tags": [
@@ -13866,11 +14515,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1925739": {
-    "downloads": 118261,
-    "likes": 21579,
-    "prints": 109625,
-    "saves": 69188,
-    "comments": 6320,
+    "downloads": 118777,
+    "likes": 21649,
+    "prints": 110012,
+    "saves": 69446,
+    "comments": 6342,
     "picked": false,
     "published": "2025-10-26",
     "tags": [
@@ -13905,11 +14554,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1932060": {
-    "downloads": 41532,
-    "likes": 14140,
-    "prints": 29926,
-    "saves": 54973,
-    "comments": 2412,
+    "downloads": 41704,
+    "likes": 14168,
+    "prints": 30047,
+    "saves": 55057,
+    "comments": 2424,
     "picked": false,
     "published": "2025-10-27",
     "tags": [
@@ -13962,11 +14611,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "1942370": {
+    "downloads": 10444,
+    "likes": 6697,
+    "prints": 4318,
+    "saves": 16890,
+    "comments": 421,
+    "picked": false,
+    "published": "2025-10-30",
+    "tags": [
+      "charger",
+      "charging base",
+      "stand",
+      "stand",
+      "phone",
+      "iphone",
+      "samsung",
+      "ipad",
+      "xiaomi",
+      "tablet",
+      "tablet and phone charging station",
+      "smartphone stand",
+      "phone stand",
+      "racing",
+      "racing seat",
+      "seat",
+      "support",
+      "phone support",
+      "supporto per telefono",
+      "supporto per smartphone",
+      "sedile sportivo",
+      "sim racing",
+      "accessori per scrivania",
+      "personalizzabile"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "1946712": {
-    "downloads": 3706,
-    "likes": 988,
-    "prints": 2892,
-    "saves": 3042,
+    "downloads": 3727,
+    "likes": 990,
+    "prints": 2910,
+    "saves": 3058,
     "comments": 181,
     "picked": false,
     "published": "2025-11-01",
@@ -13986,10 +14674,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1947068": {
-    "downloads": 3448,
-    "likes": 1138,
-    "prints": 2338,
-    "saves": 3604,
+    "downloads": 3472,
+    "likes": 1141,
+    "prints": 2348,
+    "saves": 3623,
     "comments": 155,
     "picked": false,
     "published": "2025-11-01",
@@ -14009,11 +14697,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1954658": {
-    "downloads": 43059,
-    "likes": 9516,
-    "prints": 35375,
-    "saves": 31125,
-    "comments": 1561,
+    "downloads": 43219,
+    "likes": 9541,
+    "prints": 35478,
+    "saves": 31240,
+    "comments": 1563,
     "picked": false,
     "published": "2025-11-03",
     "tags": [
@@ -14033,11 +14721,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1963222": {
-    "downloads": 9442,
-    "likes": 6698,
-    "prints": 4390,
-    "saves": 23830,
-    "comments": 412,
+    "downloads": 9498,
+    "likes": 6715,
+    "prints": 4425,
+    "saves": 23879,
+    "comments": 418,
     "picked": false,
     "published": "2025-11-05",
     "tags": [
@@ -14062,11 +14750,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1968949": {
-    "downloads": 67557,
-    "likes": 17719,
-    "prints": 47469,
-    "saves": 68939,
-    "comments": 2052,
+    "downloads": 67958,
+    "likes": 17779,
+    "prints": 47712,
+    "saves": 69170,
+    "comments": 2069,
     "picked": false,
     "published": "2025-11-07",
     "tags": [
@@ -14092,10 +14780,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1970508": {
-    "downloads": 1255,
-    "likes": 763,
+    "downloads": 1256,
+    "likes": 764,
     "prints": 881,
-    "saves": 1799,
+    "saves": 1801,
     "comments": 58,
     "picked": false,
     "published": "2025-11-07",
@@ -14126,11 +14814,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1971172": {
-    "downloads": 132742,
-    "likes": 33631,
-    "prints": 97968,
-    "saves": 128187,
-    "comments": 9857,
+    "downloads": 133120,
+    "likes": 33705,
+    "prints": 98225,
+    "saves": 128521,
+    "comments": 9869,
     "picked": false,
     "published": "2025-11-08",
     "tags": [
@@ -14165,10 +14853,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1975209": {
-    "downloads": 1646,
-    "likes": 1394,
-    "prints": 1038,
-    "saves": 3992,
+    "downloads": 1651,
+    "likes": 1400,
+    "prints": 1041,
+    "saves": 4010,
     "comments": 75,
     "picked": false,
     "published": "2025-11-09",
@@ -14204,11 +14892,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1975492": {
-    "downloads": 27496,
-    "likes": 8414,
-    "prints": 21004,
-    "saves": 24259,
-    "comments": 1316,
+    "downloads": 27585,
+    "likes": 8432,
+    "prints": 21059,
+    "saves": 24327,
+    "comments": 1318,
     "picked": false,
     "published": "2025-11-09",
     "tags": [
@@ -14228,11 +14916,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1984520": {
-    "downloads": 66156,
-    "likes": 14022,
-    "prints": 47341,
-    "saves": 52576,
-    "comments": 2300,
+    "downloads": 66507,
+    "likes": 14079,
+    "prints": 47568,
+    "saves": 52752,
+    "comments": 2323,
     "picked": false,
     "published": "2025-11-11",
     "tags": [
@@ -14253,11 +14941,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1984986": {
-    "downloads": 9604,
+    "downloads": 9612,
     "likes": 3287,
-    "prints": 5296,
-    "saves": 7479,
-    "comments": 1089,
+    "prints": 5300,
+    "saves": 7482,
+    "comments": 1090,
     "picked": false,
     "published": "2025-11-11",
     "tags": [
@@ -14292,11 +14980,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1994253": {
-    "downloads": 7296,
-    "likes": 2560,
-    "prints": 3355,
-    "saves": 6718,
-    "comments": 271,
+    "downloads": 7316,
+    "likes": 2564,
+    "prints": 3365,
+    "saves": 6732,
+    "comments": 272,
     "picked": false,
     "published": "2025-11-13",
     "tags": [
@@ -14317,10 +15005,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1994754": {
-    "downloads": 4286,
-    "likes": 2112,
-    "prints": 3629,
-    "saves": 5788,
+    "downloads": 4304,
+    "likes": 2121,
+    "prints": 3645,
+    "saves": 5795,
     "comments": 168,
     "picked": false,
     "published": "2025-11-14",
@@ -14341,11 +15029,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1996876": {
-    "downloads": 6558,
-    "likes": 3013,
-    "prints": 4396,
-    "saves": 11021,
-    "comments": 216,
+    "downloads": 6668,
+    "likes": 3039,
+    "prints": 4462,
+    "saves": 11094,
+    "comments": 223,
     "picked": false,
     "published": "2025-11-14",
     "tags": [
@@ -14380,11 +15068,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "1999190": {
-    "downloads": 46749,
-    "likes": 9939,
-    "prints": 35163,
-    "saves": 38043,
-    "comments": 1732,
+    "downloads": 47077,
+    "likes": 9983,
+    "prints": 35389,
+    "saves": 38180,
+    "comments": 1742,
     "picked": false,
     "published": "2025-11-15",
     "tags": [
@@ -14409,10 +15097,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2000966": {
-    "downloads": 34584,
-    "likes": 4447,
-    "prints": 32913,
-    "saves": 11944,
+    "downloads": 34658,
+    "likes": 4461,
+    "prints": 32972,
+    "saves": 11967,
     "comments": 1593,
     "picked": false,
     "published": "2025-11-15",
@@ -14441,11 +15129,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2002935": {
-    "downloads": 36250,
-    "likes": 13804,
-    "prints": 31515,
-    "saves": 30362,
-    "comments": 2129,
+    "downloads": 36355,
+    "likes": 13828,
+    "prints": 31586,
+    "saves": 30419,
+    "comments": 2134,
     "picked": false,
     "published": "2025-11-16",
     "tags": [
@@ -14461,11 +15149,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2003920": {
-    "downloads": 92923,
-    "likes": 22125,
-    "prints": 65991,
-    "saves": 86755,
-    "comments": 5818,
+    "downloads": 93577,
+    "likes": 22209,
+    "prints": 66434,
+    "saves": 87055,
+    "comments": 5855,
     "picked": false,
     "published": "2025-11-16",
     "tags": [
@@ -14490,10 +15178,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2019559": {
-    "downloads": 2568,
-    "likes": 778,
-    "prints": 1865,
-    "saves": 2316,
+    "downloads": 2582,
+    "likes": 787,
+    "prints": 1872,
+    "saves": 2333,
     "comments": 70,
     "picked": false,
     "published": "2025-11-20",
@@ -14516,9 +15204,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2020460": {
-    "downloads": 198,
+    "downloads": 200,
     "likes": 87,
-    "prints": 118,
+    "prints": 120,
     "saves": 224,
     "comments": 6,
     "picked": false,
@@ -14537,10 +15225,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2024165": {
-    "downloads": 11988,
-    "likes": 1634,
+    "downloads": 11989,
+    "likes": 1632,
     "prints": 8966,
-    "saves": 3628,
+    "saves": 3631,
     "comments": 1099,
     "picked": false,
     "published": "2025-11-21",
@@ -14560,11 +15248,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2027619": {
-    "downloads": 11292,
+    "downloads": 11303,
     "likes": 2203,
-    "prints": 8040,
-    "saves": 6259,
-    "comments": 645,
+    "prints": 8048,
+    "saves": 6268,
+    "comments": 646,
     "picked": false,
     "published": "2025-11-22",
     "tags": [
@@ -14599,11 +15287,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2029248": {
-    "downloads": 30140,
-    "likes": 7794,
-    "prints": 27113,
-    "saves": 21508,
-    "comments": 1920,
+    "downloads": 30211,
+    "likes": 7803,
+    "prints": 27169,
+    "saves": 21559,
+    "comments": 1922,
     "picked": false,
     "published": "2025-11-23",
     "tags": [
@@ -14618,10 +15306,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2038413": {
-    "downloads": 1901,
-    "likes": 860,
-    "prints": 1741,
-    "saves": 2347,
+    "downloads": 1905,
+    "likes": 863,
+    "prints": 1745,
+    "saves": 2350,
     "comments": 80,
     "picked": false,
     "published": "2025-11-25",
@@ -14655,10 +15343,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2049449": {
-    "downloads": 39568,
-    "likes": 9186,
-    "prints": 13733,
-    "saves": 32618,
+    "downloads": 39745,
+    "likes": 9202,
+    "prints": 13817,
+    "saves": 32677,
     "comments": 721,
     "picked": false,
     "published": "2025-11-27",
@@ -14674,11 +15362,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2060058": {
-    "downloads": 859,
-    "likes": 2952,
-    "prints": 708,
-    "saves": 10190,
-    "comments": 129,
+    "downloads": 862,
+    "likes": 2962,
+    "prints": 710,
+    "saves": 10232,
+    "comments": 132,
     "picked": false,
     "published": "2025-11-30",
     "tags": [
@@ -14700,10 +15388,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2063478": {
-    "downloads": 4298,
-    "likes": 2853,
-    "prints": 1536,
-    "saves": 10889,
+    "downloads": 4319,
+    "likes": 2858,
+    "prints": 1544,
+    "saves": 10910,
     "comments": 189,
     "picked": false,
     "published": "2025-12-01",
@@ -14725,10 +15413,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2073992": {
-    "downloads": 1278,
-    "likes": 296,
-    "prints": 967,
-    "saves": 825,
+    "downloads": 1279,
+    "likes": 297,
+    "prints": 968,
+    "saves": 827,
     "comments": 75,
     "picked": false,
     "published": "2025-12-03",
@@ -14764,10 +15452,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2080966": {
-    "downloads": 7092,
-    "likes": 4930,
-    "prints": 5089,
-    "saves": 14188,
+    "downloads": 7288,
+    "likes": 4990,
+    "prints": 5214,
+    "saves": 14376,
     "comments": 353,
     "picked": false,
     "published": "2025-12-05",
@@ -14801,11 +15489,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2081246": {
-    "downloads": 31122,
-    "likes": 12000,
-    "prints": 12873,
-    "saves": 48429,
-    "comments": 402,
+    "downloads": 31448,
+    "likes": 12068,
+    "prints": 13023,
+    "saves": 48664,
+    "comments": 412,
     "picked": false,
     "published": "2025-12-05",
     "tags": [
@@ -14832,11 +15520,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2082318": {
-    "downloads": 36377,
-    "likes": 10102,
-    "prints": 22733,
-    "saves": 31948,
-    "comments": 1288,
+    "downloads": 36935,
+    "likes": 10205,
+    "prints": 23132,
+    "saves": 32255,
+    "comments": 1303,
     "picked": false,
     "published": "2025-12-06",
     "tags": [
@@ -14859,10 +15547,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2084616": {
-    "downloads": 1704,
+    "downloads": 1714,
     "likes": 500,
-    "prints": 1446,
-    "saves": 1235,
+    "prints": 1451,
+    "saves": 1236,
     "comments": 139,
     "picked": false,
     "published": "2025-12-06",
@@ -14894,11 +15582,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2094802": {
-    "downloads": 15291,
-    "likes": 4683,
-    "prints": 11678,
-    "saves": 13819,
-    "comments": 562,
+    "downloads": 15346,
+    "likes": 4702,
+    "prints": 11717,
+    "saves": 13861,
+    "comments": 563,
     "picked": false,
     "published": "2025-12-09",
     "tags": [
@@ -14916,9 +15604,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2095837": {
     "downloads": 1211,
-    "likes": 354,
-    "prints": 677,
-    "saves": 1252,
+    "likes": 355,
+    "prints": 678,
+    "saves": 1253,
     "comments": 19,
     "picked": false,
     "published": "2025-12-09",
@@ -14935,11 +15623,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2097031": {
-    "downloads": 29156,
-    "likes": 10516,
-    "prints": 15418,
-    "saves": 40598,
-    "comments": 742,
+    "downloads": 29489,
+    "likes": 10574,
+    "prints": 15593,
+    "saves": 40834,
+    "comments": 751,
     "picked": false,
     "published": "2025-12-09",
     "tags": [
@@ -14966,9 +15654,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2100916": {
     "downloads": 255,
-    "likes": 113,
+    "likes": 112,
     "prints": 116,
-    "saves": 210,
+    "saves": 209,
     "comments": 21,
     "picked": false,
     "published": "2025-12-10",
@@ -14995,11 +15683,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2101732": {
-    "downloads": 3544,
-    "likes": 2043,
-    "prints": 2198,
-    "saves": 5050,
-    "comments": 137,
+    "downloads": 3578,
+    "likes": 2057,
+    "prints": 2212,
+    "saves": 5082,
+    "comments": 138,
     "picked": false,
     "published": "2025-12-10",
     "tags": [
@@ -15021,11 +15709,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2102633": {
-    "downloads": 19814,
-    "likes": 12094,
-    "prints": 14176,
-    "saves": 49763,
-    "comments": 704,
+    "downloads": 19937,
+    "likes": 12160,
+    "prints": 14233,
+    "saves": 50030,
+    "comments": 708,
     "picked": false,
     "published": "2025-12-11",
     "tags": [
@@ -15051,11 +15739,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2103225": {
-    "downloads": 69984,
-    "likes": 12069,
-    "prints": 54316,
-    "saves": 48963,
-    "comments": 1876,
+    "downloads": 70366,
+    "likes": 12121,
+    "prints": 54560,
+    "saves": 49090,
+    "comments": 1893,
     "picked": false,
     "published": "2025-12-11",
     "tags": [
@@ -15082,12 +15770,38 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2104663": {
+    "downloads": 21258,
+    "likes": 9272,
+    "prints": 14513,
+    "saves": 28802,
+    "comments": 1197,
+    "picked": false,
+    "published": "2025-12-11",
+    "tags": [
+      "desk buddy",
+      "holder",
+      "pen stand",
+      "glasses",
+      "utensil holder",
+      "desk organizer",
+      "cute crab",
+      "multi color print",
+      "no ams",
+      "crab",
+      "a1 mini"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "2107722": {
-    "downloads": 457,
+    "downloads": 458,
     "likes": 138,
-    "prints": 205,
-    "saves": 426,
-    "comments": 20,
+    "prints": 208,
+    "saves": 432,
+    "comments": 21,
     "picked": false,
     "published": "2025-12-12",
     "tags": [
@@ -15110,10 +15824,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2110315": {
-    "downloads": 2307,
+    "downloads": 2315,
     "likes": 266,
-    "prints": 1996,
-    "saves": 1182,
+    "prints": 2006,
+    "saves": 1188,
     "comments": 64,
     "picked": false,
     "published": "2025-12-13",
@@ -15146,11 +15860,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2112117": {
-    "downloads": 103554,
-    "likes": 15244,
-    "prints": 74492,
-    "saves": 40175,
-    "comments": 7389,
+    "downloads": 103597,
+    "likes": 15247,
+    "prints": 74522,
+    "saves": 40180,
+    "comments": 7391,
     "picked": false,
     "published": "2025-12-13",
     "tags": [
@@ -15171,11 +15885,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2119053": {
-    "downloads": 5232,
-    "likes": 1808,
-    "prints": 3554,
-    "saves": 6700,
-    "comments": 259,
+    "downloads": 5243,
+    "likes": 1811,
+    "prints": 3558,
+    "saves": 6712,
+    "comments": 260,
     "picked": false,
     "published": "2025-12-15",
     "tags": [
@@ -15199,11 +15913,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2121218": {
-    "downloads": 12416,
-    "likes": 9594,
-    "prints": 8278,
-    "saves": 23909,
-    "comments": 681,
+    "downloads": 12530,
+    "likes": 9637,
+    "prints": 8333,
+    "saves": 24072,
+    "comments": 686,
     "picked": false,
     "published": "2025-12-15",
     "tags": [
@@ -15222,10 +15936,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2125479": {
-    "downloads": 3024,
-    "likes": 2399,
-    "prints": 1562,
-    "saves": 6590,
+    "downloads": 3026,
+    "likes": 2409,
+    "prints": 1564,
+    "saves": 6613,
     "comments": 284,
     "picked": false,
     "published": "2025-12-17",
@@ -15244,11 +15958,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2125984": {
-    "downloads": 971,
-    "likes": 339,
-    "prints": 509,
-    "saves": 1189,
-    "comments": 42,
+    "downloads": 979,
+    "likes": 344,
+    "prints": 513,
+    "saves": 1195,
+    "comments": 43,
     "picked": false,
     "published": "2025-12-17",
     "tags": [
@@ -15278,10 +15992,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2131460": {
-    "downloads": 3854,
-    "likes": 2270,
-    "prints": 2423,
-    "saves": 5545,
+    "downloads": 3858,
+    "likes": 2271,
+    "prints": 2426,
+    "saves": 5548,
     "comments": 274,
     "picked": false,
     "published": "2025-12-18",
@@ -15299,7 +16013,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 14224,
     "likes": 3248,
     "prints": 8922,
-    "saves": 8793,
+    "saves": 8794,
     "comments": 516,
     "picked": false,
     "published": "2025-12-19",
@@ -15320,11 +16034,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2141753": {
-    "downloads": 7826,
-    "likes": 3848,
-    "prints": 6283,
-    "saves": 10640,
-    "comments": 829,
+    "downloads": 7870,
+    "likes": 3861,
+    "prints": 6304,
+    "saves": 10672,
+    "comments": 832,
     "picked": false,
     "published": "2025-12-21",
     "tags": [
@@ -15349,11 +16063,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2142966": {
-    "downloads": 39933,
-    "likes": 8644,
-    "prints": 24639,
-    "saves": 23919,
-    "comments": 1904,
+    "downloads": 40012,
+    "likes": 8657,
+    "prints": 24675,
+    "saves": 23954,
+    "comments": 1906,
     "picked": false,
     "published": "2025-12-21",
     "tags": [
@@ -15378,10 +16092,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2149525": {
-    "downloads": 928,
-    "likes": 494,
-    "prints": 428,
-    "saves": 1685,
+    "downloads": 937,
+    "likes": 496,
+    "prints": 431,
+    "saves": 1692,
     "comments": 22,
     "picked": false,
     "published": "2025-12-23",
@@ -15404,11 +16118,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2160924": {
-    "downloads": 34416,
-    "likes": 16356,
-    "prints": 20636,
-    "saves": 50907,
-    "comments": 855,
+    "downloads": 34603,
+    "likes": 16375,
+    "prints": 20712,
+    "saves": 51019,
+    "comments": 858,
     "picked": false,
     "published": "2025-12-26",
     "tags": [
@@ -15437,11 +16151,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2164279": {
-    "downloads": 8467,
-    "likes": 7107,
-    "prints": 5737,
-    "saves": 18561,
-    "comments": 420,
+    "downloads": 8531,
+    "likes": 7138,
+    "prints": 5773,
+    "saves": 18669,
+    "comments": 422,
     "picked": false,
     "published": "2025-12-27",
     "tags": [
@@ -15474,11 +16188,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2167783": {
-    "downloads": 12867,
-    "likes": 4310,
-    "prints": 8870,
-    "saves": 10878,
-    "comments": 882,
+    "downloads": 12892,
+    "likes": 4315,
+    "prints": 8884,
+    "saves": 10888,
+    "comments": 883,
     "picked": false,
     "published": "2025-12-28",
     "tags": [
@@ -15513,11 +16227,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2169245": {
-    "downloads": 23822,
-    "likes": 6771,
-    "prints": 20115,
-    "saves": 16576,
-    "comments": 1246,
+    "downloads": 23856,
+    "likes": 6778,
+    "prints": 20147,
+    "saves": 16597,
+    "comments": 1247,
     "picked": false,
     "published": "2025-12-28",
     "tags": [
@@ -15534,10 +16248,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2172202": {
-    "downloads": 5882,
-    "likes": 3668,
-    "prints": 3523,
-    "saves": 10977,
+    "downloads": 5896,
+    "likes": 3677,
+    "prints": 3531,
+    "saves": 11010,
     "comments": 311,
     "picked": false,
     "published": "2025-12-29",
@@ -15563,11 +16277,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2188475": {
-    "downloads": 19877,
-    "likes": 11706,
-    "prints": 12473,
-    "saves": 44270,
-    "comments": 781,
+    "downloads": 20026,
+    "likes": 11741,
+    "prints": 12571,
+    "saves": 44431,
+    "comments": 786,
     "picked": false,
     "published": "2026-01-02",
     "tags": [
@@ -15580,10 +16294,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2193499": {
-    "downloads": 6691,
-    "likes": 1478,
-    "prints": 5423,
-    "saves": 3972,
+    "downloads": 6706,
+    "likes": 1481,
+    "prints": 5431,
+    "saves": 3975,
     "comments": 323,
     "picked": false,
     "published": "2026-01-03",
@@ -15619,10 +16333,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2194333": {
-    "downloads": 13432,
-    "likes": 4545,
-    "prints": 10465,
-    "saves": 17161,
+    "downloads": 13463,
+    "likes": 4551,
+    "prints": 10487,
+    "saves": 17195,
     "comments": 544,
     "picked": false,
     "published": "2026-01-03",
@@ -15658,10 +16372,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2195270": {
-    "downloads": 4723,
-    "likes": 1231,
-    "prints": 4292,
-    "saves": 3178,
+    "downloads": 4744,
+    "likes": 1236,
+    "prints": 4302,
+    "saves": 3194,
     "comments": 189,
     "picked": false,
     "published": "2026-01-03",
@@ -15697,11 +16411,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2196193": {
-    "downloads": 48983,
-    "likes": 11031,
-    "prints": 50576,
-    "saves": 35957,
-    "comments": 2672,
+    "downloads": 49260,
+    "likes": 11087,
+    "prints": 50800,
+    "saves": 36160,
+    "comments": 2685,
     "picked": false,
     "published": "2026-01-03",
     "tags": [
@@ -15736,11 +16450,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2205355": {
-    "downloads": 4597,
-    "likes": 2557,
-    "prints": 3040,
-    "saves": 8015,
-    "comments": 259,
+    "downloads": 4607,
+    "likes": 2560,
+    "prints": 3042,
+    "saves": 8035,
+    "comments": 260,
     "picked": false,
     "published": "2026-01-05",
     "tags": [
@@ -15758,11 +16472,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2207601": {
-    "downloads": 53187,
-    "likes": 8074,
-    "prints": 42287,
-    "saves": 25753,
-    "comments": 2520,
+    "downloads": 53478,
+    "likes": 8085,
+    "prints": 42463,
+    "saves": 25823,
+    "comments": 2531,
     "picked": false,
     "published": "2026-01-06",
     "tags": [
@@ -15784,11 +16498,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2211015": {
-    "downloads": 11690,
-    "likes": 7980,
-    "prints": 6661,
-    "saves": 24571,
-    "comments": 674,
+    "downloads": 11718,
+    "likes": 8008,
+    "prints": 6673,
+    "saves": 24644,
+    "comments": 676,
     "picked": false,
     "published": "2026-01-07",
     "tags": [
@@ -15812,11 +16526,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2217842": {
-    "downloads": 6151,
-    "likes": 2189,
-    "prints": 3869,
-    "saves": 6408,
-    "comments": 181,
+    "downloads": 6170,
+    "likes": 2194,
+    "prints": 3884,
+    "saves": 6426,
+    "comments": 183,
     "picked": false,
     "published": "2026-01-08",
     "tags": [
@@ -15846,12 +16560,41 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2221799": {
+    "downloads": 14724,
+    "likes": 2682,
+    "prints": 11081,
+    "saves": 9350,
+    "comments": 724,
+    "picked": false,
+    "published": "2026-01-09",
+    "tags": [
+      "stand",
+      "tablet",
+      "graphic tablet",
+      "drawing",
+      "drawingpad",
+      "art",
+      "adjustable",
+      "fold",
+      "foldable",
+      "pc",
+      "table",
+      "computer",
+      "ipad",
+      "ipads"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "2227274": {
-    "downloads": 11620,
-    "likes": 2068,
-    "prints": 9309,
-    "saves": 5671,
-    "comments": 591,
+    "downloads": 11638,
+    "likes": 2071,
+    "prints": 9318,
+    "saves": 5676,
+    "comments": 593,
     "picked": false,
     "published": "2026-01-10",
     "tags": [
@@ -15886,11 +16629,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2229191": {
-    "downloads": 11496,
-    "likes": 4406,
-    "prints": 9514,
-    "saves": 14032,
-    "comments": 553,
+    "downloads": 11544,
+    "likes": 4412,
+    "prints": 9549,
+    "saves": 14083,
+    "comments": 555,
     "picked": false,
     "published": "2026-01-11",
     "tags": [
@@ -15907,11 +16650,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2232026": {
-    "downloads": 55655,
-    "likes": 12664,
-    "prints": 36960,
-    "saves": 32105,
-    "comments": 3297,
+    "downloads": 55699,
+    "likes": 12669,
+    "prints": 36990,
+    "saves": 32130,
+    "comments": 3298,
     "picked": false,
     "published": "2026-01-11",
     "tags": [
@@ -15928,10 +16671,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2239694": {
-    "downloads": 9028,
-    "likes": 9263,
-    "prints": 3090,
-    "saves": 33736,
+    "downloads": 9046,
+    "likes": 9272,
+    "prints": 3098,
+    "saves": 33767,
     "comments": 296,
     "picked": true,
     "published": "2026-01-13",
@@ -15967,10 +16710,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2243965": {
-    "downloads": 5910,
-    "likes": 3686,
-    "prints": 5351,
-    "saves": 11612,
+    "downloads": 5917,
+    "likes": 3691,
+    "prints": 5356,
+    "saves": 11631,
     "comments": 407,
     "picked": false,
     "published": "2026-01-14",
@@ -15989,10 +16732,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2249212": {
-    "downloads": 7875,
-    "likes": 2962,
-    "prints": 4644,
-    "saves": 8423,
+    "downloads": 7914,
+    "likes": 2970,
+    "prints": 4660,
+    "saves": 8449,
     "comments": 326,
     "picked": false,
     "published": "2026-01-15",
@@ -16013,10 +16756,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2253620": {
-    "downloads": 2835,
-    "likes": 5840,
+    "downloads": 2837,
+    "likes": 5839,
     "prints": 1341,
-    "saves": 15852,
+    "saves": 15858,
     "comments": 544,
     "picked": true,
     "published": "2026-01-16",
@@ -16051,11 +16794,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2254330": {
-    "downloads": 40576,
-    "likes": 13060,
-    "prints": 26041,
-    "saves": 39672,
-    "comments": 1773,
+    "downloads": 40863,
+    "likes": 13124,
+    "prints": 26185,
+    "saves": 39867,
+    "comments": 1784,
     "picked": false,
     "published": "2026-01-16",
     "tags": [
@@ -16118,10 +16861,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2257373": {
-    "downloads": 1837,
-    "likes": 819,
-    "prints": 1259,
-    "saves": 2289,
+    "downloads": 1841,
+    "likes": 820,
+    "prints": 1261,
+    "saves": 2291,
     "comments": 88,
     "picked": false,
     "published": "2026-01-17",
@@ -16140,12 +16883,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2263845": {
+    "downloads": 10062,
+    "likes": 8070,
+    "prints": 6875,
+    "saves": 22411,
+    "comments": 493,
+    "picked": false,
+    "published": "2026-01-18",
+    "tags": [
+      "quilted",
+      "quilted art",
+      "quilted design",
+      "quilted pencil holder",
+      "tufted",
+      "tufted cushion",
+      "tufted tray",
+      "cushion",
+      "cushion holder",
+      "cushion storage",
+      "aesthetic",
+      "aesthetic accessories",
+      "aesthetic accessory",
+      "nosupport",
+      "nosupport print",
+      "nosupport3dprint",
+      "nosupportdesign",
+      "organizer",
+      "vanity",
+      "vanity accessories",
+      "vanity accessory",
+      "vanity box",
+      "vanity caddy",
+      "coquette"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
+  },
   "2264961": {
-    "downloads": 2117,
-    "likes": 3202,
-    "prints": 537,
-    "saves": 7781,
-    "comments": 185,
+    "downloads": 2129,
+    "likes": 3217,
+    "prints": 540,
+    "saves": 7824,
+    "comments": 188,
     "picked": false,
     "published": "2026-01-18",
     "tags": [
@@ -16166,11 +16948,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2268549": {
-    "downloads": 60215,
-    "likes": 25603,
-    "prints": 41758,
-    "saves": 106778,
-    "comments": 4360,
+    "downloads": 60529,
+    "likes": 25714,
+    "prints": 41916,
+    "saves": 107264,
+    "comments": 4383,
     "picked": false,
     "published": "2026-01-19",
     "tags": [
@@ -16205,10 +16987,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2278724": {
-    "downloads": 6254,
+    "downloads": 6255,
     "likes": 3500,
-    "prints": 6052,
-    "saves": 8606,
+    "prints": 6053,
+    "saves": 8607,
     "comments": 273,
     "picked": false,
     "published": "2026-01-21",
@@ -16233,11 +17015,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2282012": {
-    "downloads": 42542,
-    "likes": 12807,
-    "prints": 27872,
-    "saves": 37667,
-    "comments": 2096,
+    "downloads": 42685,
+    "likes": 12840,
+    "prints": 27962,
+    "saves": 37813,
+    "comments": 2102,
     "picked": false,
     "published": "2026-01-22",
     "tags": [
@@ -16291,11 +17073,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2286601": {
-    "downloads": 8065,
-    "likes": 4298,
-    "prints": 4410,
-    "saves": 14640,
-    "comments": 353,
+    "downloads": 8091,
+    "likes": 4315,
+    "prints": 4420,
+    "saves": 14698,
+    "comments": 355,
     "picked": false,
     "published": "2026-01-23",
     "tags": [
@@ -16314,11 +17096,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2291285": {
-    "downloads": 27762,
-    "likes": 7619,
-    "prints": 26288,
-    "saves": 30835,
-    "comments": 1116,
+    "downloads": 27971,
+    "likes": 7657,
+    "prints": 26443,
+    "saves": 30989,
+    "comments": 1122,
     "picked": false,
     "published": "2026-01-24",
     "tags": [
@@ -16353,11 +17135,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2294582": {
-    "downloads": 45326,
-    "likes": 7588,
-    "prints": 40597,
-    "saves": 20447,
-    "comments": 1566,
+    "downloads": 45541,
+    "likes": 7611,
+    "prints": 40747,
+    "saves": 20516,
+    "comments": 1571,
     "picked": false,
     "published": "2026-01-24",
     "tags": [
@@ -16369,11 +17151,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "2296599": {
+    "downloads": 1974,
+    "likes": 822,
+    "prints": 1233,
+    "saves": 3281,
+    "comments": 163,
+    "picked": false,
+    "published": "2026-01-25",
+    "tags": [
+      "magsafe",
+      "apple",
+      "iphone",
+      "apple watch",
+      "airpods",
+      "airpods",
+      "airpodspro",
+      "charging dock",
+      "charging stand",
+      "all in one",
+      "one piece",
+      "compact design",
+      "desk setup",
+      "desk organizer",
+      "phone stand",
+      "watch stand",
+      "cable management",
+      "organizer",
+      "minimal",
+      "'modern",
+      "modern",
+      "one piece",
+      "print in place",
+      "functional print"
+    ],
+    "cats": [
+      "Organizers",
+      "Tools"
+    ]
+  },
   "2300360": {
-    "downloads": 258,
-    "likes": 213,
-    "prints": 160,
-    "saves": 677,
+    "downloads": 259,
+    "likes": 215,
+    "prints": 161,
+    "saves": 679,
     "comments": 7,
     "picked": false,
     "published": "2026-01-25",
@@ -16409,11 +17230,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2305648": {
-    "downloads": 23735,
-    "likes": 5974,
-    "prints": 22761,
-    "saves": 20753,
-    "comments": 903,
+    "downloads": 23934,
+    "likes": 6000,
+    "prints": 22884,
+    "saves": 20864,
+    "comments": 911,
     "picked": false,
     "published": "2026-01-26",
     "tags": [
@@ -16430,11 +17251,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2312272": {
-    "downloads": 20346,
-    "likes": 10074,
-    "prints": 16321,
-    "saves": 37102,
-    "comments": 649,
+    "downloads": 20502,
+    "likes": 10106,
+    "prints": 16429,
+    "saves": 37268,
+    "comments": 654,
     "picked": false,
     "published": "2026-01-27",
     "tags": [
@@ -16468,12 +17289,44 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2313012": {
+    "downloads": 22029,
+    "likes": 3165,
+    "prints": 13299,
+    "saves": 9666,
+    "comments": 750,
+    "picked": false,
+    "published": "2026-01-28",
+    "tags": [
+      "fidget",
+      "fidget toy",
+      "fidget ball",
+      "twist fidget",
+      "twist",
+      "stress relieft",
+      "sensory toy",
+      "print in place",
+      "no supports",
+      "easy print",
+      "mechanical",
+      "puzzle",
+      "moving parts",
+      "articulated",
+      "desk toy",
+      "office toy",
+      "kids toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2325060": {
-    "downloads": 22841,
-    "likes": 7478,
-    "prints": 18870,
-    "saves": 21471,
-    "comments": 1460,
+    "downloads": 22907,
+    "likes": 7503,
+    "prints": 18909,
+    "saves": 21531,
+    "comments": 1463,
     "picked": false,
     "published": "2026-01-30",
     "tags": [
@@ -16508,11 +17361,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2335039": {
-    "downloads": 1824,
-    "likes": 696,
-    "prints": 904,
-    "saves": 2059,
-    "comments": 64,
+    "downloads": 1834,
+    "likes": 699,
+    "prints": 905,
+    "saves": 2068,
+    "comments": 65,
     "picked": false,
     "published": "2026-02-01",
     "tags": [
@@ -16536,11 +17389,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2336776": {
-    "downloads": 17042,
-    "likes": 2592,
-    "prints": 16813,
-    "saves": 9582,
-    "comments": 894,
+    "downloads": 17072,
+    "likes": 2599,
+    "prints": 16834,
+    "saves": 9608,
+    "comments": 895,
     "picked": false,
     "published": "2026-02-02",
     "tags": [
@@ -16575,11 +17428,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2339931": {
-    "downloads": 4562,
-    "likes": 4898,
-    "prints": 2524,
-    "saves": 17822,
-    "comments": 213,
+    "downloads": 4590,
+    "likes": 4909,
+    "prints": 2531,
+    "saves": 17894,
+    "comments": 215,
     "picked": false,
     "published": "2026-02-02",
     "tags": [
@@ -16604,12 +17457,43 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2341251": {
+    "downloads": 13474,
+    "likes": 1620,
+    "prints": 10382,
+    "saves": 5297,
+    "comments": 350,
+    "picked": false,
+    "published": "2026-02-02",
+    "tags": [
+      "phone",
+      "iphone",
+      "phone stand",
+      "mobile stand",
+      "minimalism",
+      "minimalisitc phone stand",
+      "minimalist stand",
+      "minimalist phone holder",
+      "phone holder",
+      "holder",
+      "clean design",
+      "modern phone holdert",
+      "modern phone stand",
+      "modern design",
+      "smartphone accessories",
+      "phone accessories"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "2341542": {
-    "downloads": 5397,
-    "likes": 6282,
-    "prints": 3787,
-    "saves": 23854,
-    "comments": 311,
+    "downloads": 5460,
+    "likes": 6310,
+    "prints": 3812,
+    "saves": 23979,
+    "comments": 313,
     "picked": false,
     "published": "2026-02-02",
     "tags": [
@@ -16637,10 +17521,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2346947": {
-    "downloads": 4879,
-    "likes": 4749,
-    "prints": 3194,
-    "saves": 16693,
+    "downloads": 4906,
+    "likes": 4754,
+    "prints": 3206,
+    "saves": 16747,
     "comments": 243,
     "picked": false,
     "published": "2026-02-03",
@@ -16665,12 +17549,42 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2349628": {
+    "downloads": 5897,
+    "likes": 4408,
+    "prints": 2915,
+    "saves": 11159,
+    "comments": 425,
+    "picked": false,
+    "published": "2026-02-04",
+    "tags": [
+      "skull",
+      "zkull",
+      "figurine",
+      "urban",
+      "street",
+      "japan",
+      "samurai",
+      "armor",
+      "modular",
+      "multipart",
+      "bushido",
+      "warrior",
+      "japanese",
+      "art toy",
+      "asian"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "2358777": {
-    "downloads": 21177,
-    "likes": 14235,
-    "prints": 10801,
-    "saves": 46383,
-    "comments": 1897,
+    "downloads": 21254,
+    "likes": 14262,
+    "prints": 10837,
+    "saves": 46493,
+    "comments": 1899,
     "picked": false,
     "published": "2026-02-06",
     "tags": [],
@@ -16680,11 +17594,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2371807": {
-    "downloads": 54274,
-    "likes": 11616,
-    "prints": 37763,
-    "saves": 31254,
-    "comments": 2179,
+    "downloads": 54337,
+    "likes": 11623,
+    "prints": 37794,
+    "saves": 31276,
+    "comments": 2182,
     "picked": true,
     "published": "2026-02-09",
     "tags": [
@@ -16707,11 +17621,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2373430": {
-    "downloads": 13572,
-    "likes": 4175,
-    "prints": 11640,
-    "saves": 10536,
-    "comments": 463,
+    "downloads": 13681,
+    "likes": 4190,
+    "prints": 11708,
+    "saves": 10614,
+    "comments": 464,
     "picked": false,
     "published": "2026-02-09",
     "tags": [
@@ -16730,10 +17644,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2375134": {
-    "downloads": 1618,
-    "likes": 2240,
-    "prints": 474,
-    "saves": 6933,
+    "downloads": 1621,
+    "likes": 2252,
+    "prints": 476,
+    "saves": 6970,
     "comments": 111,
     "picked": false,
     "published": "2026-02-09",
@@ -16763,10 +17677,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2377940": {
-    "downloads": 5651,
-    "likes": 3447,
-    "prints": 5044,
-    "saves": 8006,
+    "downloads": 5677,
+    "likes": 3451,
+    "prints": 5060,
+    "saves": 8028,
     "comments": 238,
     "picked": false,
     "published": "2026-02-10",
@@ -16788,12 +17702,49 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "2383911": {
+    "downloads": 27021,
+    "likes": 17520,
+    "prints": 21261,
+    "saves": 54095,
+    "comments": 1078,
+    "picked": false,
+    "published": "2026-02-11",
+    "tags": [
+      "fidget",
+      "ball",
+      "twisty",
+      "toy",
+      "orange",
+      "citrus",
+      "capybara",
+      "relax",
+      "lime",
+      "lemon",
+      "peel",
+      "decor",
+      "decor2026",
+      "decor2025",
+      "print in place",
+      "fun",
+      "twist",
+      "flow",
+      "stressrelief",
+      "fluid",
+      "anxiety",
+      "children toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2392117": {
-    "downloads": 12423,
-    "likes": 7869,
-    "prints": 9934,
-    "saves": 21588,
-    "comments": 601,
+    "downloads": 12472,
+    "likes": 7895,
+    "prints": 9970,
+    "saves": 21673,
+    "comments": 603,
     "picked": false,
     "published": "2026-02-13",
     "tags": [
@@ -16815,10 +17766,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2398910": {
-    "downloads": 274,
-    "likes": 251,
-    "prints": 239,
-    "saves": 671,
+    "downloads": 276,
+    "likes": 253,
+    "prints": 240,
+    "saves": 674,
     "comments": 15,
     "picked": false,
     "published": "2026-02-15",
@@ -16844,11 +17795,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2401127": {
-    "downloads": 10597,
-    "likes": 2677,
-    "prints": 8551,
-    "saves": 5859,
-    "comments": 523,
+    "downloads": 10637,
+    "likes": 2687,
+    "prints": 8578,
+    "saves": 5876,
+    "comments": 535,
     "picked": false,
     "published": "2026-02-15",
     "tags": [
@@ -16871,10 +17822,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2402555": {
-    "downloads": 9247,
-    "likes": 8037,
-    "prints": 5387,
-    "saves": 25107,
+    "downloads": 9263,
+    "likes": 8040,
+    "prints": 5397,
+    "saves": 25127,
     "comments": 499,
     "picked": true,
     "published": "2026-02-15",
@@ -16910,11 +17861,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2403804": {
-    "downloads": 4567,
-    "likes": 3003,
-    "prints": 2184,
-    "saves": 8750,
-    "comments": 329,
+    "downloads": 4575,
+    "likes": 3010,
+    "prints": 2191,
+    "saves": 8772,
+    "comments": 332,
     "picked": false,
     "published": "2026-02-15",
     "tags": [
@@ -16947,11 +17898,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2408229": {
-    "downloads": 439,
+    "downloads": 443,
     "likes": 934,
-    "prints": 279,
-    "saves": 2925,
-    "comments": 28,
+    "prints": 282,
+    "saves": 2930,
+    "comments": 29,
     "picked": false,
     "published": "2026-02-16",
     "tags": [
@@ -16975,11 +17926,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2409022": {
-    "downloads": 108446,
-    "likes": 33118,
-    "prints": 97866,
-    "saves": 91098,
-    "comments": 4170,
+    "downloads": 108865,
+    "likes": 33203,
+    "prints": 98130,
+    "saves": 91376,
+    "comments": 4189,
     "picked": false,
     "published": "2026-02-17",
     "tags": [
@@ -17008,11 +17959,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2426234": {
-    "downloads": 5396,
-    "likes": 3116,
-    "prints": 3602,
-    "saves": 8984,
-    "comments": 275,
+    "downloads": 5418,
+    "likes": 3122,
+    "prints": 3613,
+    "saves": 9004,
+    "comments": 276,
     "picked": false,
     "published": "2026-02-21",
     "tags": [
@@ -17036,11 +17987,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2433278": {
-    "downloads": 88344,
-    "likes": 18211,
-    "prints": 67564,
-    "saves": 55131,
-    "comments": 4800,
+    "downloads": 88560,
+    "likes": 18236,
+    "prints": 67702,
+    "saves": 55224,
+    "comments": 4811,
     "picked": false,
     "published": "2026-02-22",
     "tags": [
@@ -17066,11 +18017,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2434946": {
-    "downloads": 23233,
+    "downloads": 23250,
     "likes": 6486,
-    "prints": 16691,
-    "saves": 17651,
-    "comments": 927,
+    "prints": 16698,
+    "saves": 17654,
+    "comments": 929,
     "picked": false,
     "published": "2026-02-22",
     "tags": [
@@ -17086,12 +18037,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2438331": {
+    "downloads": 22525,
+    "likes": 5857,
+    "prints": 17748,
+    "saves": 19128,
+    "comments": 1187,
+    "picked": false,
+    "published": "2026-02-23",
+    "tags": [
+      "phone",
+      "stand",
+      "iphone",
+      "android",
+      "stand",
+      "case",
+      "holder",
+      "holder",
+      "phone holder",
+      "phone stand",
+      "smartphone",
+      "klworx",
+      "cellphone",
+      "modern",
+      "classic",
+      "minimalist",
+      "universal",
+      "phonestand",
+      "phonedock",
+      "charging stand",
+      "desk accessory",
+      "minimal",
+      "smartphone accessory",
+      "dock"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "2454367": {
-    "downloads": 26061,
-    "likes": 6226,
-    "prints": 21750,
-    "saves": 19391,
-    "comments": 1089,
+    "downloads": 26269,
+    "likes": 6259,
+    "prints": 21881,
+    "saves": 19538,
+    "comments": 1101,
     "picked": false,
     "published": "2026-02-27",
     "tags": [
@@ -17126,11 +18116,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2457875": {
-    "downloads": 17718,
-    "likes": 7883,
-    "prints": 14634,
-    "saves": 29938,
-    "comments": 791,
+    "downloads": 17848,
+    "likes": 7909,
+    "prints": 14714,
+    "saves": 30077,
+    "comments": 793,
     "picked": false,
     "published": "2026-02-28",
     "tags": [
@@ -17165,11 +18155,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2459711": {
-    "downloads": 75370,
-    "likes": 26537,
-    "prints": 53019,
-    "saves": 80971,
-    "comments": 3093,
+    "downloads": 75789,
+    "likes": 26622,
+    "prints": 53263,
+    "saves": 81281,
+    "comments": 3101,
     "picked": false,
     "published": "2026-02-28",
     "tags": [
@@ -17197,11 +18187,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2462393": {
-    "downloads": 43061,
-    "likes": 14732,
-    "prints": 35907,
-    "saves": 53974,
-    "comments": 2295,
+    "downloads": 43342,
+    "likes": 14788,
+    "prints": 36089,
+    "saves": 54209,
+    "comments": 2302,
     "picked": false,
     "published": "2026-03-01",
     "tags": [
@@ -17236,11 +18226,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2465460": {
-    "downloads": 13944,
-    "likes": 5875,
-    "prints": 12122,
-    "saves": 21871,
-    "comments": 680,
+    "downloads": 14023,
+    "likes": 5901,
+    "prints": 12179,
+    "saves": 21981,
+    "comments": 683,
     "picked": false,
     "published": "2026-03-01",
     "tags": [
@@ -17278,7 +18268,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 120,
     "likes": 102,
     "prints": 63,
-    "saves": 326,
+    "saves": 325,
     "comments": 2,
     "picked": false,
     "published": "2026-03-02",
@@ -17299,11 +18289,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2469109": {
-    "downloads": 12288,
-    "likes": 6924,
-    "prints": 8493,
-    "saves": 25268,
-    "comments": 522,
+    "downloads": 12340,
+    "likes": 6951,
+    "prints": 8526,
+    "saves": 25338,
+    "comments": 524,
     "picked": false,
     "published": "2026-03-02",
     "tags": [
@@ -17324,10 +18314,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2472655": {
-    "downloads": 4333,
-    "likes": 1112,
-    "prints": 3806,
-    "saves": 3394,
+    "downloads": 4335,
+    "likes": 1113,
+    "prints": 3807,
+    "saves": 3396,
     "comments": 232,
     "picked": false,
     "published": "2026-03-03",
@@ -17344,10 +18334,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2478456": {
-    "downloads": 25162,
-    "likes": 4682,
-    "prints": 10037,
-    "saves": 15187,
+    "downloads": 25221,
+    "likes": 4698,
+    "prints": 10062,
+    "saves": 15239,
     "comments": 159,
     "picked": false,
     "published": "2026-03-04",
@@ -17369,8 +18359,8 @@ export const SIGNALS: Record<string, ModelSignals> = {
   "2478859": {
     "downloads": 2843,
     "likes": 1789,
-    "prints": 2437,
-    "saves": 5611,
+    "prints": 2438,
+    "saves": 5607,
     "comments": 140,
     "picked": false,
     "published": "2026-03-04",
@@ -17406,7 +18396,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 113,
     "likes": 62,
     "prints": 29,
-    "saves": 252,
+    "saves": 255,
     "comments": 0,
     "picked": false,
     "published": "2026-03-04",
@@ -17422,10 +18412,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2506323": {
-    "downloads": 7372,
-    "likes": 5784,
-    "prints": 4205,
-    "saves": 16378,
+    "downloads": 7404,
+    "likes": 5796,
+    "prints": 4224,
+    "saves": 16417,
     "comments": 423,
     "picked": false,
     "published": "2026-03-10",
@@ -17461,11 +18451,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2506482": {
-    "downloads": 27328,
-    "likes": 12176,
-    "prints": 19081,
-    "saves": 32519,
-    "comments": 1031,
+    "downloads": 27466,
+    "likes": 12211,
+    "prints": 19148,
+    "saves": 32652,
+    "comments": 1033,
     "picked": true,
     "published": "2026-03-10",
     "tags": [
@@ -17491,11 +18481,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2506630": {
-    "downloads": 134822,
-    "likes": 25412,
-    "prints": 108328,
-    "saves": 79310,
-    "comments": 5882,
+    "downloads": 135460,
+    "likes": 25498,
+    "prints": 108770,
+    "saves": 79628,
+    "comments": 5897,
     "picked": false,
     "published": "2026-03-10",
     "tags": [
@@ -17519,10 +18509,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2509940": {
-    "downloads": 2396,
-    "likes": 1055,
-    "prints": 2042,
-    "saves": 2937,
+    "downloads": 2412,
+    "likes": 1060,
+    "prints": 2050,
+    "saves": 2954,
     "comments": 126,
     "picked": false,
     "published": "2026-03-11",
@@ -17558,11 +18548,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2513782": {
-    "downloads": 1334,
-    "likes": 1946,
-    "prints": 671,
-    "saves": 5206,
-    "comments": 177,
+    "downloads": 1339,
+    "likes": 1952,
+    "prints": 673,
+    "saves": 5227,
+    "comments": 178,
     "picked": false,
     "published": "2026-03-12",
     "tags": [],
@@ -17572,10 +18562,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2516693": {
-    "downloads": 1133,
-    "likes": 1608,
-    "prints": 615,
-    "saves": 5596,
+    "downloads": 1134,
+    "likes": 1611,
+    "prints": 616,
+    "saves": 5605,
     "comments": 47,
     "picked": false,
     "published": "2026-03-13",
@@ -17598,11 +18588,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2520704": {
-    "downloads": 5788,
+    "downloads": 5798,
     "likes": 3242,
-    "prints": 5124,
-    "saves": 10523,
-    "comments": 163,
+    "prints": 5133,
+    "saves": 10540,
+    "comments": 164,
     "picked": false,
     "published": "2026-03-14",
     "tags": [
@@ -17618,11 +18608,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2521914": {
-    "downloads": 2496,
-    "likes": 656,
-    "prints": 2155,
-    "saves": 1569,
-    "comments": 196,
+    "downloads": 2502,
+    "likes": 661,
+    "prints": 2162,
+    "saves": 1573,
+    "comments": 197,
     "picked": false,
     "published": "2026-03-14",
     "tags": [
@@ -17658,7 +18648,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2525116": {
     "downloads": 3248,
-    "likes": 3083,
+    "likes": 3082,
     "prints": 2454,
     "saves": 8541,
     "comments": 140,
@@ -17696,10 +18686,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2530037": {
-    "downloads": 768,
-    "likes": 874,
-    "prints": 958,
-    "saves": 2760,
+    "downloads": 771,
+    "likes": 876,
+    "prints": 959,
+    "saves": 2775,
     "comments": 45,
     "picked": false,
     "published": "2026-03-16",
@@ -17719,10 +18709,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2531853": {
-    "downloads": 825,
-    "likes": 760,
+    "downloads": 827,
+    "likes": 761,
     "prints": 428,
-    "saves": 2475,
+    "saves": 2474,
     "comments": 19,
     "picked": false,
     "published": "2026-03-16",
@@ -17751,11 +18741,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2532701": {
-    "downloads": 2009,
-    "likes": 491,
-    "prints": 1333,
-    "saves": 1515,
-    "comments": 86,
+    "downloads": 2020,
+    "likes": 492,
+    "prints": 1339,
+    "saves": 1517,
+    "comments": 87,
     "picked": false,
     "published": "2026-03-16",
     "tags": [
@@ -17790,10 +18780,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2537315": {
-    "downloads": 1025,
-    "likes": 1909,
-    "prints": 593,
-    "saves": 6602,
+    "downloads": 1034,
+    "likes": 1925,
+    "prints": 600,
+    "saves": 6654,
     "comments": 53,
     "picked": false,
     "published": "2026-03-17",
@@ -17826,10 +18816,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2540699": {
-    "downloads": 2567,
-    "likes": 2026,
-    "prints": 2458,
-    "saves": 3768,
+    "downloads": 2575,
+    "likes": 2027,
+    "prints": 2462,
+    "saves": 3779,
     "comments": 253,
     "picked": false,
     "published": "2026-03-18",
@@ -17856,11 +18846,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2542521": {
-    "downloads": 10032,
-    "likes": 2845,
-    "prints": 10706,
-    "saves": 9015,
-    "comments": 375,
+    "downloads": 10125,
+    "likes": 2869,
+    "prints": 10774,
+    "saves": 9073,
+    "comments": 376,
     "picked": false,
     "published": "2026-03-18",
     "tags": [
@@ -17879,10 +18869,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2544759": {
-    "downloads": 12180,
-    "likes": 5694,
-    "prints": 8861,
-    "saves": 17661,
+    "downloads": 12210,
+    "likes": 5709,
+    "prints": 8884,
+    "saves": 17696,
     "comments": 734,
     "picked": false,
     "published": "2026-03-19",
@@ -17914,11 +18904,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2547003": {
-    "downloads": 17999,
-    "likes": 6401,
-    "prints": 15579,
-    "saves": 26261,
-    "comments": 2232,
+    "downloads": 18070,
+    "likes": 6419,
+    "prints": 15643,
+    "saves": 26352,
+    "comments": 2239,
     "picked": false,
     "published": "2026-03-19",
     "tags": [
@@ -17953,10 +18943,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2550080": {
-    "downloads": 517,
-    "likes": 374,
-    "prints": 520,
-    "saves": 683,
+    "downloads": 518,
+    "likes": 375,
+    "prints": 521,
+    "saves": 685,
     "comments": 43,
     "picked": false,
     "published": "2026-03-20",
@@ -17975,10 +18965,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2554479": {
-    "downloads": 6958,
-    "likes": 2523,
-    "prints": 4895,
-    "saves": 7055,
+    "downloads": 6988,
+    "likes": 2533,
+    "prints": 4909,
+    "saves": 7073,
     "comments": 211,
     "picked": false,
     "published": "2026-03-21",
@@ -18009,11 +18999,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2560145": {
-    "downloads": 10128,
-    "likes": 4638,
-    "prints": 6230,
-    "saves": 15176,
-    "comments": 370,
+    "downloads": 10131,
+    "likes": 4637,
+    "prints": 6235,
+    "saves": 15175,
+    "comments": 371,
     "picked": false,
     "published": "2026-03-22",
     "tags": [
@@ -18032,10 +19022,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2563335": {
-    "downloads": 4854,
-    "likes": 4370,
-    "prints": 3858,
-    "saves": 14114,
+    "downloads": 4877,
+    "likes": 4378,
+    "prints": 3865,
+    "saves": 14149,
     "comments": 284,
     "picked": false,
     "published": "2026-03-23",
@@ -18071,11 +19061,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2563578": {
-    "downloads": 33290,
-    "likes": 7821,
-    "prints": 27720,
-    "saves": 18665,
-    "comments": 1608,
+    "downloads": 33447,
+    "likes": 7841,
+    "prints": 27822,
+    "saves": 18728,
+    "comments": 1611,
     "picked": false,
     "published": "2026-03-23",
     "tags": [
@@ -18097,11 +19087,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2565168": {
-    "downloads": 37632,
-    "likes": 12273,
-    "prints": 31936,
-    "saves": 36149,
-    "comments": 2743,
+    "downloads": 37659,
+    "likes": 12279,
+    "prints": 31956,
+    "saves": 36164,
+    "comments": 2745,
     "picked": false,
     "published": "2026-03-23",
     "tags": [
@@ -18128,10 +19118,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2573637": {
-    "downloads": 1262,
-    "likes": 462,
-    "prints": 776,
-    "saves": 1470,
+    "downloads": 1270,
+    "likes": 465,
+    "prints": 783,
+    "saves": 1480,
     "comments": 38,
     "picked": false,
     "published": "2026-03-26",
@@ -18141,11 +19131,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2575283": {
+    "downloads": 23755,
+    "likes": 17627,
+    "prints": 19889,
+    "saves": 46003,
+    "comments": 1129,
+    "picked": false,
+    "published": "2026-03-26",
+    "tags": [
+      "解压",
+      "恶作剧",
+      "愚人节",
+      "伸缩",
+      "不可穿越",
+      "玩具",
+      "解压玩具"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2578419": {
-    "downloads": 197,
-    "likes": 126,
+    "downloads": 199,
+    "likes": 127,
     "prints": 129,
-    "saves": 326,
+    "saves": 327,
     "comments": 15,
     "picked": false,
     "published": "2026-03-27",
@@ -18164,9 +19176,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2585524": {
-    "downloads": 419,
+    "downloads": 423,
     "likes": 39,
-    "prints": 325,
+    "prints": 327,
     "saves": 110,
     "comments": 11,
     "picked": false,
@@ -18187,9 +19199,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2587255": {
     "downloads": 1352,
-    "likes": 1461,
-    "prints": 535,
-    "saves": 5813,
+    "likes": 1462,
+    "prints": 537,
+    "saves": 5816,
     "comments": 56,
     "picked": false,
     "published": "2026-03-29",
@@ -18213,10 +19225,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2587390": {
-    "downloads": 1420,
-    "likes": 910,
-    "prints": 815,
-    "saves": 2771,
+    "downloads": 1432,
+    "likes": 911,
+    "prints": 825,
+    "saves": 2784,
     "comments": 51,
     "picked": false,
     "published": "2026-03-29",
@@ -18242,11 +19254,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2587858": {
-    "downloads": 9012,
-    "likes": 8592,
-    "prints": 5972,
-    "saves": 27621,
-    "comments": 496,
+    "downloads": 9060,
+    "likes": 8627,
+    "prints": 5997,
+    "saves": 27759,
+    "comments": 498,
     "picked": false,
     "published": "2026-03-29",
     "tags": [
@@ -18279,7 +19291,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 1705,
     "likes": 273,
     "prints": 1137,
-    "saves": 486,
+    "saves": 487,
     "comments": 107,
     "picked": false,
     "published": "2026-03-31",
@@ -18302,11 +19314,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2598742": {
-    "downloads": 6833,
-    "likes": 3459,
-    "prints": 5793,
-    "saves": 9273,
-    "comments": 214,
+    "downloads": 6913,
+    "likes": 3468,
+    "prints": 5840,
+    "saves": 9328,
+    "comments": 216,
     "picked": false,
     "published": "2026-03-31",
     "tags": [
@@ -18321,10 +19333,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2598827": {
-    "downloads": 16370,
-    "likes": 9509,
-    "prints": 13010,
-    "saves": 33724,
+    "downloads": 16440,
+    "likes": 9525,
+    "prints": 13047,
+    "saves": 33810,
     "comments": 663,
     "picked": false,
     "published": "2026-03-31",
@@ -18350,10 +19362,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2600033": {
-    "downloads": 769,
-    "likes": 534,
-    "prints": 646,
-    "saves": 2097,
+    "downloads": 779,
+    "likes": 536,
+    "prints": 654,
+    "saves": 2112,
     "comments": 35,
     "picked": false,
     "published": "2026-03-31",
@@ -18371,11 +19383,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2602664": {
-    "downloads": 5361,
-    "likes": 2704,
-    "prints": 4129,
-    "saves": 10358,
-    "comments": 628,
+    "downloads": 5383,
+    "likes": 2708,
+    "prints": 4144,
+    "saves": 10385,
+    "comments": 629,
     "picked": false,
     "published": "2026-04-01",
     "tags": [
@@ -18396,11 +19408,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2606112": {
-    "downloads": 15091,
-    "likes": 5105,
-    "prints": 12873,
-    "saves": 16058,
-    "comments": 917,
+    "downloads": 15158,
+    "likes": 5108,
+    "prints": 12917,
+    "saves": 16089,
+    "comments": 918,
     "picked": false,
     "published": "2026-04-02",
     "tags": [
@@ -18435,11 +19447,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2608825": {
-    "downloads": 24988,
-    "likes": 6411,
-    "prints": 21561,
-    "saves": 21139,
-    "comments": 706,
+    "downloads": 25133,
+    "likes": 6431,
+    "prints": 21662,
+    "saves": 21208,
+    "comments": 709,
     "picked": false,
     "published": "2026-04-02",
     "tags": [
@@ -18459,11 +19471,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2614414": {
-    "downloads": 22063,
-    "likes": 5162,
-    "prints": 17640,
-    "saves": 15199,
-    "comments": 951,
+    "downloads": 22124,
+    "likes": 5165,
+    "prints": 17685,
+    "saves": 15230,
+    "comments": 956,
     "picked": false,
     "published": "2026-04-04",
     "tags": [
@@ -18486,11 +19498,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2615261": {
-    "downloads": 5920,
-    "likes": 5610,
-    "prints": 3968,
-    "saves": 18737,
-    "comments": 504,
+    "downloads": 5930,
+    "likes": 5615,
+    "prints": 3972,
+    "saves": 18749,
+    "comments": 506,
     "picked": true,
     "published": "2026-04-04",
     "tags": [
@@ -18512,10 +19524,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2616913": {
-    "downloads": 1212,
-    "likes": 340,
+    "downloads": 1213,
+    "likes": 341,
     "prints": 1109,
-    "saves": 903,
+    "saves": 904,
     "comments": 86,
     "picked": false,
     "published": "2026-04-04",
@@ -18551,10 +19563,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2617226": {
-    "downloads": 764,
-    "likes": 533,
-    "prints": 555,
-    "saves": 1939,
+    "downloads": 770,
+    "likes": 537,
+    "prints": 558,
+    "saves": 1948,
     "comments": 33,
     "picked": false,
     "published": "2026-04-04",
@@ -18578,10 +19590,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2619092": {
-    "downloads": 3326,
-    "likes": 2937,
-    "prints": 1335,
-    "saves": 8558,
+    "downloads": 3338,
+    "likes": 2943,
+    "prints": 1342,
+    "saves": 8584,
     "comments": 152,
     "picked": false,
     "published": "2026-04-05",
@@ -18617,11 +19629,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2624902": {
-    "downloads": 41013,
-    "likes": 27303,
-    "prints": 25329,
-    "saves": 87852,
-    "comments": 1910,
+    "downloads": 41218,
+    "likes": 27384,
+    "prints": 25435,
+    "saves": 88123,
+    "comments": 1916,
     "picked": false,
     "published": "2026-04-06",
     "tags": [
@@ -18656,10 +19668,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2630368": {
-    "downloads": 8463,
-    "likes": 4902,
-    "prints": 7034,
-    "saves": 16662,
+    "downloads": 8495,
+    "likes": 4908,
+    "prints": 7053,
+    "saves": 16691,
     "comments": 517,
     "picked": false,
     "published": "2026-04-07",
@@ -18695,10 +19707,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2630726": {
-    "downloads": 2112,
-    "likes": 4072,
-    "prints": 1291,
-    "saves": 9299,
+    "downloads": 2124,
+    "likes": 4091,
+    "prints": 1295,
+    "saves": 9345,
     "comments": 153,
     "picked": false,
     "published": "2026-04-07",
@@ -18734,9 +19746,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2632684": {
-    "downloads": 3579,
+    "downloads": 3590,
     "likes": 808,
-    "prints": 3781,
+    "prints": 3787,
     "saves": 1560,
     "comments": 286,
     "picked": false,
@@ -18773,10 +19785,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2633270": {
-    "downloads": 4575,
-    "likes": 4482,
-    "prints": 3871,
-    "saves": 15710,
+    "downloads": 4583,
+    "likes": 4481,
+    "prints": 3875,
+    "saves": 15726,
     "comments": 177,
     "picked": false,
     "published": "2026-04-08",
@@ -18799,10 +19811,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2634318": {
-    "downloads": 2013,
-    "likes": 2171,
-    "prints": 1148,
-    "saves": 5556,
+    "downloads": 2014,
+    "likes": 2175,
+    "prints": 1149,
+    "saves": 5564,
     "comments": 111,
     "picked": true,
     "published": "2026-04-08",
@@ -18853,11 +19865,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2643020": {
-    "downloads": 10862,
-    "likes": 6372,
-    "prints": 8469,
-    "saves": 15980,
-    "comments": 691,
+    "downloads": 10930,
+    "likes": 6389,
+    "prints": 8505,
+    "saves": 16032,
+    "comments": 692,
     "picked": false,
     "published": "2026-04-10",
     "tags": [
@@ -18879,10 +19891,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2647425": {
-    "downloads": 3253,
-    "likes": 3928,
-    "prints": 589,
-    "saves": 11909,
+    "downloads": 3273,
+    "likes": 3948,
+    "prints": 593,
+    "saves": 11963,
     "comments": 68,
     "picked": false,
     "published": "2026-04-11",
@@ -18901,11 +19913,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2653518": {
-    "downloads": 45567,
-    "likes": 13524,
-    "prints": 37321,
-    "saves": 44335,
-    "comments": 1549,
+    "downloads": 45877,
+    "likes": 13569,
+    "prints": 37533,
+    "saves": 44508,
+    "comments": 1554,
     "picked": false,
     "published": "2026-04-12",
     "tags": [
@@ -18928,10 +19940,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2656863": {
-    "downloads": 5379,
-    "likes": 3348,
-    "prints": 4447,
-    "saves": 8921,
+    "downloads": 5400,
+    "likes": 3354,
+    "prints": 4458,
+    "saves": 8949,
     "comments": 334,
     "picked": false,
     "published": "2026-04-13",
@@ -18948,11 +19960,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2660713": {
-    "downloads": 4192,
-    "likes": 2629,
-    "prints": 2959,
-    "saves": 8354,
-    "comments": 220,
+    "downloads": 4229,
+    "likes": 2639,
+    "prints": 2974,
+    "saves": 8391,
+    "comments": 223,
     "picked": false,
     "published": "2026-04-14",
     "tags": [
@@ -18987,11 +19999,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2661039": {
-    "downloads": 46919,
-    "likes": 17565,
-    "prints": 39851,
-    "saves": 44028,
-    "comments": 2875,
+    "downloads": 47033,
+    "likes": 17579,
+    "prints": 39919,
+    "saves": 44114,
+    "comments": 2880,
     "picked": true,
     "published": "2026-04-14",
     "tags": [
@@ -19009,10 +20021,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2665242": {
-    "downloads": 3380,
-    "likes": 2331,
-    "prints": 2242,
-    "saves": 7860,
+    "downloads": 3417,
+    "likes": 2340,
+    "prints": 2257,
+    "saves": 7923,
     "comments": 285,
     "picked": false,
     "published": "2026-04-15",
@@ -19037,10 +20049,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2667491": {
-    "downloads": 10937,
-    "likes": 3682,
-    "prints": 9651,
-    "saves": 9528,
+    "downloads": 11018,
+    "likes": 3701,
+    "prints": 9717,
+    "saves": 9602,
     "comments": 354,
     "picked": false,
     "published": "2026-04-16",
@@ -19064,11 +20076,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2673148": {
-    "downloads": 5926,
-    "likes": 5573,
-    "prints": 2967,
-    "saves": 22468,
-    "comments": 254,
+    "downloads": 5962,
+    "likes": 5584,
+    "prints": 2975,
+    "saves": 22537,
+    "comments": 256,
     "picked": false,
     "published": "2026-04-17",
     "tags": [
@@ -19094,12 +20106,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2677579": {
+    "downloads": 3736,
+    "likes": 671,
+    "prints": 2579,
+    "saves": 2581,
+    "comments": 300,
+    "picked": false,
+    "published": "2026-04-18",
+    "tags": [
+      "tablet stand",
+      "tablet holder",
+      "foldable",
+      "folding stand",
+      "portable",
+      "adjustable",
+      "multi angle",
+      "desk setup",
+      "office",
+      "home office",
+      "kitchen",
+      "stand",
+      "mobile stand",
+      "ipad stand",
+      "ipad holder",
+      "android tablet",
+      "compact",
+      "travel",
+      "no support",
+      "easy print",
+      "functional print",
+      "gadget",
+      "organizer"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "2681824": {
-    "downloads": 24882,
-    "likes": 11456,
-    "prints": 17122,
-    "saves": 36260,
-    "comments": 838,
+    "downloads": 25088,
+    "likes": 11524,
+    "prints": 17256,
+    "saves": 36461,
+    "comments": 840,
     "picked": false,
     "published": "2026-04-19",
     "tags": [
@@ -19121,11 +20171,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2688702": {
-    "downloads": 3634,
-    "likes": 2091,
-    "prints": 2720,
-    "saves": 6356,
-    "comments": 133,
+    "downloads": 3649,
+    "likes": 2100,
+    "prints": 2731,
+    "saves": 6369,
+    "comments": 135,
     "picked": false,
     "published": "2026-04-20",
     "tags": [
@@ -19144,10 +20194,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2690429": {
-    "downloads": 145,
+    "downloads": 149,
     "likes": 78,
-    "prints": 105,
-    "saves": 255,
+    "prints": 106,
+    "saves": 256,
     "comments": 12,
     "picked": false,
     "published": "2026-04-20",
@@ -19183,9 +20233,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2692124": {
-    "downloads": 136,
+    "downloads": 138,
     "likes": 44,
-    "prints": 105,
+    "prints": 107,
     "saves": 122,
     "comments": 11,
     "picked": false,
@@ -19230,10 +20280,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2694968": {
-    "downloads": 2189,
-    "likes": 934,
-    "prints": 1880,
-    "saves": 2871,
+    "downloads": 2194,
+    "likes": 935,
+    "prints": 1882,
+    "saves": 2872,
     "comments": 99,
     "picked": false,
     "published": "2026-04-21",
@@ -19253,10 +20303,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2695546": {
-    "downloads": 331,
+    "downloads": 333,
     "likes": 144,
-    "prints": 232,
-    "saves": 415,
+    "prints": 233,
+    "saves": 419,
     "comments": 11,
     "picked": false,
     "published": "2026-04-21",
@@ -19292,11 +20342,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2695931": {
-    "downloads": 3361,
-    "likes": 1359,
-    "prints": 2759,
-    "saves": 5021,
-    "comments": 244,
+    "downloads": 3402,
+    "likes": 1366,
+    "prints": 2780,
+    "saves": 5048,
+    "comments": 248,
     "picked": false,
     "published": "2026-04-21",
     "tags": [
@@ -19317,9 +20367,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2700974": {
     "downloads": 56,
-    "likes": 55,
+    "likes": 56,
     "prints": 44,
-    "saves": 147,
+    "saves": 148,
     "comments": 3,
     "picked": false,
     "published": "2026-04-23",
@@ -19356,9 +20406,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2700993": {
     "downloads": 129,
-    "likes": 100,
-    "prints": 91,
-    "saves": 288,
+    "likes": 102,
+    "prints": 92,
+    "saves": 290,
     "comments": 11,
     "picked": false,
     "published": "2026-04-23",
@@ -19394,10 +20444,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2701014": {
-    "downloads": 659,
-    "likes": 297,
-    "prints": 458,
-    "saves": 944,
+    "downloads": 661,
+    "likes": 299,
+    "prints": 460,
+    "saves": 945,
     "comments": 43,
     "picked": false,
     "published": "2026-04-23",
@@ -19433,11 +20483,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2701031": {
-    "downloads": 1397,
-    "likes": 713,
-    "prints": 1076,
-    "saves": 2628,
-    "comments": 73,
+    "downloads": 1426,
+    "likes": 717,
+    "prints": 1091,
+    "saves": 2649,
+    "comments": 74,
     "picked": false,
     "published": "2026-04-23",
     "tags": [
@@ -19472,10 +20522,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2702211": {
-    "downloads": 1257,
-    "likes": 1453,
-    "prints": 697,
-    "saves": 4449,
+    "downloads": 1267,
+    "likes": 1456,
+    "prints": 702,
+    "saves": 4459,
     "comments": 83,
     "picked": false,
     "published": "2026-04-23",
@@ -19492,11 +20542,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2702442": {
-    "downloads": 2529,
-    "likes": 1236,
-    "prints": 1872,
-    "saves": 3234,
-    "comments": 57,
+    "downloads": 2550,
+    "likes": 1243,
+    "prints": 1887,
+    "saves": 3249,
+    "comments": 58,
     "picked": false,
     "published": "2026-04-23",
     "tags": [
@@ -19515,11 +20565,50 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "2705903": {
+    "downloads": 25757,
+    "likes": 10053,
+    "prints": 21114,
+    "saves": 34708,
+    "comments": 756,
+    "picked": false,
+    "published": "2026-04-23",
+    "tags": [
+      "triplehelix",
+      "doublehelix",
+      "helix",
+      "fidget",
+      "fidget",
+      "cone",
+      "sphere",
+      "ball",
+      "twist",
+      "twisty",
+      "print in place",
+      "toy",
+      "toy",
+      "fun",
+      "decor",
+      "spiral",
+      "passthrough",
+      "impossible",
+      "cylinder",
+      "vortex",
+      "art",
+      "art",
+      "thread",
+      "fidget toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2711058": {
-    "downloads": 44,
-    "likes": 47,
-    "prints": 24,
-    "saves": 129,
+    "downloads": 45,
+    "likes": 48,
+    "prints": 25,
+    "saves": 130,
     "comments": 1,
     "picked": false,
     "published": "2026-04-24",
@@ -19555,10 +20644,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2711074": {
-    "downloads": 829,
-    "likes": 359,
-    "prints": 674,
-    "saves": 1249,
+    "downloads": 835,
+    "likes": 361,
+    "prints": 678,
+    "saves": 1254,
     "comments": 42,
     "picked": false,
     "published": "2026-04-24",
@@ -19594,11 +20683,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2711760": {
-    "downloads": 57867,
-    "likes": 15765,
-    "prints": 63242,
-    "saves": 70509,
-    "comments": 3246,
+    "downloads": 58016,
+    "likes": 15801,
+    "prints": 63347,
+    "saves": 70726,
+    "comments": 3254,
     "picked": true,
     "published": "2026-04-24",
     "tags": [
@@ -19631,11 +20720,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2714054": {
-    "downloads": 5545,
-    "likes": 7373,
-    "prints": 4920,
-    "saves": 15679,
-    "comments": 1005,
+    "downloads": 5565,
+    "likes": 7374,
+    "prints": 4934,
+    "saves": 15683,
+    "comments": 1006,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -19660,10 +20749,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2715471": {
-    "downloads": 2887,
+    "downloads": 2895,
     "likes": 2416,
-    "prints": 2074,
-    "saves": 9401,
+    "prints": 2079,
+    "saves": 9408,
     "comments": 123,
     "picked": false,
     "published": "2026-04-25",
@@ -19738,11 +20827,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2716330": {
-    "downloads": 59840,
-    "likes": 15438,
-    "prints": 59161,
-    "saves": 51605,
-    "comments": 3169,
+    "downloads": 60197,
+    "likes": 15483,
+    "prints": 59418,
+    "saves": 51793,
+    "comments": 3179,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -19757,11 +20846,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2717491": {
-    "downloads": 39736,
-    "likes": 13381,
-    "prints": 34108,
-    "saves": 40922,
-    "comments": 3121,
+    "downloads": 40046,
+    "likes": 13443,
+    "prints": 34291,
+    "saves": 41145,
+    "comments": 3147,
     "picked": false,
     "published": "2026-04-25",
     "tags": [
@@ -19780,11 +20869,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2722217": {
-    "downloads": 3787,
-    "likes": 1915,
-    "prints": 3074,
-    "saves": 6653,
-    "comments": 183,
+    "downloads": 3811,
+    "likes": 1916,
+    "prints": 3079,
+    "saves": 6663,
+    "comments": 184,
     "picked": false,
     "published": "2026-04-26",
     "tags": [
@@ -19813,11 +20902,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2734706": {
-    "downloads": 25581,
-    "likes": 6068,
-    "prints": 24927,
-    "saves": 18015,
-    "comments": 871,
+    "downloads": 25739,
+    "likes": 6090,
+    "prints": 25051,
+    "saves": 18086,
+    "comments": 875,
     "picked": false,
     "published": "2026-04-29",
     "tags": [
@@ -19832,10 +20921,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2734775": {
-    "downloads": 20473,
-    "likes": 3059,
-    "prints": 10456,
-    "saves": 9954,
+    "downloads": 20522,
+    "likes": 3064,
+    "prints": 10487,
+    "saves": 9969,
     "comments": 125,
     "picked": false,
     "published": "2026-04-29",
@@ -19865,10 +20954,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2735060": {
-    "downloads": 936,
-    "likes": 385,
-    "prints": 676,
-    "saves": 1404,
+    "downloads": 945,
+    "likes": 387,
+    "prints": 681,
+    "saves": 1413,
     "comments": 32,
     "picked": false,
     "published": "2026-04-29",
@@ -19883,10 +20972,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2740187": {
-    "downloads": 352,
+    "downloads": 353,
     "likes": 265,
     "prints": 220,
-    "saves": 718,
+    "saves": 720,
     "comments": 23,
     "picked": false,
     "published": "2026-04-30",
@@ -19905,11 +20994,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2745579": {
-    "downloads": 10805,
-    "likes": 2687,
-    "prints": 8297,
-    "saves": 7868,
-    "comments": 386,
+    "downloads": 10835,
+    "likes": 2686,
+    "prints": 8315,
+    "saves": 7885,
+    "comments": 387,
     "picked": false,
     "published": "2026-05-02",
     "tags": [
@@ -19928,10 +21017,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2747133": {
-    "downloads": 6681,
-    "likes": 1838,
-    "prints": 6757,
-    "saves": 5655,
+    "downloads": 6709,
+    "likes": 1841,
+    "prints": 6779,
+    "saves": 5666,
     "comments": 429,
     "picked": false,
     "published": "2026-05-02",
@@ -19968,7 +21057,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2748570": {
     "downloads": 44,
-    "likes": 57,
+    "likes": 58,
     "prints": 19,
     "saves": 131,
     "comments": 7,
@@ -19994,10 +21083,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2759820": {
-    "downloads": 2287,
+    "downloads": 2291,
     "likes": 690,
-    "prints": 1925,
-    "saves": 2161,
+    "prints": 1931,
+    "saves": 2163,
     "comments": 93,
     "picked": false,
     "published": "2026-05-05",
@@ -20014,10 +21103,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2760237": {
-    "downloads": 5127,
-    "likes": 6398,
-    "prints": 3216,
-    "saves": 21315,
+    "downloads": 5190,
+    "likes": 6443,
+    "prints": 3243,
+    "saves": 21457,
     "comments": 212,
     "picked": false,
     "published": "2026-05-05",
@@ -20039,11 +21128,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2760406": {
-    "downloads": 19443,
-    "likes": 6911,
-    "prints": 20364,
-    "saves": 20033,
-    "comments": 743,
+    "downloads": 19531,
+    "likes": 6926,
+    "prints": 20427,
+    "saves": 20083,
+    "comments": 746,
     "picked": false,
     "published": "2026-05-05",
     "tags": [
@@ -20065,11 +21154,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2760721": {
-    "downloads": 14005,
-    "likes": 7070,
-    "prints": 8144,
-    "saves": 22430,
-    "comments": 528,
+    "downloads": 14064,
+    "likes": 7085,
+    "prints": 8175,
+    "saves": 22510,
+    "comments": 530,
     "picked": false,
     "published": "2026-05-05",
     "tags": [
@@ -20091,10 +21180,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2765603": {
-    "downloads": 14463,
-    "likes": 4869,
-    "prints": 9869,
-    "saves": 17454,
+    "downloads": 14543,
+    "likes": 4878,
+    "prints": 9918,
+    "saves": 17510,
     "comments": 530,
     "picked": false,
     "published": "2026-05-06",
@@ -20116,10 +21205,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2768774": {
-    "downloads": 5789,
-    "likes": 5364,
-    "prints": 3661,
-    "saves": 17400,
+    "downloads": 5806,
+    "likes": 5370,
+    "prints": 3668,
+    "saves": 17463,
     "comments": 235,
     "picked": false,
     "published": "2026-05-07",
@@ -20140,11 +21229,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2769549": {
-    "downloads": 2801,
-    "likes": 2544,
-    "prints": 1613,
-    "saves": 7841,
-    "comments": 118,
+    "downloads": 2841,
+    "likes": 2565,
+    "prints": 1628,
+    "saves": 7898,
+    "comments": 119,
     "picked": false,
     "published": "2026-05-07",
     "tags": [
@@ -20160,11 +21249,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2771293": {
-    "downloads": 9929,
-    "likes": 3318,
-    "prints": 7930,
-    "saves": 10171,
-    "comments": 340,
+    "downloads": 9982,
+    "likes": 3327,
+    "prints": 7961,
+    "saves": 10201,
+    "comments": 342,
     "picked": false,
     "published": "2026-05-08",
     "tags": [
@@ -20199,11 +21288,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2772314": {
-    "downloads": 7409,
-    "likes": 2538,
-    "prints": 4910,
-    "saves": 8171,
-    "comments": 398,
+    "downloads": 7456,
+    "likes": 2549,
+    "prints": 4926,
+    "saves": 8192,
+    "comments": 399,
     "picked": false,
     "published": "2026-05-08",
     "tags": [
@@ -20277,10 +21366,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2775505": {
-    "downloads": 15540,
+    "downloads": 15546,
     "likes": 3521,
-    "prints": 9878,
-    "saves": 8933,
+    "prints": 9881,
+    "saves": 8932,
     "comments": 555,
     "picked": false,
     "published": "2026-05-09",
@@ -20313,11 +21402,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2777068": {
-    "downloads": 39785,
-    "likes": 17204,
-    "prints": 30128,
-    "saves": 53016,
-    "comments": 1750,
+    "downloads": 39913,
+    "likes": 17230,
+    "prints": 30205,
+    "saves": 53126,
+    "comments": 1752,
     "picked": false,
     "published": "2026-05-09",
     "tags": [
@@ -20347,11 +21436,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2783407": {
-    "downloads": 19265,
-    "likes": 14918,
-    "prints": 13605,
-    "saves": 60354,
-    "comments": 731,
+    "downloads": 19379,
+    "likes": 14989,
+    "prints": 13673,
+    "saves": 60669,
+    "comments": 739,
     "picked": false,
     "published": "2026-05-10",
     "tags": [
@@ -20384,11 +21473,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2783835": {
-    "downloads": 32813,
-    "likes": 8606,
-    "prints": 30235,
-    "saves": 28691,
-    "comments": 1928,
+    "downloads": 32928,
+    "likes": 8627,
+    "prints": 30321,
+    "saves": 28768,
+    "comments": 1930,
     "picked": false,
     "published": "2026-05-10",
     "tags": [
@@ -20406,10 +21495,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2786539": {
-    "downloads": 9280,
-    "likes": 4662,
+    "downloads": 9296,
+    "likes": 4667,
     "prints": 4639,
-    "saves": 15636,
+    "saves": 15671,
     "comments": 166,
     "picked": false,
     "published": "2026-05-11",
@@ -20432,11 +21521,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2787704": {
-    "downloads": 22870,
-    "likes": 12949,
-    "prints": 22350,
-    "saves": 39143,
-    "comments": 1290,
+    "downloads": 22964,
+    "likes": 12961,
+    "prints": 22408,
+    "saves": 39227,
+    "comments": 1299,
     "picked": false,
     "published": "2026-05-11",
     "tags": [
@@ -20462,10 +21551,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2787968": {
-    "downloads": 3449,
-    "likes": 3433,
-    "prints": 2203,
-    "saves": 11256,
+    "downloads": 3467,
+    "likes": 3442,
+    "prints": 2213,
+    "saves": 11283,
     "comments": 224,
     "picked": false,
     "published": "2026-05-11",
@@ -20501,10 +21590,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2797512": {
-    "downloads": 2962,
-    "likes": 2957,
-    "prints": 3105,
-    "saves": 7018,
+    "downloads": 2984,
+    "likes": 2970,
+    "prints": 3118,
+    "saves": 7060,
     "comments": 179,
     "picked": false,
     "published": "2026-05-14",
@@ -20534,10 +21623,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2798524": {
-    "downloads": 901,
-    "likes": 1259,
+    "downloads": 905,
+    "likes": 1263,
     "prints": 473,
-    "saves": 3523,
+    "saves": 3532,
     "comments": 30,
     "picked": false,
     "published": "2026-05-14",
@@ -20557,11 +21646,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2801530": {
-    "downloads": 3339,
-    "likes": 3430,
-    "prints": 1850,
-    "saves": 10806,
-    "comments": 301,
+    "downloads": 3387,
+    "likes": 3448,
+    "prints": 1872,
+    "saves": 10890,
+    "comments": 304,
     "picked": false,
     "published": "2026-05-14",
     "tags": [
@@ -20596,10 +21685,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2801921": {
-    "downloads": 2474,
+    "downloads": 2477,
     "likes": 1071,
-    "prints": 2284,
-    "saves": 3256,
+    "prints": 2286,
+    "saves": 3265,
     "comments": 167,
     "picked": false,
     "published": "2026-05-14",
@@ -20635,10 +21724,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2802730": {
-    "downloads": 12779,
-    "likes": 11702,
-    "prints": 6288,
-    "saves": 36059,
+    "downloads": 12839,
+    "likes": 11726,
+    "prints": 6313,
+    "saves": 36174,
     "comments": 398,
     "picked": true,
     "published": "2026-05-15",
@@ -20700,10 +21789,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2811814": {
-    "downloads": 11055,
-    "likes": 5296,
-    "prints": 4656,
-    "saves": 16692,
+    "downloads": 11068,
+    "likes": 5297,
+    "prints": 4667,
+    "saves": 16696,
     "comments": 91,
     "picked": false,
     "published": "2026-05-17",
@@ -20732,11 +21821,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2812978": {
-    "downloads": 9951,
-    "likes": 3271,
-    "prints": 2761,
-    "saves": 10522,
-    "comments": 182,
+    "downloads": 9987,
+    "likes": 3279,
+    "prints": 2776,
+    "saves": 10546,
+    "comments": 183,
     "picked": false,
     "published": "2026-05-17",
     "tags": [
@@ -20757,11 +21846,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2814241": {
-    "downloads": 22914,
-    "likes": 11867,
-    "prints": 18798,
-    "saves": 21498,
-    "comments": 799,
+    "downloads": 22981,
+    "likes": 11886,
+    "prints": 18840,
+    "saves": 21527,
+    "comments": 803,
     "picked": false,
     "published": "2026-05-17",
     "tags": [
@@ -20779,11 +21868,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2815671": {
-    "downloads": 9926,
-    "likes": 3714,
-    "prints": 8271,
-    "saves": 12527,
-    "comments": 402,
+    "downloads": 9989,
+    "likes": 3729,
+    "prints": 8305,
+    "saves": 12583,
+    "comments": 407,
     "picked": false,
     "published": "2026-05-18",
     "tags": [
@@ -20809,11 +21898,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2815953": {
-    "downloads": 6172,
-    "likes": 2376,
-    "prints": 4078,
-    "saves": 9013,
-    "comments": 253,
+    "downloads": 6207,
+    "likes": 2385,
+    "prints": 4103,
+    "saves": 9046,
+    "comments": 255,
     "picked": false,
     "published": "2026-05-18",
     "tags": [
@@ -20848,9 +21937,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2821771": {
-    "downloads": 4664,
+    "downloads": 4666,
     "likes": 545,
-    "prints": 3110,
+    "prints": 3111,
     "saves": 1240,
     "comments": 119,
     "picked": false,
@@ -20867,10 +21956,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2822595": {
-    "downloads": 8094,
+    "downloads": 8115,
     "likes": 5429,
-    "prints": 6276,
-    "saves": 18724,
+    "prints": 6292,
+    "saves": 18749,
     "comments": 414,
     "picked": false,
     "published": "2026-05-19",
@@ -20906,11 +21995,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2830160": {
-    "downloads": 2614,
-    "likes": 2552,
-    "prints": 1679,
-    "saves": 6108,
-    "comments": 222,
+    "downloads": 2627,
+    "likes": 2555,
+    "prints": 1682,
+    "saves": 6124,
+    "comments": 224,
     "picked": false,
     "published": "2026-05-21",
     "tags": [
@@ -20926,10 +22015,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2830492": {
-    "downloads": 5363,
-    "likes": 3590,
-    "prints": 2137,
-    "saves": 13072,
+    "downloads": 5400,
+    "likes": 3607,
+    "prints": 2152,
+    "saves": 13136,
     "comments": 216,
     "picked": false,
     "published": "2026-05-21",
@@ -20959,12 +22048,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "2830971": {
+    "downloads": 26850,
+    "likes": 10635,
+    "prints": 20021,
+    "saves": 35114,
+    "comments": 1427,
+    "picked": false,
+    "published": "2026-05-21",
+    "tags": [
+      "toy",
+      "fidget",
+      "animal",
+      "baby",
+      "bird",
+      "penguin",
+      "roly poly",
+      "tumbler",
+      "wobble",
+      "cute",
+      "minimalist",
+      "nursery",
+      "kids",
+      "mini",
+      "physics",
+      "stem",
+      "educational",
+      "no ams",
+      "multipart",
+      "self righting toy",
+      "desktop",
+      "shelf",
+      "decoration",
+      "deko"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "2833249": {
-    "downloads": 237,
+    "downloads": 244,
     "likes": 186,
-    "prints": 165,
-    "saves": 586,
-    "comments": 23,
+    "prints": 167,
+    "saves": 590,
+    "comments": 24,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -20980,11 +22108,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2833854": {
-    "downloads": 2122,
-    "likes": 2077,
-    "prints": 1081,
-    "saves": 6006,
-    "comments": 147,
+    "downloads": 2123,
+    "likes": 2078,
+    "prints": 1082,
+    "saves": 6008,
+    "comments": 148,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -21018,11 +22146,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2835386": {
-    "downloads": 10544,
-    "likes": 3315,
-    "prints": 9446,
-    "saves": 9177,
-    "comments": 346,
+    "downloads": 10615,
+    "likes": 3323,
+    "prints": 9503,
+    "saves": 9225,
+    "comments": 347,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -21055,11 +22183,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2835851": {
-    "downloads": 1223,
-    "likes": 1178,
-    "prints": 371,
-    "saves": 3663,
-    "comments": 47,
+    "downloads": 1231,
+    "likes": 1187,
+    "prints": 375,
+    "saves": 3686,
+    "comments": 48,
     "picked": false,
     "published": "2026-05-22",
     "tags": [
@@ -21079,10 +22207,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2837551": {
-    "downloads": 1031,
-    "likes": 707,
-    "prints": 862,
-    "saves": 2060,
+    "downloads": 1039,
+    "likes": 712,
+    "prints": 864,
+    "saves": 2080,
     "comments": 30,
     "picked": false,
     "published": "2026-05-23",
@@ -21112,11 +22240,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2839540": {
-    "downloads": 10255,
-    "likes": 3520,
-    "prints": 6998,
-    "saves": 8026,
-    "comments": 649,
+    "downloads": 10362,
+    "likes": 3552,
+    "prints": 7052,
+    "saves": 8079,
+    "comments": 654,
     "picked": false,
     "published": "2026-05-23",
     "tags": [
@@ -21132,10 +22260,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2841083": {
-    "downloads": 399,
-    "likes": 425,
+    "downloads": 400,
+    "likes": 426,
     "prints": 197,
-    "saves": 1034,
+    "saves": 1041,
     "comments": 13,
     "picked": false,
     "published": "2026-05-24",
@@ -21154,11 +22282,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2842526": {
-    "downloads": 3507,
-    "likes": 1019,
-    "prints": 3425,
-    "saves": 3797,
-    "comments": 112,
+    "downloads": 3529,
+    "likes": 1026,
+    "prints": 3436,
+    "saves": 3820,
+    "comments": 113,
     "picked": false,
     "published": "2026-05-24",
     "tags": [
@@ -21177,38 +22305,24 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2844257": {
-    "downloads": 3108,
+    "downloads": 3111,
     "likes": 2244,
-    "prints": 2247,
+    "prints": 2249,
     "saves": 8546,
-    "comments": 179,
+    "comments": 180,
     "picked": false,
     "published": "2026-05-24",
     "tags": [
-      "trex",
-      "rex",
       "dinosaur",
-      "dino",
-      "tech",
-      "support",
-      "programmer",
-      "coder",
-      "hacker",
-      "nerd",
-      "geek",
       "computer",
-      "keyboard",
-      "funny",
       "meme",
-      "desk",
       "toy",
-      "accessory",
       "office",
-      "workspace",
-      "glasses",
-      "cute",
-      "animal",
-      "jurassic"
+      "toy",
+      "monitor",
+      "topper",
+      "t-rex",
+      "sitters"
     ],
     "cats": [
       "Characters",
@@ -21216,11 +22330,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2845609": {
-    "downloads": 17547,
-    "likes": 13266,
-    "prints": 7962,
-    "saves": 41196,
-    "comments": 1311,
+    "downloads": 17604,
+    "likes": 13293,
+    "prints": 7982,
+    "saves": 41328,
+    "comments": 1313,
     "picked": true,
     "published": "2026-05-25",
     "tags": [
@@ -21255,11 +22369,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2845840": {
-    "downloads": 13889,
-    "likes": 6470,
-    "prints": 13643,
-    "saves": 21054,
-    "comments": 961,
+    "downloads": 13979,
+    "likes": 6485,
+    "prints": 13705,
+    "saves": 21161,
+    "comments": 965,
     "picked": false,
     "published": "2026-05-25",
     "tags": [
@@ -21279,11 +22393,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2845870": {
-    "downloads": 15975,
-    "likes": 6996,
-    "prints": 15319,
-    "saves": 27894,
-    "comments": 622,
+    "downloads": 16074,
+    "likes": 7016,
+    "prints": 15380,
+    "saves": 27999,
+    "comments": 628,
     "picked": false,
     "published": "2026-05-25",
     "tags": [
@@ -21310,11 +22424,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2851979": {
-    "downloads": 17580,
-    "likes": 12062,
-    "prints": 15961,
-    "saves": 43127,
-    "comments": 791,
+    "downloads": 17782,
+    "likes": 12128,
+    "prints": 16099,
+    "saves": 43382,
+    "comments": 793,
     "picked": false,
     "published": "2026-05-26",
     "tags": [
@@ -21332,11 +22446,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2856174": {
-    "downloads": 93891,
-    "likes": 26995,
-    "prints": 80974,
-    "saves": 86498,
-    "comments": 3500,
+    "downloads": 94474,
+    "likes": 27094,
+    "prints": 81315,
+    "saves": 86908,
+    "comments": 3516,
     "picked": false,
     "published": "2026-05-27",
     "tags": [
@@ -21356,10 +22470,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2859103": {
-    "downloads": 9715,
-    "likes": 3577,
-    "prints": 5379,
-    "saves": 9476,
+    "downloads": 9782,
+    "likes": 3588,
+    "prints": 5420,
+    "saves": 9503,
     "comments": 422,
     "picked": false,
     "published": "2026-05-28",
@@ -21379,10 +22493,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2861823": {
-    "downloads": 8094,
-    "likes": 2191,
-    "prints": 8190,
-    "saves": 5567,
+    "downloads": 8105,
+    "likes": 2193,
+    "prints": 8197,
+    "saves": 5571,
     "comments": 357,
     "picked": false,
     "published": "2026-05-29",
@@ -21418,10 +22532,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2862015": {
-    "downloads": 455,
-    "likes": 573,
-    "prints": 358,
-    "saves": 1866,
+    "downloads": 457,
+    "likes": 574,
+    "prints": 359,
+    "saves": 1870,
     "comments": 39,
     "picked": false,
     "published": "2026-05-29",
@@ -21460,7 +22574,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 112,
     "likes": 204,
     "prints": 50,
-    "saves": 622,
+    "saves": 626,
     "comments": 1,
     "picked": false,
     "published": "2026-05-29",
@@ -21490,10 +22604,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2863505": {
-    "downloads": 2861,
-    "likes": 1623,
-    "prints": 2007,
-    "saves": 5551,
+    "downloads": 2887,
+    "likes": 1628,
+    "prints": 2020,
+    "saves": 5579,
     "comments": 68,
     "picked": false,
     "published": "2026-05-29",
@@ -21511,10 +22625,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2864475": {
-    "downloads": 12397,
-    "likes": 6534,
-    "prints": 9435,
-    "saves": 20488,
+    "downloads": 12501,
+    "likes": 6563,
+    "prints": 9479,
+    "saves": 20578,
     "comments": 441,
     "picked": false,
     "published": "2026-05-29",
@@ -21534,10 +22648,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2864973": {
-    "downloads": 2835,
-    "likes": 2286,
-    "prints": 1713,
-    "saves": 6082,
+    "downloads": 2840,
+    "likes": 2287,
+    "prints": 1714,
+    "saves": 6087,
     "comments": 214,
     "picked": false,
     "published": "2026-05-30",
@@ -21565,10 +22679,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2865905": {
-    "downloads": 267,
-    "likes": 215,
-    "prints": 135,
-    "saves": 578,
+    "downloads": 271,
+    "likes": 216,
+    "prints": 136,
+    "saves": 579,
     "comments": 13,
     "picked": false,
     "published": "2026-05-30",
@@ -21604,10 +22718,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2868512": {
-    "downloads": 2768,
-    "likes": 3770,
-    "prints": 2104,
-    "saves": 11234,
+    "downloads": 2772,
+    "likes": 3773,
+    "prints": 2105,
+    "saves": 11243,
     "comments": 163,
     "picked": false,
     "published": "2026-05-30",
@@ -21643,10 +22757,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2868647": {
-    "downloads": 10094,
-    "likes": 3522,
-    "prints": 4951,
-    "saves": 12452,
+    "downloads": 10146,
+    "likes": 3532,
+    "prints": 4976,
+    "saves": 12487,
     "comments": 64,
     "picked": false,
     "published": "2026-05-30",
@@ -21674,10 +22788,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2868977": {
-    "downloads": 1052,
-    "likes": 859,
-    "prints": 711,
-    "saves": 3188,
+    "downloads": 1057,
+    "likes": 862,
+    "prints": 716,
+    "saves": 3191,
     "comments": 35,
     "picked": false,
     "published": "2026-05-31",
@@ -21698,11 +22812,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2869418": {
-    "downloads": 10871,
-    "likes": 4570,
-    "prints": 9706,
-    "saves": 12788,
-    "comments": 622,
+    "downloads": 10918,
+    "likes": 4580,
+    "prints": 9738,
+    "saves": 12839,
+    "comments": 623,
     "picked": false,
     "published": "2026-05-31",
     "tags": [
@@ -21724,10 +22838,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2870508": {
-    "downloads": 1452,
+    "downloads": 1464,
     "likes": 1714,
-    "prints": 848,
-    "saves": 5045,
+    "prints": 853,
+    "saves": 5053,
     "comments": 86,
     "picked": false,
     "published": "2026-05-31",
@@ -21752,11 +22866,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2872552": {
-    "downloads": 8478,
-    "likes": 5115,
-    "prints": 5276,
-    "saves": 16031,
-    "comments": 260,
+    "downloads": 8508,
+    "likes": 5126,
+    "prints": 5298,
+    "saves": 16072,
+    "comments": 261,
     "picked": false,
     "published": "2026-05-31",
     "tags": [
@@ -21791,10 +22905,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2872917": {
-    "downloads": 355,
-    "likes": 411,
-    "prints": 138,
-    "saves": 1120,
+    "downloads": 358,
+    "likes": 414,
+    "prints": 139,
+    "saves": 1126,
     "comments": 27,
     "picked": false,
     "published": "2026-05-31",
@@ -21830,11 +22944,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2873592": {
-    "downloads": 3310,
-    "likes": 4708,
-    "prints": 2520,
-    "saves": 13576,
-    "comments": 293,
+    "downloads": 3345,
+    "likes": 4718,
+    "prints": 2539,
+    "saves": 13623,
+    "comments": 300,
     "picked": false,
     "published": "2026-06-01",
     "tags": [
@@ -21854,11 +22968,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2875932": {
-    "downloads": 20412,
-    "likes": 3617,
-    "prints": 20731,
-    "saves": 10847,
-    "comments": 1084,
+    "downloads": 20501,
+    "likes": 3626,
+    "prints": 20788,
+    "saves": 10885,
+    "comments": 1087,
     "picked": false,
     "published": "2026-06-01",
     "tags": [
@@ -21893,11 +23007,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2876412": {
-    "downloads": 3987,
-    "likes": 1692,
-    "prints": 2947,
-    "saves": 5719,
-    "comments": 356,
+    "downloads": 4031,
+    "likes": 1698,
+    "prints": 2971,
+    "saves": 5739,
+    "comments": 360,
     "picked": false,
     "published": "2026-06-01",
     "tags": [
@@ -21932,10 +23046,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2876996": {
-    "downloads": 28769,
-    "likes": 11164,
-    "prints": 12114,
-    "saves": 44544,
+    "downloads": 28923,
+    "likes": 11202,
+    "prints": 12168,
+    "saves": 44697,
     "comments": 391,
     "picked": false,
     "published": "2026-06-01",
@@ -21971,11 +23085,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2885863": {
-    "downloads": 51623,
-    "likes": 12285,
-    "prints": 44977,
-    "saves": 36992,
-    "comments": 2446,
+    "downloads": 51709,
+    "likes": 12294,
+    "prints": 45027,
+    "saves": 37032,
+    "comments": 2451,
     "picked": false,
     "published": "2026-06-03",
     "tags": [
@@ -22000,10 +23114,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2892860": {
-    "downloads": 646,
-    "likes": 512,
-    "prints": 251,
-    "saves": 1396,
+    "downloads": 651,
+    "likes": 514,
+    "prints": 254,
+    "saves": 1404,
     "comments": 9,
     "picked": false,
     "published": "2026-06-05",
@@ -22039,11 +23153,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2902493": {
-    "downloads": 1919,
-    "likes": 2301,
-    "prints": 1371,
-    "saves": 7401,
-    "comments": 172,
+    "downloads": 1941,
+    "likes": 2309,
+    "prints": 1383,
+    "saves": 7439,
+    "comments": 175,
     "picked": false,
     "published": "2026-06-07",
     "tags": [
@@ -22078,10 +23192,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2909692": {
-    "downloads": 15565,
+    "downloads": 15587,
     "likes": 9906,
-    "prints": 14114,
-    "saves": 34471,
+    "prints": 14122,
+    "saves": 34491,
     "comments": 1312,
     "picked": true,
     "published": "2026-06-09",
@@ -22113,10 +23227,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2914435": {
-    "downloads": 569,
+    "downloads": 570,
     "likes": 425,
     "prints": 419,
-    "saves": 1198,
+    "saves": 1206,
     "comments": 8,
     "picked": false,
     "published": "2026-06-10",
@@ -22184,10 +23298,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2919430": {
-    "downloads": 3755,
-    "likes": 2437,
-    "prints": 2750,
-    "saves": 7682,
+    "downloads": 3762,
+    "likes": 2439,
+    "prints": 2753,
+    "saves": 7697,
     "comments": 216,
     "picked": false,
     "published": "2026-06-11",
@@ -22223,11 +23337,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2919882": {
-    "downloads": 13546,
-    "likes": 3902,
-    "prints": 9964,
-    "saves": 12616,
-    "comments": 359,
+    "downloads": 13624,
+    "likes": 3913,
+    "prints": 10012,
+    "saves": 12654,
+    "comments": 362,
     "picked": false,
     "published": "2026-06-11",
     "tags": [
@@ -22251,11 +23365,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2926008": {
-    "downloads": 8946,
-    "likes": 7661,
-    "prints": 8788,
-    "saves": 22535,
-    "comments": 402,
+    "downloads": 8988,
+    "likes": 7678,
+    "prints": 8816,
+    "saves": 22586,
+    "comments": 404,
     "picked": false,
     "published": "2026-06-13",
     "tags": [
@@ -22272,10 +23386,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2927155": {
-    "downloads": 1990,
-    "likes": 845,
-    "prints": 1921,
-    "saves": 3425,
+    "downloads": 2002,
+    "likes": 847,
+    "prints": 1929,
+    "saves": 3438,
     "comments": 90,
     "picked": false,
     "published": "2026-06-13",
@@ -22302,11 +23416,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2927689": {
-    "downloads": 2939,
-    "likes": 3454,
-    "prints": 2093,
-    "saves": 11258,
-    "comments": 61,
+    "downloads": 2982,
+    "likes": 3481,
+    "prints": 2113,
+    "saves": 11354,
+    "comments": 62,
     "picked": false,
     "published": "2026-06-13",
     "tags": [
@@ -22320,11 +23434,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2928245": {
-    "downloads": 3909,
-    "likes": 3096,
-    "prints": 3393,
-    "saves": 6589,
-    "comments": 285,
+    "downloads": 3958,
+    "likes": 3103,
+    "prints": 3430,
+    "saves": 6614,
+    "comments": 287,
     "picked": false,
     "published": "2026-06-13",
     "tags": [
@@ -22349,11 +23463,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2934729": {
-    "downloads": 9497,
-    "likes": 3911,
-    "prints": 4481,
-    "saves": 15769,
-    "comments": 199,
+    "downloads": 9584,
+    "likes": 3931,
+    "prints": 4525,
+    "saves": 15843,
+    "comments": 201,
     "picked": false,
     "published": "2026-06-15",
     "tags": [
@@ -22373,11 +23487,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2944469": {
-    "downloads": 821,
-    "likes": 915,
-    "prints": 336,
-    "saves": 2812,
-    "comments": 31,
+    "downloads": 826,
+    "likes": 922,
+    "prints": 338,
+    "saves": 2824,
+    "comments": 34,
     "picked": false,
     "published": "2026-06-17",
     "tags": [
@@ -22396,11 +23510,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2944726": {
-    "downloads": 21167,
-    "likes": 9413,
-    "prints": 14646,
-    "saves": 25979,
-    "comments": 603,
+    "downloads": 21229,
+    "likes": 9428,
+    "prints": 14687,
+    "saves": 26031,
+    "comments": 606,
     "picked": false,
     "published": "2026-06-17",
     "tags": [
@@ -22420,9 +23534,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "2945633": {
     "downloads": 126,
-    "likes": 449,
+    "likes": 450,
     "prints": 48,
-    "saves": 952,
+    "saves": 954,
     "comments": 39,
     "picked": false,
     "published": "2026-06-17",
@@ -22445,11 +23559,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2953328": {
-    "downloads": 1724,
-    "likes": 2129,
-    "prints": 1346,
-    "saves": 6167,
-    "comments": 83,
+    "downloads": 1741,
+    "likes": 2139,
+    "prints": 1356,
+    "saves": 6197,
+    "comments": 84,
     "picked": false,
     "published": "2026-06-19",
     "tags": [
@@ -22475,10 +23589,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2955037": {
-    "downloads": 9484,
-    "likes": 8102,
-    "prints": 7669,
-    "saves": 32993,
+    "downloads": 9503,
+    "likes": 8107,
+    "prints": 7678,
+    "saves": 33018,
     "comments": 614,
     "picked": false,
     "published": "2026-06-20",
@@ -22514,10 +23628,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2956325": {
-    "downloads": 1849,
-    "likes": 443,
-    "prints": 1624,
-    "saves": 1192,
+    "downloads": 1853,
+    "likes": 444,
+    "prints": 1627,
+    "saves": 1195,
     "comments": 110,
     "picked": false,
     "published": "2026-06-20",
@@ -22553,11 +23667,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2968430": {
-    "downloads": 17728,
-    "likes": 5172,
-    "prints": 14252,
-    "saves": 18537,
-    "comments": 509,
+    "downloads": 17885,
+    "likes": 5193,
+    "prints": 14353,
+    "saves": 18643,
+    "comments": 514,
     "picked": false,
     "published": "2026-06-23",
     "tags": [
@@ -22578,11 +23692,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2968905": {
-    "downloads": 4673,
-    "likes": 3023,
-    "prints": 3558,
-    "saves": 11901,
-    "comments": 215,
+    "downloads": 4755,
+    "likes": 3047,
+    "prints": 3588,
+    "saves": 12000,
+    "comments": 218,
     "picked": false,
     "published": "2026-06-23",
     "tags": [
@@ -22596,7 +23710,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2970159": {
-    "downloads": 69,
+    "downloads": 70,
     "likes": 112,
     "prints": 70,
     "saves": 429,
@@ -22635,10 +23749,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2983933": {
-    "downloads": 4186,
-    "likes": 1957,
-    "prints": 3614,
-    "saves": 4482,
+    "downloads": 4204,
+    "likes": 1960,
+    "prints": 3623,
+    "saves": 4498,
     "comments": 178,
     "picked": false,
     "published": "2026-06-27",
@@ -22674,11 +23788,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2984861": {
-    "downloads": 22279,
-    "likes": 4688,
-    "prints": 23296,
-    "saves": 14152,
-    "comments": 1189,
+    "downloads": 22388,
+    "likes": 4698,
+    "prints": 23376,
+    "saves": 14181,
+    "comments": 1192,
     "picked": false,
     "published": "2026-06-28",
     "tags": [
@@ -22713,10 +23827,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2989019": {
-    "downloads": 1776,
-    "likes": 366,
-    "prints": 1619,
-    "saves": 905,
+    "downloads": 1784,
+    "likes": 368,
+    "prints": 1623,
+    "saves": 910,
     "comments": 106,
     "picked": false,
     "published": "2026-06-29",
@@ -22752,11 +23866,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2989492": {
-    "downloads": 20807,
+    "downloads": 20811,
     "likes": 11524,
-    "prints": 21981,
-    "saves": 37205,
-    "comments": 2573,
+    "prints": 21983,
+    "saves": 37203,
+    "comments": 2575,
     "picked": false,
     "published": "2026-06-29",
     "tags": [
@@ -22791,11 +23905,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2991458": {
-    "downloads": 16449,
-    "likes": 6535,
-    "prints": 12503,
-    "saves": 27087,
-    "comments": 464,
+    "downloads": 16609,
+    "likes": 6567,
+    "prints": 12599,
+    "saves": 27222,
+    "comments": 467,
     "picked": false,
     "published": "2026-06-29",
     "tags": [
@@ -22830,9 +23944,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2992041": {
-    "downloads": 169,
+    "downloads": 170,
     "likes": 101,
-    "prints": 186,
+    "prints": 187,
     "saves": 305,
     "comments": 16,
     "picked": false,
@@ -22869,11 +23983,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "2999228": {
-    "downloads": 66634,
-    "likes": 12503,
-    "prints": 54521,
-    "saves": 44020,
-    "comments": 2681,
+    "downloads": 67160,
+    "likes": 12548,
+    "prints": 54826,
+    "saves": 44257,
+    "comments": 2695,
     "picked": false,
     "published": "2026-07-01",
     "tags": [
@@ -22906,11 +24020,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3000181": {
-    "downloads": 15704,
-    "likes": 7983,
-    "prints": 14440,
-    "saves": 25625,
-    "comments": 475,
+    "downloads": 15872,
+    "likes": 8041,
+    "prints": 14550,
+    "saves": 25793,
+    "comments": 482,
     "picked": false,
     "published": "2026-07-01",
     "tags": [
@@ -22938,11 +24052,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3002104": {
-    "downloads": 681,
-    "likes": 720,
+    "downloads": 684,
+    "likes": 723,
     "prints": 326,
-    "saves": 2161,
-    "comments": 60,
+    "saves": 2172,
+    "comments": 62,
     "picked": false,
     "published": "2026-07-02",
     "tags": [
@@ -22974,10 +24088,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3002583": {
-    "downloads": 111,
-    "likes": 210,
+    "downloads": 113,
+    "likes": 211,
     "prints": 27,
-    "saves": 658,
+    "saves": 666,
     "comments": 2,
     "picked": false,
     "published": "2026-07-02",
@@ -22996,11 +24110,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3003734": {
-    "downloads": 21395,
-    "likes": 5165,
-    "prints": 18409,
-    "saves": 17673,
-    "comments": 871,
+    "downloads": 21791,
+    "likes": 5225,
+    "prints": 18655,
+    "saves": 17942,
+    "comments": 883,
     "picked": false,
     "published": "2026-07-02",
     "tags": [
@@ -23029,11 +24143,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3003957": {
-    "downloads": 15436,
-    "likes": 10004,
-    "prints": 10783,
-    "saves": 28526,
-    "comments": 392,
+    "downloads": 15604,
+    "likes": 10064,
+    "prints": 10879,
+    "saves": 28750,
+    "comments": 394,
     "picked": false,
     "published": "2026-07-02",
     "tags": [
@@ -23056,10 +24170,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3005569": {
-    "downloads": 1249,
-    "likes": 556,
-    "prints": 932,
-    "saves": 1386,
+    "downloads": 1264,
+    "likes": 558,
+    "prints": 940,
+    "saves": 1397,
     "comments": 45,
     "picked": false,
     "published": "2026-07-03",
@@ -23084,11 +24198,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3005631": {
-    "downloads": 21858,
-    "likes": 9212,
-    "prints": 19267,
-    "saves": 27659,
-    "comments": 1356,
+    "downloads": 22140,
+    "likes": 9273,
+    "prints": 19467,
+    "saves": 27856,
+    "comments": 1365,
     "picked": false,
     "published": "2026-07-03",
     "tags": [
@@ -23116,11 +24230,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3017754": {
-    "downloads": 7559,
-    "likes": 6103,
-    "prints": 7529,
-    "saves": 17511,
-    "comments": 599,
+    "downloads": 7615,
+    "likes": 6119,
+    "prints": 7563,
+    "saves": 17582,
+    "comments": 601,
     "picked": false,
     "published": "2026-07-06",
     "tags": [
@@ -23135,10 +24249,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3017967": {
-    "downloads": 499,
+    "downloads": 507,
     "likes": 384,
-    "prints": 275,
-    "saves": 1191,
+    "prints": 277,
+    "saves": 1199,
     "comments": 31,
     "picked": false,
     "published": "2026-07-06",
@@ -23169,11 +24283,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3025314": {
-    "downloads": 8812,
-    "likes": 5855,
-    "prints": 7572,
-    "saves": 26796,
-    "comments": 604,
+    "downloads": 8843,
+    "likes": 5873,
+    "prints": 7589,
+    "saves": 26875,
+    "comments": 605,
     "picked": false,
     "published": "2026-07-08",
     "tags": [
@@ -23193,11 +24307,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3025327": {
-    "downloads": 2815,
-    "likes": 3052,
-    "prints": 2001,
-    "saves": 11100,
-    "comments": 236,
+    "downloads": 2840,
+    "likes": 3074,
+    "prints": 2019,
+    "saves": 11170,
+    "comments": 237,
     "picked": false,
     "published": "2026-07-08",
     "tags": [
@@ -23225,11 +24339,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3037751": {
-    "downloads": 6796,
-    "likes": 2293,
-    "prints": 6812,
-    "saves": 8169,
-    "comments": 456,
+    "downloads": 6833,
+    "likes": 2301,
+    "prints": 6836,
+    "saves": 8185,
+    "comments": 457,
     "picked": false,
     "published": "2026-07-11",
     "tags": [
@@ -23263,12 +24377,51 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3057744": {
+    "downloads": 15168,
+    "likes": 5636,
+    "prints": 10308,
+    "saves": 25204,
+    "comments": 380,
+    "picked": false,
+    "published": "2026-07-16",
+    "tags": [
+      "laptop",
+      "stand",
+      "vertical",
+      "accessories",
+      "accesory",
+      "tablet",
+      "kindle",
+      "ipad",
+      "smartphone",
+      "iphone",
+      "phone",
+      "holder",
+      "macbook",
+      "air",
+      "macbook air",
+      "macbook pro",
+      "17mm",
+      "20mm",
+      "22mm",
+      "25mm",
+      "organizer",
+      "organiser",
+      "customizable",
+      "customisable"
+    ],
+    "cats": [
+      "Office",
+      "Household"
+    ]
+  },
   "3057768": {
-    "downloads": 29762,
-    "likes": 7138,
-    "prints": 24935,
-    "saves": 22166,
-    "comments": 959,
+    "downloads": 29853,
+    "likes": 7141,
+    "prints": 24992,
+    "saves": 22207,
+    "comments": 964,
     "picked": false,
     "published": "2026-07-16",
     "tags": [
@@ -23300,10 +24453,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3064326": {
-    "downloads": 1511,
-    "likes": 1447,
-    "prints": 990,
-    "saves": 5787,
+    "downloads": 1515,
+    "likes": 1450,
+    "prints": 993,
+    "saves": 5807,
     "comments": 65,
     "picked": false,
     "published": "2026-07-18",
@@ -23335,11 +24488,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3065690": {
-    "downloads": 4598,
-    "likes": 2320,
-    "prints": 2606,
-    "saves": 7244,
-    "comments": 155,
+    "downloads": 4686,
+    "likes": 2359,
+    "prints": 2641,
+    "saves": 7347,
+    "comments": 158,
     "picked": false,
     "published": "2026-07-18",
     "tags": [],
@@ -23349,11 +24502,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3066088": {
-    "downloads": 30188,
-    "likes": 19359,
-    "prints": 21559,
-    "saves": 71629,
-    "comments": 1481,
+    "downloads": 30438,
+    "likes": 19457,
+    "prints": 21700,
+    "saves": 72076,
+    "comments": 1500,
     "picked": false,
     "published": "2026-07-18",
     "tags": [
@@ -23375,10 +24528,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3070580": {
-    "downloads": 521,
-    "likes": 564,
-    "prints": 223,
-    "saves": 1710,
+    "downloads": 530,
+    "likes": 569,
+    "prints": 227,
+    "saves": 1728,
     "comments": 11,
     "picked": false,
     "published": "2026-07-19",
@@ -23401,11 +24554,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3072296": {
-    "downloads": 726,
-    "likes": 477,
-    "prints": 264,
-    "saves": 1003,
-    "comments": 160,
+    "downloads": 737,
+    "likes": 481,
+    "prints": 269,
+    "saves": 1017,
+    "comments": 163,
     "picked": false,
     "published": "2026-07-20",
     "tags": [
@@ -23423,10 +24576,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3073391": {
-    "downloads": 2867,
-    "likes": 1441,
-    "prints": 1812,
-    "saves": 5537,
+    "downloads": 2915,
+    "likes": 1456,
+    "prints": 1833,
+    "saves": 5577,
     "comments": 72,
     "picked": false,
     "published": "2026-07-20",
@@ -23448,11 +24601,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3075445": {
-    "downloads": 8239,
-    "likes": 4162,
-    "prints": 6440,
-    "saves": 10787,
-    "comments": 390,
+    "downloads": 8308,
+    "likes": 4181,
+    "prints": 6471,
+    "saves": 10852,
+    "comments": 392,
     "picked": false,
     "published": "2026-07-21",
     "tags": [
@@ -23470,11 +24623,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3076607": {
-    "downloads": 33866,
-    "likes": 12878,
-    "prints": 31474,
-    "saves": 34763,
-    "comments": 3057,
+    "downloads": 34113,
+    "likes": 12910,
+    "prints": 31646,
+    "saves": 34879,
+    "comments": 3066,
     "picked": false,
     "published": "2026-07-21",
     "tags": [
@@ -23492,12 +24645,36 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3079101": {
+    "downloads": 37724,
+    "likes": 6199,
+    "prints": 27628,
+    "saves": 18748,
+    "comments": 800,
+    "picked": false,
+    "published": "2026-07-22",
+    "tags": [
+      "fidget toy",
+      "star shape",
+      "desk toy",
+      "satisfying print",
+      "artistic model",
+      "stress relief",
+      "&amp;#39;collectible art",
+      "pla print",
+      "fidget"
+    ],
+    "cats": [
+      "Gadgets",
+      "Tools"
+    ]
+  },
   "3103361": {
-    "downloads": 503,
-    "likes": 400,
-    "prints": 368,
-    "saves": 941,
-    "comments": 17,
+    "downloads": 504,
+    "likes": 402,
+    "prints": 372,
+    "saves": 942,
+    "comments": 18,
     "picked": false,
     "published": "2026-07-28",
     "tags": [
@@ -23514,11 +24691,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3113716": {
-    "downloads": 9777,
-    "likes": 4236,
-    "prints": 9106,
-    "saves": 18025,
-    "comments": 290,
+    "downloads": 9859,
+    "likes": 4278,
+    "prints": 9161,
+    "saves": 18150,
+    "comments": 291,
     "picked": false,
     "published": "2026-07-30",
     "tags": [
@@ -23553,11 +24730,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3127131": {
-    "downloads": 60067,
+    "downloads": 60103,
     "likes": 13951,
-    "prints": 49059,
-    "saves": 46326,
-    "comments": 2122,
+    "prints": 49079,
+    "saves": 46339,
+    "comments": 2124,
     "picked": false,
     "published": "2026-08-03",
     "tags": [
@@ -23577,7 +24754,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 266,
     "likes": 595,
     "prints": 254,
-    "saves": 1405,
+    "saves": 1404,
     "comments": 88,
     "picked": false,
     "published": "2026-08-03",
@@ -23600,11 +24777,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3134058": {
-    "downloads": 8339,
-    "likes": 5140,
-    "prints": 8465,
-    "saves": 21031,
-    "comments": 863,
+    "downloads": 8432,
+    "likes": 5201,
+    "prints": 8539,
+    "saves": 21225,
+    "comments": 870,
     "picked": false,
     "published": "2026-08-04",
     "tags": [
@@ -23627,11 +24804,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3138323": {
-    "downloads": 1783,
+    "downloads": 1787,
     "likes": 2232,
-    "prints": 1760,
-    "saves": 7649,
-    "comments": 207,
+    "prints": 1762,
+    "saves": 7660,
+    "comments": 206,
     "picked": false,
     "published": "2026-08-05",
     "tags": [
@@ -23652,11 +24829,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3146829": {
-    "downloads": 15718,
-    "likes": 6998,
-    "prints": 14225,
-    "saves": 30437,
-    "comments": 1478,
+    "downloads": 15885,
+    "likes": 7032,
+    "prints": 14349,
+    "saves": 30626,
+    "comments": 1482,
     "picked": false,
     "published": "2026-08-08",
     "tags": [
@@ -23691,11 +24868,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3147182": {
-    "downloads": 3054,
-    "likes": 1533,
-    "prints": 2036,
-    "saves": 4620,
-    "comments": 118,
+    "downloads": 3094,
+    "likes": 1547,
+    "prints": 2063,
+    "saves": 4680,
+    "comments": 121,
     "picked": false,
     "published": "2026-08-08",
     "tags": [
@@ -23722,10 +24899,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3149184": {
-    "downloads": 2787,
-    "likes": 3400,
-    "prints": 1773,
-    "saves": 10459,
+    "downloads": 2823,
+    "likes": 3425,
+    "prints": 1785,
+    "saves": 10539,
     "comments": 117,
     "picked": false,
     "published": "2026-08-08",
@@ -23760,12 +24937,43 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3151786": {
+    "downloads": 2330,
+    "likes": 3052,
+    "prints": 1636,
+    "saves": 8309,
+    "comments": 107,
+    "picked": false,
+    "published": "2026-08-09",
+    "tags": [
+      "back scratcher",
+      "backscratcher",
+      "long handle",
+      "itch relief",
+      "self care",
+      "personal care",
+      "massage tool",
+      "assistive device",
+      "accessibility",
+      "functional print",
+      "3mf",
+      "household",
+      "ergonomic",
+      "hand shaped",
+      "novelty gift",
+      "gag gift"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "3155070": {
-    "downloads": 11338,
-    "likes": 4900,
-    "prints": 11308,
-    "saves": 22351,
-    "comments": 628,
+    "downloads": 11437,
+    "likes": 4914,
+    "prints": 11376,
+    "saves": 22467,
+    "comments": 639,
     "picked": false,
     "published": "2026-08-10",
     "tags": [
@@ -23800,10 +25008,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3157560": {
-    "downloads": 4348,
+    "downloads": 4352,
     "likes": 2694,
-    "prints": 4426,
-    "saves": 9986,
+    "prints": 4430,
+    "saves": 9998,
     "comments": 247,
     "picked": false,
     "published": "2026-08-10",
@@ -23838,12 +25046,48 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3159323": {
+    "downloads": 5669,
+    "likes": 4334,
+    "prints": 4298,
+    "saves": 13720,
+    "comments": 280,
+    "picked": false,
+    "published": "2026-08-11",
+    "tags": [
+      "phone",
+      "stand",
+      "holder",
+      "phone stand",
+      "phone holder",
+      "phone charger",
+      "charger",
+      "iphone",
+      "samsung",
+      "mobile",
+      "tesla",
+      "supercharger",
+      "station",
+      "charging",
+      "design",
+      "desk",
+      "office",
+      "modern",
+      "3d",
+      "cybertruck",
+      "tesla"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
   "3168927": {
-    "downloads": 8071,
-    "likes": 2955,
-    "prints": 6815,
-    "saves": 11757,
-    "comments": 364,
+    "downloads": 8177,
+    "likes": 2978,
+    "prints": 6883,
+    "saves": 11884,
+    "comments": 367,
     "picked": false,
     "published": "2026-08-13",
     "tags": [
@@ -23907,10 +25151,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3173391": {
-    "downloads": 1079,
-    "likes": 676,
-    "prints": 367,
-    "saves": 2426,
+    "downloads": 1098,
+    "likes": 685,
+    "prints": 370,
+    "saves": 2451,
     "comments": 21,
     "picked": false,
     "published": "2026-08-14",
@@ -23940,11 +25184,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3174389": {
-    "downloads": 6913,
-    "likes": 3158,
-    "prints": 5027,
-    "saves": 12435,
-    "comments": 229,
+    "downloads": 6984,
+    "likes": 3170,
+    "prints": 5063,
+    "saves": 12490,
+    "comments": 232,
     "picked": false,
     "published": "2026-08-15",
     "tags": [
@@ -23979,11 +25223,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3174552": {
-    "downloads": 25349,
-    "likes": 9120,
-    "prints": 18120,
-    "saves": 27142,
-    "comments": 791,
+    "downloads": 25641,
+    "likes": 9174,
+    "prints": 18271,
+    "saves": 27318,
+    "comments": 800,
     "picked": false,
     "published": "2026-08-15",
     "tags": [
@@ -24003,11 +25247,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3175278": {
-    "downloads": 12611,
-    "likes": 2616,
-    "prints": 11964,
-    "saves": 7595,
-    "comments": 648,
+    "downloads": 12749,
+    "likes": 2635,
+    "prints": 12055,
+    "saves": 7644,
+    "comments": 651,
     "picked": false,
     "published": "2026-08-15",
     "tags": [
@@ -24042,11 +25286,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3176140": {
-    "downloads": 57838,
-    "likes": 18333,
-    "prints": 44604,
-    "saves": 78542,
-    "comments": 1773,
+    "downloads": 58051,
+    "likes": 18359,
+    "prints": 44751,
+    "saves": 78607,
+    "comments": 1787,
     "picked": false,
     "published": "2026-08-15",
     "tags": [
@@ -24081,10 +25325,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3179023": {
-    "downloads": 1301,
-    "likes": 1260,
-    "prints": 874,
-    "saves": 2675,
+    "downloads": 1302,
+    "likes": 1259,
+    "prints": 876,
+    "saves": 2676,
     "comments": 865,
     "picked": false,
     "published": "2026-08-16",
@@ -24106,11 +25350,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3186647": {
-    "downloads": 16231,
-    "likes": 5750,
-    "prints": 12112,
-    "saves": 21314,
-    "comments": 464,
+    "downloads": 16550,
+    "likes": 5797,
+    "prints": 12300,
+    "saves": 21587,
+    "comments": 470,
     "picked": false,
     "published": "2026-08-18",
     "tags": [
@@ -24157,10 +25401,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3207428": {
-    "downloads": 669,
-    "likes": 1117,
-    "prints": 343,
-    "saves": 4661,
+    "downloads": 678,
+    "likes": 1128,
+    "prints": 345,
+    "saves": 4734,
     "comments": 31,
     "picked": false,
     "published": "2026-08-23",
@@ -24182,10 +25426,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3207975": {
-    "downloads": 334,
-    "likes": 236,
-    "prints": 241,
-    "saves": 642,
+    "downloads": 341,
+    "likes": 238,
+    "prints": 247,
+    "saves": 656,
     "comments": 15,
     "picked": false,
     "published": "2026-08-23",
@@ -24201,11 +25445,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3213589": {
-    "downloads": 1559,
-    "likes": 1688,
-    "prints": 1061,
-    "saves": 3819,
-    "comments": 258,
+    "downloads": 2036,
+    "likes": 1785,
+    "prints": 1384,
+    "saves": 4122,
+    "comments": 271,
     "picked": false,
     "published": "2026-08-24",
     "tags": [
@@ -24221,9 +25465,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3214426": {
-    "downloads": 28,
+    "downloads": 30,
     "likes": 16,
-    "prints": 22,
+    "prints": 23,
     "saves": 47,
     "comments": 4,
     "picked": false,
@@ -24250,9 +25494,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "3216555": {
     "downloads": 244,
-    "likes": 347,
+    "likes": 350,
     "prints": 133,
-    "saves": 965,
+    "saves": 976,
     "comments": 14,
     "picked": false,
     "published": "2026-08-25",
@@ -24270,10 +25514,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3217694": {
-    "downloads": 683,
-    "likes": 670,
-    "prints": 299,
-    "saves": 1844,
+    "downloads": 702,
+    "likes": 683,
+    "prints": 307,
+    "saves": 1871,
     "comments": 32,
     "picked": false,
     "published": "2026-08-25",
@@ -24290,10 +25534,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3219173": {
-    "downloads": 930,
-    "likes": 1327,
-    "prints": 727,
-    "saves": 4972,
+    "downloads": 933,
+    "likes": 1330,
+    "prints": 729,
+    "saves": 4988,
     "comments": 41,
     "picked": false,
     "published": "2026-08-25",
@@ -24306,7 +25550,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   "3226850": {
     "downloads": 35,
     "likes": 28,
-    "prints": 38,
+    "prints": 39,
     "saves": 61,
     "comments": 4,
     "picked": false,
@@ -24355,10 +25599,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "3229032": {
     "downloads": 5467,
-    "likes": 2848,
+    "likes": 2850,
     "prints": 5827,
-    "saves": 9455,
-    "comments": 792,
+    "saves": 9454,
+    "comments": 793,
     "picked": false,
     "published": "2026-08-28",
     "tags": [
@@ -24379,11 +25623,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3229973": {
-    "downloads": 691,
-    "likes": 466,
-    "prints": 346,
-    "saves": 1476,
-    "comments": 9,
+    "downloads": 698,
+    "likes": 469,
+    "prints": 349,
+    "saves": 1493,
+    "comments": 10,
     "picked": false,
     "published": "2026-08-28",
     "tags": [
@@ -24400,11 +25644,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3231753": {
-    "downloads": 15200,
-    "likes": 8692,
-    "prints": 9407,
-    "saves": 29436,
-    "comments": 565,
+    "downloads": 15489,
+    "likes": 8755,
+    "prints": 9546,
+    "saves": 29745,
+    "comments": 568,
     "picked": false,
     "published": "2026-08-28",
     "tags": [
@@ -24423,10 +25667,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3233606": {
-    "downloads": 101,
+    "downloads": 103,
     "likes": 424,
-    "prints": 63,
-    "saves": 1401,
+    "prints": 65,
+    "saves": 1405,
     "comments": 7,
     "picked": false,
     "published": "2026-08-29",
@@ -24446,10 +25690,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3235008": {
-    "downloads": 789,
-    "likes": 275,
-    "prints": 468,
-    "saves": 884,
+    "downloads": 811,
+    "likes": 290,
+    "prints": 481,
+    "saves": 915,
     "comments": 13,
     "picked": false,
     "published": "2026-08-29",
@@ -24474,10 +25718,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3237023": {
-    "downloads": 3388,
-    "likes": 1041,
-    "prints": 3222,
-    "saves": 2479,
+    "downloads": 3414,
+    "likes": 1048,
+    "prints": 3244,
+    "saves": 2491,
     "comments": 210,
     "picked": false,
     "published": "2026-08-30",
@@ -24513,11 +25757,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3238682": {
-    "downloads": 6472,
-    "likes": 2743,
-    "prints": 4073,
-    "saves": 8092,
-    "comments": 92,
+    "downloads": 6599,
+    "likes": 2780,
+    "prints": 4153,
+    "saves": 8220,
+    "comments": 93,
     "picked": false,
     "published": "2026-08-30",
     "tags": [
@@ -24542,11 +25786,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3239344": {
-    "downloads": 5151,
-    "likes": 3040,
-    "prints": 4716,
-    "saves": 9328,
-    "comments": 293,
+    "downloads": 5187,
+    "likes": 3053,
+    "prints": 4733,
+    "saves": 9370,
+    "comments": 294,
     "picked": false,
     "published": "2026-08-30",
     "tags": [
@@ -24573,10 +25817,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3242119": {
-    "downloads": 984,
-    "likes": 1813,
-    "prints": 813,
-    "saves": 4823,
+    "downloads": 986,
+    "likes": 1817,
+    "prints": 814,
+    "saves": 4831,
     "comments": 155,
     "picked": false,
     "published": "2026-08-31",
@@ -24595,10 +25839,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3242523": {
-    "downloads": 1112,
-    "likes": 1415,
-    "prints": 1063,
-    "saves": 5767,
+    "downloads": 1129,
+    "likes": 1426,
+    "prints": 1078,
+    "saves": 5837,
     "comments": 51,
     "picked": false,
     "published": "2026-08-31",
@@ -24628,11 +25872,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3242912": {
-    "downloads": 5081,
-    "likes": 2254,
-    "prints": 3418,
-    "saves": 7413,
-    "comments": 148,
+    "downloads": 5161,
+    "likes": 2277,
+    "prints": 3455,
+    "saves": 7479,
+    "comments": 149,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -24652,11 +25896,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3243295": {
-    "downloads": 2226,
-    "likes": 1084,
-    "prints": 1661,
-    "saves": 3926,
-    "comments": 115,
+    "downloads": 2251,
+    "likes": 1090,
+    "prints": 1671,
+    "saves": 3942,
+    "comments": 117,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -24681,11 +25925,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3243522": {
-    "downloads": 18668,
-    "likes": 12847,
-    "prints": 16178,
-    "saves": 37915,
-    "comments": 1455,
+    "downloads": 18676,
+    "likes": 12852,
+    "prints": 16182,
+    "saves": 37928,
+    "comments": 1457,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -24703,11 +25947,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3244067": {
-    "downloads": 5628,
-    "likes": 3595,
-    "prints": 2071,
-    "saves": 16116,
-    "comments": 62,
+    "downloads": 5668,
+    "likes": 3602,
+    "prints": 2078,
+    "saves": 16167,
+    "comments": 63,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -24725,11 +25969,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3244949": {
-    "downloads": 251,
-    "likes": 297,
-    "prints": 189,
-    "saves": 802,
-    "comments": 24,
+    "downloads": 255,
+    "likes": 298,
+    "prints": 191,
+    "saves": 805,
+    "comments": 25,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -24759,10 +26003,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3245583": {
-    "downloads": 4544,
-    "likes": 1242,
-    "prints": 5099,
-    "saves": 3680,
+    "downloads": 4581,
+    "likes": 1245,
+    "prints": 5134,
+    "saves": 3695,
     "comments": 263,
     "picked": false,
     "published": "2026-08-31",
@@ -24782,11 +26026,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3245667": {
-    "downloads": 6723,
-    "likes": 7187,
-    "prints": 6755,
-    "saves": 20370,
-    "comments": 376,
+    "downloads": 6793,
+    "likes": 7220,
+    "prints": 6797,
+    "saves": 20493,
+    "comments": 378,
     "picked": false,
     "published": "2026-08-31",
     "tags": [
@@ -24814,10 +26058,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3246572": {
-    "downloads": 10011,
-    "likes": 2744,
-    "prints": 8317,
-    "saves": 8955,
+    "downloads": 10015,
+    "likes": 2743,
+    "prints": 8318,
+    "saves": 8952,
     "comments": 317,
     "picked": false,
     "published": "2026-09-01",
@@ -24840,10 +26084,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3246596": {
-    "downloads": 3216,
-    "likes": 1572,
-    "prints": 3414,
-    "saves": 4591,
+    "downloads": 3240,
+    "likes": 1575,
+    "prints": 3427,
+    "saves": 4607,
     "comments": 154,
     "picked": false,
     "published": "2026-09-01",
@@ -24868,10 +26112,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3247731": {
-    "downloads": 1280,
-    "likes": 2040,
-    "prints": 975,
-    "saves": 8324,
+    "downloads": 1303,
+    "likes": 2052,
+    "prints": 986,
+    "saves": 8391,
     "comments": 37,
     "picked": false,
     "published": "2026-09-01",
@@ -24910,7 +26154,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 519,
     "likes": 888,
     "prints": 229,
-    "saves": 2711,
+    "saves": 2712,
     "comments": 46,
     "picked": false,
     "published": "2026-09-01",
@@ -24924,10 +26168,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3249292": {
-    "downloads": 2209,
-    "likes": 1669,
-    "prints": 1735,
-    "saves": 6350,
+    "downloads": 2242,
+    "likes": 1686,
+    "prints": 1763,
+    "saves": 6434,
     "comments": 92,
     "picked": false,
     "published": "2026-09-01",
@@ -24963,11 +26207,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3251767": {
-    "downloads": 2243,
-    "likes": 1469,
-    "prints": 2078,
-    "saves": 5423,
-    "comments": 87,
+    "downloads": 2273,
+    "likes": 1479,
+    "prints": 2095,
+    "saves": 5461,
+    "comments": 88,
     "picked": false,
     "published": "2026-09-02",
     "tags": [
@@ -25048,10 +26292,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3252367": {
-    "downloads": 1148,
-    "likes": 1344,
-    "prints": 1081,
-    "saves": 3830,
+    "downloads": 1149,
+    "likes": 1345,
+    "prints": 1082,
+    "saves": 3835,
     "comments": 91,
     "picked": false,
     "published": "2026-09-02",
@@ -25087,11 +26331,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3253910": {
-    "downloads": 6883,
+    "downloads": 6885,
     "likes": 3473,
     "prints": 6951,
-    "saves": 10936,
-    "comments": 988,
+    "saves": 10940,
+    "comments": 992,
     "picked": false,
     "published": "2026-09-02",
     "tags": [
@@ -25126,11 +26370,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3256235": {
-    "downloads": 2194,
-    "likes": 418,
-    "prints": 1697,
-    "saves": 1406,
-    "comments": 78,
+    "downloads": 2215,
+    "likes": 422,
+    "prints": 1711,
+    "saves": 1417,
+    "comments": 80,
     "picked": false,
     "published": "2026-09-03",
     "tags": [
@@ -25183,10 +26427,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3258291": {
-    "downloads": 1736,
-    "likes": 3051,
-    "prints": 900,
-    "saves": 9762,
+    "downloads": 1754,
+    "likes": 3069,
+    "prints": 902,
+    "saves": 9812,
     "comments": 125,
     "picked": false,
     "published": "2026-09-03",
@@ -25235,11 +26479,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3258601": {
-    "downloads": 4165,
-    "likes": 3389,
-    "prints": 2919,
-    "saves": 13375,
-    "comments": 181,
+    "downloads": 4244,
+    "likes": 3452,
+    "prints": 2966,
+    "saves": 13608,
+    "comments": 183,
     "picked": false,
     "published": "2026-09-03",
     "tags": [
@@ -25277,7 +26521,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 33,
     "likes": 18,
     "prints": 38,
-    "saves": 33,
+    "saves": 34,
     "comments": 2,
     "picked": false,
     "published": "2026-09-03",
@@ -25304,7 +26548,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 99,
     "likes": 32,
     "prints": 136,
-    "saves": 82,
+    "saves": 83,
     "comments": 10,
     "picked": false,
     "published": "2026-09-04",
@@ -25328,11 +26572,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3258776": {
-    "downloads": 7457,
-    "likes": 2248,
-    "prints": 7595,
-    "saves": 6515,
-    "comments": 448,
+    "downloads": 7534,
+    "likes": 2270,
+    "prints": 7647,
+    "saves": 6571,
+    "comments": 450,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -25367,11 +26611,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3258780": {
-    "downloads": 7914,
-    "likes": 2553,
-    "prints": 6577,
-    "saves": 7121,
-    "comments": 315,
+    "downloads": 7965,
+    "likes": 2561,
+    "prints": 6604,
+    "saves": 7160,
+    "comments": 316,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -25406,11 +26650,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3260310": {
-    "downloads": 2444,
-    "likes": 2444,
-    "prints": 1713,
-    "saves": 7960,
-    "comments": 525,
+    "downloads": 2460,
+    "likes": 2451,
+    "prints": 1721,
+    "saves": 7985,
+    "comments": 527,
     "picked": false,
     "published": "2026-09-04",
     "tags": [
@@ -25433,10 +26677,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3262485": {
-    "downloads": 3494,
-    "likes": 1955,
-    "prints": 3393,
-    "saves": 6492,
+    "downloads": 3499,
+    "likes": 1957,
+    "prints": 3395,
+    "saves": 6499,
     "comments": 375,
     "picked": false,
     "published": "2026-09-04",
@@ -25495,11 +26739,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3265508": {
-    "downloads": 7535,
-    "likes": 3621,
-    "prints": 6154,
-    "saves": 15715,
-    "comments": 197,
+    "downloads": 7638,
+    "likes": 3676,
+    "prints": 6213,
+    "saves": 15910,
+    "comments": 200,
     "picked": false,
     "published": "2026-09-05",
     "tags": [
@@ -25527,11 +26771,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3266486": {
-    "downloads": 4317,
-    "likes": 1025,
-    "prints": 3956,
-    "saves": 3085,
-    "comments": 208,
+    "downloads": 4385,
+    "likes": 1030,
+    "prints": 4003,
+    "saves": 3108,
+    "comments": 209,
     "picked": false,
     "published": "2026-09-05",
     "tags": [
@@ -25556,10 +26800,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3267283": {
-    "downloads": 3775,
-    "likes": 2877,
-    "prints": 1957,
-    "saves": 9921,
+    "downloads": 3815,
+    "likes": 2890,
+    "prints": 1966,
+    "saves": 9983,
     "comments": 85,
     "picked": false,
     "published": "2026-09-05",
@@ -25595,10 +26839,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3267559": {
-    "downloads": 1597,
-    "likes": 319,
-    "prints": 1702,
-    "saves": 839,
+    "downloads": 1600,
+    "likes": 318,
+    "prints": 1705,
+    "saves": 841,
     "comments": 162,
     "picked": false,
     "published": "2026-09-06",
@@ -25655,11 +26899,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3268477": {
-    "downloads": 1820,
-    "likes": 1819,
-    "prints": 1318,
-    "saves": 5885,
-    "comments": 141,
+    "downloads": 1842,
+    "likes": 1833,
+    "prints": 1342,
+    "saves": 5933,
+    "comments": 143,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -25690,10 +26934,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3268920": {
-    "downloads": 2679,
-    "likes": 2465,
-    "prints": 2525,
-    "saves": 7801,
+    "downloads": 2694,
+    "likes": 2476,
+    "prints": 2536,
+    "saves": 7845,
     "comments": 183,
     "picked": false,
     "published": "2026-09-06",
@@ -25725,11 +26969,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3269395": {
-    "downloads": 10688,
-    "likes": 2852,
-    "prints": 7828,
-    "saves": 7146,
-    "comments": 925,
+    "downloads": 10817,
+    "likes": 2871,
+    "prints": 7900,
+    "saves": 7202,
+    "comments": 928,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -25764,11 +27008,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3270009": {
-    "downloads": 1495,
-    "likes": 1432,
-    "prints": 954,
-    "saves": 4765,
-    "comments": 122,
+    "downloads": 1514,
+    "likes": 1435,
+    "prints": 963,
+    "saves": 4798,
+    "comments": 128,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -25834,9 +27078,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271298": {
-    "downloads": 1824,
+    "downloads": 1826,
     "likes": 907,
-    "prints": 1459,
+    "prints": 1460,
     "saves": 2510,
     "comments": 133,
     "picked": false,
@@ -25854,11 +27098,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271358": {
-    "downloads": 2195,
-    "likes": 1945,
-    "prints": 1417,
-    "saves": 7030,
-    "comments": 66,
+    "downloads": 2201,
+    "likes": 1950,
+    "prints": 1420,
+    "saves": 7046,
+    "comments": 67,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -25878,9 +27122,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "3271500": {
     "downloads": 1229,
-    "likes": 1004,
-    "prints": 1423,
-    "saves": 3025,
+    "likes": 1006,
+    "prints": 1424,
+    "saves": 3030,
     "comments": 183,
     "picked": false,
     "published": "2026-09-06",
@@ -25916,10 +27160,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271827": {
-    "downloads": 4370,
-    "likes": 3911,
-    "prints": 3092,
-    "saves": 12034,
+    "downloads": 4372,
+    "likes": 3914,
+    "prints": 3093,
+    "saves": 12045,
     "comments": 198,
     "picked": false,
     "published": "2026-09-06",
@@ -25938,11 +27182,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3271845": {
-    "downloads": 19096,
-    "likes": 9306,
-    "prints": 8023,
-    "saves": 28897,
-    "comments": 655,
+    "downloads": 19414,
+    "likes": 9432,
+    "prints": 8147,
+    "saves": 29218,
+    "comments": 662,
     "picked": false,
     "published": "2026-09-06",
     "tags": [
@@ -25963,11 +27207,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3272219": {
-    "downloads": 1685,
-    "likes": 1716,
-    "prints": 1121,
-    "saves": 6927,
-    "comments": 82,
+    "downloads": 1712,
+    "likes": 1732,
+    "prints": 1137,
+    "saves": 7048,
+    "comments": 85,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -25983,11 +27227,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3272331": {
-    "downloads": 2496,
-    "likes": 2566,
-    "prints": 825,
-    "saves": 7106,
-    "comments": 99,
+    "downloads": 2525,
+    "likes": 2590,
+    "prints": 827,
+    "saves": 7175,
+    "comments": 100,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -26011,11 +27255,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3273571": {
-    "downloads": 9042,
-    "likes": 5129,
-    "prints": 6420,
-    "saves": 22037,
-    "comments": 283,
+    "downloads": 9110,
+    "likes": 5148,
+    "prints": 6461,
+    "saves": 22130,
+    "comments": 284,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -26049,9 +27293,9 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "3273702": {
     "downloads": 543,
-    "likes": 530,
-    "prints": 553,
-    "saves": 1714,
+    "likes": 531,
+    "prints": 554,
+    "saves": 1715,
     "comments": 77,
     "picked": false,
     "published": "2026-09-07",
@@ -26087,10 +27331,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3275036": {
-    "downloads": 460,
-    "likes": 913,
+    "downloads": 466,
+    "likes": 918,
     "prints": 297,
-    "saves": 2396,
+    "saves": 2412,
     "comments": 77,
     "picked": false,
     "published": "2026-09-07",
@@ -26113,11 +27357,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3275194": {
-    "downloads": 4343,
-    "likes": 2738,
-    "prints": 2639,
-    "saves": 8470,
-    "comments": 136,
+    "downloads": 4380,
+    "likes": 2753,
+    "prints": 2656,
+    "saves": 8539,
+    "comments": 137,
     "picked": false,
     "published": "2026-09-07",
     "tags": [
@@ -26138,7 +27382,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
   },
   "3279889": {
     "downloads": 211,
-    "likes": 163,
+    "likes": 162,
     "prints": 170,
     "saves": 542,
     "comments": 16,
@@ -26158,10 +27402,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3280107": {
-    "downloads": 247,
+    "downloads": 248,
     "likes": 125,
     "prints": 48,
-    "saves": 604,
+    "saves": 607,
     "comments": 4,
     "picked": false,
     "published": "2026-09-08",
@@ -26172,11 +27416,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3282467": {
-    "downloads": 40065,
-    "likes": 8420,
-    "prints": 15384,
-    "saves": 30258,
-    "comments": 175,
+    "downloads": 40755,
+    "likes": 8511,
+    "prints": 15707,
+    "saves": 30613,
+    "comments": 176,
     "picked": false,
     "published": "2026-09-09",
     "tags": [
@@ -26206,11 +27450,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3283346": {
-    "downloads": 1274,
-    "likes": 1196,
-    "prints": 865,
-    "saves": 3061,
-    "comments": 40,
+    "downloads": 1299,
+    "likes": 1212,
+    "prints": 885,
+    "saves": 3127,
+    "comments": 42,
     "picked": false,
     "published": "2026-09-09",
     "tags": [
@@ -26245,10 +27489,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3286307": {
-    "downloads": 2077,
-    "likes": 1490,
-    "prints": 1310,
-    "saves": 4608,
+    "downloads": 2104,
+    "likes": 1500,
+    "prints": 1326,
+    "saves": 4639,
     "comments": 108,
     "picked": false,
     "published": "2026-09-10",
@@ -26271,10 +27515,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3286365": {
-    "downloads": 328,
+    "downloads": 333,
     "likes": 215,
-    "prints": 229,
-    "saves": 782,
+    "prints": 231,
+    "saves": 785,
     "comments": 35,
     "picked": false,
     "published": "2026-09-10",
@@ -26313,7 +27557,7 @@ export const SIGNALS: Record<string, ModelSignals> = {
     "downloads": 31,
     "likes": 45,
     "prints": 23,
-    "saves": 107,
+    "saves": 108,
     "comments": 3,
     "picked": false,
     "published": "2026-09-10",
@@ -26348,10 +27592,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3286545": {
-    "downloads": 2462,
-    "likes": 1647,
-    "prints": 1362,
-    "saves": 4287,
+    "downloads": 2478,
+    "likes": 1665,
+    "prints": 1365,
+    "saves": 4321,
     "comments": 99,
     "picked": false,
     "published": "2026-09-10",
@@ -26387,10 +27631,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3287399": {
-    "downloads": 219,
+    "downloads": 221,
     "likes": 195,
-    "prints": 181,
-    "saves": 697,
+    "prints": 183,
+    "saves": 698,
     "comments": 48,
     "picked": false,
     "published": "2026-09-10",
@@ -26422,11 +27666,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3288378": {
-    "downloads": 28669,
-    "likes": 8486,
-    "prints": 18717,
-    "saves": 24633,
-    "comments": 745,
+    "downloads": 29005,
+    "likes": 8563,
+    "prints": 18911,
+    "saves": 24879,
+    "comments": 750,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -26442,11 +27686,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3290052": {
-    "downloads": 14863,
+    "downloads": 14884,
     "likes": 7332,
-    "prints": 9152,
+    "prints": 9167,
     "saves": 27409,
-    "comments": 874,
+    "comments": 878,
     "picked": false,
     "published": "2026-09-10",
     "tags": [
@@ -26476,10 +27720,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3290414": {
-    "downloads": 1571,
-    "likes": 1090,
-    "prints": 789,
-    "saves": 3269,
+    "downloads": 1589,
+    "likes": 1098,
+    "prints": 801,
+    "saves": 3308,
     "comments": 84,
     "picked": false,
     "published": "2026-09-11",
@@ -26515,11 +27759,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3291422": {
-    "downloads": 245,
-    "likes": 530,
-    "prints": 119,
-    "saves": 1233,
-    "comments": 103,
+    "downloads": 248,
+    "likes": 539,
+    "prints": 120,
+    "saves": 1270,
+    "comments": 104,
     "picked": false,
     "published": "2026-09-11",
     "tags": [
@@ -26537,11 +27781,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3295988": {
-    "downloads": 705,
-    "likes": 219,
-    "prints": 434,
-    "saves": 602,
-    "comments": 21,
+    "downloads": 717,
+    "likes": 221,
+    "prints": 440,
+    "saves": 616,
+    "comments": 22,
     "picked": false,
     "published": "2026-09-12",
     "tags": [
@@ -26583,10 +27827,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3306812": {
-    "downloads": 192,
-    "likes": 226,
-    "prints": 95,
-    "saves": 750,
+    "downloads": 195,
+    "likes": 227,
+    "prints": 96,
+    "saves": 764,
     "comments": 5,
     "picked": false,
     "published": "2026-09-14",
@@ -26612,11 +27856,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3318458": {
-    "downloads": 596,
-    "likes": 830,
-    "prints": 354,
-    "saves": 2844,
-    "comments": 40,
+    "downloads": 610,
+    "likes": 842,
+    "prints": 365,
+    "saves": 2917,
+    "comments": 41,
     "picked": false,
     "published": "2026-09-17",
     "tags": [
@@ -26651,11 +27895,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3321922": {
-    "downloads": 303,
+    "downloads": 306,
     "likes": 284,
-    "prints": 218,
-    "saves": 1045,
-    "comments": 18,
+    "prints": 222,
+    "saves": 1046,
+    "comments": 19,
     "picked": false,
     "published": "2026-09-18",
     "tags": [
@@ -26675,10 +27919,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3336323": {
-    "downloads": 2820,
-    "likes": 661,
-    "prints": 2527,
-    "saves": 1551,
+    "downloads": 2842,
+    "likes": 665,
+    "prints": 2540,
+    "saves": 1562,
     "comments": 166,
     "picked": false,
     "published": "2026-09-21",
@@ -26714,11 +27958,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3337730": {
-    "downloads": 55768,
-    "likes": 15679,
-    "prints": 32334,
-    "saves": 64661,
-    "comments": 1908,
+    "downloads": 56298,
+    "likes": 15791,
+    "prints": 32691,
+    "saves": 65039,
+    "comments": 1938,
     "picked": false,
     "published": "2026-09-21",
     "tags": [
@@ -26753,11 +27997,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3338545": {
-    "downloads": 91989,
-    "likes": 26077,
-    "prints": 59021,
-    "saves": 111323,
-    "comments": 2269,
+    "downloads": 92883,
+    "likes": 26180,
+    "prints": 59581,
+    "saves": 111808,
+    "comments": 2295,
     "picked": false,
     "published": "2026-09-21",
     "tags": [
@@ -26792,11 +28036,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3339689": {
-    "downloads": 16768,
-    "likes": 7078,
-    "prints": 11069,
-    "saves": 22909,
-    "comments": 496,
+    "downloads": 16856,
+    "likes": 7117,
+    "prints": 11114,
+    "saves": 23027,
+    "comments": 497,
     "picked": false,
     "published": "2026-09-21",
     "tags": [
@@ -26828,10 +28072,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3340792": {
-    "downloads": 1221,
-    "likes": 884,
-    "prints": 743,
-    "saves": 2421,
+    "downloads": 1238,
+    "likes": 888,
+    "prints": 755,
+    "saves": 2441,
     "comments": 26,
     "picked": false,
     "published": "2026-09-22",
@@ -26867,10 +28111,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3346591": {
-    "downloads": 342,
-    "likes": 241,
-    "prints": 239,
-    "saves": 773,
+    "downloads": 348,
+    "likes": 243,
+    "prints": 240,
+    "saves": 780,
     "comments": 53,
     "picked": false,
     "published": "2026-09-23",
@@ -26906,11 +28150,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3354693": {
-    "downloads": 51839,
-    "likes": 8594,
-    "prints": 13412,
-    "saves": 37710,
-    "comments": 562,
+    "downloads": 52620,
+    "likes": 8656,
+    "prints": 13707,
+    "saves": 37983,
+    "comments": 571,
     "picked": false,
     "published": "2026-09-25",
     "tags": [
@@ -26931,11 +28175,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3366025": {
-    "downloads": 22204,
-    "likes": 4525,
-    "prints": 15955,
-    "saves": 16875,
-    "comments": 1811,
+    "downloads": 22219,
+    "likes": 4529,
+    "prints": 15968,
+    "saves": 16885,
+    "comments": 1813,
     "picked": false,
     "published": "2026-09-28",
     "tags": [
@@ -26970,11 +28214,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3368242": {
-    "downloads": 9240,
-    "likes": 2548,
-    "prints": 5254,
-    "saves": 7701,
-    "comments": 1045,
+    "downloads": 9296,
+    "likes": 2560,
+    "prints": 5280,
+    "saves": 7730,
+    "comments": 1056,
     "picked": false,
     "published": "2026-09-28",
     "tags": [
@@ -27003,11 +28247,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3371309": {
-    "downloads": 853,
-    "likes": 276,
-    "prints": 605,
-    "saves": 815,
-    "comments": 87,
+    "downloads": 860,
+    "likes": 275,
+    "prints": 610,
+    "saves": 821,
+    "comments": 90,
     "picked": false,
     "published": "2026-09-29",
     "tags": [
@@ -27027,12 +28271,33 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3379365": {
+    "downloads": 2492,
+    "likes": 1232,
+    "prints": 1660,
+    "saves": 2957,
+    "comments": 245,
+    "picked": false,
+    "published": "2026-10-01",
+    "tags": [
+      "squishy",
+      "fidget",
+      "sensory",
+      "stress relief",
+      "tpu",
+      "flexible"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "3382219": {
-    "downloads": 2559,
-    "likes": 691,
-    "prints": 1716,
-    "saves": 2040,
-    "comments": 75,
+    "downloads": 2634,
+    "likes": 698,
+    "prints": 1761,
+    "saves": 2081,
+    "comments": 76,
     "picked": false,
     "published": "2026-10-01",
     "tags": [
@@ -27051,10 +28316,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3387623": {
-    "downloads": 223,
-    "likes": 207,
-    "prints": 111,
-    "saves": 622,
+    "downloads": 229,
+    "likes": 209,
+    "prints": 115,
+    "saves": 644,
     "comments": 10,
     "picked": false,
     "published": "2026-10-03",
@@ -27073,10 +28338,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3388903": {
-    "downloads": 455,
-    "likes": 646,
-    "prints": 217,
-    "saves": 2144,
+    "downloads": 469,
+    "likes": 660,
+    "prints": 223,
+    "saves": 2186,
     "comments": 8,
     "picked": false,
     "published": "2026-10-03",
@@ -27093,11 +28358,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3391530": {
-    "downloads": 12261,
-    "likes": 6693,
-    "prints": 6429,
-    "saves": 22647,
-    "comments": 372,
+    "downloads": 12384,
+    "likes": 6748,
+    "prints": 6487,
+    "saves": 22856,
+    "comments": 377,
     "picked": false,
     "published": "2026-10-04",
     "tags": [
@@ -27132,10 +28397,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3392025": {
-    "downloads": 584,
-    "likes": 179,
-    "prints": 378,
-    "saves": 595,
+    "downloads": 585,
+    "likes": 180,
+    "prints": 380,
+    "saves": 600,
     "comments": 34,
     "picked": false,
     "published": "2026-10-04",
@@ -27157,10 +28422,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3393639": {
-    "downloads": 1856,
-    "likes": 1227,
-    "prints": 676,
-    "saves": 6248,
+    "downloads": 1877,
+    "likes": 1233,
+    "prints": 688,
+    "saves": 6263,
     "comments": 35,
     "picked": false,
     "published": "2026-10-04",
@@ -27194,11 +28459,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3393687": {
-    "downloads": 1917,
-    "likes": 625,
-    "prints": 1058,
-    "saves": 1864,
-    "comments": 30,
+    "downloads": 1979,
+    "likes": 641,
+    "prints": 1089,
+    "saves": 1919,
+    "comments": 33,
     "picked": false,
     "published": "2026-10-04",
     "tags": [
@@ -27230,10 +28495,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3403077": {
-    "downloads": 294,
-    "likes": 168,
-    "prints": 134,
-    "saves": 463,
+    "downloads": 299,
+    "likes": 170,
+    "prints": 136,
+    "saves": 465,
     "comments": 4,
     "picked": false,
     "published": "2026-10-06",
@@ -27268,11 +28533,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3404781": {
-    "downloads": 4394,
-    "likes": 2640,
-    "prints": 2336,
-    "saves": 7640,
-    "comments": 184,
+    "downloads": 4449,
+    "likes": 2659,
+    "prints": 2352,
+    "saves": 7701,
+    "comments": 186,
     "picked": false,
     "published": "2026-10-07",
     "tags": [
@@ -27292,12 +28557,32 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "3406728": {
+    "downloads": 12307,
+    "likes": 3001,
+    "prints": 9147,
+    "saves": 8649,
+    "comments": 383,
+    "picked": false,
+    "published": "2026-10-07",
+    "tags": [
+      "spin",
+      "spinning top",
+      "spinning",
+      "fidget toy",
+      "toy"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "3414427": {
-    "downloads": 8842,
-    "likes": 2799,
-    "prints": 5369,
-    "saves": 11137,
-    "comments": 212,
+    "downloads": 8884,
+    "likes": 2808,
+    "prints": 5400,
+    "saves": 11160,
+    "comments": 216,
     "picked": false,
     "published": "2026-10-09",
     "tags": [
@@ -27328,10 +28613,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3426002": {
-    "downloads": 975,
-    "likes": 391,
-    "prints": 670,
-    "saves": 1595,
+    "downloads": 999,
+    "likes": 395,
+    "prints": 690,
+    "saves": 1614,
     "comments": 31,
     "picked": false,
     "published": "2026-10-11",
@@ -27353,11 +28638,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3442709": {
-    "downloads": 96610,
-    "likes": 15686,
-    "prints": 63940,
-    "saves": 49779,
-    "comments": 1943,
+    "downloads": 97596,
+    "likes": 15821,
+    "prints": 64617,
+    "saves": 50230,
+    "comments": 1964,
     "picked": false,
     "published": "2026-10-15",
     "tags": [
@@ -27380,10 +28665,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3444960": {
-    "downloads": 24765,
-    "likes": 9363,
-    "prints": 10589,
-    "saves": 35297,
+    "downloads": 25095,
+    "likes": 9463,
+    "prints": 10721,
+    "saves": 35665,
     "comments": 197,
     "picked": false,
     "published": "2026-10-15",
@@ -27418,11 +28703,35 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Tools"
     ]
   },
+  "3449722": {
+    "downloads": 1258,
+    "likes": 808,
+    "prints": 897,
+    "saves": 2878,
+    "comments": 35,
+    "picked": false,
+    "published": "2026-10-16",
+    "tags": [
+      "flexible",
+      "crocodile",
+      "easy print",
+      "3d printed toy",
+      "toy",
+      "no supports",
+      "print in place",
+      "alligator",
+      "kompas 3d"
+    ],
+    "cats": [
+      "Characters",
+      "Toys & Games"
+    ]
+  },
   "3453140": {
-    "downloads": 464,
-    "likes": 218,
-    "prints": 135,
-    "saves": 654,
+    "downloads": 470,
+    "likes": 219,
+    "prints": 141,
+    "saves": 666,
     "comments": 16,
     "picked": false,
     "published": "2026-10-17",
@@ -27458,10 +28767,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3454057": {
-    "downloads": 500,
+    "downloads": 501,
     "likes": 121,
     "prints": 337,
-    "saves": 399,
+    "saves": 402,
     "comments": 27,
     "picked": false,
     "published": "2026-10-17",
@@ -27479,11 +28788,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3468642": {
-    "downloads": 1257,
+    "downloads": 1265,
     "likes": 174,
-    "prints": 835,
-    "saves": 597,
-    "comments": 81,
+    "prints": 841,
+    "saves": 599,
+    "comments": 82,
     "picked": false,
     "published": "2026-10-20",
     "tags": [
@@ -27504,11 +28813,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3471374": {
-    "downloads": 218,
-    "likes": 188,
-    "prints": 98,
-    "saves": 602,
-    "comments": 5,
+    "downloads": 219,
+    "likes": 190,
+    "prints": 99,
+    "saves": 605,
+    "comments": 6,
     "picked": false,
     "published": "2026-10-21",
     "tags": [
@@ -27523,11 +28832,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3471652": {
-    "downloads": 421,
-    "likes": 1288,
-    "prints": 97,
-    "saves": 2838,
-    "comments": 97,
+    "downloads": 438,
+    "likes": 1326,
+    "prints": 101,
+    "saves": 2949,
+    "comments": 118,
     "picked": false,
     "published": "2026-10-21",
     "tags": [],
@@ -27537,11 +28846,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3475961": {
-    "downloads": 2728,
-    "likes": 1174,
-    "prints": 1689,
-    "saves": 3141,
-    "comments": 111,
+    "downloads": 2769,
+    "likes": 1183,
+    "prints": 1713,
+    "saves": 3186,
+    "comments": 113,
     "picked": false,
     "published": "2026-10-22",
     "tags": [
@@ -27564,11 +28873,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3477680": {
-    "downloads": 32155,
-    "likes": 12570,
-    "prints": 17549,
-    "saves": 44280,
-    "comments": 613,
+    "downloads": 32621,
+    "likes": 12739,
+    "prints": 17797,
+    "saves": 44869,
+    "comments": 620,
     "picked": false,
     "published": "2026-10-22",
     "tags": [
@@ -27590,11 +28899,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3477869": {
-    "downloads": 9271,
-    "likes": 2480,
-    "prints": 4700,
-    "saves": 9279,
-    "comments": 180,
+    "downloads": 9497,
+    "likes": 2546,
+    "prints": 4809,
+    "saves": 9456,
+    "comments": 186,
     "picked": false,
     "published": "2026-10-22",
     "tags": [
@@ -27629,11 +28938,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3482295": {
-    "downloads": 4630,
-    "likes": 1558,
-    "prints": 3118,
-    "saves": 3535,
-    "comments": 166,
+    "downloads": 4711,
+    "likes": 1586,
+    "prints": 3174,
+    "saves": 3594,
+    "comments": 170,
     "picked": false,
     "published": "2026-10-23",
     "tags": [
@@ -27653,11 +28962,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3483882": {
-    "downloads": 3671,
-    "likes": 1274,
-    "prints": 2885,
-    "saves": 3048,
-    "comments": 486,
+    "downloads": 3720,
+    "likes": 1289,
+    "prints": 2925,
+    "saves": 3089,
+    "comments": 492,
     "picked": false,
     "published": "2026-10-23",
     "tags": [
@@ -27686,11 +28995,42 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3519394": {
+    "downloads": 131,
+    "likes": 31,
+    "prints": 75,
+    "saves": 110,
+    "comments": 8,
+    "picked": false,
+    "published": "2026-10-30",
+    "tags": [
+      "iphone",
+      "duo",
+      "iphone duo",
+      "apple watch",
+      "apple",
+      "charging",
+      "dock",
+      "base",
+      "stand",
+      "night stand",
+      "bedside",
+      "stand by",
+      "standby",
+      "standby mode",
+      "charger",
+      "magsafe"
+    ],
+    "cats": [
+      "Electronics",
+      "Hobby & DIY"
+    ]
+  },
   "3526572": {
-    "downloads": 70,
-    "likes": 74,
+    "downloads": 71,
+    "likes": 75,
     "prints": 35,
-    "saves": 276,
+    "saves": 280,
     "comments": 0,
     "picked": false,
     "published": "2026-11-01",
@@ -27707,10 +29047,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3538400": {
-    "downloads": 173,
-    "likes": 145,
-    "prints": 71,
-    "saves": 499,
+    "downloads": 189,
+    "likes": 161,
+    "prints": 77,
+    "saves": 543,
     "comments": 4,
     "picked": false,
     "published": "2026-11-03",
@@ -27727,11 +29067,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3546757": {
-    "downloads": 13016,
-    "likes": 4466,
-    "prints": 5731,
-    "saves": 16574,
-    "comments": 266,
+    "downloads": 13143,
+    "likes": 4493,
+    "prints": 5792,
+    "saves": 16659,
+    "comments": 273,
     "picked": false,
     "published": "2026-11-04",
     "tags": [
@@ -27755,11 +29095,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3550791": {
-    "downloads": 9422,
-    "likes": 5351,
-    "prints": 5544,
-    "saves": 17756,
-    "comments": 311,
+    "downloads": 9633,
+    "likes": 5433,
+    "prints": 5667,
+    "saves": 18088,
+    "comments": 323,
     "picked": false,
     "published": "2026-11-05",
     "tags": [
@@ -27777,10 +29117,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3557918": {
-    "downloads": 416,
-    "likes": 316,
-    "prints": 223,
-    "saves": 956,
+    "downloads": 424,
+    "likes": 320,
+    "prints": 229,
+    "saves": 978,
     "comments": 6,
     "picked": false,
     "published": "2026-11-06",
@@ -27802,11 +29142,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3561864": {
-    "downloads": 10894,
-    "likes": 3739,
-    "prints": 6059,
-    "saves": 10623,
-    "comments": 470,
+    "downloads": 11093,
+    "likes": 3776,
+    "prints": 6166,
+    "saves": 10724,
+    "comments": 476,
     "picked": false,
     "published": "2026-11-07",
     "tags": [
@@ -27841,11 +29181,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3562941": {
-    "downloads": 8309,
-    "likes": 1508,
-    "prints": 5526,
-    "saves": 5756,
-    "comments": 217,
+    "downloads": 8488,
+    "likes": 1542,
+    "prints": 5655,
+    "saves": 5872,
+    "comments": 224,
     "picked": false,
     "published": "2026-11-07",
     "tags": [
@@ -27875,10 +29215,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3563841": {
-    "downloads": 2996,
-    "likes": 1137,
-    "prints": 1497,
-    "saves": 3956,
+    "downloads": 3018,
+    "likes": 1144,
+    "prints": 1511,
+    "saves": 3982,
     "comments": 80,
     "picked": false,
     "published": "2026-11-07",
@@ -27903,11 +29243,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3565620": {
-    "downloads": 321,
-    "likes": 787,
-    "prints": 90,
-    "saves": 2448,
-    "comments": 10,
+    "downloads": 337,
+    "likes": 806,
+    "prints": 99,
+    "saves": 2560,
+    "comments": 12,
     "picked": false,
     "published": "2026-11-07",
     "tags": [
@@ -27934,10 +29274,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3566476": {
-    "downloads": 6280,
-    "likes": 1315,
-    "prints": 4025,
-    "saves": 2813,
+    "downloads": 6313,
+    "likes": 1323,
+    "prints": 4055,
+    "saves": 2843,
     "comments": 189,
     "picked": false,
     "published": "2026-11-07",
@@ -27973,11 +29313,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3567384": {
-    "downloads": 10269,
-    "likes": 1626,
-    "prints": 6877,
-    "saves": 5207,
-    "comments": 441,
+    "downloads": 10359,
+    "likes": 1631,
+    "prints": 6938,
+    "saves": 5230,
+    "comments": 444,
     "picked": false,
     "published": "2026-11-08",
     "tags": [
@@ -28012,10 +29352,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3569385": {
-    "downloads": 416,
-    "likes": 480,
-    "prints": 92,
-    "saves": 1411,
+    "downloads": 424,
+    "likes": 484,
+    "prints": 94,
+    "saves": 1423,
     "comments": 4,
     "picked": false,
     "published": "2026-11-08",
@@ -28051,11 +29391,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3569394": {
-    "downloads": 6073,
-    "likes": 1726,
-    "prints": 4172,
-    "saves": 6149,
-    "comments": 144,
+    "downloads": 6156,
+    "likes": 1744,
+    "prints": 4217,
+    "saves": 6209,
+    "comments": 147,
     "picked": false,
     "published": "2026-11-08",
     "tags": [
@@ -28085,11 +29425,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3583443": {
-    "downloads": 19381,
-    "likes": 4389,
-    "prints": 11882,
-    "saves": 13169,
-    "comments": 577,
+    "downloads": 19801,
+    "likes": 4449,
+    "prints": 12166,
+    "saves": 13359,
+    "comments": 593,
     "picked": false,
     "published": "2026-11-10",
     "tags": [
@@ -28105,11 +29445,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3584021": {
-    "downloads": 1178,
-    "likes": 741,
-    "prints": 675,
-    "saves": 2372,
-    "comments": 18,
+    "downloads": 1207,
+    "likes": 766,
+    "prints": 692,
+    "saves": 2451,
+    "comments": 20,
     "picked": false,
     "published": "2026-11-10",
     "tags": [
@@ -28136,10 +29476,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3584873": {
-    "downloads": 437,
-    "likes": 251,
-    "prints": 289,
-    "saves": 721,
+    "downloads": 446,
+    "likes": 254,
+    "prints": 299,
+    "saves": 729,
     "comments": 13,
     "picked": false,
     "published": "2026-11-10",
@@ -28175,10 +29515,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3596405": {
-    "downloads": 340,
+    "downloads": 342,
     "likes": 126,
-    "prints": 244,
-    "saves": 333,
+    "prints": 246,
+    "saves": 334,
     "comments": 26,
     "picked": false,
     "published": "2026-11-12",
@@ -28202,11 +29542,25 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Toys & Games"
     ]
   },
+  "3611368": {
+    "downloads": 26,
+    "likes": 21,
+    "prints": 7,
+    "saves": 57,
+    "comments": 0,
+    "picked": false,
+    "published": "2026-11-14",
+    "tags": [],
+    "cats": [
+      "Other Art Models",
+      "Art"
+    ]
+  },
   "3611483": {
-    "downloads": 641,
-    "likes": 699,
-    "prints": 312,
-    "saves": 1871,
+    "downloads": 645,
+    "likes": 706,
+    "prints": 313,
+    "saves": 1892,
     "comments": 60,
     "picked": false,
     "published": "2026-11-14",
@@ -28231,10 +29585,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3613203": {
-    "downloads": 296,
-    "likes": 344,
-    "prints": 91,
-    "saves": 1040,
+    "downloads": 309,
+    "likes": 359,
+    "prints": 93,
+    "saves": 1103,
     "comments": 5,
     "picked": false,
     "published": "2026-11-14",
@@ -28256,11 +29610,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3634206": {
-    "downloads": 304,
-    "likes": 336,
-    "prints": 180,
-    "saves": 887,
-    "comments": 17,
+    "downloads": 327,
+    "likes": 368,
+    "prints": 189,
+    "saves": 959,
+    "comments": 18,
     "picked": false,
     "published": "2026-11-17",
     "tags": [
@@ -28280,12 +29634,34 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Art"
     ]
   },
+  "3640757": {
+    "downloads": 8628,
+    "likes": 2381,
+    "prints": 5982,
+    "saves": 6983,
+    "comments": 196,
+    "picked": false,
+    "published": "2026-11-18",
+    "tags": [
+      "fidget",
+      "flexi",
+      "bug",
+      "roly poly",
+      "roly",
+      "insect",
+      "articulated"
+    ],
+    "cats": [
+      "Other Toys & Games",
+      "Toys & Games"
+    ]
+  },
   "3654993": {
-    "downloads": 1597,
-    "likes": 1221,
-    "prints": 822,
-    "saves": 3677,
-    "comments": 62,
+    "downloads": 1636,
+    "likes": 1236,
+    "prints": 841,
+    "saves": 3728,
+    "comments": 64,
     "picked": false,
     "published": "2026-11-21",
     "tags": [
@@ -28302,11 +29678,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3666044": {
-    "downloads": 2363,
-    "likes": 989,
-    "prints": 1209,
-    "saves": 3144,
-    "comments": 106,
+    "downloads": 2418,
+    "likes": 999,
+    "prints": 1241,
+    "saves": 3204,
+    "comments": 107,
     "picked": false,
     "published": "2026-11-22",
     "tags": [
@@ -28321,11 +29697,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3666206": {
-    "downloads": 2400,
-    "likes": 1662,
-    "prints": 840,
-    "saves": 5233,
-    "comments": 69,
+    "downloads": 2428,
+    "likes": 1680,
+    "prints": 852,
+    "saves": 5286,
+    "comments": 70,
     "picked": false,
     "published": "2026-11-22",
     "tags": [],
@@ -28335,10 +29711,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3666810": {
-    "downloads": 872,
-    "likes": 678,
-    "prints": 455,
-    "saves": 1746,
+    "downloads": 877,
+    "likes": 685,
+    "prints": 459,
+    "saves": 1770,
     "comments": 70,
     "picked": false,
     "published": "2026-11-22",
@@ -28359,11 +29735,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3666845": {
-    "downloads": 1670,
-    "likes": 4114,
-    "prints": 200,
-    "saves": 9797,
-    "comments": 174,
+    "downloads": 1721,
+    "likes": 4187,
+    "prints": 210,
+    "saves": 10000,
+    "comments": 176,
     "picked": false,
     "published": "2026-11-22",
     "tags": [
@@ -28398,11 +29774,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3666905": {
-    "downloads": 2514,
-    "likes": 694,
-    "prints": 1160,
-    "saves": 2074,
-    "comments": 115,
+    "downloads": 2637,
+    "likes": 712,
+    "prints": 1220,
+    "saves": 2139,
+    "comments": 116,
     "picked": false,
     "published": "2026-11-23",
     "tags": [
@@ -28423,10 +29799,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3669951": {
-    "downloads": 1034,
-    "likes": 1140,
-    "prints": 524,
-    "saves": 3586,
+    "downloads": 1074,
+    "likes": 1152,
+    "prints": 548,
+    "saves": 3638,
     "comments": 45,
     "picked": false,
     "published": "2026-11-23",
@@ -28445,10 +29821,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3670209": {
-    "downloads": 1604,
-    "likes": 785,
-    "prints": 649,
-    "saves": 2598,
+    "downloads": 1650,
+    "likes": 794,
+    "prints": 668,
+    "saves": 2624,
     "comments": 45,
     "picked": false,
     "published": "2026-11-23",
@@ -28470,10 +29846,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3671210": {
-    "downloads": 2267,
-    "likes": 1707,
-    "prints": 739,
-    "saves": 5202,
+    "downloads": 2303,
+    "likes": 1738,
+    "prints": 759,
+    "saves": 5263,
     "comments": 42,
     "picked": false,
     "published": "2026-11-23",
@@ -28495,10 +29871,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3671729": {
-    "downloads": 164,
-    "likes": 254,
-    "prints": 91,
-    "saves": 697,
+    "downloads": 177,
+    "likes": 268,
+    "prints": 101,
+    "saves": 740,
     "comments": 13,
     "picked": false,
     "published": "2026-11-23",
@@ -28534,11 +29910,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3673350": {
-    "downloads": 838,
-    "likes": 682,
-    "prints": 394,
-    "saves": 2196,
-    "comments": 48,
+    "downloads": 855,
+    "likes": 694,
+    "prints": 402,
+    "saves": 2229,
+    "comments": 50,
     "picked": false,
     "published": "2026-11-24",
     "tags": [
@@ -28573,11 +29949,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3683343": {
-    "downloads": 2657,
-    "likes": 2451,
-    "prints": 1130,
-    "saves": 7472,
-    "comments": 100,
+    "downloads": 2738,
+    "likes": 2499,
+    "prints": 1162,
+    "saves": 7660,
+    "comments": 106,
     "picked": false,
     "published": "2026-11-25",
     "tags": [
@@ -28598,12 +29974,49 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Household"
     ]
   },
+  "3683500": {
+    "downloads": 1104,
+    "likes": 462,
+    "prints": 784,
+    "saves": 1394,
+    "comments": 58,
+    "picked": false,
+    "published": "2026-11-25",
+    "tags": [
+      "ghost crab",
+      "crab",
+      "articulated",
+      "articulated animal",
+      "multicolor",
+      "ams",
+      "no ams",
+      "print in place",
+      "fidget",
+      "toy",
+      "animal toy",
+      "animal 2026",
+      "animal 2027",
+      "cute",
+      "fyp",
+      "flexi animal",
+      "articualted animal",
+      "flexi",
+      "flexi",
+      "flexi crab",
+      "articulated crab",
+      "crab flexi"
+    ],
+    "cats": [
+      "Animals",
+      "Miniatures"
+    ]
+  },
   "3683887": {
-    "downloads": 3326,
-    "likes": 1167,
-    "prints": 1754,
-    "saves": 3725,
-    "comments": 77,
+    "downloads": 3431,
+    "likes": 1197,
+    "prints": 1830,
+    "saves": 3851,
+    "comments": 81,
     "picked": false,
     "published": "2026-11-25",
     "tags": [
@@ -28631,11 +30044,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3694852": {
-    "downloads": 4733,
-    "likes": 717,
-    "prints": 2090,
-    "saves": 2515,
-    "comments": 106,
+    "downloads": 4930,
+    "likes": 750,
+    "prints": 2184,
+    "saves": 2619,
+    "comments": 108,
     "picked": false,
     "published": "2026-11-27",
     "tags": [
@@ -28661,11 +30074,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3701698": {
-    "downloads": 2056,
-    "likes": 966,
-    "prints": 1376,
-    "saves": 3005,
-    "comments": 49,
+    "downloads": 2277,
+    "likes": 1036,
+    "prints": 1521,
+    "saves": 3228,
+    "comments": 56,
     "picked": false,
     "published": "2026-11-28",
     "tags": [
@@ -28686,11 +30099,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3704083": {
-    "downloads": 3326,
-    "likes": 1627,
-    "prints": 1584,
-    "saves": 4941,
-    "comments": 92,
+    "downloads": 3492,
+    "likes": 1702,
+    "prints": 1666,
+    "saves": 5203,
+    "comments": 94,
     "picked": false,
     "published": "2026-11-28",
     "tags": [
@@ -28725,11 +30138,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3705991": {
-    "downloads": 2549,
-    "likes": 1108,
-    "prints": 1301,
-    "saves": 3261,
-    "comments": 44,
+    "downloads": 2700,
+    "likes": 1158,
+    "prints": 1389,
+    "saves": 3418,
+    "comments": 56,
     "picked": false,
     "published": "2026-11-29",
     "tags": [
@@ -28747,11 +30160,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3706934": {
-    "downloads": 3083,
-    "likes": 1434,
-    "prints": 1878,
-    "saves": 4767,
-    "comments": 148,
+    "downloads": 3177,
+    "likes": 1455,
+    "prints": 1951,
+    "saves": 4861,
+    "comments": 152,
     "picked": false,
     "published": "2026-11-29",
     "tags": [
@@ -28782,11 +30195,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3708680": {
-    "downloads": 1394,
-    "likes": 1100,
-    "prints": 818,
-    "saves": 4729,
-    "comments": 41,
+    "downloads": 1453,
+    "likes": 1128,
+    "prints": 862,
+    "saves": 4855,
+    "comments": 44,
     "picked": false,
     "published": "2026-11-29",
     "tags": [
@@ -28805,11 +30218,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3712366": {
-    "downloads": 6130,
-    "likes": 1269,
-    "prints": 3980,
-    "saves": 4472,
-    "comments": 134,
+    "downloads": 6729,
+    "likes": 1372,
+    "prints": 4356,
+    "saves": 4908,
+    "comments": 144,
     "picked": false,
     "published": "2026-11-29",
     "tags": [
@@ -28844,11 +30257,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3714143": {
-    "downloads": 2427,
-    "likes": 394,
-    "prints": 1806,
-    "saves": 1422,
-    "comments": 114,
+    "downloads": 2469,
+    "likes": 401,
+    "prints": 1845,
+    "saves": 1441,
+    "comments": 121,
     "picked": false,
     "published": "2026-11-30",
     "tags": [
@@ -28883,10 +30296,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3715440": {
-    "downloads": 2376,
-    "likes": 745,
-    "prints": 1260,
-    "saves": 1980,
+    "downloads": 2449,
+    "likes": 755,
+    "prints": 1305,
+    "saves": 2023,
     "comments": 38,
     "picked": false,
     "published": "2026-11-30",
@@ -28902,10 +30315,10 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3724109": {
-    "downloads": 1931,
-    "likes": 3129,
-    "prints": 601,
-    "saves": 13143,
+    "downloads": 2097,
+    "likes": 3337,
+    "prints": 676,
+    "saves": 14050,
     "comments": 19,
     "picked": false,
     "published": "2026-12-01",
@@ -28925,11 +30338,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3730553": {
-    "downloads": 639,
-    "likes": 465,
-    "prints": 325,
-    "saves": 1064,
-    "comments": 91,
+    "downloads": 662,
+    "likes": 480,
+    "prints": 337,
+    "saves": 1099,
+    "comments": 97,
     "picked": false,
     "published": "2026-12-02",
     "tags": [
@@ -28950,11 +30363,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3737054": {
-    "downloads": 2011,
-    "likes": 621,
-    "prints": 757,
-    "saves": 1842,
-    "comments": 84,
+    "downloads": 2131,
+    "likes": 673,
+    "prints": 819,
+    "saves": 1970,
+    "comments": 92,
     "picked": false,
     "published": "2026-12-03",
     "tags": [
@@ -28974,11 +30387,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3738357": {
-    "downloads": 1558,
-    "likes": 1097,
-    "prints": 724,
-    "saves": 3872,
-    "comments": 17,
+    "downloads": 1660,
+    "likes": 1169,
+    "prints": 790,
+    "saves": 4127,
+    "comments": 18,
     "picked": false,
     "published": "2026-12-03",
     "tags": [
@@ -28990,11 +30403,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3740151": {
-    "downloads": 1285,
-    "likes": 580,
-    "prints": 699,
-    "saves": 2066,
-    "comments": 60,
+    "downloads": 1329,
+    "likes": 595,
+    "prints": 731,
+    "saves": 2119,
+    "comments": 62,
     "picked": false,
     "published": "2026-12-03",
     "tags": [
@@ -29010,11 +30423,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3740936": {
-    "downloads": 3525,
-    "likes": 1020,
-    "prints": 2370,
-    "saves": 2951,
-    "comments": 131,
+    "downloads": 3872,
+    "likes": 1069,
+    "prints": 2622,
+    "saves": 3146,
+    "comments": 159,
     "picked": false,
     "published": "2026-12-03",
     "tags": [
@@ -29035,11 +30448,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3741721": {
-    "downloads": 784,
-    "likes": 1289,
-    "prints": 359,
-    "saves": 4564,
-    "comments": 99,
+    "downloads": 798,
+    "likes": 1323,
+    "prints": 373,
+    "saves": 4682,
+    "comments": 106,
     "picked": false,
     "published": "2026-12-04",
     "tags": [
@@ -29060,11 +30473,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3743009": {
-    "downloads": 2319,
-    "likes": 796,
-    "prints": 1358,
-    "saves": 3035,
-    "comments": 67,
+    "downloads": 2512,
+    "likes": 860,
+    "prints": 1467,
+    "saves": 3263,
+    "comments": 92,
     "picked": false,
     "published": "2026-12-04",
     "tags": [
@@ -29099,11 +30512,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3746677": {
-    "downloads": 2317,
-    "likes": 1688,
-    "prints": 914,
-    "saves": 4339,
-    "comments": 74,
+    "downloads": 2455,
+    "likes": 1766,
+    "prints": 975,
+    "saves": 4521,
+    "comments": 79,
     "picked": false,
     "published": "2026-12-04",
     "tags": [
@@ -29124,11 +30537,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3748231": {
-    "downloads": 424,
-    "likes": 373,
-    "prints": 48,
-    "saves": 907,
-    "comments": 51,
+    "downloads": 439,
+    "likes": 383,
+    "prints": 51,
+    "saves": 941,
+    "comments": 52,
     "picked": false,
     "published": "2026-12-05",
     "tags": [
@@ -29161,11 +30574,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3748874": {
-    "downloads": 1452,
-    "likes": 1041,
-    "prints": 687,
-    "saves": 2756,
-    "comments": 72,
+    "downloads": 1524,
+    "likes": 1075,
+    "prints": 735,
+    "saves": 2853,
+    "comments": 77,
     "picked": false,
     "published": "2026-12-05",
     "tags": [
@@ -29188,11 +30601,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3749214": {
-    "downloads": 1559,
-    "likes": 570,
-    "prints": 976,
-    "saves": 1789,
-    "comments": 30,
+    "downloads": 1624,
+    "likes": 586,
+    "prints": 1022,
+    "saves": 1839,
+    "comments": 32,
     "picked": false,
     "published": "2026-12-05",
     "tags": [
@@ -29227,11 +30640,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3751116": {
-    "downloads": 2745,
-    "likes": 611,
-    "prints": 1727,
-    "saves": 2257,
-    "comments": 70,
+    "downloads": 3027,
+    "likes": 653,
+    "prints": 1898,
+    "saves": 2439,
+    "comments": 77,
     "picked": false,
     "published": "2026-12-05",
     "tags": [
@@ -29266,11 +30679,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3758988": {
-    "downloads": 6481,
-    "likes": 1627,
-    "prints": 3494,
-    "saves": 4577,
-    "comments": 97,
+    "downloads": 6972,
+    "likes": 1737,
+    "prints": 3783,
+    "saves": 4925,
+    "comments": 107,
     "picked": false,
     "published": "2026-12-06",
     "tags": [
@@ -29305,11 +30718,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3764662": {
-    "downloads": 934,
-    "likes": 971,
-    "prints": 231,
-    "saves": 4002,
-    "comments": 26,
+    "downloads": 1028,
+    "likes": 1073,
+    "prints": 255,
+    "saves": 4338,
+    "comments": 27,
     "picked": false,
     "published": "2026-12-07",
     "tags": [
@@ -29330,11 +30743,11 @@ export const SIGNALS: Record<string, ModelSignals> = {
     ]
   },
   "3768047": {
-    "downloads": 2610,
-    "likes": 1142,
-    "prints": 979,
-    "saves": 3593,
-    "comments": 21,
+    "downloads": 2830,
+    "likes": 1250,
+    "prints": 1072,
+    "saves": 3883,
+    "comments": 27,
     "picked": false,
     "published": "2026-12-07",
     "tags": [
@@ -29353,7 +30766,85 @@ export const SIGNALS: Record<string, ModelSignals> = {
       "Other Toys & Games",
       "Toys & Games"
     ]
+  },
+  "3788059": {
+    "downloads": 1030,
+    "likes": 957,
+    "prints": 499,
+    "saves": 3412,
+    "comments": 24,
+    "picked": false,
+    "published": "2026-12-10",
+    "tags": [
+      "cardboard box closure",
+      "box closure",
+      "cardboard box clip",
+      "box clip",
+      "cardboard clip",
+      "reusable box clip",
+      "box lock",
+      "reusable",
+      "packing tape alternative",
+      "moving box",
+      "box sealer",
+      "cardboard",
+      "cardboard box",
+      "closure",
+      "karton",
+      "verschluss",
+      "pappe",
+      "kartonverschluss",
+      "pappkarton",
+      "customizable",
+      "cardboard lock",
+      "box flap clip",
+      "moving box clip",
+      "packing"
+    ],
+    "cats": [
+      "Other House Models",
+      "Household"
+    ]
+  },
+  "3796027": {
+    "downloads": 5647,
+    "likes": 2627,
+    "prints": 3100,
+    "saves": 8194,
+    "comments": 106,
+    "picked": false,
+    "published": "2026-12-11",
+    "tags": [
+      "controller",
+      "stand",
+      "holder",
+      "gamepad",
+      "ps5",
+      "playstation",
+      "dualsense",
+      "gaming",
+      "gum",
+      "bubblegum",
+      "chewinggum",
+      "candy",
+      "gummy",
+      "slime",
+      "sticky",
+      "stretch",
+      "wrap",
+      "wrapped",
+      "pink",
+      "desk",
+      "accessory",
+      "gamer",
+      "dock",
+      "h2c"
+    ],
+    "cats": [
+      "Decor",
+      "Household"
+    ]
   }
 };
 
-export const SIGNALS_AT = "2026-12-18T06:02:13.362Z";
+export const SIGNALS_AT = "2026-12-19T06:02:13.846Z";
