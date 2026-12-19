@@ -56,7 +56,7 @@ function Popup({ event: e, live, onClose }: { event: ShopEvent; live: boolean; o
         className="relative w-full sm:max-w-md m-0 sm:m-4 rounded-t-3xl sm:rounded-3xl p-6 shadow-2xl max-h-[85dvh] overflow-y-auto"
         style={{ background: e.colors.bg, color: e.colors.fg }}
       >
-        <button type="button" onClick={onClose} aria-label="סגירה" className="absolute top-3 left-3 h-9 w-9 rounded-full grid place-items-center opacity-70 hover:opacity-100">
+        <button type="button" onClick={onClose} aria-label="סגירה" className="absolute z-10 top-3 left-3 h-10 w-10 rounded-full grid place-items-center opacity-70 hover:opacity-100">
           <Icon name="x" size={18} />
         </button>
         <div className="text-xs font-bold opacity-80">{live ? "עכשיו באתר" : "מגיע בקרוב"}</div>

@@ -2,7 +2,7 @@
 //
 // Re-run `npm run import:makerworld` to refresh.
 // Weights and times: the print profile that matches each model's photo, checked 2026-12-05
-// Items: 1076
+// Items: 1097
 
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck -- shortcut: past ~1000 rows tsc cannot type the array literal (TS2590); the declared type still types every use. Split the file if checking the rows matters.
@@ -33650,7 +33650,10 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "planter",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US7a9240b3feec19/design/2024-09-03_2f54a73dde887.jpg"
+    ]
   },
   {
     "id": "mw-944895",
@@ -33670,7 +33673,12 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "planter",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USf247f1bb4c123e/design/2025-01-03_499f9890afa38.png",
+      "https://makerworld.bblmw.com/makerworld/model/USf247f1bb4c123e/design/2025-01-03_13fde3f53b0a1.png",
+      "https://makerworld.bblmw.com/makerworld/model/USf247f1bb4c123e/design/2025-01-03_0b22f7e76723a.png"
+    ]
   },
   {
     "id": "mw-991125",
@@ -33700,6 +33708,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 137,
         "h": 4.69
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-19_dfdd6286304de8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-13_e1524263ad3d6.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-13_57e0a133ee4d68.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-13_99e37aac0b8e88.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-13_85a63fdfc601e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US1f1d058f806f6a/design/2025-01-13_602b2234dad47.jpg"
     ]
   },
   {
@@ -33723,6 +33739,18 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_af5ae5650b39e.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_4db0b0b346707.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_2d75edb718834.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_7696722ca63e8.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_c9b4ff24ae9aa.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_7048759ed54e6.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_ff16e48dd465a.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_03a9bf19eed33.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_270cbbb7673cf.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb2ad1dbd5abfb4/design/2025-02-05_ae36cb1527bbc.png"
     ]
   },
   {
@@ -33758,6 +33786,16 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 61,
         "h": 4.35
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_38d73e43e9edf.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_6c36533d2562b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_ae20369725ef8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_ee5f4b41c56cf.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_4cf23827962b1.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_c11c4c43c81ff.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_d530445d189f4.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US22a4fe39c98694/design/2025-02-28_b74e4e2bc6d81.jpg"
     ]
   },
   {
@@ -33781,6 +33819,10 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US72575be372bb9d/design/2025-03-19_659d679829fe5.png",
+      "https://makerworld.bblmw.com/makerworld/model/US72575be372bb9d/design/2025-03-19_4ea652ba4c3fa.webp"
     ]
   },
   {
@@ -33811,6 +33853,15 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 148,
         "h": 6.12
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-09_4373d958e53.png",
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-09_4aef9bce7e79d.png",
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-08_d4b760dfce8d68.png",
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-09_772a811dc2f328.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-08_13abe06896484.png",
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-08_acf072d7d923d.png",
+      "https://makerworld.bblmw.com/makerworld/model/US8829ec22e883e9/design/2025-07-09_f3f9a23e23d078.jpg"
     ]
   },
   {
@@ -33835,6 +33886,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "also": [
       "office",
       "trendy"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/2450111535/US4dbe15748052df/6v0hdrrg8i/design/2025-07-27_0c22720e07489.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/2450111535/US4dbe15748052df/6v0hdrrg8i/design/65901f1667e343a2.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/2450111535/US4dbe15748052df/6v0hdrrg8i/design/7f787d37d59f77f9.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/2450111535/US4dbe15748052df/6v0hdrrg8i/design/1b855d919ebb5dfa.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/2450111535/US4dbe15748052df/6v0hdrrg8i/design/2025-07-27_151f3d07e234c8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/2450111535/US4dbe15748052df/6v0hdrrg8i/design/88be94af0d2f7529.jpg"
     ]
   },
   {
@@ -33860,7 +33919,25 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
       "home"
     ],
     "hoursAms": 14.68,
-    "gramsAms": 222
+    "gramsAms": 222,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/6e2faaba279c3fdc.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_5f86b9cd5d9fa8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_09384af402e6c.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_840371fadaac.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_8e36ef02379978.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_6ae72c519450c.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-12-14_6df24079a04748.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-10-30_04a3faec6d2fd.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-10-30_fc24ec4d06e368.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_06a4654788822.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-11-07_08c7d72346be98.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2026-01-18_0065070f6d17b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-10-30_7a484802742ae.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-10-30_ffb4e88a237a98.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-10-31_c7a376708d65a.png",
+      "https://makerworld.bblmw.com/makerworld/model/US412809cb7c7c8c/design/2025-10-30_2b726642d3429.png"
+    ]
   },
   {
     "id": "mw-2221799",
@@ -33880,7 +33957,16 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "penholder",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/0277173c88b372c9.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/c96a03158e6047ad.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/2026-01-11_6484c7a3d45eb.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/2026-01-11_c041c5a21d29a8.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/2026-01-11_7f6ac7b75f2fc8.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/2026-01-13_4717fed8a974d.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb22a332b719ef3/design/2026-01-13_cb54ffa9b6c288.jpeg"
+    ]
   },
   {
     "id": "mw-2296599",
@@ -33903,6 +33989,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USacce86298c71a/design/30220d2e63cabd42.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USacce86298c71a/design/da291f580e422600.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USacce86298c71a/design/d6e45ee41c80784b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USacce86298c71a/design/4b560ab02d49b3c2.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USacce86298c71a/design/afb0d4db78be86a3.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USacce86298c71a/design/19b70230a42c22e8.jpg"
     ]
   },
   {
@@ -33923,7 +34017,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "penholder",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US9680a9583fd993/design/6fc393f6ab800da5.png",
+      "https://makerworld.bblmw.com/makerworld/model/US9680a9583fd993/design/8684aab9df1257ca.png",
+      "https://makerworld.bblmw.com/makerworld/model/US9680a9583fd993/design/713e04ff21954cef.png",
+      "https://makerworld.bblmw.com/makerworld/model/US9680a9583fd993/design/0084b62556761d41.png",
+      "https://makerworld.bblmw.com/makerworld/model/US9680a9583fd993/design/f681384a78b230c2.png"
+    ]
   },
   {
     "id": "mw-2349628",
@@ -33945,7 +34046,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 9.89,
-    "gramsAms": 180
+    "gramsAms": 180,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/c0e2dc14eefa5d25.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/62f61f74a5182196.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/cc76798d85b86365.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/8ef2f2d911d9a6e6.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb24655f58824f3/design/50a337c1800abff3.jpeg"
+    ]
   },
   {
     "id": "mw-2383911",
@@ -33967,7 +34075,21 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 5.96,
-    "gramsAms": 135
+    "gramsAms": 135,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/5a1d920b63703c69.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/ea9f4a0ba5eced38.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/e86f2d3e4e15a2c4.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/b2e618ba3f8bf68b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/b3e8f0ed3604f28d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/3449d25f6bc33283.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/372ca6ec5cc98671.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/edf364b644dbca26.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/7fd7500ac7e379eb.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/e5c3de08299ff562.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/c4a2b7d7cb1b520d.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USf567a6e91b5256/design/27d9a1615b200669.gif"
+    ]
   },
   {
     "id": "mw-2438331",
@@ -33990,6 +34112,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USc21fdd29f1c84/design/b6a382b5f0ccb7f1.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc21fdd29f1c84/design/0b97e94b40543d76.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc21fdd29f1c84/design/da9299ce8486ff55.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc21fdd29f1c84/design/b15efc9f0c8dc02d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc21fdd29f1c84/design/29592a86d2ff6505.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc21fdd29f1c84/design/7a39ab1b96df3f2e.jpg"
     ]
   },
   {
@@ -34012,7 +34142,12 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 2.33,
-    "gramsAms": 71
+    "gramsAms": 71,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USc650dda05ff0ca/design/ebca6729ab71ffe4.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc650dda05ff0ca/design/95e4538bd4f1218c.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc650dda05ff0ca/design/d9c39056dd945eee.jpg"
+    ]
   },
   {
     "id": "mw-2830971",
@@ -34034,7 +34169,15 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 3.6,
-    "gramsAms": 95
+    "gramsAms": 95,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USb73ca708d54e53/design/c8ff7e84b2e36794.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb73ca708d54e53/design/9e12e80c46741984.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USb73ca708d54e53/design/1e1723f16a8ff875.png",
+      "https://makerworld.bblmw.com/makerworld/model/USb73ca708d54e53/design/54e55438e86b7ce8.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USb73ca708d54e53/design/68694b2a533e2a3d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USb73ca708d54e53/design/0d8faca4181c8c5f.gif"
+    ]
   },
   {
     "id": "mw-3057744",
@@ -34067,6 +34210,16 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 3708,
         "h": 68.61
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/bba41eb072d4d67d.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/633a6efe0c846d5b.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/d81ae8f86e65476b.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/8e5c6af4cf88c962.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/5ca0b742b2efad16.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/3c87528051eb2a04.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/a44bcffa9a93e85f.png",
+      "https://makerworld.bblmw.com/makerworld/model/US13994f96c70cf9/design/8baaf7923902cdcd.png"
     ]
   },
   {
@@ -34090,6 +34243,12 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USf64a2f1d314874/design/39f570f034dbb8c9.png",
+      "https://makerworld.bblmw.com/makerworld/model/USf64a2f1d314874/design/26dfc91699028db7.png",
+      "https://makerworld.bblmw.com/makerworld/model/USf64a2f1d314874/design/ea2b31b9e491e64b.png",
+      "https://makerworld.bblmw.com/makerworld/model/USf64a2f1d314874/design/bc51999a445a8109.png"
     ]
   },
   {
@@ -34112,7 +34271,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 3.93,
-    "gramsAms": 90
+    "gramsAms": 90,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US86f5083da59251/design/8d3009d85dde9ffe.png",
+      "https://makerworld.bblmw.com/makerworld/model/US86f5083da59251/design/f1dee5ef35f9310b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US86f5083da59251/design/cb790be24de60063.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US86f5083da59251/design/7f0bba6fc0238a4c.png",
+      "https://makerworld.bblmw.com/makerworld/model/US86f5083da59251/design/16ada539d49a0b66.png"
+    ]
   },
   {
     "id": "mw-3379365",
@@ -34132,7 +34298,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "keychain",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USc11e26bcfe56f9/design/df9c2f421017a8fc.png",
+      "https://makerworld.bblmw.com/makerworld/model/USc11e26bcfe56f9/design/f7217203cf3bcd1d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc11e26bcfe56f9/design/6329a7c0dd9205c0.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USc11e26bcfe56f9/design/eb75ef208daa47d6.png",
+      "https://makerworld.bblmw.com/makerworld/model/USc11e26bcfe56f9/design/bdb46c50a41407fd.jpg"
+    ]
   },
   {
     "id": "mw-3406728",
@@ -34154,7 +34327,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 0.78,
-    "gramsAms": 15
+    "gramsAms": 15,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US13759bc5ccc2ea/design/a8b0f45d38798a7c.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US13759bc5ccc2ea/design/eb6299676ebb12b9.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US13759bc5ccc2ea/design/d04b0ded6ef97d8e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US13759bc5ccc2ea/design/577b41169dd7539e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US13759bc5ccc2ea/design/c96b0dab80862d40.png"
+    ]
   },
   {
     "id": "mw-3449722",
@@ -34184,6 +34364,16 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 62,
         "h": 3.95
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/8d82d240af4ff270.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/32ab059a988e7318.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/8a2c125751ea208c.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/ed052f5a70e9ff68.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/810a16a2fbe3f19a.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/37ef667d5d87fb8e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/483583efd94fd762.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235f9908aeccba/design/33fd9a8979d456af.jpg"
     ]
   },
   {
@@ -34207,6 +34397,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/3a86f2eb38db4c9e.png",
+      "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/18b3cec27f3e58d0.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/09995d4b3b5e4412.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/83ed55d6963a5d80.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/07137def0789d5ee.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US26e9d6addbd89e/design/2f3773dbad73ccd8.jpeg"
     ]
   },
   {
@@ -34232,6 +34430,13 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "statues"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US617f5f4729f43c/design/df7d27e01bb8719c.png",
+      "https://makerworld.bblmw.com/makerworld/model/US617f5f4729f43c/design/8b0ad99bcb683b4e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US617f5f4729f43c/design/c7073ae396560cd5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US617f5f4729f43c/design/7dd2b87b043788b2.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US617f5f4729f43c/design/5e75016c6a46da15.jpg"
     ]
   },
   {
@@ -34254,7 +34459,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 1.58,
-    "gramsAms": 22
+    "gramsAms": 22,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/52a665af270a112f.png",
+      "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/11a238f6c7235a85.png",
+      "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/0dcb3e1e6cd24eb9.png",
+      "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/cfe19d9e38fe93c0.png",
+      "https://makerworld.bblmw.com/makerworld/model/USfce25d7bffdae9/design/01d067657c69c55d.png"
+    ]
   },
   {
     "id": "mw-3683500",
@@ -34276,7 +34488,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 2.02,
-    "gramsAms": 25
+    "gramsAms": 25,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/6065860e1835b986.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/17cd6dcc98eb1b3a.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/93af1e95e1445436.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/c18fe3257d767bc5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USd80f6e069c7a5b/design/3c28f7aff12e22f1.jpg"
+    ]
   },
   {
     "id": "mw-3788059",
@@ -34299,6 +34518,27 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "licenseChecked": true,
     "also": [
       "home"
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/9715ab6ce416909e.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/dab01ef2f3431535.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/928aa5e5cc0ac905.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/2f897157be9cfdb6.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/a2d1a0f546e860f9.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/42ae4a2996c4023d.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/f0f1c107e1d6f77e.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/5b42d54d30352373.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/9cd7c483ef988854.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/6ae0d13909c9673d.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/96ad411ad7e1248f.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/a9232c0bbded8e3e.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/1ca8ed212e22e859.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/651ef4f2e76a5918.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/7622472d2d376fab.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/137897586ce196fc.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/7952ac2648c03e93.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/05da4bf04517d4eb.png",
+      "https://makerworld.bblmw.com/makerworld/model/US5e4eff12a531a6/design/5c192bd2a78eae78.png"
     ]
   },
   {
@@ -34321,7 +34561,34 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 130.78,
-    "gramsAms": 511
+    "gramsAms": 511,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/031b2616d85e9256.png",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/3a2c30f06f86ae37.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/2fea9f410fb3c9b0.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/9f034ffc73e1e173.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/6cef460872074e70.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/f7eef72e4e2d6b58.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/5dcc288683ae9d1a.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/5cb48ed410513a4a.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/beb68a96090c4b3e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/fcf92291ac067ab2.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/ae39832494b443ba.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/7edd1e9bd97902d7.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/415517a80ac5a033.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/dd0996c24739ea29.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/1629b21eb20885f2.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/12ea382122f3381d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/982b8eb32af86953.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/1c31894eea0bc666.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/fe78694cfc012233.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/17e4865a288db310.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/628ca738d0ca5d99.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/36376c26baad396d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/3c6ca5626ce443b5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/eaab09936a824d38.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6cfc90cce13f85/design/9b84b2538ea4f380.jpg"
+    ]
   },
   {
     "id": "mw-599053",
@@ -34341,7 +34608,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "penholder",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US235902a0099352/design/2024-08-21_3347fdfeac965.gif",
+      "https://makerworld.bblmw.com/makerworld/model/US235902a0099352/design/2024-08-21_c2957f349e90e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235902a0099352/design/2024-08-21_10e8da0a9a953.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235902a0099352/design/2024-08-21_b4b1eeb04d719.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US235902a0099352/design/2024-08-21_d2ab18e6978c9.jpg"
+    ]
   },
   {
     "id": "mw-578035",
@@ -34363,7 +34637,15 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 2.2,
-    "gramsAms": 68
+    "gramsAms": 68,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US6772c49d708ad3/design/2024-08-07_29b848f12928e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6772c49d708ad3/design/2024-08-07_eb97e4a40f9ac.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6772c49d708ad3/design/2024-08-07_63aa8a6430618.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6772c49d708ad3/design/2024-08-07_fef9720013bf6.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6772c49d708ad3/design/2024-08-07_57247221a1b08.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US6772c49d708ad3/design/2024-08-07_7685ed3158274.jpg"
+    ]
   },
   {
     "id": "mw-2104663",
@@ -34385,7 +34667,20 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 5.46,
-    "gramsAms": 90
+    "gramsAms": 90,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-12_c374eca06b8ac8.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_e87047152644e.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_4730df493920a8.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_bc0e1075b17048.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_620c985cc675f.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_cefe99df3e4278.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_c829cf2417509.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_ce0a8d91bbb06.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_d974c5beaf085.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_5fa22e91b8da68.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USc0651851b5bca8/design/2025-12-11_2c032dae7b3e38.jpeg"
+    ]
   },
   {
     "id": "mw-576693",
@@ -34407,7 +34702,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 4.35,
-    "gramsAms": 111
+    "gramsAms": 111,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USaab92e1f9dc26a/design/2024-08-05_639278684c178.png",
+      "https://makerworld.bblmw.com/makerworld/model/USaab92e1f9dc26a/design/2024-08-05_655178c93be2f.png",
+      "https://makerworld.bblmw.com/makerworld/model/USaab92e1f9dc26a/design/2024-08-05_c01c34eaf2a1e.png",
+      "https://makerworld.bblmw.com/makerworld/model/USaab92e1f9dc26a/design/2024-08-05_16002da82ac7c.png",
+      "https://makerworld.bblmw.com/makerworld/model/USaab92e1f9dc26a/design/2024-08-05_8d2ad6b66d49f.png"
+    ]
   },
   {
     "id": "mw-1585764",
@@ -34437,6 +34739,17 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 97,
         "h": 3.36
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_15e407d79865a8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_7527b408f712f8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_256b1469e95548.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_1c2d5a98c3a5a8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_23fe9435718cc.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_152e0455fbaa3.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_f95adb9f14a12.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_aabf048d975a8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USee098a54a31a9f/design/2025-07-08_cc49993f58dfe8.jpg"
     ]
   },
   {
@@ -34469,6 +34782,10 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 245,
         "h": 10.62
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USa925206c52f34/design/10852a935195bdfa.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USa925206c52f34/design/b5b7b9d23bcd66fc.jpeg"
     ]
   },
   {
@@ -34489,7 +34806,16 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "penholder",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_0ff6022175bab8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_26624bdfa75298.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_1e99240f672c5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_39d2d5d02032a8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_81362f08d0d178.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_2717a759131508.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US99bbd87f8a4684/design/2025-04-18_77ee1fa39f89d.jpg"
+    ]
   },
   {
     "id": "mw-192275",
@@ -34521,6 +34847,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 37,
         "h": 1.77
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USd6fad4a78ee85c/design/2024-02-18_33511ed485d298.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USd6fad4a78ee85c/design/2024-02-18_499fb09fa10538.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USd6fad4a78ee85c/design/2024-02-18_6d9a94f1f627d.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USd6fad4a78ee85c/design/2024-02-18_5f3494e3032228.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USd6fad4a78ee85c/design/2024-02-18_347d867a49749.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/USd6fad4a78ee85c/design/2024-02-21_876c9b6cad18b.jpeg"
     ]
   },
   {
@@ -34551,6 +34885,9 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 15,
         "h": 0.6
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US8773fcf186f49c/design/2024-05-01_a4ae6520c18f4.webp"
     ]
   },
   {
@@ -34571,7 +34908,15 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "art": "lowpoly",
     "status": "live",
     "holds": [],
-    "licenseChecked": true
+    "licenseChecked": true,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/UScffe8fb959e0e5/design/2024-06-24_5705200ce8a778.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/UScffe8fb959e0e5/design/2024-06-24_7fd6d6968ceea8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/UScffe8fb959e0e5/design/2024-06-24_254ec4ec053118.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/UScffe8fb959e0e5/design/2024-06-24_2608cf191a8398.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/UScffe8fb959e0e5/design/2024-06-24_115940527279.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/UScffe8fb959e0e5/design/2024-06-24_3ab6c754c77b2.jpg"
+    ]
   },
   {
     "id": "mw-1596548",
@@ -34601,6 +34946,15 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 8,
         "h": 0.61
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-11-28_d117196dfb3ab8.png",
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-11-28_654150b0327f7.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-08-29_c39155ce44aba8.png",
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-07-11_11c274cca9008.webp",
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-07-11_ea62a2c90a92b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-07-11_224d3d9e777db.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US39831919cddc20/design/2025-11-28_11058dd89e2cc.png"
     ]
   },
   {
@@ -34631,6 +34985,15 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 75,
         "h": 3.27
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/97b46c92541493f5.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/bb5ca1b1b461c48f.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/e2f4b9a0b5ab3e8b.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/dd71e7f906414073.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/aa773d7f27cbbd18.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/e3cbee3c74d77d45.jpeg",
+      "https://makerworld.bblmw.com/makerworld/model/US5386ce61b4a674/design/e6db0ef4100c51f7.jpeg"
     ]
   },
   {
@@ -34663,6 +35026,12 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 121,
         "h": 3.35
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USd0618ac8a05fe/design/2025-08-26_e24b03f6ebc66.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USd0618ac8a05fe/design/2025-08-26_9fbf6360cd05.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USd0618ac8a05fe/design/2025-08-26_20069f4a0c8748.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USd0618ac8a05fe/design/2025-08-26_0fdf694df65418.jpg"
     ]
   },
   {
@@ -34685,7 +35054,16 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 3.12,
-    "gramsAms": 48
+    "gramsAms": 48,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/8374f8262398676b.png",
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/9424508a4272e7de.png",
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/1034556295accc13.png",
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/2c613bdb088e6eae.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/241020de94321387.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/416870bffd7f24cf.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USa7a2bc4322294d/design/436506daf6f60813.gif"
+    ]
   },
   {
     "id": "mw-1112710",
@@ -34715,6 +35093,12 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 118,
         "h": 4.06
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USf8309e2eb550d2/design/2025-02-15_360e6df6d06ea.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf8309e2eb550d2/design/2025-02-15_30d6cf32dda43.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf8309e2eb550d2/design/2025-02-15_d366be717826b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USf8309e2eb550d2/design/2025-02-15_2b445e8cbaf4c.jpg"
     ]
   },
   {
@@ -34745,6 +35129,14 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
         "g": 393,
         "h": 17.51
       }
+    ],
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US3d80953300c76c/design/2e5a1f9a2dc38c12.png",
+      "https://makerworld.bblmw.com/makerworld/model/US3d80953300c76c/design/dd388264962187ff.png",
+      "https://makerworld.bblmw.com/makerworld/model/US3d80953300c76c/design/5647c2248c4deb85.gif",
+      "https://makerworld.bblmw.com/makerworld/model/US3d80953300c76c/design/1f825b9eae891190.png",
+      "https://makerworld.bblmw.com/makerworld/model/US3d80953300c76c/design/61c5f8f53b92b5c9.png",
+      "https://makerworld.bblmw.com/makerworld/model/US3d80953300c76c/design/b8240528b5414ab3.png"
     ]
   },
   {
@@ -34767,7 +35159,17 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 7.39,
-    "gramsAms": 102
+    "gramsAms": 102,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_b9db33c20d94c.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_bc52e908370f2.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_1ea448b269f7.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_f7a7fea231d89.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_5fbef5983001d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_182e65606e748.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_3d7dd4d407352.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USe24fc2c038e59/design/2025-01-24_0534a66a39de7.jpg"
+    ]
   },
   {
     "id": "mw-970150",
@@ -34789,7 +35191,26 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 5.89,
-    "gramsAms": 97
+    "gramsAms": 97,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_6990e3091e316.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_ef19ed4abb424.gif",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_82b77b1e5f5dc.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_7b777bcb1d505.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_0ab4672f121e1.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_feea636a62c44.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_e3b2a2b106e7d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_97d590fda643b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_166e3ec4126d3.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_856e0609abd1d.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_e5feb4edfd8b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_7d469c3bac3d5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_2021097132dbc.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_bed895c77e5c6.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_b8a994fa0c307.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_f372b061587d2.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US768bafc348a0fe/design/2025-01-09_b185ebe95bce.jpg"
+    ]
   },
   {
     "id": "mw-936796",
@@ -34811,7 +35232,26 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 6.06,
-    "gramsAms": 103
+    "gramsAms": 103,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_07606bfe5b9cf.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_45325a55129cd.gif",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_3c8ba7e353f3a.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_f13ed676bf996.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_c99618eb94045.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_6cfc0c7e95035.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_4256b594842ec.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_1d3172c7d8bfa.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_264af20fe06fe.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_3952f40452d2f.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_e34d2bf8aa44e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_fa842e4137391.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_46d86abe22c7b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_03f7671972a5b.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_540a414d8712f.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_07bce5451041e.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/USdc97e4d6e4ebb/design/2025-01-01_d947f831a0e04.jpg"
+    ]
   },
   {
     "id": "mw-1536241",
@@ -34833,7 +35273,11 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 1.85,
-    "gramsAms": 43
+    "gramsAms": 43,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/UScc20b36ef7010a/design/2025-06-20_f64ebf63cad84.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/UScc20b36ef7010a/design/2025-06-20_2aaba4bf11c268.jpg"
+    ]
   },
   {
     "id": "mw-1615537",
@@ -34855,7 +35299,20 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 10.63,
-    "gramsAms": 125
+    "gramsAms": 125,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_3ff08172479178.gif",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/f11edba4d8d00698.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2e971d8d35544397.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/dabe68a11ab286c5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_736615c4896bc.gif",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_400696c93c7cd.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_e000d73ed6827.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_e230e106e0c7f8.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_00ac474154ad18.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_61ecf502802a5.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US58e8e7fedc0451/design/2025-07-17_16bc4e67db163.gif"
+    ]
   },
   {
     "id": "mw-2575283",
@@ -34877,7 +35334,439 @@ export const IMPORTED_GENERATED: ImportedModel[] = [
     "holds": [],
     "licenseChecked": true,
     "hoursAms": 4.79,
-    "gramsAms": 121
+    "gramsAms": 121,
+    "images": [
+      "https://makerworld.bblmw.com/makerworld/model/US4354e3cf71e49/design/9e91587ec717df86.gif",
+      "https://makerworld.bblmw.com/makerworld/model/US4354e3cf71e49/design/9fac1f9174bbe559.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US4354e3cf71e49/design/374e44504d926d74.jpg",
+      "https://makerworld.bblmw.com/makerworld/model/US4354e3cf71e49/design/b4e3dfdeaf465223.png"
+    ]
+  },
+  {
+    "id": "mw-2165509",
+    "name": "Temple of Jerusalem",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 6.67,
+    "grams": 137,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US7eb433aa7b038e/design/2025-12-27_58257450cf37.webp?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "elay4486",
+    "sourceUrl": "https://makerworld.com/en/models/2165509-temple-of-jerusalem",
+    "license": "CC0",
+    "downloads": 763,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-867043",
+    "name": "Hanukkah Menorah Dreidel - Holiday Tea Light",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 2.86,
+    "grams": 50,
+    "size": "~100mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US4242c7d4fed901/design/2024-12-10_0387d7173e56a.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "DB Print3d",
+    "sourceUrl": "https://makerworld.com/en/models/867043-hanukkah-menorah-dreidel-holiday-tea-light",
+    "license": "Standard Digital File License",
+    "downloads": 346,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-909790",
+    "name": "Star Of David Ornament",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.57,
+    "grams": 24,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USd6a751985a2b0e/design/2024-12-24_02dc107fc9d36.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ROS Designs",
+    "sourceUrl": "https://makerworld.com/en/models/909790-star-of-david-ornament",
+    "license": "Standard Digital File License",
+    "downloads": 305,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-704159",
+    "name": "Star of David Pendent Fixed",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 1.63,
+    "grams": 32,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US34d1e3598aee94/design/2024-10-14_bb8e826b8cbbc.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "zackza",
+    "sourceUrl": "https://makerworld.com/en/models/704159-star-of-david-pendent-fixed",
+    "license": "CC0",
+    "downloads": 232,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-882839",
+    "name": "Star of David",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 0.78,
+    "grams": 12,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USd728f512bf248e/design/2024-12-15_d1750c2884026.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Bens3ds",
+    "sourceUrl": "https://makerworld.com/en/models/882839-star-of-david",
+    "license": "Standard Digital File License",
+    "downloads": 250,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1677013",
+    "name": "Israel String Art",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 5.42,
+    "grams": 102,
+    "size": "~100mm",
+    "colors": 4,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USb231ddd5d16025/design/2025-08-03_723e086935ad2.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Surreal Sonicus Studios",
+    "sourceUrl": "https://makerworld.com/en/models/1677013-israel-string-art",
+    "license": "Standard Digital File License",
+    "downloads": 81,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-910482",
+    "name": "Star of David String Art",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 1.31,
+    "grams": 30,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US5117e5c241de57/design/2024-12-24_ee9cd8f47770f.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Surreal Sonicus Studios",
+    "sourceUrl": "https://makerworld.com/en/models/910482-star-of-david-string-art",
+    "license": "Standard Digital File License",
+    "downloads": 114,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 2.31,
+    "gramsAms": 45
+  },
+  {
+    "id": "mw-2597514",
+    "name": "star of david croc charm",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 0.62,
+    "grams": 9,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US944a5fe3950d9f/design/4c530081d9c94e59.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "michaiweiss895",
+    "sourceUrl": "https://makerworld.com/en/models/2597514-star-of-david-croc-charm",
+    "license": "Standard Digital File License",
+    "downloads": 126,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3556704",
+    "name": "Star of David Window Ornaments (3 Sizes)",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 2.01,
+    "grams": 35,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US718f6022570474/design/5c26ef2ca16b6896.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "NoyJa",
+    "sourceUrl": "https://makerworld.com/en/models/3556704-star-of-david-window-ornaments-3-sizes",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 167,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3602343",
+    "name": "Planetary Star of David Fidget - Print in Place",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 2.15,
+    "grams": 36,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US734c4605d1ceb1/design/c26ad0492c650473.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "NoyJa",
+    "sourceUrl": "https://makerworld.com/en/models/3602343-planetary-star-of-david-fidget-print-in-place",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 145,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1249157",
+    "name": "Israeli Flag Keychain",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 0.48,
+    "grams": 7,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US1770edc394ce35/design/2025-03-25_9a5ed50faa3a4.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "maureen.nemetski",
+    "sourceUrl": "https://makerworld.com/en/models/1249157-israeli-flag-keychain",
+    "license": "Standard Digital File License",
+    "downloads": 84,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-2109443",
+    "name": "Hanukkah Straw Toppers & Clickers",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 0.52,
+    "grams": 7,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US21738d4224a72d/design/2025-12-12_827e47e1a3e5b.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Wachtel's Whatnots",
+    "sourceUrl": "https://makerworld.com/en/models/2109443-hanukkah-straw-toppers-clickers",
+    "license": "Standard Digital File License",
+    "downloads": 76,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 1.64,
+    "gramsAms": 23
+  },
+  {
+    "id": "mw-1689158",
+    "name": "israel magen david keychain",
+    "desc": "פריט תצוגה בהדפסה איטית ובשכבות דקות. למדף, לא לכיס.",
+    "shelf": "statues",
+    "hours": 0.77,
+    "grams": 11,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US3e8e1291534e2a/design/2025-08-11_2f37b6d52cd33.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Arad3D",
+    "sourceUrl": "https://makerworld.com/en/models/1689158-israel-magen-david-keychain",
+    "license": "Standard Digital File License",
+    "downloads": 62,
+    "hue": 320,
+    "art": "lowpoly",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3178845",
+    "name": "Spinning Star of David Fidget",
+    "desc": "צעצוע שולחני להעסקת הידיים. הדפסה אחת, מוכן לשימוש.",
+    "shelf": "fidget",
+    "hours": 0.38,
+    "grams": 7,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US81e3f415da777f/design/b32b980b4bf40128.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "NoyJa",
+    "sourceUrl": "https://makerworld.com/en/models/3178845-spinning-star-of-david-fidget",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 72,
+    "hue": 280,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1270136",
+    "name": "Star of David Coasters (Magen David) with box",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.06,
+    "grams": 29,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US6616d6641560f0/design/2025-03-31_3ca91375a46df.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Studio Pardes",
+    "sourceUrl": "https://makerworld.com/en/models/1270136-star-of-david-coasters-magen-david-with-box",
+    "license": "BY",
+    "downloads": 69,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true,
+    "hoursAms": 1.99,
+    "gramsAms": 70
+  },
+  {
+    "id": "mw-2070435",
+    "name": "Star of David Jewish Star Ornament",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 2.12,
+    "grams": 39,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US575d435138d7fd/design/2025-12-02_e758c44ec943a8.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ROS Designs",
+    "sourceUrl": "https://makerworld.com/en/models/2070435-star-of-david-jewish-star-ornament",
+    "license": "Standard Digital File License",
+    "downloads": 64,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-1313750",
+    "name": "Magen David Star Towel",
+    "desc": "פריט לשולחן העבודה. אפשר עם שם או לוגו.",
+    "shelf": "office",
+    "hours": 0.56,
+    "grams": 12,
+    "size": "~60mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/USf7ebc264c29efe/design/2025-04-12_baed6aa6165f7.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "19Maury85",
+    "sourceUrl": "https://makerworld.com/en/models/1313750-magen-david-star-towel",
+    "license": "Standard Digital File License",
+    "downloads": 49,
+    "hue": 200,
+    "art": "penholder",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3289342",
+    "name": "Magen David With Base",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 1.38,
+    "grams": 56,
+    "size": "~100mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/US16597963bb6f58/design/6d0a2508bf6c2e45.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "ChabotierDaniel",
+    "sourceUrl": "https://makerworld.com/en/models/3289342-magen-david-with-base",
+    "license": "MakerWorld Exclusive License",
+    "downloads": 53,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3813923",
+    "name": "Spotify regalo parametrico",
+    "desc": "מודל פופולרי מהקהילה, מודפס אצלנו בצבע שתבחר.",
+    "shelf": "trendy",
+    "hours": 1.72,
+    "grams": 72,
+    "size": "~100mm",
+    "colors": 2,
+    "image": "https://makerworld.bblmw.com/makerworld/model/3511960607/USab272629eddaa7/fplb2iqp53/design/d8860415f7c9ce26.png?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Darkelyed",
+    "sourceUrl": "https://makerworld.com/en/models/3813923-spotify-parametric-gift",
+    "license": "Standard Digital File License",
+    "downloads": 400,
+    "hue": 145,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3814653",
+    "name": "Mini Flexi Dragon – Print in Place – No AMS – 11gr",
+    "desc": "יצור פלקסי שיוצא מהמדפסת כשהוא כבר זז. בלי דבק, בלי הרכבה.",
+    "shelf": "flexi",
+    "hours": 0.84,
+    "grams": 11,
+    "size": "~60mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/2208364095/US918d5d5013a4bf/6woqfcirq5/design/a9aa07673bcebc15.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Abdelbach",
+    "sourceUrl": "https://makerworld.com/en/models/3814653-mini-flexi-dragon-print-in-place-no-ams-11gr",
+    "license": "Standard Digital File License",
+    "downloads": 2694,
+    "hue": 90,
+    "art": "keychain",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
+  },
+  {
+    "id": "mw-3823539",
+    "name": "Wrapping Paper Cutter With Tape Holder V2",
+    "desc": "פריט שימושי לבית. אפשר לבחור צבע וגודל.",
+    "shelf": "home",
+    "hours": 4.2,
+    "grams": 123,
+    "size": "~160mm",
+    "colors": 1,
+    "image": "https://makerworld.bblmw.com/makerworld/model/1727788013/US6c486ceed9869f/g9achy8dxq/design/ab524cd9259f267e.jpeg?x-oss-process=image/resize,w_400/format,webp",
+    "creator": "Muten",
+    "sourceUrl": "https://makerworld.com/en/models/3823539-wrapping-paper-cutter-with-tape-holder-v2",
+    "license": "Standard Digital File License",
+    "downloads": 762,
+    "hue": 260,
+    "art": "planter",
+    "status": "live",
+    "holds": [],
+    "licenseChecked": true
   }
 ];
 
