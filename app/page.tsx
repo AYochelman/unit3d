@@ -26,6 +26,8 @@ export default function HomePage() {
       <JsonLd data={businessJsonLd()} />
       <JsonLd data={websiteJsonLd()} />
       <Hero />
+      {/* Who it is for, with a "from" price each, straight under the hero (day 3, owner 20.12). */}
+      <AudienceSwitcher />
       {/* "התהליך" right after the hero, before the printer at work (the owner's
           call). Not in a Reveal: its pin is position: sticky, and a
           transformed ancestor while revealing would hold it. */}
@@ -46,7 +48,6 @@ export default function HomePage() {
       {/* "מוצר היום" picker — renders only while /admin is open; visitors see the pick in the hero. */}
       <Reveal><ProductOfDay /></Reveal>
       <Reveal><NameKeychainPrint /></Reveal>
-      <Reveal><AudienceSwitcher /></Reveal>
       <Reveal><Categories /></Reveal>
       <Reveal><ProductShowcase /></Reveal>
       <Reveal><ReviewsRow /></Reveal>
