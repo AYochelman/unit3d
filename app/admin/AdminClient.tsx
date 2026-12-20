@@ -1,4 +1,5 @@
 "use client";
+import { KIT_OPTIONS } from "@/lib/soldier-kit";
 import { useMemo, useState } from "react";
 import { STANDING, standingCounts, standingFor } from "@/lib/permissions";
 import { useSearchParams } from "next/navigation";
@@ -73,6 +74,8 @@ type Row = {
   colors: number;
   /** Separate printed pieces sold as one product — scales the handling cost. */
   pieces?: number;
+  /** A set price (the soldier kit, lib/soldier-kit.ts): shown as is, not edited here, not auto-priced. */
+  fixedPrice?: boolean;
 };
 
 function baseRows(): Row[] {
@@ -109,7 +112,18 @@ function baseRows(): Row[] {
     price: c.basePrice,
     colors: 1,
   }));
-  return [...fidgets, ...shop, ...config];
+  const kit: Row[] = KIT_OPTIONS.map((k) => ({
+    id: `kit-${k.id}`,
+    name: `חיילים · ${k.name}`,
+    kind: "ערכת חייל",
+    grams: k.grams,
+    hours: k.hours,
+    material: k.material ?? "pla",
+    price: k.kitPrice,
+    colors: k.colors ?? 1,
+    fixedPrice: true,
+  }));
+  return [...fidgets, ...shop, ...config, ...kit];
 }
 
 export default function AdminClient() {
@@ -258,7 +272,7 @@ function ProductsTab() {
       const o = overrides[r.id] ?? {};
       const grams = o.grams ?? r.grams;
       const hours = o.hours ?? r.hours;
-      const price = o.price ?? r.price;
+      const price = r.fixedPrice ? r.price : o.price ?? r.price;
       const assembly = o.assembly ?? 0;
       const cost = estimateCost({ grams, hours, material: r.material, colors: r.colors, pieces: r.pieces, assemblyParts: assembly, price }, settings);
       return { ...r, grams, hours, price, assembly, cost, overridden: !!overrides[r.id] };
@@ -277,7 +291,7 @@ function ProductsTab() {
   // The overall calculation: what an average unit is made of, across the rows shown.
   const avg = (f: (r: (typeof rows)[number]) => number) => (rows.length ? rows.reduce((s, r) => s + f(r), 0) / rows.length : 0);
   // What the customer pays: a hand-set price, else cost + margin when auto pricing is on (same rule as lib/price-rule.ts).
-  const avgPrice = avg((r) => overrides[r.id]?.price ?? (pricing.auto ? Math.ceil(r.cost.recommendedPrice) : r.price));
+  const avgPrice = avg((r) => (r.fixedPrice ? r.price : overrides[r.id]?.price ?? (pricing.auto ? Math.ceil(r.cost.recommendedPrice) : r.price)));
   const avgCost = avg((r) => r.cost.unitCost);
   const parts: [string, number][] = [
     ["חומר", avg((r) => r.cost.materialCost)],
@@ -360,7 +374,7 @@ function ProductsTab() {
                 <td className="px-3 py-2 text-ink-300">{num(r.cost.laborCost)}</td>
                 <td className="px-3 py-2 text-ink-300">{num(r.cost.packagingCost)}</td>
                 <td className="px-3 py-2 text-ink-100 font-bold">{num(r.cost.unitCost)}</td>
-                <td className="px-2 py-1"><Cell value={r.price} step={1} onChange={(v) => setOverride(r.id, { price: v })} /></td>
+                <td className="px-2 py-1">{r.fixedPrice ? <span className="px-1 text-ink-100" title="מחיר ערכת החייל, נקבע ב-lib/soldier-kit.ts">{r.price}</span> : <Cell value={r.price} step={1} onChange={(v) => setOverride(r.id, { price: v })} />}</td>
                 <td className="px-3 py-2 text-ink-100">{num(r.cost.profit ?? 0, 0)}</td>
                 <td className={cn("px-3 py-2 font-bold", (r.cost.margin ?? 0) >= settings.targetMargin ? "text-emerald-400" : (r.cost.margin ?? 0) >= 0.4 ? "text-amber-300" : "text-red-400")}>
                   {((r.cost.margin ?? 0) * 100).toFixed(0)}%
