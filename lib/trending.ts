@@ -23,7 +23,6 @@ export const TRENDING: Pick[] = [
   { kind: "config", id: "lighter_case", tag: "חדש", hue: 30 },
   { kind: "fidget", id: "f1", tag: "נמכר ביותר" },
   { kind: "product", id: "pet-bone", tag: "נמכר ביותר" },
-  { kind: "product", id: "home-door-sign", tag: "לבית החדש" },
   { kind: "config", id: "name_plate", tag: "למשרד", hue: 260 },
   { kind: "fidget", id: "f13", tag: "AMS" },
   { kind: "product", id: "off-headphone-stand", tag: "לגיימרים" },

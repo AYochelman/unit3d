@@ -275,15 +275,6 @@ export const OFFICE_PRODUCTS: Product[] = [
     engraving: { label: "שם", placeholder: "נועה", max: 12 },
   },
   {
-    id: "home-door-sign",
-    category: "home",
-    name: "שלט לדלת",
-    desc: "שם המשפחה או מספר דירה. אותיות מובלטות בצבע שני.",
-    price: 65, size: "180×60mm", time: "2.5h", hours: 2.5, grams: 42,
-    art: "doorsign", hue: 60, ams: true, material: "petg",
-    engraving: { label: "טקסט על השלט", placeholder: "משפחת ישראלי", max: 18 },
-  },
-  {
     // The owner's own design and photo (23×14cm, Bambu P2S plate). Grams and
     // hours are estimated from the model volume — the file came unsliced.
     id: "home-door-sign-custom",
@@ -475,7 +466,6 @@ const PRODUCT_STATS: Record<string, { rating: number; orders: number; colors?: n
   "st-moon": { rating: 4.9, orders: 205 },
   "st-torso": { rating: 4.7, orders: 58 },
   "off-bookmark": { rating: 4.6, orders: 95, colors: 2 },
-  "home-door-sign": { rating: 4.9, orders: 61, colors: 2, isNew: true },
   "off-organizer": { rating: 4.7, orders: 108 },
 };
 
