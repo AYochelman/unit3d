@@ -3,6 +3,7 @@ import type { Shipment } from "./couriers";
 import { create } from "zustand";
 import type { Filament, Material, MaterialId } from "./types";
 import { DEFAULT_COST_SETTINGS, type CostSettings } from "./costing";
+import siteFile from "../public/admin-settings.json";
 import { stockKey, type Interest, type StockMap } from "./inventory";
 import type { EventPicks } from "./events";
 import { HE_NAME_OVERRIDES } from "./he-names.overrides";
@@ -218,10 +219,20 @@ type AdminState = {
   importJson(json: string): boolean;
 };
 
+// The saved prices, read at build time (as lib/site-price.ts does), so the static
+// HTML and the first paint show them — not the catalogue prices until
+// AdminSettingsBoot's fetch lands. Before this the home page showed ₪45 for a ₪15 keychain.
+const SEED = siteFile as { settings?: Partial<CostSettings>; overrides?: Record<string, ItemOverride>; pricing?: Partial<PricingMode> };
+const SEED_SETTINGS: CostSettings = {
+  ...DEFAULT_COST_SETTINGS,
+  ...SEED.settings,
+  spoolPrices: { ...DEFAULT_COST_SETTINGS.spoolPrices, ...SEED.settings?.spoolPrices },
+};
+
 export const useAdminStore = create<AdminState>((set, get) => ({
   unlocked: false,
-  settings: DEFAULT_COST_SETTINGS,
-  overrides: {},
+  settings: SEED_SETTINGS,
+  overrides: { ...SEED.overrides },
   stock: {},
   parts: {},
   names: { ...HE_NAME_OVERRIDES },
@@ -231,7 +242,7 @@ export const useAdminStore = create<AdminState>((set, get) => ({
   usdRate: DEFAULT_USD_RATE,
   sbToken: "",
   interest: [],
-  pricing: DEFAULT_PRICING,
+  pricing: { ...DEFAULT_PRICING, ...SEED.pricing },
   shelves: { ...SHELF_MOVES },
   removed: [...REMOVED_BY_OWNER],
   materials: [],
