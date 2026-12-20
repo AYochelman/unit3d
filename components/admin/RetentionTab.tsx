@@ -123,7 +123,7 @@ export default function RetentionTab() {
           {list.length} לקוחות אישרו לקבל מיילים. המייל כולל קוד <bdi dir="ltr" className="font-mono text-flame-300">{CODE}</bdi> ל-5% הנחה.
           הנושא מתחיל ב&quot;פרסומת&quot; ויש בו שורת הסרה, כמו שהחוק דורש.
         </p>
-        <pre className="whitespace-pre-wrap rounded-xl bg-ink-900 p-3 text-xs text-ink-300">{SUBJECT}{"\n\n"}{BODY}</pre>
+        <pre className="whitespace-pre-wrap rounded-xl bg-ink-900 p-3 font-sans text-sm leading-relaxed text-ink-300">{SUBJECT}{"\n\n"}{BODY}</pre>
         <div className="flex flex-wrap gap-2">
           {batches.map((b, i) => (
             <a key={i} href={mailto(b)} className="inline-flex h-10 items-center rounded-xl bg-[#089a47] px-4 text-sm font-bold text-white hover:bg-[#0bb455]">
