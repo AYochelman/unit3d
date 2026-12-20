@@ -19,8 +19,6 @@ type Card = {
   highlight?: boolean;
 };
 
-const B2B_FROM = 36;
-
 const CARDS: Card[] = [
   {
     lane: "מסלול 01 · פרטי",
@@ -58,11 +56,11 @@ export default function AudienceSwitcher() {
   const k = CONFIG_PRODUCT_BY_ID.name_keychain;
   const keychain = priceOf({ id: "cfg-name_keychain", price: k.basePrice, grams: k.grams, hours: k.hours, material: k.material });
   const soldier = Math.min(...UNIT_FORMS.map((f) => priceOf({ id: unitFormItemId(f.id), price: f.price, grams: f.grams, hours: f.hours, material: f.material, colors: f.colors })));
-  // B2B_FROM mirrors the 50-200 tier on /b2b.
+  // Mirrors the tiers on /b2b: shop price, +10% under 50 units.
   const fromPrice: Record<string, string> = {
     "מסלול 01 · פרטי": `מחזיק עם שם החל מ־${keychain} ש״ח`,
     "מסלול 02 · חיילים": `החל מ־${soldier} ש״ח`,
-    "מסלול 03 · עסקים": `החל מ־${B2B_FROM} ש״ח ליחידה, מ־50 יחידות`,
+    "מסלול 03 · עסקים": "המחיר באתר, ומתחת ל־50 יחידות 10% יותר",
   };
   return (
     <section className="py-12 md:py-16">

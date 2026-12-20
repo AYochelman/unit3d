@@ -1,12 +1,12 @@
 import { ProximityH2 } from "@/components/ui/variable-font-cursor-proximity";
 import Btn from "@/components/ui/Btn";
 import Icon from "@/components/ui/Icon";
-import { fmtILS } from "@/lib/format";
 
+// Owner, 20.12: business price = the same item's shop price, +10% under 50 units.
 const TIERS = [
-  { range: "10-50", price: 48, label: "" },
-  { range: "50-200", price: 36, label: "" },
-  { range: "200+", price: 0, label: "פנה" },
+  { range: "10-50", label: "+10%" },
+  { range: "50-200", label: "+0%" },
+  { range: "200+", label: "פנה" },
 ];
 
 // A "PRODUCED FOR" strip of four company names used to sit at the bottom of
@@ -65,7 +65,7 @@ export default function B2BBlock() {
 
           <div className="rounded-2xl bg-ink-900 border border-ink-800 p-6 md:p-7">
             <div className="text-xs font-semibold text-ink-500 mb-4">
-              מחיר ליחידה לפי כמות
+              מחיר ליחידה לעומת המחיר באתר
             </div>
             <div className="grid grid-cols-3 gap-3">
               {TIERS.map((t, i) => {
@@ -87,7 +87,7 @@ export default function B2BBlock() {
                       {t.range}
                     </div>
                     <div className="mt-1 text-3xl font-extrabold tracking-tight font-mono">
-                      {t.price ? fmtILS(t.price) : t.label}
+                      <bdi dir={t.label.startsWith("+") ? "ltr" : undefined}>{t.label}</bdi>
                     </div>
                     {featured && (
                       <div className="mt-1 text-xs font-semibold text-flame">
