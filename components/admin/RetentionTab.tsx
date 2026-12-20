@@ -75,10 +75,12 @@ export default function RetentionTab() {
   const { token } = useSupabaseSession();
   const [remote, setRemote] = useState<PlacedOrder[]>([]);
   const [err, setErr] = useState("");
-  const [only, setOnly] = useState<"all" | "consent" | "repeat">("all");
+  const [only, setOnly] = useState<"all" | "consent" | "repeat">("consent");
   const [q, setQ] = useState("");
   const [copied, setCopied] = useState(false);
   const [removing, setRemoving] = useState("");
+  /** Who gets the next mail: ticked by hand, only among those who agreed. */
+  const [picked, setPicked] = useState<Set<string>>(new Set());
 
   useEffect(() => {
     if (!token) return;
@@ -94,7 +96,19 @@ export default function RetentionTab() {
     (only === "all" || (only === "consent" ? c.consent : c.orders.length > 1)) &&
     (!q.trim() || `${c.name} ${c.phone} ${c.email}`.toLowerCase().includes(q.trim().toLowerCase())));
 
-  const list = customers.filter((c) => c.consent && c.email).map((c) => c.email);
+  const canMail = (c: Customer) => c.consent && !!c.email;
+  const agreed = customers.filter(canMail);
+  const list = agreed.filter((c) => picked.has(c.key)).map((c) => c.email);
+  const shownMailable = shown.filter(canMail);
+  const allShownPicked = shownMailable.length > 0 && shownMailable.every((c) => picked.has(c.key));
+  const toggle = (keys: string[], on: boolean) => {
+    setCopied(false);
+    setPicked((p) => {
+      const n = new Set(p);
+      for (const k of keys) if (on) n.add(k); else n.delete(k);
+      return n;
+    });
+  };
   const batches = Array.from({ length: Math.ceil(list.length / BATCH) }, (_, i) => list.slice(i * BATCH, (i + 1) * BATCH));
 
   async function optOut(c: Customer) {
@@ -120,11 +134,12 @@ export default function RetentionTab() {
       <section className="rounded-2xl border border-ink-800 p-5 space-y-3">
         <h3 className="text-lg font-bold">דיוור ללקוחות שאישרו</h3>
         <p className="text-sm text-ink-300">
-          {list.length} לקוחות אישרו לקבל מיילים. המייל כולל קוד <bdi dir="ltr" className="font-mono text-flame-300">{CODE}</bdi> ל-5% הנחה.
+          {agreed.length} לקוחות אישרו לקבל מיילים, נבחרו <span className="font-bold text-ink-100">{list.length}</span>. מסמנים בטבלה למטה למי לשלוח. המייל כולל קוד <bdi dir="ltr" className="font-mono text-flame-300">{CODE}</bdi> ל-5% הנחה.
           הנושא מתחיל ב&quot;פרסומת&quot; ויש בו שורת הסרה, כמו שהחוק דורש.
         </p>
         <pre className="whitespace-pre-wrap rounded-xl bg-ink-900 p-3 font-sans text-sm leading-relaxed text-ink-300">{SUBJECT}{"\n\n"}{BODY}</pre>
         <div className="flex flex-wrap gap-2">
+          {!list.length && <span className="inline-flex h-10 items-center text-sm text-ink-500">עוד לא נבחר אף לקוח</span>}
           {batches.map((b, i) => (
             <a key={i} href={mailto(b)} className="inline-flex h-10 items-center rounded-xl bg-[#089a47] px-4 text-sm font-bold text-white hover:bg-[#0bb455]">
               {batches.length > 1 ? `פתיחת מייל · קבוצה ${i + 1} (${b.length})` : `פתיחת מייל ל-${b.length} לקוחות`}
@@ -161,6 +176,16 @@ export default function RetentionTab() {
           <table className="w-full text-sm">
             <thead className="text-ink-500">
               <tr className="border-b border-ink-800 text-right">
+                <th className="p-3 w-10">
+                  <input
+                    type="checkbox"
+                    aria-label="בחירת כל מי שאישר ברשימה"
+                    checked={allShownPicked}
+                    disabled={!shownMailable.length}
+                    onChange={(e) => toggle(shownMailable.map((c) => c.key), e.target.checked)}
+                    className="h-4 w-4 accent-[#089a47]"
+                  />
+                </th>
                 <th className="p-3">לקוח</th>
                 <th className="p-3">טלפון</th>
                 <th className="p-3">מייל</th>
@@ -173,6 +198,17 @@ export default function RetentionTab() {
             <tbody>
               {shown.map((c) => (
                 <tr key={c.key} className="border-b border-ink-900 last:border-0">
+                  <td className="p-3">
+                    {canMail(c) && (
+                      <input
+                        type="checkbox"
+                        aria-label={`לשלוח ל${c.name || c.email}`}
+                        checked={picked.has(c.key)}
+                        onChange={(e) => toggle([c.key], e.target.checked)}
+                        className="h-4 w-4 accent-[#089a47]"
+                      />
+                    )}
+                  </td>
                   <td className="p-3">{c.name || "—"}</td>
                   <td className="p-3"><bdi dir="ltr" className="font-mono">{c.phone || "—"}</bdi></td>
                   <td className="p-3"><bdi dir="ltr">{c.email || "—"}</bdi></td>
@@ -196,7 +232,7 @@ export default function RetentionTab() {
                 </tr>
               ))}
               {!shown.length && (
-                <tr><td colSpan={7} className="p-6 text-center text-ink-500">אין לקוחות להצגה.</td></tr>
+                <tr><td colSpan={8} className="p-6 text-center text-ink-500">אין לקוחות להצגה.</td></tr>
               )}
             </tbody>
           </table>
