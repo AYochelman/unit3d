@@ -635,7 +635,7 @@ const CONFIG_PRODUCTS_ALL: ConfigProduct[] = [
   },
   {
     id: "poker_chip", label: "ז'יטון פוקר", desc: "עם לוגו, שם או מספר. סטים לפי הזמנה.",
-    art: "pokerchip", image: shelfPhoto("mw-741443"), basePrice: 12, hours: 0.24, grams: 4, material: "pla_matte",
+    art: "pokerchip", image: shelfPhoto("mw-741443"), basePrice: 12, hours: 0.24, grams: 3.1, material: "pla_matte",
     hasShape: false, hasSize: false, hasText: true, hasDesigner: true, face: [39, 39],
   },
   {

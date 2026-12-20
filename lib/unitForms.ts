@@ -119,14 +119,15 @@ export const UNIT_FORMS: UnitForm[] = [
     price: 75,
   },
   {
-    // The shop's own poker-chip model (mw-741443): 4 g and 0.24 h are its real
-    // plate figures, and the photo is its shelf picture. A unit's emblem on a
+    // The shop's own poker-chip model (mw-741443). 3.1 g at 10% infill is the
+    // owner's latest model (20.12; 13 chips ≈ 40 g before purge); 0.24 h is the
+    // plate figure. The photo is its shelf picture. A unit's emblem on a
     // chip is a natural set for a company's poker night or a release gift.
     id: "pokerchip",
     label: "ז'יטון פוקר",
     desc: "ז'יטון עם הסמל במרכז. סטים לפלוגה לפי הזמנה.",
     dim: "Ø39mm",
-    grams: 4,
+    grams: 3.1,
     hours: 0.24,
     material: "pla",
     group: "emblem",
