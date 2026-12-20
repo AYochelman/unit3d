@@ -62,6 +62,12 @@ const BODY = [
   "לא רוצה לקבל מאיתנו מיילים? משיבים למייל הזה עם המילה \"הסר\" ונוריד אותך מהרשימה.",
 ].join("\n");
 
+// Starts with "פרסומת" and says how to stop, as §30A asks of an SMS too.
+const SMS_BODY = `פרסומת: 5% הנחה בהזמנה הבאה ב-Unit 3D עם הקוד ${CODE} באתר unit-3d.com. להסרה השיבו "הסר"`;
+const intl = (phone: string) => phone.replace(/\D/g, "").replace(/^0/, "+972");
+// "?&body=" is the one form both iPhone and Android read.
+const smsto = (phone: string) => `sms:${intl(phone)}?&body=${encodeURIComponent(SMS_BODY)}`;
+
 const mailto = (bcc: string[]) =>
   `mailto:?bcc=${encodeURIComponent(bcc.join(","))}&subject=${encodeURIComponent(SUBJECT)}&body=${encodeURIComponent(BODY)}`;
 
@@ -78,6 +84,7 @@ export default function RetentionTab() {
   const [only, setOnly] = useState<"all" | "consent" | "repeat">("consent");
   const [q, setQ] = useState("");
   const [copied, setCopied] = useState(false);
+  const [smsCopied, setSmsCopied] = useState("");
   const [removing, setRemoving] = useState("");
   /** Who gets the next mail: ticked by hand, only among those who agreed. */
   const [picked, setPicked] = useState<Set<string>>(new Set());
@@ -96,13 +103,16 @@ export default function RetentionTab() {
     (only === "all" || (only === "consent" ? c.consent : c.orders.length > 1)) &&
     (!q.trim() || `${c.name} ${c.phone} ${c.email}`.toLowerCase().includes(q.trim().toLowerCase())));
 
-  const canMail = (c: Customer) => c.consent && !!c.email;
+  const canMail = (c: Customer) => c.consent && (!!c.email || !!c.phone);
   const agreed = customers.filter(canMail);
-  const list = agreed.filter((c) => picked.has(c.key)).map((c) => c.email);
+  const chosen = agreed.filter((c) => picked.has(c.key));
+  const list = chosen.filter((c) => c.email).map((c) => c.email);
+  const phones = chosen.filter((c) => c.phone);
   const shownMailable = shown.filter(canMail);
   const allShownPicked = shownMailable.length > 0 && shownMailable.every((c) => picked.has(c.key));
   const toggle = (keys: string[], on: boolean) => {
     setCopied(false);
+    setSmsCopied("");
     setPicked((p) => {
       const n = new Set(p);
       for (const k of keys) if (on) n.add(k); else n.delete(k);
@@ -134,7 +144,7 @@ export default function RetentionTab() {
       <section className="rounded-2xl border border-ink-800 p-5 space-y-3">
         <h3 className="text-lg font-bold">דיוור ללקוחות שאישרו</h3>
         <p className="text-sm text-ink-300">
-          {agreed.length} לקוחות אישרו לקבל מיילים, נבחרו <span className="font-bold text-ink-100">{list.length}</span>. מסמנים בטבלה למטה למי לשלוח. המייל כולל קוד <bdi dir="ltr" className="font-mono text-flame-300">{CODE}</bdi> ל-5% הנחה.
+          {agreed.length} לקוחות אישרו לקבל מיילים, נבחרו <span className="font-bold text-ink-100">{chosen.length}</span>. מסמנים בטבלה למטה למי לשלוח. המייל כולל קוד <bdi dir="ltr" className="font-mono text-flame-300">{CODE}</bdi> ל-5% הנחה.
           הנושא מתחיל ב&quot;פרסומת&quot; ויש בו שורת הסרה, כמו שהחוק דורש.
         </p>
         <pre className="whitespace-pre-wrap rounded-xl bg-ink-900 p-3 font-sans text-sm leading-relaxed text-ink-300">{SUBJECT}{"\n\n"}{BODY}</pre>
@@ -155,6 +165,30 @@ export default function RetentionTab() {
           </Btn>
         </div>
         <p className="text-xs text-ink-500">הכתובות נכנסות ל-BCC, כך שאף לקוח לא רואה את האחרים. מי שלא סימן אישור בטופס לא נכנס לרשימה.</p>
+      </section>
+
+      <section className="rounded-2xl border border-ink-800 p-5 space-y-3">
+        <h3 className="text-lg font-bold">SMS ללקוחות שסומנו</h3>
+        <p className="rounded-xl bg-ink-900 p-3 text-sm leading-relaxed text-ink-300">{SMS_BODY}</p>
+        <div className="flex flex-wrap gap-2">
+          {!phones.length && <span className="inline-flex h-10 items-center text-sm text-ink-500">עוד לא נבחר לקוח עם טלפון</span>}
+          {phones.map((c) => (
+            <a key={c.key} href={smsto(c.phone)} className="inline-flex h-10 items-center rounded-xl border border-[#089a47] px-4 text-sm font-bold text-flame-300 hover:bg-[#089a47]/10">
+              SMS ל{c.name || c.phone}
+            </a>
+          ))}
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Btn variant="outline" size="sm" onClick={() => navigator.clipboard.writeText(SMS_BODY).then(() => setSmsCopied("text"))}>
+            {smsCopied === "text" ? "הועתק" : "העתקת הנוסח"}
+          </Btn>
+          <Btn variant="outline" size="sm" disabled={!phones.length} onClick={() => navigator.clipboard.writeText(phones.map((c) => c.phone).join(", ")).then(() => setSmsCopied("phones"))}>
+            {smsCopied === "phones" ? "הועתק" : "העתקת הטלפונים"}
+          </Btn>
+        </div>
+        <p className="text-xs text-ink-500">
+          כל כפתור פותח הודעה ללקוח אחד, מהטלפון שלך. לא שולחים לכולם בהודעה קבוצתית, כי אז כל לקוח רואה את המספרים של האחרים. עובד מהטלפון, לא מהמחשב.
+        </p>
       </section>
 
       <section className="space-y-3">
