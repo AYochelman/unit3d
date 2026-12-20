@@ -20,21 +20,22 @@ type KitItem = { id: string; productId: string; kitPrice: number; name?: string 
  * Everything the soldiers' page offers to put an emblem on (lib/unitForms.ts),
  * with the photographs the owner uploaded for each (owner, 3.12). The kit price
  * beside each is the soldier price — keychain, dog tag, lighter and ashtray
- * are the owner's; the rest are a first guess until he sets them.
+ * are the owner's; the rest are a first guess until he sets them. Owner, 20.12:
+ * the chip is 9, and no kit price sits above the regular site price.
  */
 const FORM_KIT_PRICE: Record<UnitFormId, number> = {
   keychain: 10,
   dogtag: 10,
-  pokerchip: 5,
+  pokerchip: 9,
   magnet: 15,
   lighter: 12,
   ashtray: 15,
-  cigcase: 20,
+  cigcase: 19,
   grinder: 20,
-  airpods: 20,
-  phonecase: 40,
-  desk: 40,
-  wall: 120,
+  airpods: 15,
+  phonecase: 23,
+  desk: 19,
+  wall: 34,
   opener: 12,
   toothbrush: 10,
 };
