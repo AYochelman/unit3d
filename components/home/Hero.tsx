@@ -1,4 +1,5 @@
 import Btn from "@/components/ui/Btn";
+import { CONTACT } from "@/lib/contact";
 import HeroLogo from "./HeroLogo";
 import PrinterPanel from "./PrinterPanel";
 import HeroCarousel from "./HeroCarousel";
@@ -42,15 +43,22 @@ export default function Hero() {
           <div className="hero-copy">
           <HeroLogo className="u3d-hero mx-auto w-[168px] sm:w-[240px] md:w-[340px] h-auto mb-4 sm:mb-6 md:mb-8" />
           <HeroTitle />
+          {/* Day 3 (owner, 20.12): what, for whom, from what price and how fast, before any scroll. */}
+          <p className="mt-5 sm:mt-6 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed sm:leading-relaxed text-ink-200">
+            מחזיקי מפתחות וסמלי יחידה לחיילים, מתנות אישיות ומוצרים ממותגים לעסקים. החל מ־15 ש״ח, ייצור תוך 3-5 ימי עסקים בגבעתיים.
+          </p>
           </div>
           <div className="hero-ctas mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
-            <Btn as="a" href="/trendy" size="lg" icon="sparkles" magnetic>
-              התחל להזמין
+            <Btn as="a" href="/configurator?product=name_keychain" size="lg" icon="sparkles" magnetic>
+              עצבו מחזיק עם שם, החל מ־15 ש״ח
             </Btn>
-            <Btn as="a" href="/livestream" size="lg" variant="outline" icon="play">
-              צפה במדפסת בלייב
+            <Btn as="a" href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" size="lg" variant="outline">
+              שלחו קובץ או רעיון בוואטסאפ
             </Btn>
           </div>
+          <p className="mt-5 text-sm text-ink-300 max-w-2xl mx-auto">
+            רואים הדמיה ומאשרים לפני התשלום. המחירים כוללים מע״מ. איסוף מגבעתיים חינם, משלוח בדואר או שליח בערים נבחרות.
+          </p>
         </div>
       </div>
 

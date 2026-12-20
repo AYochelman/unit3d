@@ -6,12 +6,8 @@ import { ProximityH1 } from "@/components/ui/variable-font-cursor-proximity";
  */
 export default function HeroTitle() {
   return (
-    <ProximityH1 radius={150} className="hero-title text-[56px] md:text-[124px] leading-none font-semibold text-ink-50">
-      כל רעיון.
-      <br />
-      מודפס.
-      <br />
-      <span className="text-flame">בידיים שלך.</span>
+    <ProximityH1 radius={150} className="hero-title text-[40px] sm:text-[56px] md:text-[84px] leading-[1.05] font-semibold text-ink-50">
+      מדפיסים את הרעיון שלך <span className="text-flame">בתלת־מימד</span>
     </ProximityH1>
   );
 }
