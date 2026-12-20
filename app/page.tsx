@@ -16,7 +16,16 @@ import Reveal from "@/components/ui/Reveal";
 
 // The root's own address. The layout cannot declare it — metadata is
 // inherited, and a canonical there would point all 408 pages here.
-export const metadata = { alternates: { canonical: "/" } };
+// Home title and description (owner, 20.12): the same offer the hero makes. Only here, not in
+// the layout, so the other pages keep the titles they inherit.
+const TITLE = "Unit3D, הדפסות תלת־מימד בהתאמה אישית בגבעתיים";
+const DESC = "מדפיסים את הרעיון שלך בתלת־מימד: מחזיקי מפתחות וסמלי יחידה לחיילים, מתנות אישיות ומוצרים ממותגים לעסקים. החל מ־15 ש״ח, ייצור תוך 3-5 ימי עסקים.";
+export const metadata = {
+  title: TITLE,
+  description: DESC,
+  alternates: { canonical: "/" },
+  openGraph: { title: TITLE, description: DESC, url: "https://unit-3d.com/", siteName: "Unit 3D", locale: "he_IL", type: "website" },
+};
 
 export default function HomePage() {
   return (
