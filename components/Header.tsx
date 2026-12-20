@@ -9,6 +9,7 @@ import Btn from "./ui/Btn";
 import QuickSearch from "./QuickSearch";
 import { cn } from "@/lib/cn";
 import { useOrderStore } from "@/lib/order-store";
+import { useAdminStore } from "@/lib/admin-store";
 import { useExit, usePauseBehind } from "@/lib/use-exit";
 import { CartGiftRing } from "@/components/gift/Gift";
 import { CONTACT } from "@/lib/contact";
@@ -41,6 +42,7 @@ const SECONDARY = [
 ];
 
 export default function Header() {
+  const adminOpen = useAdminStore((s) => s.unlocked);
   const pathname = usePathname();
   // Remembered so "back" on a product page can name the shelf it came from.
   useEffect(() => { if (pathname) notePath(pathname); }, [pathname]);
@@ -154,14 +156,15 @@ export default function Header() {
                 this size it is the most-wanted control in the bar. */}
             <QuickSearch />
 
-            <Link
+            {/* Only for the owner once unlocked on this device (owner, 20.12): visitors see no admin door. */}
+            {adminOpen && <Link
               href="/admin"
               aria-label="אזור ניהול"
               title="ניהול"
               className="hidden md:inline-flex items-center justify-center h-10 w-10 rounded-lg border border-ink-700/60 text-ink-400 hover:text-ink-100 hover:border-ink-600 transition-colors"
             >
               <Icon name="settings" size={18} />
-            </Link>
+            </Link>}
 
             {/* Cart badge */}
             <Link
@@ -263,7 +266,7 @@ export default function Header() {
 
             <p className="mt-5 mb-2 text-xs font-semibold text-ink-500">עוד</p>
             <div className="grid grid-cols-2 gap-2">
-              {SECONDARY.map((item) => (
+              {SECONDARY.filter((item) => item.href !== "/admin" || adminOpen).map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
