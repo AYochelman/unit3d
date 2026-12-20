@@ -221,6 +221,7 @@ export default function AdminClient() {
 // ─── Products ────────────────────────────────────────────────────────────────
 function ProductsTab() {
   const settings = useAdminStore((s) => s.settings);
+  const pricing = useAdminStore((s) => s.pricing);
   const overrides = useAdminStore((s) => s.overrides);
   const setOverride = useAdminStore((s) => s.setOverride);
   const clearOverride = useAdminStore((s) => s.clearOverride);
@@ -273,6 +274,17 @@ function ProductsTab() {
   const below = rows.filter((r) => (r.cost.margin ?? 0) < settings.targetMargin).length;
 
   const num = (v: number, d = 1) => (Math.round(v * 10 ** d) / 10 ** d).toString();
+  // The overall calculation: what an average unit is made of, across the rows shown.
+  const avg = (f: (r: (typeof rows)[number]) => number) => (rows.length ? rows.reduce((s, r) => s + f(r), 0) / rows.length : 0);
+  // What the customer pays: a hand-set price, else cost + margin when auto pricing is on (same rule as lib/price-rule.ts).
+  const avgPrice = avg((r) => overrides[r.id]?.price ?? (pricing.auto ? Math.ceil(r.cost.recommendedPrice) : r.price));
+  const avgCost = avg((r) => r.cost.unitCost);
+  const parts: [string, number][] = [
+    ["חומר", avg((r) => r.cost.materialCost)],
+    ["מכונה + חשמל", avg((r) => r.cost.machineCost + r.cost.electricityCost)],
+    ["עבודה", avg((r) => r.cost.laborCost)],
+    ["אריזה", avg((r) => r.cost.packagingCost)],
+  ];
 
   return (
     <div>
@@ -281,6 +293,27 @@ function ProductsTab() {
         <Tile label="מרווח ממוצע" value={`${(avgMargin * 100).toFixed(0)}%`} tone={avgMargin >= settings.targetMargin ? "good" : "warn"} />
         <Tile label={`מתחת ליעד (${(settings.targetMargin * 100).toFixed(0)}%)`} value={String(below)} tone={below ? "warn" : "good"} />
         <Tile label="הכנה ליחידה" value={fmtILS((settings.prepMinutes * settings.laborRatePerHour) / 60)} />
+      </div>
+
+      <div className="mb-5 p-4 rounded-2xl border border-ink-800 bg-ink-900">
+        <div className="text-sm font-semibold mb-3">חישוב כללי · ממוצע ליחידה ({rows.length} מוצרים)</div>
+        <div className="grid gap-1.5 text-sm max-w-md">
+          {parts.map(([label, v]) => (
+            <div key={label} className="flex justify-between text-ink-300">
+              <span>{label}</span>
+              <span className="font-mono">{fmtILS(Math.round(v * 100) / 100)} · {avgCost ? Math.round((v / avgCost) * 100) : 0}%</span>
+            </div>
+          ))}
+          <div className="flex justify-between font-bold border-t border-ink-800 pt-1.5">
+            <span>עלות</span><span className="font-mono">{fmtILS(Math.round(avgCost * 100) / 100)}</span>
+          </div>
+          <div className="flex justify-between font-bold">
+            <span>מחיר ללקוח</span><span className="font-mono">{fmtILS(Math.round(avgPrice * 100) / 100)}</span>
+          </div>
+          <div className="flex justify-between font-bold text-emerald-400">
+            <span>רווח</span><span className="font-mono">{fmtILS(Math.round((avgPrice - avgCost) * 100) / 100)}</span>
+          </div>
+        </div>
       </div>
 
       <div className="flex flex-wrap items-center gap-2 mb-3">
@@ -300,7 +333,7 @@ function ProductsTab() {
             <tr>
               <Th>מוצר</Th><Th>סוג</Th><Th>רישיון</Th><Th>חומר</Th>
               <Th>זמן (h)</Th><Th>גרם</Th><Th>חלקים להרכבה</Th>
-              <Th>חומר ₪</Th><Th>מכונה+חשמל ₪</Th><Th>עלות ₪</Th>
+              <Th>חומר ₪</Th><Th>מכונה+חשמל ₪</Th><Th>עבודה ₪</Th><Th>אריזה ₪</Th><Th>עלות ₪</Th>
               <Th>מחיר ₪</Th><Th>רווח ₪</Th><Th>מרווח</Th><Th>מומלץ ₪</Th><Th></Th>
             </tr>
           </thead>
@@ -324,6 +357,8 @@ function ProductsTab() {
                 <td className="px-2 py-1"><Cell value={r.assembly} step={1} onChange={(v) => setOverride(r.id, { assembly: Math.round(v) })} /></td>
                 <td className="px-3 py-2 text-ink-300">{num(r.cost.materialCost)}</td>
                 <td className="px-3 py-2 text-ink-300">{num(r.cost.machineCost + r.cost.electricityCost)}</td>
+                <td className="px-3 py-2 text-ink-300">{num(r.cost.laborCost)}</td>
+                <td className="px-3 py-2 text-ink-300">{num(r.cost.packagingCost)}</td>
                 <td className="px-3 py-2 text-ink-100 font-bold">{num(r.cost.unitCost)}</td>
                 <td className="px-2 py-1"><Cell value={r.price} step={1} onChange={(v) => setOverride(r.id, { price: v })} /></td>
                 <td className="px-3 py-2 text-ink-100">{num(r.cost.profit ?? 0, 0)}</td>
@@ -888,6 +923,7 @@ function ParamsTab() {
     { k: "laborRatePerHour", label: "שכר עבודה לשעה (₪)", hint: "מה שעת עבודת ידיים שווה. ההכנה וההרכבה מתומחרות לפיו.", step: 5 },
     { k: "prepMinutes", label: "זמן הכנה ליחידה (דקות)", hint: "סלייסינג, הכנת משטח, הורדה, ניקוי תמיכות ואריזה — לכל חלק מודפס.", step: 1 },
     { k: "assemblyMinutesPerPart", label: "הרכבה לכל חלק (דקות)", hint: "נספר רק במוצרים שצריכים הרכבה. הדפסה בחתיכה אחת לא משלמת על זה.", step: 1 },
+    { k: "packagingPerUnit", label: "עלות אריזה ליחידה (₪)", hint: "אריזת מתנה: קרטון ממותג 1.95, נייר כוורת 0.66, שקית אוויר 0.19, טבעת 0.14, מדבקת לוגו 0.12, תווית 0.01. אריזה רגילה במעטפה: כ-0.95.", step: 0.1 },
     { k: "amsWastePerColor", label: "פחת AMS לכל צבע נוסף", hint: "מגדל הניקוי והפיילים. 12% מהמשקל לכל צבע נוסף זה אומדן סביר לחלקים קטנים.", step: 0.01, pct: true },
     { k: "targetMargin", label: "יעד מרווח גולמי", hint: "משמש לעמודת \"מומלץ\" בטבלת המוצרים.", step: 0.05, pct: true },
   ];

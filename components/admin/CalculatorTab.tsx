@@ -58,6 +58,7 @@ export default function CalculatorTab() {
     ["זמן מכונה", r.machineCost],
     ["חשמל", r.electricityCost],
     ["עבודה", r.laborCost],
+    ["אריזה", r.packagingCost],
     ...(filePrice > 0
       ? [[spreadOver > 1 ? `קובץ / מודל · ${fmtILS(filePrice)} חלקי ${spreadOver}` : "קובץ / מודל", fileShare] as [string, number]]
       : []),

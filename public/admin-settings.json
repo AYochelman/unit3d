@@ -17,7 +17,8 @@
     "targetMargin": 0.3,
     "laborRatePerHour": 40,
     "prepMinutes": 8,
-    "assemblyMinutesPerPart": 3
+    "assemblyMinutesPerPart": 3,
+    "packagingPerUnit": 3.1
   },
   "overrides": {
     "cfg-name_keychain": {

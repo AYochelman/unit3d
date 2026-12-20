@@ -69,6 +69,7 @@ export default function AdminCostPanel({ itemId, grams, hours, material, colors,
         <Row label={`מכונה · ${fmtHours(hours)}`} value={fmtILS(r1(cost.machineCost))} muted />
         <Row label="חשמל" value={fmtILS(r2(cost.electricityCost))} muted />
         <Row label="עבודה" value={fmtILS(cost.laborCost)} muted />
+        <Row label="אריזה" value={fmtILS(r1(cost.packagingCost))} muted />
 
         <div className="border-t border-amber-500/20 pt-1.5 flex justify-between font-bold">
           <span className="text-amber-400">עלות ליחידה</span>
