@@ -10,7 +10,7 @@
       "tpu": 129,
       "abs": 105
     },
-    "machineRatePerHour": 1,
+    "machineRatePerHour": 0,
     "printerWatts": 150,
     "kwhPriceILS": 0.5,
     "amsWastePerColor": 0.1,
