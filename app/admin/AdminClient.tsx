@@ -33,13 +33,14 @@ import ChangelogTab from "@/components/admin/ChangelogTab";
 import ReviewsTab from "@/components/admin/ReviewsTab";
 import TrafficTab from "@/components/admin/TrafficTab";
 import CalculatorTab from "@/components/admin/CalculatorTab";
+import ShippingCalcTab from "@/components/admin/ShippingCalcTab";
 import DesignLabTab from "@/components/admin/DesignLabTab";
 import { BRANCH_TREE } from "@/lib/units-hierarchy";
 import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import type { MaterialId } from "@/lib/types";
 
-type Tab = "printer" | "todo" | "design" | "calc" | "orders" | "traffic" | "reviews" | "coupons" | "expenses" | "products" | "names" | "approvals" | "eventApprovals" | "stock" | "materials" | "params" | "emblems" | "backup" | "changelog";
+type Tab = "printer" | "todo" | "design" | "calc" | "shipping" | "orders" | "traffic" | "reviews" | "coupons" | "expenses" | "products" | "names" | "approvals" | "eventApprovals" | "stock" | "materials" | "params" | "emblems" | "backup" | "changelog";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "orders", label: "הזמנות" },
@@ -51,6 +52,7 @@ const TABS: { id: Tab; label: string }[] = [
   { id: "expenses", label: "הוצאות והכנסות" },
   { id: "products", label: "מוצרים" },
   { id: "calc", label: "מחשבון עלות" },
+  { id: "shipping", label: "מחשבון משלוח" },
   { id: "design", label: "תצוגת עיצוב" },
   { id: "names", label: "מוצרים · שמות" },
   { id: "approvals", label: "מודלים לאישור" },
@@ -211,6 +213,7 @@ export default function AdminClient() {
 
       {tab === "products" && <ProductsTab />}
       {tab === "calc" && <CalculatorTab />}
+      {tab === "shipping" && <ShippingCalcTab />}
       {tab === "design" && <DesignLabTab />}
       {tab === "orders" && <OrdersTab />}
       {tab === "traffic" && <TrafficTab />}

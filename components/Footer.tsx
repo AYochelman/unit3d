@@ -30,7 +30,6 @@ const SUPPORT = [
   { href: "/gallery", label: "גלריה" },
   { href: "/faq", label: "שאלות נפוצות" },
   { href: "/contact", label: "צור קשר" },
-  { href: "/admin", label: "ניהול (מנהל)" },
 ];
 
 // חוק הגנת הצרכן obliges a distance seller to state who it is. Kept in one
