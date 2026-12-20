@@ -41,7 +41,7 @@ export default function CatalogClient() {
   const priceOf = useLivePricer();
   const fromPrice = Math.min(
     ...UNIT_FORMS.map((f) =>
-      priceOf({ id: unitFormItemId(f.id), price: f.price, grams: f.grams, hours: f.hours, material: f.material }),
+      priceOf({ id: unitFormItemId(f.id), price: f.price, grams: f.grams, hours: f.hours, material: f.material, colors: f.colors }),
     ),
   );
   const [branchFilter, setBranchFilter] = useState<FilterId>("all");

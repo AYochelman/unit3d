@@ -123,7 +123,7 @@ export default function SoldierKitClient() {
               {KIT_OPTIONS.map((o) => {
                 const on = picked.includes(o.id);
                 const locked = !on && full;
-                const regular = priceOf({ id: o.productId, price: o.price, grams: o.grams, hours: o.hours, material: o.material, colors: 1 });
+                const regular = priceOf({ id: o.productId, price: o.price, grams: o.grams, hours: o.hours, material: o.material, colors: o.colors ?? 1 });
                 return (
                   <button
                     key={o.id}
