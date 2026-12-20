@@ -18,7 +18,7 @@ import { fmtILS } from "./format";
  * /admin, `parseOrderMessage` turns it into this record again, and his decision
  * on it is saved with the same "סיים ועדכן" button as everything else here.
  */
-export type DeliveryId = "pickup" | "post" | "courier";
+export type DeliveryId = "pickup" | "post" | "parcel" | "courier";
 
 /**
  * Every way an order has ever been delivered. `off` hides one from the order
@@ -30,7 +30,10 @@ export type DeliveryId = "pickup" | "post" | "courier";
  */
 export const DELIVERY: { id: DeliveryId; label: string; price: number; note: string; off?: boolean; quote?: boolean }[] = [
   { id: "pickup", label: "איסוף עצמי", price: 0, note: "גבעתיים · בתיאום מראש" },
-  { id: "post", label: "דואר רשום", price: 25, note: "3-5 ימי עסקים" },
+  { id: "post", label: "דואר רשום", price: 25, note: "פריט עד 5 ס\"מ עובי · 3-5 ימי עסקים" },
+  // Israel Post takes registered mail only up to 5 cm thick; anything thicker
+  // goes as a parcel, which costs us 31-38 + packing (owner, 20.12).
+  { id: "parcel", label: "חבילה · פריט גדול", price: 39, note: "מעל 5 ס\"מ עובי · איסוף מסניף דואר · 3-5 ימי עסקים" },
   // The label stays as it was: parseOrderMessage matches old orders by it.
   // Home delivery only to the cities in COURIER_CITIES (owner, 29.11).
   { id: "courier", label: "שליח עד הבית", price: 35, note: "הוד השרון · הרצליה · גבעתיים · תל אביב · רמת גן" },

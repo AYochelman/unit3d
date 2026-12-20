@@ -242,7 +242,7 @@ const isObj = (v: unknown): v is Row => !!v && typeof v === "object" && !Array.i
 const isoOrNull = (v: unknown): string | null =>
   typeof v === "string" && v.length <= 40 && !Number.isNaN(Date.parse(v)) ? v : null;
 
-const DELIVERIES: readonly DeliveryId[] = ["pickup", "post", "courier"];
+const DELIVERIES: readonly DeliveryId[] = ["pickup", "post", "parcel", "courier"];
 const DECISIONS: readonly OrderDecision[] = ["pending", "approved", "rejected", "refunded"];
 const COURIER_IDS = new Set<string>(COURIERS.map((c) => c.id));
 
