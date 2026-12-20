@@ -42,9 +42,16 @@ export const DELIVERY: { id: DeliveryId; label: string; price: number; note: str
 /** Where the home courier goes. The form offers only these. */
 export const COURIER_CITIES = ["הוד השרון", "הרצליה", "גבעתיים", "תל אביב", "רמת גן"] as const;
 
-/** "₪25", "חינם", or "בבירור" for a delivery priced afterwards. */
-export const deliveryPrice = (d: { price: number; quote?: boolean }): string =>
-  d.quote ? "בבירור" : d.price ? fmtILS(d.price) : "חינם";
+/** "₪25", "חינם", or "בבירור" for a delivery priced afterwards. `free` = over FREE_SHIP_OVER. */
+export const deliveryPrice = (d: { price: number; quote?: boolean }, free = false): string =>
+  d.quote ? "בבירור" : d.price && !free ? fmtILS(d.price) : "חינם";
+
+/** Post and parcel cost nothing once the items, after the discount, reach this (owner, 20.12). The courier still charges. */
+export const FREE_SHIP_OVER = 200;
+export const shipFree = (delivery: DeliveryId, itemsNet: number | null): boolean =>
+  (delivery === "post" || delivery === "parcel") && itemsNet != null && itemsNet >= FREE_SHIP_OVER;
+const itemsNet = (o: PlacedOrder): number | null => (o.itemsTotal == null ? null : Math.max(0, o.itemsTotal - (o.discount?.off ?? 0)));
+export const orderShipFree = (o: PlacedOrder): boolean => shipFree(o.delivery, itemsNet(o));
 
 /** What the customer can choose today. */
 export const DELIVERY_OPEN = DELIVERY.filter((d) => !d.off);
@@ -180,7 +187,7 @@ export const fulfilment = (o: PlacedOrder): Fulfilment => {
 export const orderTotal = (o: PlacedOrder): number | null =>
   o.itemsTotal == null
     ? null
-    : Math.max(0, o.itemsTotal - (o.discount?.off ?? 0)) + (DELIVERY_BY_ID[o.delivery]?.price ?? 0);
+    : Math.max(0, o.itemsTotal - (o.discount?.off ?? 0)) + (orderShipFree(o) ? 0 : DELIVERY_BY_ID[o.delivery]?.price ?? 0);
 
 /**
  * The secret half of a tracking link.
@@ -320,7 +327,7 @@ export function orderMessage(o: PlacedOrder): string {
   out.push(
     "",
     ...(o.discount ? [`הנחה: ${o.discount.code} · ${o.discount.label} · -${fmtILS(o.discount.off)}`] : []),
-    `מסירה: ${d.label} · ${deliveryPrice(d)}`,
+    `מסירה: ${d.label} · ${deliveryPrice(d, orderShipFree(o))}`,
     ...(needsAddress(o.delivery) ? [`כתובת: ${o.customer.address?.trim() || "—"}`] : []),
     `הערות: ${o.note?.trim() || "—"}`,
     ...(o.marketing != null ? [`דיוור שיווקי (מייל ו-SMS): ${o.marketing ? "מאשר/ת" : "לא"}`] : []),

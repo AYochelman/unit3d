@@ -17,7 +17,7 @@ import { CONTACT, cleanPhone, phoneLooksReal } from "@/lib/contact";
 import { Field, Input, Select, Textarea } from "@/components/ui/Field";
 import { useOrderStore, type CartItem } from "@/lib/order-store";
 import { readOrder } from "@/lib/order-link";
-import { COURIER_CITIES, DELIVERY, DELIVERY_OPEN, deliveryPrice, makeRef, makeTrackToken, needsAddress, orderWhatsapp, type DeliveryId, type PlacedOrder } from "@/lib/orders";
+import { COURIER_CITIES, DELIVERY, DELIVERY_OPEN, FREE_SHIP_OVER, deliveryPrice, shipFree, makeRef, makeTrackToken, needsAddress, orderWhatsapp, type DeliveryId, type PlacedOrder } from "@/lib/orders";
 import { placeOrder, sendOrderEmail } from "@/lib/orders-remote";
 import { track } from "@/lib/analytics";
 import { PRODUCTS } from "@/lib/products";
@@ -150,6 +150,8 @@ export default function ContactClient() {
 
   const priced = items.every((it) => it.price != null);
   const itemsTotal = priced ? items.reduce((sum, x) => sum + (x.price ?? 0), 0) : null;
+  // What decides free post: the items after the discount (same rule as orderTotal).
+  const itemsNet = itemsTotal == null ? null : Math.max(0, itemsTotal - (applied?.off ?? 0));
 
   // Which product each line is, for a code that applies to one product only.
   const codeLines = items.map((it) => ({
@@ -935,14 +937,15 @@ export default function ContactClient() {
                 >
                   <span className="flex items-baseline justify-between gap-2">
                     <span className="font-semibold text-sm text-ink-50">{d.label}</span>
-                    <span className={cn("text-sm font-bold", d.price || d.quote ? "text-ink-200" : "text-good")}>
-                      {deliveryPrice(d)}
+                    <span className={cn("text-sm font-bold", (d.price && !shipFree(d.id, itemsNet)) || d.quote ? "text-ink-200" : "text-good")}>
+                      {deliveryPrice(d, shipFree(d.id, itemsNet))}
                     </span>
                   </span>
                   <span className="block text-[11px] text-ink-400 mt-0.5">{d.note}</span>
                 </button>
               ))}
             </div>
+            <p className="mt-2 text-xs text-ink-400">דואר רשום וחבילה בחינם בהזמנה מעל ₪{FREE_SHIP_OVER}.</p>
 
             {/* Only for the options that actually post something.
                 It sits under the picker rather than with the name and phone
