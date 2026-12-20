@@ -24,8 +24,8 @@ type KitItem = { id: string; productId: string; kitPrice: number; name?: string 
  * the chip is 9, and no kit price sits above the regular site price.
  */
 const FORM_KIT_PRICE: Record<UnitFormId, number> = {
-  keychain: 10,
-  dogtag: 10,
+  keychain: 12,
+  dogtag: 12,
   pokerchip: 9,
   magnet: 15,
   lighter: 12,
@@ -37,13 +37,13 @@ const FORM_KIT_PRICE: Record<UnitFormId, number> = {
   desk: 19,
   wall: 34,
   opener: 12,
-  toothbrush: 10,
+  toothbrush: 12,
 };
 
 /** The kit's extras that are not on the soldiers' page. */
 const EXTRAS: KitItem[] = [
-  { id: "clipper", productId: "mw-1141565", kitPrice: 10, name: "קייס לקליפר" },
-  { id: "coaster", productId: "mw-40121", kitPrice: 10, name: "תחתית לכוס עם הסמל" },
+  { id: "clipper", productId: "mw-1141565", kitPrice: 12, name: "קייס לקליפר" },
+  { id: "coaster", productId: "mw-40121", kitPrice: 13, name: "תחתית לכוס עם הסמל" },
 ];
 
 export type KitOption = KitItem & {
