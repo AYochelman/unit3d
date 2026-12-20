@@ -45,6 +45,8 @@ export type UnitForm = {
   grams: number;
   hours: number;
   material: MaterialId;
+  /** Filament colours on the print (1 when absent); each extra one adds AMS purge to the cost. */
+  colors?: number;
   group: UnitFormGroup;
   /** The line drawing on the row — recoloured live with the chosen filament. */
   art: ProductArtId;
@@ -130,6 +132,7 @@ export const UNIT_FORMS: UnitForm[] = [
     grams: 3.1,
     hours: 0.24,
     material: "pla",
+    colors: 3, // two colour changes (owner, 20.12)
     group: "emblem",
     art: "pokerchip",
     // The owner's own support-company chip (4.12), not the generic designer art.

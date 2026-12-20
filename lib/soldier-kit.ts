@@ -52,7 +52,7 @@ export type KitOption = KitItem & {
   /** The line drawing when there is no photograph yet. */
   art?: ProductArtId;
   /** For the live regular price. */
-  price: number; grams: number; hours: number; material?: MaterialId;
+  price: number; grams: number; hours: number; material?: MaterialId; colors?: number;
 };
 
 const FORM_OPTIONS: KitOption[] = UNIT_FORMS.map((f) => ({
@@ -62,7 +62,7 @@ const FORM_OPTIONS: KitOption[] = UNIT_FORMS.map((f) => ({
   name: f.label,
   image: f.photo,
   art: f.art,
-  price: f.price, grams: f.grams, hours: f.hours, material: f.material,
+  price: f.price, grams: f.grams, hours: f.hours, material: f.material, colors: f.colors,
 }));
 
 /** The kit's choices, resolved against the catalogue; one that no longer exists is left out. */

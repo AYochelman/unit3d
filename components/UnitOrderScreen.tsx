@@ -138,7 +138,7 @@ export default function UnitOrderScreen({
   const color2 = color2Id ?? (colors.find((c) => c.id !== color)?.id ?? color);
   const color2Name = palette.find((c) => c.id === color2)?.name ?? "";
 
-  const base = priceOf({ id: unitFormItemId(form.id), price: form.price, grams: form.grams, hours: form.hours, material: form.material });
+  const base = priceOf({ id: unitFormItemId(form.id), price: form.price, grams: form.grams, hours: form.hours, material: form.material, colors: form.colors });
   const quoteOnly = base >= MADE_TO_ORDER_FROM;
   const extras = (twoTone && !freeSecond ? EXTRA_COLOR_PRICE : 0) + (text.trim() ? PERSONALIZE_PRICE : 0);
   const unitPrice = base + extras;
@@ -261,7 +261,7 @@ export default function UnitOrderScreen({
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 {UNIT_FORMS.filter((f) => f.group === g).map((f) => {
-                  const p = priceOf({ id: unitFormItemId(f.id), price: f.price, grams: f.grams, hours: f.hours, material: f.material });
+                  const p = priceOf({ id: unitFormItemId(f.id), price: f.price, grams: f.grams, hours: f.hours, material: f.material, colors: f.colors });
                   const picked = f.id === formId;
                   return (
                     <button
