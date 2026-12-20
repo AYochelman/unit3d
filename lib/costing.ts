@@ -21,6 +21,8 @@ export type CostSettings = {
   amsWastePerColor: number;
   /** Target gross margin used for the "recommended price" column. */
   targetMargin: number;
+  /** Packing materials per unit sold, ILS (box, filler, sticker, ring). Owner, 20.12: the gift packing. */
+  packagingPerUnit: number;
 };
 
 export const DEFAULT_COST_SETTINGS: CostSettings = {
@@ -33,6 +35,8 @@ export const DEFAULT_COST_SETTINGS: CostSettings = {
   assemblyMinutesPerPart: 3,
   amsWastePerColor: 0.12,
   targetMargin: 0.6,
+  // Gift packing from the owner's Temu orders: branded box 1.95 + honeycomb 0.66 + air bag 0.19 + ring 0.14 + logo sticker 0.12 + label 0.01.
+  packagingPerUnit: 3.1,
 };
 
 export type CostInput = {
@@ -66,6 +70,7 @@ export type CostBreakdown = {
   machineCost: number;
   electricityCost: number;
   laborCost: number;
+  packagingCost: number;
   unitCost: number;
   totalCost: number;
   /** Per-unit profit and margin (only when `price` given). */
@@ -89,7 +94,8 @@ export function estimateCost(input: CostInput, s: CostSettings): CostBreakdown {
   const prep = (s.prepMinutes ?? 0) * rate * Math.max(1, Math.round(input.pieces ?? 1));
   const assembly = (s.assemblyMinutesPerPart ?? 0) * rate * Math.max(0, Math.round(input.assemblyParts ?? 0));
   const laborCost = prep + assembly;
-  const unitCost = materialCost + machineCost + electricityCost + laborCost;
+  const packagingCost = s.packagingPerUnit ?? 0;
+  const unitCost = materialCost + machineCost + electricityCost + laborCost + packagingCost;
 
   const profit = input.price != null ? input.price - unitCost : null;
   const margin = input.price != null && input.price > 0 ? (input.price - unitCost) / input.price : null;
@@ -102,6 +108,7 @@ export function estimateCost(input: CostInput, s: CostSettings): CostBreakdown {
     machineCost,
     electricityCost,
     laborCost,
+    packagingCost,
     unitCost,
     totalCost: unitCost * qty,
     profit,
