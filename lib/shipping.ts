@@ -82,9 +82,18 @@ export type Packaging = {
   /** Protects a fragile print on its own. */
   protective: boolean;
   note?: string;
+  /** Weight of the empty packaging with its filler, grams. Absent: 20 for an envelope, 90 for a box. */
+  grams?: number;
 };
 
 export const PACKAGING: Packaging[] = [
+  // The shop's own stock (owner's Temu orders, 20.12). Price per unit as paid;
+  // grams are estimates until the owner weighs one of each.
+  { id: "own-bubble", label: "מעטפת בועות שחורה 11×14", fits: { l: 140, w: 110, h: 15 }, ils: 0.4, protective: true, grams: 8 },
+  { id: "own-box-s", label: "קרטון ממותג 13×8×3 + נייר כוורת", fits: { l: 130, w: 80, h: 30 }, ils: 2.61, protective: true, grams: 30, note: "אריזת מתנה" },
+  { id: "own-bag-m", label: "שקית ממותגת 20×28", fits: { l: 280, w: 200, h: 30 }, ils: 1.7, protective: false, grams: 12, note: "עם שקית אוויר" },
+  { id: "own-bag-l", label: "שקית ממותגת 25×30", fits: { l: 300, w: 250, h: 40 }, ils: 2.86, protective: false, grams: 15, note: "עם שקית אוויר" },
+  { id: "own-box-m", label: "קופסת מתנה 22×16×7 + נייר כוורת", fits: { l: 220, w: 160, h: 70 }, ils: 3.63, protective: true, grams: 75, note: "עבה מ-5 ס\"מ: נשלחת כחבילה, לא כדואר רשום" },
   { id: "bubble-a", label: "מעטפה מרופדת בועות · דגם A", fits: { l: 175, w: 110, h: 25 }, ils: 0.78, protective: true },
   { id: "bubble-c", label: "מעטפה מרופדת בועות · דגם C", fits: { l: 210, w: 150, h: 30 }, ils: 0.94, protective: true },
   { id: "bubble-d", label: "מעטפה מרופדת בועות · דגם D", fits: { l: 265, w: 180, h: 35 }, ils: 1.63, protective: true },
@@ -99,12 +108,12 @@ export const PACKAGING: Packaging[] = [
 
 /** Bubble wrap and tape, charged per shipment. */
 export const CONSUMABLES = {
-  /** גליל ניילון בועות 0.5 מ' — ₪72 the roll; a wrap of a small print is ~0.4 m². */
-  bubbleWrapPerShipment: 0.9,
+  /** Air-cushion bag, 99 for ₪19.22 (owner, 20.12). Was a ₪72 bubble-wrap roll at ~0.9 a wrap. */
+  bubbleWrapPerShipment: 0.19,
   /** סרט הדבקה ₪7.95 the roll, roughly 60 boxes from one. */
   tapePerShipment: 0.15,
-  /** מדבקת משלוח — 4×6 תרמית, קופסה של 500 בכ-₪60. */
-  labelPerShipment: 0.12,
+  /** Shipping label (0.01, 3,200 thermal labels for ₪18.25) + logo sticker (0.12, 448 for ₪52.88). Owner, 20.12. */
+  labelPerShipment: 0.13,
 };
 
 const band = <T extends { maxKg?: number; maxG?: number }>(
@@ -156,7 +165,7 @@ const round = (n: number) => Math.ceil(n);
 
 export function quote(input: QuoteInput): QuoteOption[] {
   const pack = pickPackaging(input.size, input.fragile);
-  const packWeight = pack ? (pack.protective ? 20 : 90) : 40; // envelope vs box, grams
+  const packWeight = pack ? pack.grams ?? (pack.protective ? 20 : 90) : 40; // envelope vs box, grams
   const total = input.grams + packWeight;
 
   const extras =
@@ -269,4 +278,4 @@ export function quote(input: QuoteInput): QuoteOption[] {
 
 /** Total weight including packaging, for display. */
 export const shippedWeight = (grams: number, pack?: Packaging) =>
-  grams + (pack ? (pack.protective ? 20 : 90) : 40);
+  grams + (pack ? pack.grams ?? (pack.protective ? 20 : 90) : 40);
