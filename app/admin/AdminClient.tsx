@@ -34,16 +34,18 @@ import ReviewsTab from "@/components/admin/ReviewsTab";
 import TrafficTab from "@/components/admin/TrafficTab";
 import CalculatorTab from "@/components/admin/CalculatorTab";
 import ShippingCalcTab from "@/components/admin/ShippingCalcTab";
+import RetentionTab from "@/components/admin/RetentionTab";
 import DesignLabTab from "@/components/admin/DesignLabTab";
 import { BRANCH_TREE } from "@/lib/units-hierarchy";
 import { fmtILS } from "@/lib/format";
 import { cn } from "@/lib/cn";
 import type { MaterialId } from "@/lib/types";
 
-type Tab = "printer" | "todo" | "design" | "calc" | "shipping" | "orders" | "traffic" | "reviews" | "coupons" | "expenses" | "products" | "names" | "approvals" | "eventApprovals" | "stock" | "materials" | "params" | "emblems" | "backup" | "changelog";
+type Tab = "printer" | "todo" | "design" | "calc" | "shipping" | "orders" | "retention" | "traffic" | "reviews" | "coupons" | "expenses" | "products" | "names" | "approvals" | "eventApprovals" | "stock" | "materials" | "params" | "emblems" | "backup" | "changelog";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "orders", label: "הזמנות" },
+  { id: "retention", label: "שימור לקוחות" },
   { id: "todo", label: "משימות" },
   { id: "printer", label: "מדפסת" },
   { id: "traffic", label: "תנועה" },
@@ -214,6 +216,7 @@ export default function AdminClient() {
       {tab === "products" && <ProductsTab />}
       {tab === "calc" && <CalculatorTab />}
       {tab === "shipping" && <ShippingCalcTab />}
+      {tab === "retention" && <RetentionTab />}
       {tab === "design" && <DesignLabTab />}
       {tab === "orders" && <OrdersTab />}
       {tab === "traffic" && <TrafficTab />}

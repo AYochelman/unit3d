@@ -1,0 +1,207 @@
+"use client";
+import { useEffect, useMemo, useState } from "react";
+import Btn from "@/components/ui/Btn";
+import { Input } from "@/components/ui/Field";
+import { useAdminStore } from "@/lib/admin-store";
+import { SITE_URL, orderTotal, type PlacedOrder } from "@/lib/orders";
+import { adminOptOut, adminOrders } from "@/lib/orders-remote";
+import { useSupabaseSession } from "@/lib/use-supabase-session";
+import { fmtILS } from "@/lib/format";
+import { cn } from "@/lib/cn";
+
+/** The returning-customer code, published in public/coupons.json. */
+const CODE = "BACK5";
+// Gmail and most clients cut a mailto link somewhere past 2,000 characters.
+const BATCH = 40;
+
+type Customer = {
+  key: string;
+  name: string;
+  phone: string;
+  email: string;
+  orders: PlacedOrder[];
+  spent: number;
+  last: string;
+  /** The choice on their latest order that asked; old orders never asked. */
+  consent: boolean;
+};
+
+const keyOf = (o: PlacedOrder) => o.customer.email?.trim().toLowerCase() || o.customer.phone.replace(/\D/g, "") || o.ref;
+
+function group(orders: PlacedOrder[]): Customer[] {
+  const by = new Map<string, PlacedOrder[]>();
+  for (const o of orders) by.set(keyOf(o), [...(by.get(keyOf(o)) ?? []), o]);
+  return [...by.entries()].map(([key, list]) => {
+    list.sort((a, b) => b.at.localeCompare(a.at));
+    const pick = (f: (o: PlacedOrder) => string | undefined) => list.map(f).find((v) => v?.trim()) ?? "";
+    return {
+      key,
+      name: pick((o) => o.customer.name),
+      phone: pick((o) => o.customer.phone),
+      email: pick((o) => o.customer.email),
+      orders: list,
+      spent: list.filter((o) => o.decision !== "rejected" && o.decision !== "refunded").reduce((s, o) => s + (orderTotal(o) ?? 0), 0),
+      last: list[0].at,
+      consent: list.find((o) => o.marketing != null)?.marketing === true,
+    };
+  });
+}
+
+const SUBJECT = "פרסומת: 5% הנחה להזמנה הבאה שלך ב-Unit 3D";
+const BODY = [
+  "היי,",
+  "",
+  "תודה שהזמנת אצלנו. כדי שיהיה לך סיבה לחזור, הנה 5% הנחה על ההזמנה הבאה:",
+  "",
+  `קוד הנחה: ${CODE}`,
+  "",
+  `מכניסים את הקוד בטופס ההזמנה: ${SITE_URL}`,
+  "",
+  "Unit 3D · גבעתיים",
+  "",
+  "לא רוצה לקבל מאיתנו מיילים? משיבים למייל הזה עם המילה \"הסר\" ונוריד אותך מהרשימה.",
+].join("\n");
+
+const mailto = (bcc: string[]) =>
+  `mailto:?bcc=${encodeURIComponent(bcc.join(","))}&subject=${encodeURIComponent(SUBJECT)}&body=${encodeURIComponent(BODY)}`;
+
+/**
+ * Everyone who ever ordered, one row per person, and a mailing to those who
+ * said yes at checkout. The shop has no mail server, so the send opens the
+ * owner's own mail app with the list in BCC, in batches a mailto link can hold.
+ */
+export default function RetentionTab() {
+  const localOrders = useAdminStore((s) => s.orders);
+  const { token } = useSupabaseSession();
+  const [remote, setRemote] = useState<PlacedOrder[]>([]);
+  const [err, setErr] = useState("");
+  const [only, setOnly] = useState<"all" | "consent" | "repeat">("all");
+  const [q, setQ] = useState("");
+  const [copied, setCopied] = useState(false);
+  const [removing, setRemoving] = useState("");
+
+  useEffect(() => {
+    if (!token) return;
+    adminOrders(token).then(setRemote, () => setErr("לא הצלחנו לטעון את ההזמנות. נסה לרענן."));
+  }, [token]);
+
+  const customers = useMemo(() => {
+    const seen = new Set(remote.map((o) => o.ref));
+    return group([...remote, ...localOrders.filter((o) => !seen.has(o.ref))]).sort((a, b) => b.last.localeCompare(a.last));
+  }, [remote, localOrders]);
+
+  const shown = customers.filter((c) =>
+    (only === "all" || (only === "consent" ? c.consent : c.orders.length > 1)) &&
+    (!q.trim() || `${c.name} ${c.phone} ${c.email}`.toLowerCase().includes(q.trim().toLowerCase())));
+
+  const list = customers.filter((c) => c.consent && c.email).map((c) => c.email);
+  const batches = Array.from({ length: Math.ceil(list.length / BATCH) }, (_, i) => list.slice(i * BATCH, (i + 1) * BATCH));
+
+  async function optOut(c: Customer) {
+    if (!token || !confirm(`להסיר את ${c.name || c.email} מרשימת הדיוור?`)) return;
+    setRemoving(c.key);
+    const remoteOnes = c.orders.filter((o) => remote.some((r) => r.ref === o.ref));
+    const ok = await adminOptOut(token, remoteOnes);
+    setRemoving("");
+    if (!ok) return setErr("ההסרה לא נשמרה. נסה שוב.");
+    const refs = new Set(remoteOnes.map((o) => o.ref));
+    setRemote((rs) => rs.map((o) => (refs.has(o.ref) ? { ...o, marketing: false } : o)));
+  }
+
+  return (
+    <div className="space-y-6">
+      {!token && (
+        <p className="rounded-xl border border-ink-800 p-4 text-sm text-ink-300">
+          כדי לראות את כל ההזמנות מהאתר צריך להתחבר בלשונית &quot;הזמנות&quot;. בינתיים מוצגות רק הזמנות שהודבקו ידנית.
+        </p>
+      )}
+      {err && <p className="text-sm text-red-400" role="alert">{err}</p>}
+
+      <section className="rounded-2xl border border-ink-800 p-5 space-y-3">
+        <h3 className="text-lg font-bold">דיוור ללקוחות שאישרו</h3>
+        <p className="text-sm text-ink-300">
+          {list.length} לקוחות אישרו לקבל מיילים. המייל כולל קוד <bdi dir="ltr" className="font-mono text-flame-300">{CODE}</bdi> ל-5% הנחה.
+          הנושא מתחיל ב&quot;פרסומת&quot; ויש בו שורת הסרה, כמו שהחוק דורש.
+        </p>
+        <pre className="whitespace-pre-wrap rounded-xl bg-ink-900 p-3 text-xs text-ink-300">{SUBJECT}{"\n\n"}{BODY}</pre>
+        <div className="flex flex-wrap gap-2">
+          {batches.map((b, i) => (
+            <a key={i} href={mailto(b)} className="inline-flex h-10 items-center rounded-xl bg-[#089a47] px-4 text-sm font-bold text-white hover:bg-[#0bb455]">
+              {batches.length > 1 ? `פתיחת מייל · קבוצה ${i + 1} (${b.length})` : `פתיחת מייל ל-${b.length} לקוחות`}
+            </a>
+          ))}
+          <Btn
+            variant="outline"
+            size="sm"
+            disabled={!list.length}
+            onClick={() => navigator.clipboard.writeText(list.join(", ")).then(() => setCopied(true))}
+          >
+            {copied ? "הועתק" : "העתקת הכתובות"}
+          </Btn>
+        </div>
+        <p className="text-xs text-ink-500">הכתובות נכנסות ל-BCC, כך שאף לקוח לא רואה את האחרים. מי שלא סימן אישור בטופס לא נכנס לרשימה.</p>
+      </section>
+
+      <section className="space-y-3">
+        <div className="flex flex-wrap items-center gap-2">
+          {([["all", `כולם (${customers.length})`], ["consent", `אישרו דיוור (${customers.filter((c) => c.consent).length})`], ["repeat", `חוזרים (${customers.filter((c) => c.orders.length > 1).length})`]] as const).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setOnly(id)}
+              className={cn("h-9 rounded-full border px-4 text-sm", only === id ? "border-flame text-flame-300" : "border-ink-800 text-ink-300")}
+            >
+              {label}
+            </button>
+          ))}
+          <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="חיפוש לפי שם, טלפון או מייל" className="max-w-xs" />
+        </div>
+
+        <div className="overflow-x-auto rounded-2xl border border-ink-800">
+          <table className="w-full text-sm">
+            <thead className="text-ink-500">
+              <tr className="border-b border-ink-800 text-right">
+                <th className="p-3">לקוח</th>
+                <th className="p-3">טלפון</th>
+                <th className="p-3">מייל</th>
+                <th className="p-3">הזמנות</th>
+                <th className="p-3">סה״כ</th>
+                <th className="p-3">אחרונה</th>
+                <th className="p-3">דיוור</th>
+              </tr>
+            </thead>
+            <tbody>
+              {shown.map((c) => (
+                <tr key={c.key} className="border-b border-ink-900 last:border-0">
+                  <td className="p-3">{c.name || "—"}</td>
+                  <td className="p-3"><bdi dir="ltr" className="font-mono">{c.phone || "—"}</bdi></td>
+                  <td className="p-3"><bdi dir="ltr">{c.email || "—"}</bdi></td>
+                  <td className="p-3 font-mono">{c.orders.length}</td>
+                  <td className="p-3 font-mono">{fmtILS(c.spent)}</td>
+                  <td className="p-3">{new Date(c.last).toLocaleDateString("he-IL")}</td>
+                  <td className="p-3">
+                    {c.consent ? (
+                      <span className="inline-flex items-center gap-2">
+                        <span className="text-good">אישר/ה</span>
+                        {token && (
+                          <button type="button" disabled={removing === c.key} onClick={() => optOut(c)} className="text-xs text-ink-500 underline hover:text-red-400">
+                            הסרה
+                          </button>
+                        )}
+                      </span>
+                    ) : (
+                      <span className="text-ink-500">לא</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+              {!shown.length && (
+                <tr><td colSpan={7} className="p-6 text-center text-ink-500">אין לקוחות להצגה.</td></tr>
+              )}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  );
+}
