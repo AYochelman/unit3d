@@ -26,7 +26,7 @@ type KitItem = { id: string; productId: string; kitPrice: number; name?: string 
 const FORM_KIT_PRICE: Record<UnitFormId, number> = {
   keychain: 12,
   dogtag: 12,
-  pokerchip: 9,
+  pokerchip: 10,
   magnet: 15,
   lighter: 12,
   ashtray: 15,
