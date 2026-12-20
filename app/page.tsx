@@ -9,6 +9,7 @@ import LiveSpread from "@/components/home/LiveSpread";
 import NewInShop from "@/components/home/NewInShop";
 import B2BBlock from "@/components/home/B2BBlock";
 import ReviewsRow from "@/components/home/ReviewsRow";
+import StudioStory from "@/components/home/StudioStory";
 import FinalCTA from "@/components/home/FinalCTA";
 import JsonLd from "@/components/seo/JsonLd";
 import { businessJsonLd, websiteJsonLd } from "@/lib/seo";
@@ -60,6 +61,7 @@ export default function HomePage() {
       <Reveal><Categories /></Reveal>
       <Reveal><ProductShowcase /></Reveal>
       <Reveal><ReviewsRow /></Reveal>
+      <Reveal><StudioStory /></Reveal>
       <Reveal><NewInShop /></Reveal>
       <Reveal><B2BBlock /></Reveal>
       <Reveal><FinalCTA /></Reveal>

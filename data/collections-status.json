@@ -1,7 +1,14 @@
 {
-  "readAt": "2026-12-20T05:45:04.085Z",
-  "signedIn": false,
-  "blocked": [],
+  "readAt": "2026-12-20T10:47:41.151Z",
+  "signedIn": true,
+  "blocked": [
+    "fidget (Cloudflare)",
+    "statue (Cloudflare)",
+    "others (Cloudflare)",
+    "mine (Cloudflare)",
+    "game (Cloudflare)",
+    "flexi (Cloudflare)"
+  ],
   "probes": [],
   "inCollections": 0,
   "likesNotInShop": 0,
