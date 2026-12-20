@@ -540,7 +540,7 @@ const CONFIG_PRODUCTS_ALL: ConfigProduct[] = [
     // Built live in 3D from the typed name, in one of five styles
     // (components/demo3d/styles.ts). The 2D preview, shapes and free designer
     // do not apply: the style decides the shape and the font.
-    id: "name_keychain", label: "מחזיק עם שם · תלת-מימד", desc: "5 סטיילים, השם שלך, עד שני צבעים. רואים אותו מכל צד.",
+    id: "name_keychain", label: "מחזיק עם שם · תלת-מימד", desc: "5 סטיילים, השם שלך, עד שני צבעים. רואים אותו מכל צד. צבע שני בתוספת ₪5, מוכן לרוב תוך יומיים, כולל מע״מ.",
     art: "keychain", image: "/img/products/name-keychain-3d.webp", basePrice: 45, hours: 0.9, grams: 8, material: "pla_plus",
     hasShape: false, hasSize: false, hasText: true, hasDesigner: false, face: [70, 24],
   },

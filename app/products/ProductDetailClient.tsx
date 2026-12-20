@@ -562,7 +562,7 @@ export default function ProductDetailClient({ id, variants }: { id: string; vari
                 <>
                   <div className="pd-price text-3xl md:text-4xl font-black font-mono text-flame" dir="ltr">{fmtILS(total)}</div>
                   {qty > 1 && <div className="text-[11px] text-ink-500 mt-0.5"><bdi dir="ltr" className="font-mono">{fmtILS(Math.round(total / qty))}</bdi> ליחידה{bulkDiscount(qty) > 0 && <span className="text-good"> · {BULK_NOTE}</span>}</div>}
-                  <div className="pd-price-note text-xs text-ink-400 mt-1">כולל מע&quot;מ · משלוח מ-₪25, חינם מעל ₪200</div>
+                  <div className="pd-price-note text-xs text-ink-400 mt-1">כולל מע&quot;מ · משלוח מ-₪25, חינם בדואר מעל ₪200</div>
                 </>
               )}
             </div>
