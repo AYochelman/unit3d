@@ -1,4 +1,8 @@
+"use client";
 import Link from "next/link";
+import { useLivePricer } from "@/lib/live-price";
+import { CONFIG_PRODUCT_BY_ID } from "@/lib/products";
+import { UNIT_FORMS, unitFormItemId } from "@/lib/unitForms";
 import SectionHead from "@/components/ui/SectionHead";
 import Icon from "@/components/ui/Icon";
 import { cn } from "@/lib/cn";
@@ -14,6 +18,8 @@ type Card = {
   href: string;
   highlight?: boolean;
 };
+
+const B2B_FROM = 36;
 
 const CARDS: Card[] = [
   {
@@ -47,6 +53,17 @@ const CARDS: Card[] = [
 ];
 
 export default function AudienceSwitcher() {
+  // Live prices (owner, 20.12: "from" price on each card), so a price change in /admin moves these too.
+  const priceOf = useLivePricer();
+  const k = CONFIG_PRODUCT_BY_ID.name_keychain;
+  const keychain = priceOf({ id: "cfg-name_keychain", price: k.basePrice, grams: k.grams, hours: k.hours, material: k.material });
+  const soldier = Math.min(...UNIT_FORMS.map((f) => priceOf({ id: unitFormItemId(f.id), price: f.price, grams: f.grams, hours: f.hours, material: f.material, colors: f.colors })));
+  // B2B_FROM mirrors the 50-200 tier on /b2b.
+  const fromPrice: Record<string, string> = {
+    "מסלול 01 · פרטי": `מחזיק עם שם החל מ־${keychain} ש״ח`,
+    "מסלול 02 · חיילים": `החל מ־${soldier} ש״ח`,
+    "מסלול 03 · עסקים": `החל מ־${B2B_FROM} ש״ח ליחידה, מ־50 יחידות`,
+  };
   return (
     <section className="py-12 md:py-16">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
@@ -83,6 +100,7 @@ export default function AudienceSwitcher() {
                 {c.title}
               </h3>
               <p className="text-ink-300 text-sm leading-relaxed">{c.desc}</p>
+              <div className="text-base font-bold text-ink-50">{fromPrice[c.lane]}</div>
               <div className="flex flex-wrap gap-1.5">
                 {c.tags.map((t) => (
                   <span
