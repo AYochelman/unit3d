@@ -29,5 +29,11 @@
     "value": 10,
     "until": "2026-12-06",
     "active": true
+  },
+  {
+    "code": "BACK5",
+    "kind": "percent",
+    "value": 5,
+    "active": true
   }
 ]

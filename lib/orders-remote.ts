@@ -84,7 +84,9 @@ export async function placeOrder(o: PlacedOrder): Promise<PlaceResult> {
   const row = {
     ref: o.ref,
     placed_at: o.at,
-    customer: o.customer,
+    // Marketing consent rides inside the customer object: the column already
+    // takes any JSON, so no migration, and the consent sits with the person.
+    customer: o.marketing != null ? { ...o.customer, marketing: o.marketing } : o.customer,
     inquiry: o.inquiry,
     delivery: o.delivery,
     note: o.note ?? "",
@@ -316,6 +318,7 @@ export const toOrder = (r: Row): PlacedOrder | null => {
     ...(shipment ? { shipment } : {}),
     ...(liveEmailAt ? { liveEmailAt } : {}),
     ...(readyEmailAt ? { readyEmailAt } : {}),
+    ...(isObj(r.customer) && typeof r.customer.marketing === "boolean" ? { marketing: r.customer.marketing } : {}),
   };
 };
 
@@ -341,6 +344,23 @@ export async function adminOrders(token: string): Promise<PlacedOrder[]> {
     }
   }
   return out;
+}
+
+/** A customer asked to be taken off the mailing: written to each of their orders. */
+export async function adminOptOut(token: string, orders: PlacedOrder[]): Promise<boolean> {
+  const c = await shopConfig();
+  if (!isConfigured(c)) return false;
+  try {
+    const res = await Promise.all(orders.map((o) =>
+      fetch(`${c.supabaseUrl}/rest/v1/orders?ref=eq.${encodeURIComponent(o.ref)}`, {
+        method: "PATCH",
+        headers: { ...headers(c, token), Prefer: "return=minimal" },
+        body: JSON.stringify({ customer: { ...o.customer, marketing: false } }),
+      })));
+    return res.every((r) => r.ok);
+  } catch {
+    return false;
+  }
 }
 
 /** Which items came off the plate, written back to the same row. */
