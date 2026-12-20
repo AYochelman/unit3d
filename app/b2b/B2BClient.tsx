@@ -4,7 +4,6 @@ import { useState } from "react";
 import Btn from "@/components/ui/Btn";
 import Icon, { type IconName } from "@/components/ui/Icon";
 import { Field, Input, Select, Textarea } from "@/components/ui/Field";
-import { fmtILS } from "@/lib/format";
 import ProductGrid, { productToCard } from "@/components/ProductGrid";
 import { useProductsByCategory } from "@/lib/use-shelves";
 import { photoMix } from "@/lib/photos";
@@ -37,20 +36,21 @@ const USE_CASES = [
 const TIERS = [
   {
     range: "10-50",
-    price: 48,
+    // Owner, 20.12: the shop price of the same item, +10% under 50 units, as is from 50.
+    markup: 10 as number | null,
     label: "התחלה",
     perks: ["חשבונית מס", "צבע אחיד", "אריזה סטנדרטית", "5-7 ימי עסקים"],
   },
   {
     range: "50-200",
-    price: 36,
+    markup: 0 as number | null,
     label: "Most popular",
     perks: ["הכל ב-10-50", "עיצוב לוגו מותאם", "אריזה ממותגת", "צבע מותג מדויק", "4-6 ימי עסקים"],
     featured: true,
   },
   {
     range: "200+",
-    price: 0,
+    markup: null as number | null,
     label: "מותאם",
     perks: ["הכל ב-50-200", "Account manager", "Mock-up פיזי לפני ייצור", "משלוחים מתואמים"],
   },
@@ -204,10 +204,10 @@ export default function B2BClient() {
                   {t.range} יח׳
                 </div>
                 <div className="font-mono text-5xl font-extrabold tracking-tight">
-                  {t.price ? fmtILS(t.price) : "פנה"}
+                  {t.markup == null ? "פנה" : <bdi dir="ltr">+{t.markup}%</bdi>}
                 </div>
                 <div className="text-sm text-ink-400 mt-1">
-                  {t.price ? "ליחידה · מע״מ נכלל" : "מותאם לפי מפרט"}
+                  {t.markup == null ? "מותאם לפי מפרט" : t.markup ? "מעל המחיר באתר · ליחידה · מע״מ נכלל" : "בדיוק המחיר באתר · ליחידה · מע״מ נכלל"}
                 </div>
                 <ul className="mt-6 space-y-2.5 text-sm">
                   {t.perks.map((p) => (
