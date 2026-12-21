@@ -5,7 +5,9 @@ import Pill from "@/components/ui/Pill";
 import { Input } from "@/components/ui/Field";
 import { useSupabaseSession } from "@/lib/use-supabase-session";
 import { ANALYTICS_SQL, readEvents, type ReadProblem, type SiteEvent } from "@/lib/analytics";
-import { shopConfig } from "@/lib/orders-remote";
+import { adminOrders, shopConfig } from "@/lib/orders-remote";
+import { fmtILS } from "@/lib/format";
+import { orderTotal, type PlacedOrder } from "@/lib/orders";
 import { cn } from "@/lib/cn";
 
 const RANGES = [
@@ -179,6 +181,8 @@ export default function TrafficTab() {
   const [rows, setRows] = useState<SiteEvent[]>([]);
   const [loaded, setLoaded] = useState(false);
   const [problem, setProblem] = useState<ReadProblem>(null);
+  const [placed, setPlaced] = useState<PlacedOrder[]>([]);
+  useEffect(() => { if (token) void adminOrders(token).then(setPlaced).catch(() => {}); }, [token]);
 
   const load = useCallback(async (t: string, d: number) => {
     setLoaded(false);
@@ -317,6 +321,8 @@ export default function TrafficTab() {
         <Stat label="המרה" value={`${conversion}%`} sub="מבקר שהזמין" />
       </div>
 
+      <Weekly rows={rows} orders={placed} />
+
       <Days rows={rows} days={days} />
 
       <div className="grid md:grid-cols-2 gap-3">
@@ -387,6 +393,71 @@ function MakeTable() {
         <Btn size="sm" variant="ghost" icon="rotate" onClick={() => window.location.reload()}>3. הרצתי — רענון</Btn>
       </div>
       <pre dir="ltr" className="text-left overflow-x-auto text-[11px] leading-relaxed bg-ink-950 border border-ink-800 rounded-xl p-3 font-mono max-h-48">{ANALYTICS_SQL}</pre>
+    </div>
+  );
+}
+
+/** Monday 21.12.2026, 00:00 in Israel: the first day of the baseline week. */
+const WEEK0 = Date.parse("2026-12-20T22:00:00Z");
+const WEEK = 7 * 86_400_000;
+
+/**
+ * The five steps of a sale, one row a week, from the baseline week on.
+ * Taps, designs and inquiries come from site_events; quotes and approvals come
+ * from the orders table: every order sent from the site carries its price
+ * (the quote), and "approved" in the orders tab is counted, which may precede payment.
+ */
+function Weekly({ rows, orders }: { rows: SiteEvent[]; orders: PlacedOrder[] }) {
+  const weeks = useMemo(() => {
+    // Up to the newest thing recorded (rows come newest first); render stays pure.
+    const last = Math.max(Date.parse(rows[0]?.created_at ?? "") || 0, ...orders.map((o) => Date.parse(o.at) || 0));
+    const n = Math.max(1, Math.ceil((last - WEEK0) / WEEK));
+    return Array.from({ length: n }, (_, i) => {
+      const from = WEEK0 + i * WEEK, to = from + WEEK;
+      const inWeek = (iso?: string) => { const t = iso ? Date.parse(iso) : NaN; return t >= from && t < to; };
+      const ev = rows.filter((r) => inWeek(r.created_at));
+      const quoted = orders.filter((o) => inWeek(o.at) && o.itemsTotal != null);
+      const paid = quoted.filter((o) => o.decision === "approved");
+      const sum = paid.reduce((a, o) => a + (orderTotal(o) ?? 0), 0);
+      return {
+        label: new Date(from).toLocaleDateString("he-IL", { day: "numeric", month: "numeric", timeZone: "Asia/Jerusalem" }),
+        wa: ev.filter((r) => r.name === "whatsapp_click").length,
+        design: new Set(ev.filter((r) => r.name === "page_view" && r.path.startsWith("/configurator")).map((r) => r.visit)).size,
+        inquiry: ev.filter((r) => r.name === "order_sent").length,
+        quotes: quoted.length,
+        paid: paid.length,
+        avg: paid.length ? fmtILS(Math.round(sum / paid.length)) : "—",
+        close: quoted.length ? `${Math.round((paid.length / quoted.length) * 100)}%` : "—",
+      };
+    }).reverse();
+  }, [rows, orders]);
+
+  const th = "px-2 py-1.5 font-semibold text-ink-400 text-right whitespace-nowrap";
+  const td = "px-2 py-1.5 font-mono tabular-nums";
+  return (
+    <div className="p-4 rounded-2xl border border-ink-800 bg-ink-900/40">
+      <div className="font-bold text-sm">מדידה שבועית</div>
+      <p className="text-[11px] text-ink-500 mt-0.5 mb-3">
+        שבוע ראשון (21.12) הוא הבסיס. הצעות = רק הזמנות מהאתר עם מחיר, הצעות בוואטסאפ לא נספרות. אושרו = סימנת &quot;אושר&quot; בלשונית ההזמנות, לא בהכרח שולם.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-xs">
+          <thead><tr>
+            <th className={th}>שבוע מ-</th><th className={th}>וואטסאפ</th><th className={th}>התחילו עיצוב</th>
+            <th className={th}>פניות</th><th className={th}>הצעות מהאתר</th><th className={th}>אושרו</th>
+            <th className={th}>ממוצע להזמנה</th><th className={th}>סגירה מהצעות אתר</th>
+          </tr></thead>
+          <tbody>
+            {weeks.map((w) => (
+              <tr key={w.label} className="border-t border-ink-800">
+                <td className={td} dir="ltr">{w.label}</td><td className={td}>{w.wa}</td><td className={td}>{w.design}</td>
+                <td className={td}>{w.inquiry}</td><td className={td}>{w.quotes}</td><td className={td}>{w.paid}</td>
+                <td className={td}>{w.avg}</td><td className={td}><bdi dir="ltr">{w.close}</bdi></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

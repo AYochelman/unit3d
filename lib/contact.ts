@@ -54,3 +54,35 @@ export const phoneLooksReal = (v: string): boolean => {
   const digits = v.replace(/\D/g, "");
   return digits.length >= 9 && digits.length <= 15;
 };
+
+/**
+ * Which page a WhatsApp message came from, in words Erez reads in the chat.
+ * The weekly count (TrafficTab) knows this too; the line lets him see it
+ * per conversation, including from visitors the analytics never records.
+ */
+const PAGE_HE: [RegExp, string][] = [
+  [/^\/$/, "דף הבית"],
+  [/^\/b2b/, "עמוד העסקים"],
+  [/^\/configurator/, "המעצב"],
+  [/^\/products\//, "עמוד מוצר"],
+  [/^\/fidgets\/./, "עמוד פידג'ט"],
+  [/^\/fidgets/, "פידג'טים"],
+  [/^\/catalog/, "סמלי יחידות"],
+  [/^\/contact/, "יצירת קשר"],
+  [/^\/finder/, "מוצא המתנות"],
+  [/^\/trendy/, "טרנדי"],
+  [/^\/pets/, "חיות מחמד"],
+  [/^\/statues/, "פסלים"],
+  [/^\/home-office/, "בית ומשרד"],
+];
+export const pageLabel = (path: string): string =>
+  PAGE_HE.find(([re]) => re.test(path))?.[1] ?? path;
+
+/** A wa.me link with one line at the end saying which page sent it. */
+export function withSource(url: string, path: string): string {
+  const u = new URL(url);
+  const text = u.searchParams.get("text");
+  // Built by hand: URLSearchParams writes spaces as "+", which WhatsApp may show as is.
+  const line = `${text ? text + "\n\n" : ""}(נשלח מ: ${pageLabel(path)})`;
+  return `${u.origin}${u.pathname}?text=${encodeURIComponent(line)}`;
+}
