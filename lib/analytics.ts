@@ -1,5 +1,6 @@
 "use client";
 import { shopConfig, isConfigured, type ShopConfig } from "./orders-remote";
+import { CONTACT, withSource } from "./contact";
 
 /**
  * Who came, from where, and what they touched.
@@ -285,3 +286,34 @@ create policy site_events_read_owner on public.site_events
 drop policy if exists site_events_delete_owner on public.site_events;
 create policy site_events_delete_owner on public.site_events
   for delete to authenticated using (public.is_admin());`;
+
+// ─── WhatsApp: one count per click, from every button ────────────────────────
+
+const here = () => window.location.pathname.slice((process.env.NEXT_PUBLIC_BASE_PATH ?? "").length) || "/";
+
+/** For the few places that open WhatsApp from code instead of a link. */
+export function openWhatsapp(url: string): void {
+  const path = here();
+  track("whatsapp_click", { from: path });
+  window.open(withSource(url, path), "_blank", "noopener,noreferrer");
+}
+
+/**
+ * Every <a href="wa.me/..."> on the site, counted once and given its source
+ * line at the moment it is clicked. One listener instead of twenty onClicks,
+ * so a button added next month is counted without anyone remembering to.
+ */
+export function watchWhatsappLinks(): () => void {
+  const onClick = (e: MouseEvent) => {
+    const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+    if (!a) return;
+    const orig = a.dataset.waOrig ?? a.href;
+    if (!orig.startsWith(CONTACT.whatsapp)) return;
+    a.dataset.waOrig = orig; // a second click must not add a second line
+    const path = here();
+    a.href = withSource(orig, path);
+    track("whatsapp_click", { from: path });
+  };
+  document.addEventListener("click", onClick, true);
+  return () => document.removeEventListener("click", onClick, true);
+}

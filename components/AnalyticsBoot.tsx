@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { useAdminStore } from "@/lib/admin-store";
-import { muteAnalytics, track } from "@/lib/analytics";
+import { muteAnalytics, track, watchWhatsappLinks } from "@/lib/analytics";
 import { readUnlock } from "@/lib/admin-unlock";
 
 /**
@@ -34,6 +34,8 @@ export default function AnalyticsBoot() {
     // `mine` closes over `unlocked`, which is the only input that changes.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [unlocked]);
+
+  useEffect(() => watchWhatsappLinks(), []);
 
   useEffect(() => {
     if (mine()) return;

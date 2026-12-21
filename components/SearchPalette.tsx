@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 import Icon from "@/components/ui/Icon";
 import { fmtILS } from "@/lib/format";
 import { CONTACT } from "@/lib/contact";
+import { openWhatsapp } from "@/lib/analytics";
 import { photoById } from "@/lib/photos";
 import { photoSrc } from "@/lib/assets";
 import { SHELF_LABEL, SHELVES } from "@/lib/candidates";
@@ -328,7 +329,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
                   <button type="button" onClick={() => { onClose(); router.push("/contact"); }} className="rounded-xl px-4 py-2 text-sm font-bold" style={{ background: "var(--p-accent)", color: "#04110B" }}>
                     לבקש הדפסה לפי הזמנה
                   </button>
-                  <button type="button" onClick={() => window.open(`${CONTACT.whatsapp}?text=${encodeURIComponent(`היי, אני מחפש/ת ${q}`)}`, "_blank", "noopener")} className="rounded-xl px-4 py-2 text-sm font-semibold" style={{ border: "1px solid var(--p-sub)", color: "var(--p-fg)" }}>
+                  <button type="button" onClick={() => openWhatsapp(`${CONTACT.whatsapp}?text=${encodeURIComponent(`היי, אני מחפש/ת ${q}`)}`)} className="rounded-xl px-4 py-2 text-sm font-semibold" style={{ border: "1px solid var(--p-sub)", color: "var(--p-fg)" }}>
                     לשאול בוואטסאפ
                   </button>
                 </span>
@@ -393,7 +394,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
                             {[
                               { label: "העתקת קישור", icon: "file" as const, run: () => void copy(r.f) },
                               { label: "לעמוד המוצר", icon: "arrowLeft" as const, run: () => open(r) },
-                              { label: "לשאול עליו בוואטסאפ", icon: "whatsapp" as const, run: () => window.open(`${CONTACT.whatsapp}?text=${encodeURIComponent(`היי, לגבי ${r.f.name}`)}`, "_blank", "noopener") },
+                              { label: "לשאול עליו בוואטסאפ", icon: "whatsapp" as const, run: () => openWhatsapp(`${CONTACT.whatsapp}?text=${encodeURIComponent(`היי, לגבי ${r.f.name}`)}`) },
                               ...(recent.some((x) => x.id === r.f.id) && !typed
                                 ? [{ label: "להסיר מהאחרונים", icon: "x" as const, run: () => { removeRecent(r.f.id); setMenu(null); } }]
                                 : []),

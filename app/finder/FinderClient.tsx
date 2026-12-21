@@ -177,8 +177,7 @@ export default function FinderClient() {
           )}
 
           <div className="mt-10 flex flex-wrap items-center gap-3">
-            <Btn as="a" href={CONTACT.whatsapp} variant="outline" icon="whatsapp" target="_blank" rel="noreferrer"
-              onClick={() => track("whatsapp_click", { from: "finder" })}>
+            <Btn as="a" href={CONTACT.whatsapp} variant="outline" icon="whatsapp" target="_blank" rel="noreferrer">
               עדיין לא בטוח? דבר איתנו
             </Btn>
             <button type="button" onClick={() => { setAnswers({}); setStep(0); }} className="text-sm text-ink-300 inline-flex items-center gap-1.5">

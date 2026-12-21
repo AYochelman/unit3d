@@ -10,7 +10,8 @@ import { photoMix } from "@/lib/photos";
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
-import { CONTACT } from "@/lib/contact";
+import { CONTACT, withSource } from "@/lib/contact";
+import { track } from "@/lib/analytics";
 
 const USE_CASES = [
   {
@@ -274,7 +275,9 @@ export default function B2BClient() {
                   .filter(([k, v]) => k !== "לוגו" && String(v).trim())
                   .map(([k, v]) => `${k}: ${String(v).trim()}`);
                 const text = [`בקשת הצעת מחיר לעסקים · B2B-${ref}`, "", ...lines, ...(logo ? [`לוגו: ${logo} (מצורף בהודעה הבאה בצ׳אט)`] : [])].join("\n");
-                window.open(`${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+                window.open(withSource(`${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`, "/b2b"), "_blank", "noopener,noreferrer");
+                // A quote request is an inquiry, counted with the shop's orders, not as a WhatsApp tap.
+                track("order_sent", { kind: "b2b" });
                 setLogoName(logo);
                 setRefCode(ref);
                 setSubmitted(true);
