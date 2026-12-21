@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 10
-// Collected: 2026-12-20T10:11:44.943Z
+// Collected: 2026-12-21T11:53:27.753Z
 
 import type { Candidate } from "./candidates";
 
@@ -15,32 +15,15 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "KL Worx",
     "image": "https://makerworld.bblmw.com/makerworld/model/1045450155/US50fba5e749f1c5G/di128ofs3o/design/e2fe5cce75794fe6.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1726,
-    "likes": 515,
-    "grams": 160,
-    "hours": 7.92,
+    "downloads": 2685,
+    "likes": 843,
+    "grams": 161,
+    "hours": 8.02,
     "colors": 4,
     "suggested": "fidget",
     "warnings": [],
     "via": "trending",
     "tags": "snowman · maze · puzzle box · gift box · money box · christmas gift"
-  },
-  {
-    "id": "3815531",
-    "title": "fart whistle",
-    "slug": "fart-whistle",
-    "license": "Standard Digital File License",
-    "creator": "plexifun",
-    "image": "https://makerworld.bblmw.com/makerworld/model/2788399406/US6464c8ea911741/9liosj2912/design/ccea05f9a7a97256.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1604,
-    "likes": 511,
-    "grams": 10,
-    "hours": 0.84,
-    "colors": 1,
-    "suggested": "fidget",
-    "warnings": [],
-    "via": "trending",
-    "tags": "fidget · cool · trending · prank · Cool · fyp"
   },
   {
     "id": "3853973",
@@ -49,10 +32,10 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "BUZZ3D",
     "image": "https://makerworld.bblmw.com/makerworld/model/2791519958/US4afb28671328b7G/p0rvwozdie/design/16b338966e0bdfc7.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 920,
-    "likes": 424,
-    "grams": 79,
-    "hours": 1.62,
+    "downloads": 1769,
+    "likes": 833,
+    "grams": 90,
+    "hours": 2.35,
     "colors": 1,
     "suggested": "home",
     "warnings": [],
@@ -60,21 +43,21 @@ export const CANDIDATES: Candidate[] = [
     "tags": "Jesus · jesus · Christian · Christmas · Cross · cross"
   },
   {
-    "id": "3848265",
-    "title": "Cristo brazos abiertos - Lámpara de sombra en cruz",
-    "slug": "christ-with-open-arms-cross-shadow-lamp",
+    "id": "3837931",
+    "title": "Ultimate Expanding Ring Fidget (Print in Place)",
+    "slug": "ultimate-expanding-ring-fidget-print-in-place",
     "license": "Standard Digital File License",
-    "creator": "Shadow Lamp",
-    "image": "https://makerworld.bblmw.com/makerworld/model/2123032528/US9b866c86a40488G/2bw1w5qls0/design/36a52ad07840f2dc.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 682,
-    "likes": 337,
-    "grams": 195,
-    "hours": 4.93,
+    "creator": "AbyssalCactus",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US23e18907ed0f30G/design/2d4d631340f2c4d1.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 1296,
+    "likes": 332,
+    "grams": 23,
+    "hours": 1.15,
     "colors": 1,
-    "suggested": "home",
+    "suggested": "fidget",
     "warnings": [],
     "via": "trending",
-    "tags": "lampara de sombra · cristo · jesus · cruz · brazos abiertos · religioso"
+    "tags": "fidget · Fidget · fidget toy · fun · cool · ring"
   },
   {
     "id": "3834625",
@@ -83,8 +66,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Marcin",
     "image": "https://makerworld.bblmw.com/makerworld/model/3944254311/USadf94465dcd83bG/ozzrv5e1ot/design/5bd831f5bda22469.webp?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 676,
-    "likes": 346,
+    "downloads": 1037,
+    "likes": 498,
     "grams": 216,
     "hours": 11.83,
     "colors": 1,
@@ -94,40 +77,21 @@ export const CANDIDATES: Candidate[] = [
     "tags": "knight · mech · walker · grimdark · gothic · wargaming"
   },
   {
-    "id": "3833380",
-    "title": "Harry Potter / No AMS & Multicolor Multipart",
-    "slug": "harry-potter-no-ams-multicolor-multipart",
+    "id": "3848265",
+    "title": "Cristo brazos abiertos - Lámpara de sombra en cruz",
+    "slug": "christ-with-open-arms-cross-shadow-lamp",
     "license": "Standard Digital File License",
-    "creator": "model lover",
-    "image": "https://makerworld.bblmw.com/makerworld/model/4154292385/USc54b9e45c1d021/ka2mded9r8/design/040d92911bfc6458.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 648,
-    "likes": 672,
-    "grams": 286,
-    "hours": 10.8,
-    "colors": 9,
-    "suggested": "statues",
-    "warnings": [
-      "הדפסה ארוכה"
-    ],
-    "via": "trending",
-    "tags": "Harry Potter · harry potter · multicolor · multipart · NO AMS · no ams"
-  },
-  {
-    "id": "3822829",
-    "title": "Yarn Storage Rack",
-    "slug": "yarn-storage-rack",
-    "license": "Standard Digital File License",
-    "creator": "Jiang",
-    "image": "https://makerworld.bblmw.com/makerworld/model/510675778/US77ad3dffef3c3/kvqqgsh7w9/design/f2f8c41fd227c036.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 640,
-    "likes": 576,
-    "grams": 226,
-    "hours": 9.61,
+    "creator": "Shadow Lamp",
+    "image": "https://makerworld.bblmw.com/makerworld/model/2123032528/US9b866c86a40488G/2bw1w5qls0/design/36a52ad07840f2dc.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 985,
+    "likes": 548,
+    "grams": 195,
+    "hours": 4.93,
     "colors": 1,
     "suggested": "home",
     "warnings": [],
     "via": "trending",
-    "tags": ""
+    "tags": "lampara de sombra · cristo · jesus · cruz · brazos abiertos · religioso"
   },
   {
     "id": "3819467",
@@ -136,8 +100,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "WPolyCraft",
     "image": "https://makerworld.bblmw.com/makerworld/model/683060359/US19640f757d2ee3/rvvwizsghy/design/0ecb97d3c4bab3d0.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 615,
-    "likes": 510,
+    "downloads": 882,
+    "likes": 731,
     "grams": 955,
     "hours": 57.3,
     "colors": 1,
@@ -149,14 +113,33 @@ export const CANDIDATES: Candidate[] = [
     "tags": "dr doom · doctor doom · god emperor doom · doom · avengers doomsday · doomsday"
   },
   {
+    "id": "3833380",
+    "title": "Harry Potter / No AMS & Multicolor Multipart",
+    "slug": "harry-potter-no-ams-multicolor-multipart",
+    "license": "Standard Digital File License",
+    "creator": "model lover",
+    "image": "https://makerworld.bblmw.com/makerworld/model/4154292385/USc54b9e45c1d021/ka2mded9r8/design/040d92911bfc6458.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 880,
+    "likes": 865,
+    "grams": 286,
+    "hours": 10.8,
+    "colors": 9,
+    "suggested": "statues",
+    "warnings": [
+      "הדפסה ארוכה"
+    ],
+    "via": "trending",
+    "tags": "Harry Potter · harry potter · multicolor · multipart · NO AMS · no ams"
+  },
+  {
     "id": "3839750",
     "title": "Schneeglöckchen Teelichthalter - Frühlingszauber",
     "slug": "snowdrop-tealight-holder-spring-magic",
     "license": "Standard Digital File License",
     "creator": "marbledjungle",
     "image": "https://makerworld.bblmw.com/makerworld/model/US7f29374710f213G/design/5811d31f3ae4d01c.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 434,
-    "likes": 450,
+    "downloads": 709,
+    "likes": 741,
     "grams": 43,
     "hours": 1.68,
     "colors": 1,
@@ -166,22 +149,37 @@ export const CANDIDATES: Candidate[] = [
     "tags": "snowdrop · tealight · tealight holder · schneegloeckchen · &amp;amp;amp;#39;spring · Spring, Easter, Fish, Flowers"
   },
   {
-    "id": "3822874",
-    "title": "Chanel Dust Proof Brush Holder",
-    "slug": "chanel-dust-proof-brush-holder",
-    "license": "Standard Digital File License",
-    "creator": "《Shape Of My Heart》",
-    "image": "https://makerworld.bblmw.com/makerworld/model/DSM00000003822874/design/16758991b3bab9ce.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 335,
-    "likes": 413,
-    "grams": 549,
-    "hours": 14.61,
-    "colors": 2,
-    "suggested": "home",
-    "warnings": [
-      "הדפסה ארוכה"
-    ],
+    "id": "3821616",
+    "title": "HOLECOPY Lite Plus: MakerWorld Edition",
+    "slug": "holecopy-lite-plus-makerworld-edition",
+    "license": "Standard Digital File License - Community Use",
+    "creator": "Torii Creative Studio",
+    "image": "https://makerworld.bblmw.com/makerworld/model/US8b8ee2df82f433/design/08d9b380ff5d9a4f.png?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 663,
+    "likes": 591,
+    "grams": 37,
+    "hours": 1.25,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
     "via": "trending",
-    "tags": "香奈儿 · 大牌 · 奢侈品 · 笔刷 · 笔刷桶 · 收纳"
+    "tags": "hole transfer jig · mounting hole template · hole spacing · hole spacing measurement · screw hole marking · drill hole marker"
+  },
+  {
+    "id": "3862231",
+    "title": "ROOK | Utility Case Generator – No AMS",
+    "slug": "rook-utility-case-generator-no-ams",
+    "license": "Standard Digital File License",
+    "creator": "3D Mieks",
+    "image": "https://makerworld.bblmw.com/makerworld/model/2429380737/USb374daf989fd89G/qp73ylbl5i/design/e541e983f43813e4.jpg?x-oss-process=image/resize,w_400/format,webp",
+    "downloads": 643,
+    "likes": 638,
+    "grams": 188,
+    "hours": 4.91,
+    "colors": 1,
+    "suggested": "office",
+    "warnings": [],
+    "via": "trending",
+    "tags": "rook · utility case · case generator · customizable · storage box · rugged case"
   }
 ];
