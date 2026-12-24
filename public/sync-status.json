@@ -1,13 +1,13 @@
 {
   "sweep": {
     "readAt": "2026-12-23T18:04:01.478+00:00",
-    "checkedAt": "2026-12-24T12:04:00.345Z",
+    "checkedAt": "2026-12-24T13:12:19.211Z",
     "models": 269,
     "likes": 20,
     "newToQueue": 0
   },
   "nightly": {
-    "ranAt": "2026-12-24T12:19:31.506Z",
+    "ranAt": "2026-12-24T13:27:48.982Z",
     "blockedCollections": 6,
     "collections": 8,
     "newForApproval": 5,
