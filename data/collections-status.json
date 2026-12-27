@@ -1,12 +1,13 @@
 {
-  "readAt": "2026-12-27T11:48:20.433Z",
+  "readAt": "2026-12-27T12:53:12.254Z",
   "signedIn": true,
   "blocked": [
-    "Flexi (Cloudflare)",
-    "Fidget (Cloudflare)",
-    "Mine (Cloudflare)",
-    "Statue (Cloudflare)",
-    "Game (Cloudflare)"
+    "mine (Cloudflare)",
+    "fidget (Cloudflare)",
+    "statue (Cloudflare)",
+    "others (Cloudflare)",
+    "game (Cloudflare)",
+    "flexi (Cloudflare)"
   ],
   "probes": [],
   "inCollections": 0,
