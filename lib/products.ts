@@ -633,6 +633,13 @@ const CONFIG_PRODUCTS_ALL: ConfigProduct[] = [
     art: "ashtray", image: shelfPhoto("mw-697819"), basePrice: 40, hours: 0.6, grams: 20, material: "petg",
     hasShape: false, hasSize: false, hasText: true, hasDesigner: true, face: [70, 70],
   },
+  {
+    // Owner, 29.12: MakerWorld 697590 (Slim Wallet V5, Standard licence, sellable).
+    // Prints in place: 7 cards + a cash drawer, 17mm thick. The name goes on the lid.
+    id: "slim_wallet", label: "ארנק דק עם שם", desc: "7 כרטיסים ומגירה לכסף, בעובי 17 מ״מ. שם או עיצוב על המכסה.",
+    art: "cardholder", image: "/img/products/slim-wallet.webp", basePrice: 79, hours: 2.1, grams: 41, material: "pla_plus",
+    hasShape: false, hasSize: false, hasText: true, hasDesigner: true, face: [58, 88],
+  },
 ];
 
 /** The same rule in the designer: no material, no product. */
