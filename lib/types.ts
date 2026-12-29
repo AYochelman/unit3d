@@ -429,7 +429,8 @@ export type ConfigProductId =
   | "bag_tag"
   | "brush_case"
   | "poker_chip"
-  | "ashtray";
+  | "ashtray"
+  | "slim_wallet";
 
 export type ConfigModel = { id: string; label: string };
 
