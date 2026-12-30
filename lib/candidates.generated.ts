@@ -3,7 +3,7 @@
 // Models waiting for approval in /admin → "מודלים לאישור". Nothing here is
 // on the shop; the owner decides, one by one, in that tab.
 // Items: 15
-// Collected: 2026-12-30T12:44:59.423Z
+// Collected: 2026-12-30T13:54:48.615Z
 
 import type { Candidate } from "./candidates";
 
@@ -15,7 +15,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "MakerVerse Designs",
     "image": "https://makerworld.bblmw.com/makerworld/model/3762331199/US1f053ae9cb12ec/7frfieuhpv/design/2024-10-12_b72f0a43c1da.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 41649,
+    "downloads": 41651,
     "likes": 12436,
     "grams": 41,
     "hours": 2.09,
@@ -32,8 +32,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Hugo",
     "image": "https://makerworld.bblmw.com/makerworld/model/US96335c3d8acd4d/design/2025-07-08_9195293a74992.png?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 33952,
-    "likes": 12099,
+    "downloads": 33959,
+    "likes": 12098,
     "grams": 37,
     "hours": 2.76,
     "colors": 1,
@@ -49,7 +49,7 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "kickass3dprints",
     "image": "https://makerworld.bblmw.com/makerworld/model/US5198da1b7ee8a4/design/2025-12-31_76ee4fd4381bf.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 1484,
+    "downloads": 1486,
     "likes": 669,
     "grams": 1,
     "hours": 2,
@@ -66,8 +66,8 @@ export const CANDIDATES: Candidate[] = [
     "license": "Standard Digital File License",
     "creator": "Mezzalulu",
     "image": "https://makerworld.bblmw.com/makerworld/model/1265611970/US95697777bbf1d7/2utj0y47if/design/3f132917e1c46f5f.jpg?x-oss-process=image/resize,w_400/format,webp",
-    "downloads": 9127,
-    "likes": 4748,
+    "downloads": 9143,
+    "likes": 4750,
     "grams": 38,
     "hours": 2.08,
     "colors": 1,
