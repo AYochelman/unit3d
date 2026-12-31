@@ -2,7 +2,7 @@
 //
 // Holiday models waiting in /admin → "אישור מודלים לחגים", per holiday.
 // Separate from the regular queue (lib/candidates.generated.ts).
-// Collected: 2026-12-30T12:44:24.001Z
+// Collected: 2026-12-31T12:59:41.597Z
 
 import type { Candidate } from "./candidates";
 
@@ -221,6 +221,23 @@ export const EVENT_CANDIDATES: Record<string, Candidate[]> = {
       "warnings": [],
       "via": "search: seder",
       "tags": "animal · frog · funny · green · tiny · small"
+    },
+    {
+      "id": "1179008",
+      "title": "Easter Bunny with Hanging Egg Ornament",
+      "slug": "easter-bunny-with-hanging-egg-ornament",
+      "license": "Standard Digital File License",
+      "creator": "deLira",
+      "image": "https://makerworld.bblmw.com/makerworld/model/2266044601/US698379270b7506/olkl4p4996/design/d29e901a33173092.png?x-oss-process=image/resize,w_400/format,webp",
+      "downloads": 434,
+      "likes": 342,
+      "grams": 81,
+      "hours": 4.04,
+      "colors": 1,
+      "suggested": "home",
+      "warnings": [],
+      "via": "search: passover",
+      "tags": "easter · easter 2025 · bunny · easter bunny · spring bunny · easter decor"
     }
   ],
   "victory": [
